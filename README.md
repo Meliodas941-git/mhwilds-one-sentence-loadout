@@ -1,33 +1,85 @@
 # 一句话配装 · MH Wilds
+### One-Sentence Loadout · Monster Hunter Wilds
 
-作者：**@Meliodas哒**
+作者：**@Meliodas哒**<br>
+*Author: **@Meliodas哒***
 
-本仓库只收录配套发布的两部分：`Skill/` 与 `Mod/`。
+本仓库收录配套发布的两部分：`Skill/` 与 `Mod/`。<br>
+*This repository contains the two paired release parts: `Skill/` and `Mod/`.*
+
+- **Mod（游戏内）**：把配装 JSON 导入《怪物猎人：荒野》的个人配装预设。<br>
+  *Mod (in-game): imports loadout JSON into Monster Hunter Wilds personal loadout slots.*
+- **Skill（游戏外，可选）**：给支持 Agent Skill 的 AI Agent 使用，把一句话需求、配装截图或技能需求转成可导入 JSON。Skill 不是游戏内模组，不装进 REFramework，也不出现在 Mod 管理器里。<br>
+  *Skill (outside the game, optional): used by Agent Skill-capable AI assistants to turn a one-sentence request, build screenshot, or skill requirement list into importable JSON. It is not an in-game mod and does not run inside REFramework or the Mod Manager.*
 
 ## 目录
+**Contents**
 
-- `Skill/mhwilds-loadout-image-json/` — DSH Skill 完整源码（v0.5.4-test.15），把配装截图 / 终盘目标 / 技能需求转换为 WildsLoadoutsManager v4.9 可导入 JSON；自带本地快照与离线校验脚本。
-- `Skill/mhwilds-loadout-image-json-skill-v0.5.4-test.15.zip` — Skill 发布包（解压得到同名顶层文件夹）。
-- `Mod/WildsLoadoutsManager-v4.9.2/` — REFramework 模组脚本与说明（中文 / English 双语界面）。
-- `Mod/WildsLoadoutsManager-v4.9.2.zip` — Mod 发布包（保留 `reframework/autorun` 层级，不含示例 JSON）。
+- `Skill/mhwilds-loadout-image-json/` — Skill 完整源码（v0.5.4-test.15），包含本地数据快照、离线校验、搜索与导出脚本，把配装截图 / 终盘目标 / 技能需求转换为 WildsLoadoutsManager v4.9 可导入 JSON。<br>
+  *Full Skill source (v0.5.4-test.15), including local data snapshots, offline validation, search and export scripts. Converts screenshots, endgame goals, or skill requirements into JSON importable by WildsLoadoutsManager v4.9.*
+- `Skill/mhwilds-loadout-image-json-skill-v0.5.4-test.15.zip` — Skill 发布包（解压得到同名顶层文件夹）。<br>
+  *Skill release package (extracts to a top-level folder of the same name).*
+- `Mod/WildsLoadoutsManager-v4.9.2/` — REFramework 模组脚本与说明（中文 / English 双语界面）。<br>
+  *REFramework mod scripts and documentation (bilingual Chinese / English UI).*
+- `Mod/WildsLoadoutsManager-v4.9.2.zip` — Mod 发布包（保留 `reframework/autorun` 层级，不含示例 JSON）。<br>
+  *Mod release package (preserves the `reframework/autorun` hierarchy; contains no sample JSON).*
+
+## 功能要点
+**Highlights**
+
+- 终盘默认生成巨戟机械武器理想模板与 R8 鉴定护石候选，所有孔位自动补珠，并用本地快照离线校验。<br>
+  *Endgame builds default to ideal Gogma Artian weapon templates and R8 appraisal charm candidates, fill all available slots, and validate offline against local snapshots.*
+- 默认权重是可编辑的启发式，不是官方唯一答案；单次请求可用 `requiredSkills` / `preferredSkills` / `forbiddenSkills` / `set_bonus_weight` 指定技能与权重。<br>
+  *Default weights are editable heuristics, not an official single answer. A single request can specify skills and weights with `requiredSkills` / `preferredSkills` / `forbiddenSkills` / `set_bonus_weight`.*
+- 也可以直接修改 `data/skill_policies.json` 与 `data/playstyle_jewel_priority.json`，再重跑 `tests/` 与离线校验。<br>
+  *You can also edit `data/skill_policies.json` and `data/playstyle_jewel_priority.json` directly, then rerun `tests/` and offline validation.*
+- 技能相性规则：巧击与怨恨互斥（默认保留怨恨）、怨恨绑定逆袭；太刀基线必出纳刀术 3；双刀 / 操虫棍 / 弓在输出技能满足后优先用余孔补体术 / 跑者。<br>
+  *Skill compatibility rules: Adrenaline Rush and Resentment are mutually exclusive (Resentment is kept by default), Resentment prefers Counterstrike, Long Sword always includes Quick Sheath 3, and Dual Blades / Insect Glaive / Bow prioritize Constitution and Marathon Runner in remaining slots after core damage skills are satisfied.*
+
+## 快速使用
+**Quick Start**
+
+在支持 Agent Skill 的 AI Agent 中安装 `mhwilds-loadout-image-json`，然后用一句自然语言描述需求即可：<br>
+*Install `mhwilds-loadout-image-json` in an Agent Skill-capable AI assistant, then describe what you want in one sentence:*
+
+> 生成打王锁刃龙的太刀配装，伤害优先。
+>
+> *Generate a damage-first Long Sword build for Arch-Tempered Arkveld.*
+
+想改权重或指定技能时，可以修改 Skill 的 `README.md` / `SKILL.md` 中的说明与 `data/` 权重表；Skill 校验完全离线，不调用 REFramework dump，也不读写存档。<br>
+*To adjust weights or require specific skills, follow the Skill's `README.md` / `SKILL.md` and edit the tables under `data/`. Validation is fully offline: it does not run a REFramework dump and never reads or writes your save.*
 
 ## 安装
+**Installation**
 
-- **Mod 手动安装**：解压 `WildsLoadoutsManager-v4.9.2.zip` 到游戏根目录（保留 `reframework/autorun` 目录层级），覆盖后重启游戏。
-- **Fluffy Mod Manager**：直接导入压缩包并启用，不要把散文件放进 Mods 目录。
-- **环境要求**：REFramework + CatLib（通常随 AllInOneEditor 安装；本 Mod 不内置 CatLib，缺少会加载失败）。
-- **Skill 安装**：把 `mhwilds-loadout-image-json` 文件夹整个放进 Agent 的技能目录。
-- **导入前**：请备份存档，优先使用空槽位导入并在游戏内预览确认。
+**Mod**
+- 手动安装：解压 `WildsLoadoutsManager-v4.9.2.zip` 到游戏根目录（保留 `reframework/autorun` 目录层级），覆盖后重启游戏。<br>
+  *Manual: extract `WildsLoadoutsManager-v4.9.2.zip` into the game root directory, preserving the `reframework/autorun` hierarchy, then restart the game.*
+- Fluffy Mod Manager：直接导入压缩包并启用，不要把散文件放进 Mods 目录。<br>
+  *Fluffy Mod Manager: import the ZIP and enable it; do not copy loose files into the Mods folder.*
+- 环境要求：REFramework + CatLib（通常随 AllInOneEditor 安装；本 Mod 不内置 CatLib，缺少会加载失败）。<br>
+  *Requirements: REFramework + CatLib (usually installed with AllInOneEditor; CatLib is not bundled and the mod will fail to load without it).*
+- 导入前：请备份存档，优先使用空槽位导入并在游戏内预览确认。<br>
+  *Before importing: back up your save, use an empty slot first, and preview the result in game.*
+
+**Skill**
+- 把 `mhwilds-loadout-image-json` 文件夹整个放进 Agent 的技能目录（或导入发布 ZIP），不需要放进游戏目录。<br>
+  *Place the whole `mhwilds-loadout-image-json` folder into your Agent's skills directory (or import the release ZIP). It does not belong in the game directory.*
 
 ## 数据来源与声明
+**Data Source & Disclaimer**
 
-图鉴快照与配装数据来自 B站 UP主「微笑の星灵」维护的猎人工坊 **mhdatalab**：
+图鉴快照与配装数据来自 B站 UP主「微笑の星灵」维护的猎人工坊 **mhdatalab**：<br>
+*Bestiary snapshots and loadout data come from **mhdatalab**, maintained by Bilibili creator 微笑の星灵 (Hunter's Workshop):*
 
-- 配装器：https://mhdatalab.com/wilds/set-builder
-- 数据基址：https://mhdatalab.com/db/wilds/
+- 配装器 / Set builder：https://mhdatalab.com/wilds/set-builder
+- 数据基址 / Database base：https://mhdatalab.com/db/wilds/
 
-Skill 的配装校验完全离线，由 `scripts/validate_loadout.py` 对照 `data/` 内本地快照执行；仅当用户主动运行 `scripts/fetch_mhdatalab_data.py` 刷新快照时才联网。
+Skill 的配装校验完全离线，由 `scripts/validate_loadout.py` 对照 `data/` 内本地快照执行；仅当用户主动运行 `scripts/fetch_mhdatalab_data.py` 刷新快照时才联网。<br>
+*The Skill validates loadouts completely offline: `scripts/validate_loadout.py` checks against local snapshots under `data/`. It accesses the network only when the user explicitly runs `scripts/fetch_mhdatalab_data.py` to refresh snapshots.*
 
-《怪物猎人：荒野》名称、装备/技能/珠子名称与数值等著作权、商标权归 CAPCOM CO., LTD. 或其合法权利人所有。本工具非 CAPCOM 官方产品，也不代表 REFramework、CatLib 或任何第三方模组的官方立场。
+《怪物猎人：荒野》名称、装备 / 技能 / 珠子名称与数值等著作权、商标权归 CAPCOM CO., LTD. 或其合法权利人所有。本工具非 CAPCOM 官方产品，也不代表 REFramework、CatLib 或任何第三方模组的官方立场。<br>
+*Monster Hunter Wilds names, equipment / skill / decoration names, and values are copyright and trademarks of CAPCOM CO., LTD. or their respective rights holders. This is an unofficial fan tool and is not affiliated with CAPCOM, REFramework, CatLib, or any third-party mod.*
 
-代码部分采用 MIT 许可，见 `LICENSE`；该许可不覆盖游戏素材、第三方模组代码或公开数据库内容。完整声明见 `Skill/mhwilds-loadout-image-json/NOTICE.md` 与 `Mod/WildsLoadoutsManager-v4.9.2/NOTICE.md`。
+代码部分采用 MIT 许可，见 `LICENSE`；该许可不覆盖游戏素材、第三方模组代码或公开数据库内容。完整声明见 [Skill NOTICE](Skill/mhwilds-loadout-image-json/NOTICE.md) 与 [Mod NOTICE](Mod/WildsLoadoutsManager-v4.9.2/NOTICE.md)。<br>
+*Code is licensed under MIT; see `LICENSE`. This license does not cover game assets, third-party mod code, or public database content. See the [Skill NOTICE](Skill/mhwilds-loadout-image-json/NOTICE.md) and [Mod NOTICE](Mod/WildsLoadoutsManager-v4.9.2/NOTICE.md) for full notices.*
