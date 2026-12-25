@@ -61,13 +61,19 @@ class Test15SkillPolicyTests(unittest.TestCase):
         for weapon in ("db", "ig"):
             for branch in ("physical", "elemental"):
                 pol = self.policy["weaponTypes"][weapon][branch]
+                comfort = self.playstyle["weapons"][weapon][branch]["comfort"]
                 for skill in ("体术", "跑者"):
                     self.assertIn(skill, pol["preferred"], f"{weapon}.{branch}")
-                    self.assertIn(skill, self.playstyle["weapons"][weapon][branch]["comfort"], f"{weapon}.{branch}")
+                    self.assertIn(skill, comfort, f"{weapon}.{branch}")
+                self.assertLess(comfort.index("体术"), comfort.index("缓冲"), f"{weapon}.{branch}")
+                self.assertLess(comfort.index("跑者"), comfort.index("缓冲"), f"{weapon}.{branch}")
+                self.assertNotIn("纳刀术", comfort, f"{weapon}.{branch}")
         for branch in ("physical", "elemental"):
             self.assertIn("跑者", self.policy["weaponTypes"]["bow"][branch]["preferred"], branch)
+            comfort = self.playstyle["weapons"]["bow"][branch]["comfort"]
             for skill in ("体术", "跑者"):
-                self.assertIn(skill, self.playstyle["weapons"]["bow"][branch]["comfort"], branch)
+                self.assertIn(skill, comfort, branch)
+            self.assertNotIn("纳刀术", comfort, branch)
 
     def test_apply_rules_drops_conflict_and_adds_bound_partner(self):
         max_levels = {"巧击": 5, "怨恨": 5, "逆袭": 3}
