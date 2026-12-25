@@ -209,7 +209,7 @@ class Test12AmbiguousBranchEndToEndTests(unittest.TestCase):
 
     def test_branches_have_independent_configs_and_full_pair_evaluation(self):
         result = self.result
-        self.assertEqual(result["version"], "0.5.4-test.14")
+        self.assertEqual(result["version"], "0.5.4-test.15")
         self.assertEqual(set(result["filters"]["evaluatedBranches"]), {"physical", "elemental"})
         configs = result["filters"]["branchSearchConfigs"]
         self.assertIn("龙属性攻击强化", configs["elemental"]["requiredSkills"])

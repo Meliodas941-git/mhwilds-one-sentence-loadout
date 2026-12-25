@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only MH Wilds target loadout search.
 
-v0.5.4-test.14（test.12 分支独立搜索/套装摘要/溢出罚分 + test.14 限界突破孔位与默认副武器笛子）:
+v0.5.4-test.15（test.14 限界突破孔位/默认副武器 + test.15 技能相性与太刀纳刀3/耗耐力武器舒适偏好）:
 - 修正机械武器附加技能语义：groupSkill=组合技能（armor.json groupBonus，如霸主之魂），
   seriesSkill=系列技能（armor.json setBonus，如巨戟龙的默示录/黑蚀龙之力）。
 - 机械附加技能不再固定一个 pair：按武器类型×物理/属性候选池生成多个合法变体，
@@ -52,7 +52,7 @@ from loadout_defaults import (  # noqa: E402
 
 DATA_DIR = SCRIPT_DIR.parent / "data"
 PARTS = ["head", "body", "arms", "waist", "legs"]
-SKILL_VERSION = "0.5.4-test.14"
+SKILL_VERSION = "0.5.4-test.15"
 OVERCAP_PENALTY_PER_LEVEL = 15.0
 ARTIAN_FOCUS_LABELS = {"attack": "攻击", "affinity": "会心", "attribute": "属性"}
 ARTIAN_FOCUS_ALIASES = {
@@ -2004,7 +2004,13 @@ def charm_candidates(
     preferred: dict[str, int],
     max_charms: int,
     skill_alias: dict[str, str] | None = None,
+    forbidden: set[str] | None = None,
 ) -> list[dict[str, Any]]:
+    if forbidden:
+        charms = [
+            c for c in charms
+            if not any(name in forbidden for name in charm_skill_map(c, skill_alias))
+        ]
     if not required and not preferred:
         return charms[:max_charms]
     scored = []
@@ -2028,11 +2034,17 @@ def highest_production_charms(
     preferred: dict[str, int],
     max_charms: int,
     skill_alias: dict[str, str] | None = None,
+    forbidden: set[str] | None = None,
 ) -> list[dict[str, Any]]:
     """兜底路线：只选固定生产护石，并优先最高稀有度 R8 与高 charmLevel。"""
     fixed = [c for c in charms if not c.get("isRandom")]
     if not fixed:
         fixed = list(charms)
+    if forbidden:
+        fixed = [
+            c for c in fixed
+            if not any(name in forbidden for name in charm_skill_map(c, skill_alias))
+        ]
     r8 = [c for c in fixed if int(c.get("rarity") or 0) >= 8]
     pool = r8 or fixed
     scored = []
@@ -2118,6 +2130,134 @@ def compile_skill_weights(
         if play_weight >= 31.0:
             weights[name] = min(16.0, play_weight * 0.30)
     return weights
+
+
+def apply_weapon_mandatory_skills(
+    weapon_type: str | None,
+    required: dict[str, int],
+    preferred: dict[str, int],
+    forbidden: set[str],
+    policy: dict[str, Any],
+    max_levels: dict[str, int],
+    warnings: list[str] | None = None,
+) -> None:
+    """Apply per-weapon baseline skills that are required even when the user names other skills.
+
+    Example: 太刀 baseline 纳刀术3. These are stored under
+    `weaponTypes.<type>.mandatorySkills` and remain overridable only by an
+    explicit `forbiddenSkills` entry (with a warning).
+    """
+    if not weapon_type or not isinstance(policy, dict):
+        return
+    wtype_policy = (policy.get("weaponTypes") or {}).get(weapon_type)
+    if not isinstance(wtype_policy, dict):
+        return
+    for entry in wtype_policy.get("mandatorySkills") or []:
+        if isinstance(entry, dict):
+            name = entry.get("name") or entry.get("skill")
+            level = entry.get("level")
+        else:
+            name = entry
+            level = None
+        if not isinstance(name, str) or not name:
+            continue
+        target = int(level) if isinstance(level, int) and level > 0 else int(max_levels.get(name) or 1)
+        if name in forbidden:
+            if warnings is not None:
+                warnings.append(
+                    f"MANDATORY_SKILL_EXCLUDED: {weapon_type} 通常必出 {name}，但请求显式排除了它；已按用户排除。"
+                )
+            continue
+        before = int(required.get(name) or 0)
+        if target > before:
+            required[name] = target
+            preferred.pop(name, None)
+            if warnings is not None:
+                warnings.append(
+                    f"MANDATORY_SKILL_ADDED: {weapon_type} 基线必出 {name} Lv{target}，已加入硬需求。"
+                )
+
+
+def apply_skill_compatibility_rules(
+    required: dict[str, int],
+    preferred: dict[str, int],
+    forbidden: set[str],
+    policy: dict[str, Any],
+    max_levels: dict[str, int],
+    warnings: list[str] | None = None,
+) -> None:
+    """Apply declared skill conflicts and bound pairs to the active targets.
+
+    Policy rules are data-driven (`skill_policies.json#skillRules`) so future
+    corrections do not require hard-coding weapon branches in the search loop.
+    Soft preferences are resolved automatically; explicit hard requirements are
+    preserved and reported instead of silently contradicting the user.
+    """
+    rules = policy.get("skillRules") if isinstance(policy, dict) else None
+    if not isinstance(rules, dict):
+        return
+
+    def add_warning(message: str) -> None:
+        if warnings is not None and message not in warnings:
+            warnings.append(message)
+
+    for rule in rules.get("mutuallyExclusive") or []:
+        if not isinstance(rule, dict):
+            continue
+        pair = [str(x) for x in (rule.get("skills") or []) if x]
+        if len(pair) != 2:
+            continue
+        a, b = pair
+        if a not in required and a not in preferred and b not in required and b not in preferred:
+            continue
+        if a in required and b in required:
+            add_warning(
+                f"SKILL_CONFLICT_EXPLICIT: {a} 与 {b} 互斥，但两者均被设为硬需求；"
+                "请移除其中一个后重新生成。"
+            )
+            continue
+        keep = str(rule.get("prefer") or b)
+        if keep not in pair:
+            keep = b
+        drop = b if keep == a else a
+        if drop in required:
+            # 用户显式硬需求优先保留；若另一个仅来自软偏好则移除。
+            if keep in preferred and keep not in required:
+                preferred.pop(keep, None)
+                forbidden.add(keep)
+                add_warning(
+                    f"SKILL_CONFLICT_RESOLVED: {a} 与 {b} 互斥，已保留硬需求 {drop}，"
+                    f"移除非硬需求 {keep} 并禁止再用。"
+                )
+            continue
+        dropped_preference = drop in preferred
+        if dropped_preference:
+            preferred.pop(drop, None)
+        # 保留技能存在时，冲突技能无论是否出现在偏好中都要禁止后续装备/珠子再引入。
+        if keep in required or keep in preferred or dropped_preference:
+            forbidden.add(drop)
+        if dropped_preference:
+            add_warning(
+                f"SKILL_CONFLICT_RESOLVED: {a} 与 {b} 互斥，已移除非首选偏好 {drop}，"
+                f"保留 {keep} 并禁止再用 {drop}。"
+            )
+
+    for rule in rules.get("boundPairs") or []:
+        if not isinstance(rule, dict):
+            continue
+        trigger = str(rule.get("skill") or "")
+        partner = str(rule.get("partner") or "")
+        if not trigger or not partner:
+            continue
+        if trigger not in required and trigger not in preferred:
+            continue
+        if partner in forbidden:
+            add_warning(f"SKILL_SYNERGY_BLOCKED: {trigger} 通常绑定 {partner}，但 {partner} 已被排除。")
+            continue
+        if partner not in required and partner not in preferred:
+            level = int(max_levels.get(partner) or 1)
+            preferred[partner] = max(int(preferred.get(partner) or 0), level)
+            add_warning(f"SKILL_SYNERGY_ADDED: {trigger} 通常绑定 {partner}，已自动加入偏好 {partner}。")
 
 
 def r8_template_defs(rules: dict[str, Any], only_max_slots: bool = True) -> list[dict[str, Any]]:
@@ -2237,6 +2377,7 @@ def generate_r8_random_charms(
     playstyle_weights: dict[str, float] | None = None,
     element: str | None = None,
     branch: str | None = None,
+    forbidden: set[str] | None = None,
 ) -> list[dict[str, Any]]:
     """Generate R8 盛世护石鉴定候选（按官方技能池/孔模板枚举，inferred）。
 
@@ -2274,6 +2415,8 @@ def generate_r8_random_charms(
             canonical = resolve_skill(raw.get("name"), skill_alias) or raw.get("name")
             level = raw.get("level")
             if not canonical or not isinstance(level, int):
+                continue
+            if forbidden and canonical in forbidden:
                 continue
             cap = max_levels.get(canonical)
             if cap is not None and level > cap:
@@ -2362,6 +2505,7 @@ def fill_remaining_decorations(
     priority_weights: dict[str, float],
     skill_alias: dict[str, str] | None = None,
     required_unmet: dict[str, int] | None = None,
+    forbidden: set[str] | None = None,
 ) -> list[dict[str, Any]]:
     """按武器打法优先级贪心填满所有剩余合法孔，不突破技能上限。
 
@@ -2406,6 +2550,8 @@ def fill_remaining_decorations(
                 continue
             entries = deco_skill_entries(deco)
             if not entries:
+                continue
+            if forbidden and any(name in forbidden for name, _amount in entries):
                 continue
             value = 0.0
             valid = True
@@ -3088,6 +3234,7 @@ def materialize_candidate(
     element: str | None = None,
     playstyle_weights: dict[str, float] | None = None,
     skill_weights: dict[str, float] | None = None,
+    forbidden: set[str] | None = None,
 ) -> dict[str, Any]:
     weapon = compact["weapon"]
     state = compact["state"]
@@ -3122,11 +3269,28 @@ def materialize_candidate(
     decoration_request["fullSlotFill"] = True
     decoration_request["playstylePriorityApplied"] = bool(playstyle_weights)
     base_plan: dict[str, Any] | None = None
+    forbidden_set = set(forbidden or ())
+
+    def deco_blocked_by_forbidden(deco: dict[str, Any]) -> bool:
+        if not forbidden_set:
+            return False
+        for sk in deco.get("skills") or []:
+            if not isinstance(sk, dict):
+                continue
+            name = resolve_skill(sk.get("name"), skill_alias) or sk.get("name")
+            if name in forbidden_set:
+                return True
+        return False
 
     if required_gaps and enumerate_decorations:
         options_by_slot = build_slot_options(
             available_slots, decorations, slot_options_cache, slot_types
         )
+        if forbidden_set:
+            options_by_slot = [
+                [d for d in opts if not deco_blocked_by_forbidden(d)]
+                for opts in options_by_slot
+            ]
         deco_result = enumerate_plans(
             required_gaps,
             available_slots,
@@ -3260,6 +3424,7 @@ def materialize_candidate(
             playstyle_weights or {},
             skill_alias,
             required_unmet,
+            forbidden=forbidden_set,
         )
         if fill_assignments:
             base_plan.setdefault("assignments", []).extend(fill_assignments)
@@ -4069,11 +4234,13 @@ def build_branch_search_config(
     max_charms: int,
     charm_policy: str,
     warnings_out: list[str] | None = None,
+    base_forbidden: set[str] | None = None,
 ) -> dict[str, Any]:
     """为指定机械玩法分支独立构建技能种子、套装规则、护石候选与珠子权重。"""
     local_warnings: list[str] = []
     required = dict(base_required)
     preferred = dict(base_preferred)
+    forbidden = set(base_forbidden or ())
     wtype_policy = (policy.get("weaponTypes") or {}).get(weapon_type) if weapon_type else None
     branch_policy = wtype_policy.get(branch) if isinstance(wtype_policy, dict) else None
     policy_used = None
@@ -4139,12 +4306,20 @@ def build_branch_search_config(
             local_warnings.append(
                 f"NO_WEAPON_POLICY[{branch}]: 未提供技能且该武器分支没有内置启发式策略。"
             )
+    apply_weapon_mandatory_skills(
+        weapon_type, required, preferred, forbidden, policy, max_levels, local_warnings,
+    )
+    apply_skill_compatibility_rules(
+        required, preferred, forbidden, policy, max_levels, local_warnings,
+    )
     set_rules = compile_set_policy(policy, weapon_type, branch, series_skills, local_warnings)
     if set_rules and required and not any(w.startswith("POLICY_SET_SEED_USED") for w in local_warnings):
         local_warnings.append(
             f"POLICY_SET_SEED_USED[{branch}]: 已按该分支套用套装/组合技能偏好权重；这些权重来自当前版本攻略归纳的启发式。"
         )
     jewel_weights = flatten_jewel_priority(playstyle_table, weapon_type, branch, element)
+    if forbidden:
+        jewel_weights = {name: weight for name, weight in jewel_weights.items() if name not in forbidden}
     skill_weights = compile_skill_weights(required, preferred, jewel_weights)
     selected_charms: list[dict[str, Any]] = []
     effective_charm_policy = charm_policy
@@ -4152,6 +4327,7 @@ def build_branch_search_config(
         r8_charms = generate_r8_random_charms(
             random_charm_rules, charms, required, preferred, max_charms,
             max_levels, skill_alias, jewel_weights, element, branch=branch,
+            forbidden=forbidden,
         )
         if r8_charms:
             selected_charms = r8_charms
@@ -4161,11 +4337,11 @@ def build_branch_search_config(
             )
             effective_charm_policy = "highest_production_fallback"
             selected_charms = highest_production_charms(
-                charms, required, preferred, max_charms, skill_alias,
+                charms, required, preferred, max_charms, skill_alias, forbidden=forbidden,
             )
     else:
         selected_charms = highest_production_charms(
-            charms, required, preferred, max_charms, skill_alias,
+            charms, required, preferred, max_charms, skill_alias, forbidden=forbidden,
         )
     if warnings_out is not None:
         warnings_out.extend(local_warnings)
@@ -4173,6 +4349,7 @@ def build_branch_search_config(
         "branch": branch,
         "required": required,
         "preferred": preferred,
+        "forbidden": forbidden,
         "set_rules": set_rules,
         "jewel_weights": jewel_weights,
         "skill_weights": skill_weights,
@@ -4350,6 +4527,7 @@ def main() -> int:
             forbidden.add(canonical)
         else:
             warnings.append(f"FORBIDDEN_SKILL_UNRESOLVED: {ref}")
+    user_forbidden = set(forbidden)
 
     policy_used = None
     # test.10: 分支优先按玩法/弹种/激化/技能推断；element 只作标签。
@@ -4466,6 +4644,13 @@ def main() -> int:
             "POLICY_SET_SEED_USED: 用户显式技能需求保持不变；仅按武器分支套用套装/组合技能偏好权重。"
         )
 
+    apply_weapon_mandatory_skills(
+        weapon_type, required, preferred, forbidden, policy, max_levels, warnings,
+    )
+    apply_skill_compatibility_rules(
+        required, preferred, forbidden, policy, max_levels, warnings,
+    )
+
     constraints = request.get("constraints") or {}
     search_mode_raw = str(
         constraints.get("searchMode")
@@ -4544,6 +4729,11 @@ def main() -> int:
     jewel_priority_weights = flatten_jewel_priority(
         playstyle_table, weapon_type, branch_name, element,
     )
+    if forbidden:
+        jewel_priority_weights = {
+            name: weight for name, weight in jewel_priority_weights.items()
+            if name not in forbidden
+        }
     skill_weights = compile_skill_weights(required, preferred, jewel_priority_weights)
 
     selected_charms: list[dict[str, Any]] = []
@@ -4551,7 +4741,7 @@ def main() -> int:
         r8_charms = generate_r8_random_charms(
             random_charm_rules, charms, required, preferred, max_charms,
             max_levels, skill_alias, jewel_priority_weights, element,
-            branch=branch_name,
+            branch=branch_name, forbidden=forbidden,
         )
         if r8_charms:
             selected_charms = r8_charms
@@ -4562,11 +4752,11 @@ def main() -> int:
             )
             charm_policy = "highest_production_fallback"
             selected_charms = highest_production_charms(
-                charms, required, preferred, max_charms, skill_alias,
+                charms, required, preferred, max_charms, skill_alias, forbidden=forbidden,
             )
     else:
         selected_charms = highest_production_charms(
-            charms, required, preferred, max_charms, skill_alias,
+            charms, required, preferred, max_charms, skill_alias, forbidden=forbidden,
         )
         warnings.append(
             "HIGHEST_PRODUCTION_CHARM_FALLBACK: 已按 charmPolicy=highest_production 仅使用固定生产护石，"
@@ -4582,6 +4772,7 @@ def main() -> int:
             "branch": branch_name,
             "required": required,
             "preferred": preferred,
+            "forbidden": set(forbidden),
             "set_rules": set_rules,
             "jewel_weights": jewel_priority_weights,
             "skill_weights": skill_weights,
@@ -4614,6 +4805,7 @@ def main() -> int:
             max_charms,
             charm_policy,
             warnings_out=warnings,
+            base_forbidden=user_forbidden,
         )
         branch_configs[candidate_branch] = branch_config
         evaluated_branches.append(candidate_branch)
@@ -4945,7 +5137,7 @@ def main() -> int:
         armor,
         base_config["required"],
         base_config["preferred"],
-        forbidden,
+        base_config["forbidden"],
         top_pieces,
         beam_width,
         max_levels,
@@ -5000,7 +5192,7 @@ def main() -> int:
                     armor,
                     config["required"],
                     config["preferred"],
-                    forbidden,
+                    config["forbidden"],
                     top_pieces,
                     beam_width,
                     max_levels,
@@ -5135,6 +5327,7 @@ def main() -> int:
             decoration_node_limit, series_by_id, skill_alias, element,
             playstyle_weights=config["jewel_weights"],
             skill_weights=config["skill_weights"],
+            forbidden=config.get("forbidden"),
         )
         candidate.setdefault("searchBranch", compact_branch)
         candidates.append(candidate)

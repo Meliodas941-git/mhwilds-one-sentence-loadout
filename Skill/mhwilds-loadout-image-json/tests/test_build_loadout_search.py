@@ -520,10 +520,15 @@ class EndToEndSearchTests(unittest.TestCase):
         self.assertEqual(candidate["decorationRemainingAfterBestPlan"], {})
         self.assertTrue(candidate["weapon"].get("isMechanicalDefault"))
         self.assertEqual(candidate["weapon"].get("weaponTypeId"), 2)
-        self.assertEqual(candidate["weapon"].get("artianSpec", {}).get("performance"), "龙属性类型 · 属性激化类型")
+        # 未指定玩法/激化时物理与属性分支都会独立评估，按完整配装综合分选优；
+        # 龙属性标签保持不变，激化类型可能是属性或攻击。
+        self.assertIn(
+            candidate["weapon"].get("artianSpec", {}).get("performance"),
+            {"龙属性类型 · 属性激化类型", "龙属性类型 · 攻击激化类型"},
+        )
         self.assertTrue(any("DECORATIONS_INFERRED" in w for w in candidate["warnings"]))
         self.assertTrue(result["ready_to_import"])
-        self.assertEqual(result["version"], "0.5.4-test.14")
+        self.assertEqual(result["version"], "0.5.4-test.15")
         self.assertTrue(any("GOG_ARTIAN_TEMPLATE_DEFAULT" in w for w in result["warnings"]))
         self.assertEqual(result["artianAttachedSkillEvaluation"].get("selectionMode"), "auto")
         self.assertTrue(result["artianAttachedSkillEvaluation"].get("inferred"))

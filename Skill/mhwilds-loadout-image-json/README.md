@@ -1,4 +1,4 @@
-# mhwilds-loadout-image-json · v0.5.4-test.14
+# mhwilds-loadout-image-json · v0.5.4-test.15
 
 作者：@Meliodas哒
 
@@ -8,7 +8,9 @@
 
 - **终盘默认机械毕业**：说“太刀终盘毕业 / 龙属性双刀终盘 / 带弱特3超心3的毕业装”，默认优先生成**巨戟机械武器理想模板**（14 类真实基底名 + `weaponTypeId` + 3×3 孔位 + mod v4.7 `artian` 字段），常规固定武器作为对照。
 - **装好即可直接出 JSON**：本地只读搜索 → 导出 `wilds-mod-loadout-1` → 校验通过即可交付；**不要求、不触发 REFramework dump**。默认 `searchMode="fast"`，终盘机械搜索为秒级（单分支默认 4 个变体约 4–5 秒；双分支最多 8 个变体）；`searchMode="thorough"` 可恢复完整候选宽度。
-- **支持指定技能**：`requiredSkills` 硬需求、`preferredSkills` 偏好、`forbiddenSkills` 排除；未指定时自动套用 14 类武器启发式策略。太刀（物理/属性）权重已按 `怨恨 > 逆袭 > 连击` 校正。
+- **可指定技能**：`requiredSkills` 硬需求、`preferredSkills` 偏好、`forbiddenSkills` 排除；也可显式指定机械词条、护石路线与套装权重。未指定时自动套用 14 类武器启发式策略。
+- **权重不是官方唯一答案，可自行改进**：`data/skill_policies.json` 与 `data/playstyle_jewel_priority.json` 中的技能顺序、权重、套装偏好和冲突/绑定规则都是可编辑启发式。使用者或 Agent 可按自己的打法、怪物和舒适度直接改权重表，再跑 `tests/` 回归；单次请求优先用请求字段覆盖，长期规则再改数据表。
+- **技能相性与太刀基础（test.15）**：`skillRules` 声明「巧击 ↔ 怨恨」互斥（默认保留怨恨并排除巧击），「怨恨 → 逆袭」作为绑定偏好；太刀物理/属性策略把**纳刀术 3**设为必出；双刀、操虫棍、弓把**体术/跑者**放在低优先级舒适偏好，只有输出技能满足后才酌情补。
 - **默认 R8 鉴定护石（B 方案）**：默认 `charmPolicy="r8_random"`，按 `data/random_charm_rules.json` 严格枚举/校验 R8 盛世护石技能池与孔模板（3 个 1 级孔 = 武器1 + 防具1 + 防具1），护石技能与孔位共同参与配装；固定生产护石兜底 `charmPolicy="highest_production"`。
 - **余孔按打法补满**：必带缺口满足后，所有剩余合法孔按 `data/playstyle_jewel_priority.json` 的当前武器玩法分支优先级填充：**核心输出 → 次级输出 → 舒适 → 生存**，且不超技能上限；分支同样优先进 `playstyle/ammoType/focus` 推断。
 - **套装权重可调**：`set_bonus_weight`（0–3，默认 1.0）进入束搜索和候选评分；机械武器 `groupSkill`（组合技能，如霸主之魂）/ `seriesSkill`（系列技能，如黑蚀龙之力、巨戟龙的默示录）各按 1 件计入套装搜索。
@@ -18,6 +20,7 @@
 - **test.12 可审计性与分支独立搜索**：候选与 review 输出 `activatedBonuses`（实际发动的系列/组合技能、阈值、贡献件及机械武器标记）与 `overCap`/`overCapPenalty`（有效技能分封顶、溢出每级扣 15 分）；分支不明确时物理/属性各自独立生成护石、套装规则、防具池与珠子配置后再按完整配装综合分选优，输出 `evaluatedBranches`/`branchSearchConfigs`；查询词库新增校服、速射、刚射、通常弹流、贯通流、怨恨流、拔刀流。
 - **默认副武器与主副冲突保护（test.14）**：未指定副武器时，物理配装默认 `slotIndex=7` **护锁刃笛·加拉哈德**（`攻击珠Ⅲ【3】/超心珠Ⅲ【3】/攻击珠【1】`）；属性配装默认 **断崖金属风琴**（冰50，`鼓笛·攻击珠【3】/攻击珠Ⅱ【2】/攻击珠【1】`）；主武器撞名时按候选链换下一把不冲突的笛。显式 `subWeapon` 与主武器完全相同会自动替换；**同基底 Artian 但不同属性允许作为副武器**（如 龙属性+火属性 永别破镜之钥）。`subWeaponPreference:"different_element"` 默认把主武器同基底复制为下一属性（火→水→雷→冰→龙→火，`subWeaponElement` 可指定），镜像主武器孔位/珠子并把属性珠（含组合珠）替换为副武器属性珠；显式同基底不同属性副武器也会自动替换错误属性珠；显式非笛副武器按自身属性补属性珠；副武器传入的防具珠/超孔珠会被剔除并补为合法武器珠。`validate_loadout.py` 的 `SUBWEAPON_DUPLICATES_MAIN` 仅拦截同名且同属性或同 id/类型；可 `subWeaponPolicy:"none"` 关闭默认；副武器技能不计入主技能合计。
 - **终盘限界突破孔位（test.14）**：`data/armor.json` 派生 `slotsTranscended`（R5 前 3 槽、R6 前 2 槽各 +1，封顶 3/缺槽补 Lv1，R7/R8 不变）；终盘搜索按突破孔位配装，`validate_loadout.py` 同时接受基础孔位与突破孔位；要基础孔位可传 `transcendArmor: false`。
+- **可定制的权重与边界（test.15 提醒）**：默认技能顺序和套装权重是基于当前快照的**启发式**，会随版本、怪物和打法变化；发现不合适的组合时，使用者或 Agent 应优先用 `requiredSkills` / `preferredSkills` / `forbiddenSkills` 精确指定，再考虑调整 `skill_policies.json` / `playstyle_jewel_priority.json` 的权重或 `skillRules` 的互斥/绑定表。任何自动生成的配装都应结合实机护石、机械词条与个人手感复核。
 - **支持截图/手动配装**：仍保留截图识别、珠子候选枚举、护石/孔位核对与校验链路（手动导出也会默认补副武器笛子）。
 - **诚实标注边界**：`artian.inferred=true` 表示模板化词条/自动候选评分，不是实机随机鉴定记录；R8 护石是技能池/孔模板枚举的理论合法组合；默认不 dump，数据表随游戏更新由用户手动刷新。
 
@@ -88,7 +91,9 @@ python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 | 指定玩法/弹种分支 | `playstyle: "normal"` / `"elemental"`，或 `ammoType: "通常弹"` / `"属性弹"`；中文别名均可 |
 | 指定机械激化类型 | `artian: {focus: "攻击激化"}` / `"会心激化"` / `"属性激化"`（或 `attack/affinity/attribute`） |
 | 强制机械候选分支 | `artian: {branch: "physical"}` 或 `"elemental"`（一般不必写；与 focus 冲突时告警并按显式 focus） |
-| 指定必带技能 | `requiredSkills: [{"name":"弱点特效","level":3}]` |
+| 指定必带技能 | `requiredSkills: [{"name":"弱点特效","level":3},{"name":"纳刀术","level":3}]` |
+| 指定偏好技能 | `preferredSkills: ["怨恨","逆袭","体术"]`（软偏好，不强制） |
+| 排除技能 | `forbiddenSkills: ["巧击"]`（防具/护石/珠子都不会再引入） |
 | 指定具体常规武器 | `constraints.weaponName`（或 `weaponNameContains`） |
 | 关闭默认机械 | `preferMechanical: false` 或 `constraints.preferMechanical: false` |
 | 覆盖机械附加技能/复原词条 | `artian: {maxAttachedSkillVariants, groupSkill, seriesSkill, reinforcement, performance, production}` |
@@ -100,6 +105,15 @@ python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 | 搜索速度 | 默认 `searchMode: "fast"`（约 8 秒）；更全备选 `searchMode: "thorough"` |
 | 手动核对 dump | 默认不触发；仅显式 `verifyDump: true` 时追加提示，仍需另给 dump |
 | 素材过渡/非终盘 | `stage: "progression"`（或 `includeNonFinal: true`） |
+
+### 自定义权重与指定技能（使用者 / Agent 都可改）
+
+- **单次请求覆盖（优先）**：在 request JSON 中写 `requiredSkills`（必带）、`preferredSkills`（偏好顺序）、`forbiddenSkills`（排除）、`set_bonus_weight`（0–3）；不要为了单次需求改整个 Skill 的数据表。
+- **长期规则调整**：
+  - `data/skill_policies.json`：`weaponTypes.<武器>.<分支>.requiredOrStronglyRecommended` / `preferred` / `setBonuses`，`weaponTypes.ls.mandatorySkills`（太刀必出纳刀术3），以及 `skillRules.mutuallyExclusive` / `boundPairs`。
+  - `data/playstyle_jewel_priority.json`：`weapons.<武器>.<分支>.core` → `output_tier1` → `output_tier2` → `comfort` → `survival` 的余孔补珠优先级。
+  - `data/artian_attached_skills.json` / `data/artian_mechanical_bases.json`：机械附加技能候选池与复原词条候选/评分权重。
+- **改完必须验证**：改权重或技能名后运行 `python -m unittest discover -s tests -p "test_*.py" -v`，再用一个真实请求跑 `build_loadout_search.py` → `build_loadout_json.py` → `validate_loadout.py`（必须 `ok: true`、`errors: []`）。不要把默认权重当成官方唯一答案。
 
 ### 导出格式（mod v4.9 读取的 wilds-mod-loadout-1 格式）
 
@@ -168,14 +182,14 @@ python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-当前 120 项测试（含 14 类武器默认机械基底名称/ID、review→mod 导出→校验、`artian` 字段与对齐 `decos` 校验、复原词条 EX/分类数量上限与游戏内等级白名单、R8 技能池/槽位校验、余孔打法补珠、`set_bonus_weight` 与生产护石兜底、test.9–12 动态附加技能/玩法分支/剪枝/溢出罚分/双分支独立搜索端到端，以及 test.14 限界突破孔位派生、默认副武器与主副同名冲突替换、不同属性同类型副武器及属性武器珠、防具珠剔除、`subWeapon` 导出与校验）。
+当前 127 项测试（含 14 类武器默认机械基底名称/ID、review→mod 导出→校验、`artian` 字段与对齐 `decos` 校验、复原词条 EX/分类数量上限与游戏内等级白名单、R8 技能池/槽位校验、余孔打法补珠、`set_bonus_weight` 与生产护石兜底、test.9–12 动态附加技能/玩法分支/剪枝/溢出罚分/双分支独立搜索端到端，test.14 限界突破孔位派生、默认副武器与主副同名冲突替换、不同属性同类型副武器及属性武器珠、防具珠剔除、`subWeapon` 导出与校验，以及 test.15 巧击/怨恨互斥、怨恨绑定逆袭、太刀纳刀术3基线必出（含用户另指定技能时仍生效）、双刀/操虫棍/弓体术与跑者舒适偏好、权重与技能自定义说明）。
 
 ## 打包内容
 
 - `SKILL.md`：Agent 执行规范（默认机械、无 dump 流程、字段结构、14 类基底表）。
 - `scripts/`：`build_loadout_search.py`、`build_loadout_json.py`、`validate_loadout.py`、`enumerate_decorations.py`、`normalize_names.py`、`import_reframework_dump.py`、数据抓取/派生脚本等。
 - `data/`：mhdatalab（B站 UP主「微笑の星灵」/ 猎人工坊）2026-12-24 派生本地快照 + `artian_mechanical_bases.json`（test.10 复原候选池/评分权重）/ `artian_attached_skills.json`（test.10 武器×物理属性附加技能候选池 + branchSelection）/ `artian_build_templates.json` / `skill_policies.json` / `playstyle_jewel_priority.json` / `random_charm_rules.json` 等。
-- `examples/`：请求与导出示例（旧示例仅供参考，以 0.5.4-test.14 脚本输出为准）。
+- `examples/`：请求与导出示例（旧示例仅供参考，以 0.5.4-test.15 脚本输出为准）。
 - `tests/`：回归测试。
 - `templates/`、`references/`：截图识别模板与联网研究/数据政策。
 

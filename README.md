@@ -6,8 +6,8 @@
 
 ## 目录
 
-- `Skill/mhwilds-loadout-image-json/` — DSH Skill 完整源码（v0.5.4-test.14），把配装截图 / 终盘目标 / 技能需求转换为 WildsLoadoutsManager v4.9 可导入 JSON；自带本地快照与离线校验脚本。
-- `Skill/mhwilds-loadout-image-json-skill-v0.5.4-test.14.zip` — Skill 发布包（解压得到同名顶层文件夹）。
+- `Skill/mhwilds-loadout-image-json/` — DSH Skill 完整源码（v0.5.4-test.15），把配装截图 / 终盘目标 / 技能需求转换为 WildsLoadoutsManager v4.9 可导入 JSON；自带本地快照与离线校验脚本。
+- `Skill/mhwilds-loadout-image-json-skill-v0.5.4-test.15.zip` — Skill 发布包（解压得到同名顶层文件夹）。
 - `Mod/WildsLoadoutsManager-v4.9.2/` — REFramework 模组脚本与说明（中文 / English 双语界面）。
 - `Mod/WildsLoadoutsManager-v4.9.2.zip` — Mod 发布包（保留 `reframework/autorun` 层级，不含示例 JSON）。
 

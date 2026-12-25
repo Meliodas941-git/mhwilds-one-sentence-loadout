@@ -1,9 +1,9 @@
 ---
 name: mhwilds-loadout-image-json
-description: 将《怪物猎人：荒野》的终盘目标、配装截图或技能需求转换为 WildsLoadoutsManager v4.9 可直接导入的配装 JSON。v0.5.4-test.14 默认终盘毕业优先生成巨戟机械武器（14 类武器基底 + weaponTypeId + artian 字段）与 R8 鉴定护石候选；机械玩法分支按 playstyle/ammoType/artian.focus/查询/技能推断（element 仅作属性标签；无法判定时各分支独立跑护石→防具/孔位→装饰珠→复原词条→机械 pair 全流程并按完整配装综合分选优），输出实际发动的套装/组合技能摘要 activatedBonuses 与技能溢出 overCap/罚分明细，装饰珠枚举做等价去重与支配剪枝，支持指定必带/偏好技能、太刀怨恨/逆袭权重、打法优先级余孔补珠、套装权重、护石兜底与严格校验；test.14 起终盘防具按 R5/R6 限界突破后孔位配装，未指定副武器时物理默认护锁刃笛·加拉哈德、属性默认断崖金属风琴并补满合法武器珠（主武器撞车自动换备选笛，可显式覆盖或关闭）；安装后可直接生成 JSON，不要求、不触发 REFramework dump。
+description: 将《怪物猎人：荒野》的终盘目标、配装截图或技能需求转换为 WildsLoadoutsManager v4.9 可直接导入的配装 JSON。v0.5.4-test.15 默认终盘毕业优先生成巨戟机械武器（14 类武器基底 + weaponTypeId + artian 字段）与 R8 鉴定护石候选；机械玩法分支按 playstyle/ammoType/artian.focus/查询/技能推断（element 仅作属性标签；无法判定时各分支独立跑护石→防具/孔位→装饰珠→复原词条→机械 pair 全流程并按完整配装综合分选优），输出实际发动的套装/组合技能摘要 activatedBonuses 与技能溢出 overCap/罚分明细，装饰珠枚举做等价去重与支配剪枝，支持指定必带/偏好技能、太刀怨恨/逆袭权重、打法优先级余孔补珠、套装权重、护石兜底与严格校验；test.14 起终盘防具按 R5/R6 限界突破后孔位配装，未指定副武器时物理默认护锁刃笛·加拉哈德、属性默认断崖金属风琴并补满合法武器珠（主武器撞车自动换备选笛，可显式覆盖或关闭）；test.15 增加 skillRules 技能互斥/绑定（巧击不与怨恨共存、怨恨绑定逆袭）、太刀基线必出纳刀术3、双刀/操虫棍/弓体术与跑者低优先级舒适偏好，并支持用 requiredSkills/preferredSkills/forbiddenSkills 显式指定技能；权重表是可直接修改的启发式；安装后可直接生成 JSON，不要求、不触发 REFramework dump。
 ---
 
-# MHWilds Loadout Image to JSON (v0.5.4-test.14)
+# MHWilds Loadout Image to JSON (v0.5.4-test.15)
 
 作者：@Meliodas哒
 
@@ -18,7 +18,7 @@ description: 将《怪物猎人：荒野》的终盘目标、配装截图或技�
 - 生成、导出与校验流程均不自动联网；只有用户显式运行 `scripts/fetch_mhdatalab_data.py` 刷新快照时才会联网。向用户介绍本 Skill、撰写简介或发布说明时，必须保留对 B站 UP主「微笑の星灵」与 mhdatalab 的署名。
 - 完整声明、数据条款与再分发说明见 `NOTICE.md`。
 
-## 最重要：默认行为（0.5.4-test.14）
+## 最重要：默认行为（0.5.4-test.15）
 
 1. **终盘默认机械武器 + 玩法分支驱动**：`stage=endgame/final`、未指定具体武器、未关闭机械时，自动生成**巨戟机械武器理想模板**；先用 `playstyle` / `ammoType` / `artian.focus` / 查询关键词 / 技能推断玩法分支，再按该分支的附加技能候选池生成多个合法 `groupSkill/seriesSkill` 变体，复用同一批防具/护石/孔位分别计算实际套装发动、必带缺口、加权技能与余孔输出，综合分最高的变体作为 rank 1。`element` 只作属性标签（如 `麻痹属性 + 攻击激化 + 通常弹` 仍走物理分支）；无法唯一判定（如只给 `element=龙` 未写玩法/激化）时同时评估物理与属性两套附加技能/复原词条候选。常规固定武器保留为对照。无需用户先提 `artian`。
 2. **默认 R8 鉴定护石（B 方案）**：默认 `charmPolicy="r8_random"`，从 `data/random_charm_rules.json` 的 R8 盛世护石技能池/孔模板枚举候选：`charmRank=8`、`charmTypeId=192`、`slotLevels=[1,1,1]`（武器1 + 防具1 + 防具1）、`random=true/custom=true`。护石与武器/防具共同分摊技能、护石槽参与珠子装箱；导入前需游戏内核对实机护石。固定生产护石兜底：请求写 `charmPolicy="highest_production"`（或 `preferProductionCharm=true`），优先最高稀有度 R8 生产护石。
@@ -30,18 +30,31 @@ description: 将《怪物猎人：荒野》的终盘目标、配装截图或技�
 8. **只读本地 + 离线校验 + 导入前提醒**：脚本默认不联网、不写游戏存档、不调用 WildsLoadouts；校验由 `scripts/validate_loadout.py` 读取随包 `data/` 内的本地快照完成，不依赖任何网页；导入前备份存档，先用空槽位导入并在游戏内预览，确认后再保存。
 9. **默认副武器与主副冲突保护（test.14）**：未指定副武器时，物理/攻击/会心激化默认 `slotIndex=7` **护锁刃笛·加拉哈德**（id 46，孔 [3,3,1]，`攻击珠Ⅲ【3】/超心珠Ⅲ【3】/攻击珠【1】`）；属性激化默认 **断崖金属风琴**（冻峰龙冰笛最终强化，id 40，冰 50，孔 [3,2,1]，`鼓笛·攻击珠【3】/攻击珠Ⅱ【2】/攻击珠【1】`）。**完全相同的武器（同名且同属性，或同 id/类型）绝不允许主副重复**：主武器与候选笛同名时按候选链换下一把不冲突的笛（物理→`锁刃笛·加拉哈德`，属性→`雷笛雷电角`）；显式 `subWeapon` 与主武器相同也会被替换。**同基底 Artian 机械武器但属性不同（如主武器 龙属性 永别破镜之钥 + 副武器 火属性 永别破镜之钥）属于合法不同武器**：支持 `subWeaponPreference:"different_element"`，默认按 火→水→雷→冰→龙→火 的顺序把主武器同基底复制为下一属性并设 `inferred=true`，也可用 `subWeaponElement` 指定副武器属性；副武器珠子会镜像主武器孔位/珠子，并把属性珠替换为对应属性武器珠（含 `破龙·昂扬珠→火炎·昂扬珠` 这类组合珠，其他武器珠保留）。显式同基底不同属性副武器也会保留，并被自动替换错误的属性珠。显式非笛副武器按自身属性补合法武器珠（火/水/雷/冰/龙/毒/麻痹/睡眠/爆破）。任何副武器珠子都强制 `allowedOn=weapon` 且等级不超过孔位，传入的防具珠/超等级珠会被剔除并替换；`validate_loadout.py` 的 `SUBWEAPON_DUPLICATES_MAIN` 只在“同名且同属性/同 id 类型”时报错。`subWeaponPolicy:"none"` 可关闭默认副武器；副武器技能不计入主配装技能合计。
 10. **终盘限界突破孔位（test.14）**：`stage=endgame/final` 时护甲按 TU4 限界突破后孔位搜索和装珠：R5 前 3 槽各 +1（封顶 3、缺槽补 Lv1），R6 前 2 槽同样处理，R7/R8 不变；`data/armor.json` 的 `slotsTranscended` 保存该派生孔位。要按基础未突破孔位出装可传 `transcendArmor: false`（或 `armorSlots: "base"`）。`validate_loadout.py` 对防具同时接受基础孔位与限界突破孔位。
+11. **权重可改、技能可指定（test.15）**：`data/skill_policies.json`（`mandatorySkills` / `requiredOrStronglyRecommended` / `preferred` / `setBonuses` / `skillRules`）与 `data/playstyle_jewel_priority.json`（`core` / `output_tier1` / `output_tier2` / `comfort` / `survival`）都是可编辑的启发式，不是官方唯一答案。用户/Agent 单次需求优先用 `requiredSkills`（硬需求）、`preferredSkills`（排序偏好）、`forbiddenSkills`（排除）和 `set_bonus_weight` 指定；需要长期改规则时再编辑上述表并跑 `tests/` 与离线校验。**不要因为默认权重不合口味就声称配装不合法**；先区分“用户指定技能”与“启发式权重”。
+12. **test.15 技能相性与基线**：`skillRules.mutuallyExclusive` 声明「巧击 ↔ 怨恨」互斥（默认保留怨恨，排除巧击）；`skillRules.boundPairs` 让「怨恨 → 逆袭」成为绑定偏好；`weaponTypes.ls.mandatorySkills` 让太刀即使用户指定了其他技能也必带**纳刀术3**（用户显式 `forbiddenSkills: ["纳刀术"]` 时按用户排除并告警）。双刀、操虫棍、弓将**体术/跑者**放在低优先级舒适偏好和余孔尾部，只有核心/输出技能满足后才酌情补，不设硬门槛。
 
 > **test.11 修订**：保留 test.10 的玩法分支与系列/组合技能综合评分；修复 `scripts/enumerate_decorations.py` 在纯防具孔辅助珠场景下展开大量零贡献珠、耗尽搜索节点误报硬缺口无法覆盖的问题，并新增组合/系列技能实际发动回归断言。
 
 > **test.12 修订**：① 输出 `activatedBonuses`（组合/系列技能名、当前/阈值件数、实际发动技能与贡献装备，机械武器以 `机械武器(groupSkill)` / `机械武器(seriesSkill)` 标记）；② 分支不明确时每个分支拥有独立技能种子、套装规则、护石候选、`armor_pool` 与珠子/复原/机械 pair 评估，最终按完整配装 `finalCompositeScore` 选优并输出 `evaluatedBranches` / `branchSearchConfigs`；③ 技能有效分只算 `min(level,maxLevel)`，每溢出 1 级扣 15 分并输出 `overCap` / `overCapPenalty` 与 `SKILL_OVER_CAP_PENALTY` 警告；④ 装饰珠枚举合并等价候选并按孔级/缺口增益/无关技能做支配剪枝；⑤ 查询关键词新增校服、速射、刚射、通常弹流、贯通流、怨恨流、拔刀流；⑥ `validate_loadout.py` 校验 `activatedBonuses` / `overCap` / `overCapPenalty` / `evaluatedBranches`。
 
-> **test.14 修订**：① 终盘防具改用 R5/R6 限界突破后孔位（`slotsTranscended`），解决旧配装按突破孔位写珠但 Mod 只升到基础孔位导致高等级珠被游戏拒绝、显示为空的问题；② 未指定副武器时自动补默认笛子与合法武器珠（物理→护锁刃笛·加拉哈德；属性→断崖金属风琴），支持 `subWeapon` 显式覆盖与 `subWeaponPolicy="none"` 关闭；③ 主副武器同名冲突保护：显式/默认副武器与主武器同名时一律改选不冲突的笛子，新增 `subWeaponPreference:"different_element"` 可选同类型不同属性 R8 武器并按该武器属性补属性武器珠；任何副武器传入的防具珠/超孔珠均剔除并替换为合法武器珠；④ 导出 `subWeapon`（slotIndex 7）及 `source="subWeapon"` 的珠子分配，`validate_loadout.py` 新增 `SUBWEAPON_DUPLICATES_MAIN` 并校验 id/名称/类型/孔位/珠子但不把副武器技能计入主配装技能合计，兼容 R5/R6 基础与突破两种防具孔位；⑤ 复原词条按游戏实机原名表加等级白名单（属性强化仅 Ⅰ/Ⅱ/EX、锋利度/装填强化仅 Ⅰ/EX），移除非法的「属性强化Ⅲ」候选与变体，validator 拒绝游戏内不存在的等级。配套 Mod v4.9.1 删除“复制主武器到 slot7”兜底并内置 `allowedOn`/孔级静态校验。测试共 120 项。
+> **test.14 修订**：① 终盘防具改用 R5/R6 限界突破后孔位（`slotsTranscended`），解决旧配装按突破孔位写珠但 Mod 只升到基础孔位导致高等级珠被游戏拒绝、显示为空的问题；② 未指定副武器时自动补默认笛子与合法武器珠（物理→护锁刃笛·加拉哈德；属性→断崖金属风琴），支持 `subWeapon` 显式覆盖与 `subWeaponPolicy="none"` 关闭；③ 主副武器同名冲突保护：显式/默认副武器与主武器同名时一律改选不冲突的笛子，新增 `subWeaponPreference:"different_element"` 可选同类型不同属性 R8 武器并按该武器属性补属性武器珠；任何副武器传入的防具珠/超孔珠均剔除并替换为合法武器珠；④ 导出 `subWeapon`（slotIndex 7）及 `source="subWeapon"` 的珠子分配，`validate_loadout.py` 新增 `SUBWEAPON_DUPLICATES_MAIN` 并校验 id/名称/类型/孔位/珠子但不把副武器技能计入主配装技能合计，兼容 R5/R6 基础与突破两种防具孔位；⑤ 复原词条按游戏实机原名表加等级白名单（属性强化仅 Ⅰ/Ⅱ/EX、锋利度/装填强化仅 Ⅰ/EX），移除非法的「属性强化Ⅲ」候选与变体，validator 拒绝游戏内不存在的等级。配套 Mod v4.9.1 删除“复制主武器到 slot7”兜底并内置 `allowedOn`/孔级静态校验。test.14 时测试共 120 项。
+
+> **test.15 修订**：① 新增 `skill_policies.json#skillRules`，支持技能互斥与绑定对：巧击与怨恨冲突（默认保留怨恨并排除巧击），怨恨自动绑定逆袭偏好；冲突技能不会再从防具、护石或珠子引入；② `weaponTypes.ls.mandatorySkills` 太刀物理/属性基线必出纳刀术3，即使用户同时指定其他技能也会加入；③ 双刀/操虫棍/弓把体术、跑者加入软偏好与舒适余孔尾部（低优先级，不设硬门槛，避免抢输出）；④ 权重仍是启发式，README/SKILL.md 明示使用者与 Agent 可自行改权重，并可用 `requiredSkills` / `preferredSkills` / `forbiddenSkills` 显式指定技能；⑤ 新增 `SKILL_CONFLICT_RESOLVED` / `SKILL_CONFLICT_EXPLICIT` / `SKILL_SYNERGY_ADDED` / `SKILL_SYNERGY_BLOCKED` / `MANDATORY_SKILL_ADDED` / `MANDATORY_SKILL_EXCLUDED` 审计警告。测试共 127 项。
 
 ### 何时不用默认机械
 
 - 用户明确说“不要机械/素材过渡/指定具体武器”→ 按常规武器或指定武器处理（`constraints.weaponName`、`preferMechanical=false`、`artian.mode="none"`）。
 - 用户提供截图/已确认实例并要求按图还原 → 走截图/实例流程，不覆盖其真实词条。
 - 游戏版本更新导致表过期 → 由用户触发更新 `data/`，不要在生成配装时自动 dump 或联网抓取。
+
+## 自定义权重与指定技能（使用者 / Agent 都应知道）
+
+默认权重只是启发式基线，不是官方唯一解。遇到不合适的技能组合或打法偏好时，按以下顺序处理：
+
+1. **单次请求优先**：`requiredSkills` 必带（对象 `{name, level}` 或技能名）、`preferredSkills` 排序偏好、`forbiddenSkills` 排除、`set_bonus_weight`（0–3）调整套装权重。示例：`"requiredSkills":[{"name":"纳刀术","level":3}]`、`"forbiddenSkills":["巧击"]`。
+2. **显式指定机械/护石**：`artian.focus`（攻击/会心/属性激化）、`artian.maxAttachedSkillVariants`、`artian.groupSkill`、`artian.seriesSkill`、`artian.reinforcement`；`charmPolicy` 可切 `r8_random` / `highest_production`。
+3. **长期改权重**：编辑 `data/skill_policies.json` 的 `preferred` / `setBonuses` / `skillRules` / `mandatorySkills`，或 `data/playstyle_jewel_priority.json` 的分层顺序，或机械候选/复原评分表。**不要改 `data/weapons.json` 等 mhdatalab 原始快照来“改权重”**。
+4. **改完必须验证**：运行 `python -m unittest discover -s tests -p "test_*.py" -v`；再跑一次真实请求的 search → export → validate（必须 `ok: true`、`errors: []`）。向用户说明改了什么、仍有哪些 inferred 边界。
 
 ## 直接生成流程（推荐，默认终盘）
 
@@ -154,7 +167,7 @@ python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 
 > `lbg` 基底以 `data/artian_mechanical_bases.json` 为准。
 
-### 动态理想模板与候选池（0.5.4-test.14）
+### 动态理想模板与候选池（0.5.4-test.15）
 
 - `production`：默认 `["基础攻击力增强","基础攻击力增强","基础攻击力增强"]`。
 - **语义固定**：`groupSkill` = 组合技能（`armor.json groupBonus`，如 `霸主之魂`）；`seriesSkill` = 系列技能（`armor.json setBonus`，如 `黑蚀龙之力`、`巨戟龙的默示录`）。字段不再写反，显式指定时也会校验分类。
@@ -167,7 +180,7 @@ python scripts/validate_loadout.py out/01_太刀终盘毕业.json
   - `element` 只作为武器属性标签：例如 `element=麻痹` + `攻击激化` + `通常弹` → performance `麻痹属性类型 · 攻击激化类型`，但 `artianSpec.branch=physical`，复原走 `gunner_physical`，不选属性强化。
 - **附加技能动态候选**：`data/artian_attached_skills.json` 按 14 类武器 × 物理/属性建立合法候选池（pool 结构保留，分支由上述规则解析；含 `status`、`source`、`priority`、`evidence` 与 `branchSelection` 说明）。默认按分支取优先级前 4 个 pair（可用 `artian.maxAttachedSkillVariants` 调到最多 8），分别用同一批防具/护石/孔位计算实际 bonusCounts→套装技能、必带缺口、加权技能分、余孔输出与最终 `finalCompositeScore`，最高者为 rank 1。所有自动候选标记 `inferred=true`、`gameVerified=false`，导入前需在游戏内重抽核对。
 - **复原词条动态评分**：`data/artian_mechanical_bases.json` 的 `restorationVariants` 覆盖 `melee/bow/gunner × physical/elemental`，如物理近战支持 `攻击EX×2+会心EX+锋利/装填EX+会心Ⅲ` 等高分会心 EX+Ⅲ 混合；属性分支支持 `属性EX×2+属性Ⅱ×2+锋利/装填EX` 等属性 4 条上限方案（游戏只有属性强化Ⅰ/Ⅱ/EX、锋利度/装填强化Ⅰ/EX，不存在属性强化Ⅲ，候选按 `restorationRules.gradeWhitelist` 校验）。`restorationScoringWeights` 按近战/弓/弩分支给 `attack/affinity/element/sharpnessOrReload` 近似面板权重，得最高分者入选；每条候选都校验 EX≤2 与分类总数上限。输出 `restorationSelections` 保留各分支评估，`restoration` 为 rank 1 实际使用的词条。
-- **太刀权重校正（test.8/9）**：`skill_policies.json` 与 `playstyle_jewel_priority.json` 中太刀（物理与属性）把 `怨恨`、`逆袭` 排在 `连击` 前；`compile_skill_weights` 把 preferred 顺序与 playstyle 权重合并进束搜索和最终评分，珠子补孔顺序也按同一权重。
+- **太刀权重校正（test.8/9/15）**：`skill_policies.json` 与 `playstyle_jewel_priority.json` 中太刀（物理与属性）把 `怨恨`、`逆袭` 排在 `连击` 前；`mandatorySkills` 固定纳刀术3；`skillRules` 确保巧击不会再与怨恨同装；`compile_skill_weights` 把 preferred 顺序与 playstyle 权重合并进束搜索和最终评分，珠子补孔顺序也按同一权重。
 - **套装摘要与溢出罚分（test.12）**：候选与 review `analysis` 输出 `activatedBonuses`（仅列实际达到阈值且有发动技能的系列/组合技能，含贡献件与机械武器标记）；技能有效分按 `min(level,maxLevel)` 计算，每溢出 1 级扣 15 分，输出 `overCap`（skill/rawLevel/maxLevel/overLevel/penalty）与 `overCapPenalty`。`build_loadout_json.py` 会把这些分析字段和 `meta.evaluatedBranches/searchBranch` 带入最终 JSON。
 - 以上均为内置目标模板/候选评分，`inferred: true`；不代表真实随机鉴定结果。机械 `groupSkill` / `seriesSkill` 各按 1 件计入套装搜索（`countingPolicy=verified_template`），最终是否发动仍以游戏内显示为准。
 
@@ -238,6 +251,9 @@ python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 | `SERIES_BONUS_VALIDATED` | info | 套装/组合技能已按本地阈值计算 |
 | `WEB_RESEARCH_SKIPPED` | info | 本次未联网；联网研究为可选 |
 | `POLICY_SEED_USED` / `POLICY_SET_SEED_USED` | info | 用户未指定技能时用了启发式策略预填 |
+| `MANDATORY_SKILL_ADDED` / `MANDATORY_SKILL_EXCLUDED` | info/warning | 已加入武器基线必出技能（太刀纳刀术3），或用户显式排除了该基线技能 |
+| `SKILL_CONFLICT_RESOLVED` / `SKILL_CONFLICT_EXPLICIT` | info/warning | 已自动移除互斥偏好并禁止再引入；或用户把互斥技能都设为硬需求，需人工取舍 |
+| `SKILL_SYNERGY_ADDED` / `SKILL_SYNERGY_BLOCKED` | info/warning | 已自动加入绑定偏好（如怨恨→逆袭）；或绑定技能已被用户排除 |
 | `REQUIRED_LEVEL_INFERRED` | warning | 必带技能只给名未给等级，按 maxLevel 处理 |
 | `SKILL_LEVEL_OVER_CAP` | warning | 技能点超过上限，游戏内按上限生效；不阻断导入 |
 | `DECORATION_SLOT_INCOMPATIBLE` | error | 珠子孔级或武器/防具孔型不匹配 |
@@ -270,5 +286,6 @@ python scripts/fetch_mhdatalab_data.py --discover --build
 - 本 Skill：目标搜索、截图/文本结构化、名称归一化、技能缺口、珠子装箱、机械模板、校验、JSON 导出。
 - WildsLoadoutsManager v4.9 Lua mod（v4.9 起写入 R5/R6 限界突破并自动补默认副武器笛）：扫描 `reframework/data/WildsLoadouts/*.json`，解析并导入/生成装备、珠子、护石；它读取本 Skill 导出的字段结构。
 - 本 Skill 不写存档、不保证每个词条组合是实机随机鉴定所得；版本更新/实机差异由用户导入前备份并在游戏内核对。
+- 所有默认技能顺序、套装权重、余孔优先级与机械评分权重均为可编辑启发式；用户或 Agent 可用请求字段显式指定技能，也可按实战环境修改权重表并重新测试。
 
 安装、打包与使用示例见 `README.md`；数据来源与版权声明见 `NOTICE.md`。
