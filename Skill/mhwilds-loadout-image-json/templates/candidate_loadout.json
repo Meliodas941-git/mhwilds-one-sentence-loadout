@@ -1,0 +1,63 @@
+{
+  "format": "wilds-mod-loadout-1",
+  "version": 4,
+  "meta": {
+    "input_level": "L2",
+    "confidence": "medium",
+    "ready_to_import": false,
+    "user_confirmed_inference": false,
+    "confirmation_note": "用户尚未确认候选珠子、护石或孔位分配。",
+    "confirmed_fields": [],
+    "inferred_fields": [],
+    "missing_fields": [],
+    "warnings": [
+      {
+        "code": "DECORATIONS_MISSING",
+        "severity": "warning",
+        "message": "截图未提供珠子名称和实际孔位分配；当前珠子为算法枚举候选，不是游戏内实测装备。",
+        "requires_confirmation": true
+      }
+    ]
+  },
+  "weapon": {
+    "name": null,
+    "id": null,
+    "rarity": null,
+    "slots": [],
+    "decorations": [],
+    "source": "unknown"
+  },
+  "armor": [
+    {
+      "part": "head",
+      "name": null,
+      "id": null,
+      "rarity": null,
+      "upgrade": "max",
+      "slots": [],
+      "decos": [],
+      "source": "unknown"
+    }
+  ],
+  "charm": {
+    "name": null,
+    "id": null,
+    "charmTypeId": null,
+    "charmRank": null,
+    "skillNames": [],
+    "skills": [],
+    "slotLevels": [],
+    "decos": [],
+    "source": "unknown"
+  },
+  "candidate_plans": [
+    {
+      "plan_id": "A",
+      "confidence": 0.0,
+      "description": "候选方案说明",
+      "decorations": [],
+      "remaining_skill_points": {},
+      "warnings": []
+    }
+  ]
+}

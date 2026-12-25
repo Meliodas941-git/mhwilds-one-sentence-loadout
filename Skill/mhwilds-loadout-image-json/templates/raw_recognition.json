@@ -1,0 +1,102 @@
+{
+  "source": "image",
+  "screenshot_pages": [],
+  "player": {
+    "name": null,
+    "hr": null,
+    "source": "unknown",
+    "confidence": null
+  },
+  "skills": [
+    {
+      "name": null,
+      "level": null,
+      "source": "image",
+      "confidence": null,
+      "raw_text": null
+    }
+  ],
+  "series_skills": [
+    {
+      "name": null,
+      "source": "image",
+      "confidence": null,
+      "thresholds": [
+        {
+          "pieces": null,
+          "skill": null
+        }
+      ]
+    }
+  ],
+  "weapon": {
+    "name": null,
+    "rarity": null,
+    "slots": [],
+    "decorations": [],
+    "artian": null,
+    "source": "unknown",
+    "confidence": null
+  },
+  "armor": [
+    {
+      "part": "head",
+      "name": null,
+      "rarity": null,
+      "slots": [],
+      "decorations": [],
+      "source": "unknown",
+      "confidence": null
+    },
+    {
+      "part": "body",
+      "name": null,
+      "rarity": null,
+      "slots": [],
+      "decorations": [],
+      "source": "unknown",
+      "confidence": null
+    },
+    {
+      "part": "arms",
+      "name": null,
+      "rarity": null,
+      "slots": [],
+      "decorations": [],
+      "source": "unknown",
+      "confidence": null
+    },
+    {
+      "part": "waist",
+      "name": null,
+      "rarity": null,
+      "slots": [],
+      "decorations": [],
+      "source": "unknown",
+      "confidence": null
+    },
+    {
+      "part": "legs",
+      "name": null,
+      "rarity": null,
+      "slots": [],
+      "decorations": [],
+      "source": "unknown",
+      "confidence": null
+    }
+  ],
+  "charm": {
+    "name": null,
+    "charmTypeId": null,
+    "charmRank": null,
+    "skills": [],
+    "slotLevels": [],
+    "decorations": [],
+    "random": null,
+    "source": "unknown",
+    "confidence": null
+  },
+  "unknown": [],
+  "unresolved_names": [],
+  "warnings": []
+}

@@ -1,0 +1,460 @@
+{
+  "version": "0.3.0",
+  "primarySource": {
+    "name": "mhdatalab",
+    "setBuilder": "https://mhdatalab.com/wilds/set-builder",
+    "baseUrl": "https://mhdatalab.com",
+    "fetchedAt": "2026-12-24T11:13:57Z",
+    "requestHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
+      "Accept": "application/json,*/*",
+      "Accept-Encoding": "br",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "note": "响应体为 Brotli 压缩，curl --compressed 或等价解压后保存；raw 目录保留服务器原始 JSON 结构。"
+  },
+  "files": [
+    {
+      "path": "data/raw/mhdatalab/decorations.json",
+      "url": "https://mhdatalab.com/db/wilds/decorations.json?v=48c1af2b",
+      "versionHash": null,
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 138111,
+      "sha256": "08c0c8add80e68e1b284d529458e391ae3d8eff9291ea0d037b9c2652aac2f8c",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/skill/skills.json",
+      "url": "https://mhdatalab.com/db/wilds/skill/skills.json?v=4ded1f13",
+      "versionHash": "4ded1f13",
+      "encoding": "br",
+      "etag": "\"cee7d5bda94e8fee2417d847ffc89a6c\"",
+      "lastModified": "Wed, 23 Dec 2026 17:27:51 GMT",
+      "compressedBytes": 13793,
+      "decompressedBytes": 112792,
+      "sha256": "8a766158905b42de1fd1324478486f436b9e77ad786830f01c96dc794f9b0dc5",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/skill/skills_detail.json",
+      "url": "https://mhdatalab.com/db/wilds/skill/skills_detail.json?v=4ded1f13",
+      "versionHash": "4ded1f13",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 239086,
+      "sha256": "a92a460c476fb1c67cef2f0968be7b4c9dbf4f7dc2375863bd33fad05f75b7e3",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/skill/meal_skills.json",
+      "url": "https://mhdatalab.com/db/wilds/skill/meal_skills.json?v=4ded1f13",
+      "versionHash": "4ded1f13",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 198530,
+      "sha256": "9bed3d9a5bcc660b00a16875f12ce51328dea6ff1a13c7826e4e934f03d90683",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/equipment/armor.json",
+      "url": "https://mhdatalab.com/db/wilds/equipment/armor.json?v=968bef1e",
+      "versionHash": "968bef1e",
+      "encoding": "br",
+      "etag": "\"d78373ace3ea56b0589977cab8dbc7be\"",
+      "lastModified": "Wed, 23 Dec 2026 17:27:51 GMT",
+      "compressedBytes": 71528,
+      "decompressedBytes": 1151603,
+      "sha256": "3785680e04cf386194f354d7bb56c68a45957372a76c82dee39ea5b83c476a91",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/equipment/armor_upgrade.json",
+      "url": "https://mhdatalab.com/db/wilds/equipment/armor_upgrade.json?v=968bef1e",
+      "versionHash": "968bef1e",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 44644,
+      "sha256": "f7902066c3ad7d88b15e579e8363db311f56559c8d06db4b1cd5048641fdf60b",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/equipment/amulets.json",
+      "url": "https://mhdatalab.com/db/wilds/equipment/amulets.json?v=968bef1e",
+      "versionHash": "968bef1e",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 156812,
+      "sha256": "89c3ae2d5534962b1edac8da76f9a5a462492241ccf6f94d7343e10a4504b30c",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/equipment/random_amulet_rules.json",
+      "url": "https://mhdatalab.com/db/wilds/equipment/random_amulet_rules.json?v=968bef1e",
+      "versionHash": "968bef1e",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 50960,
+      "sha256": "fda4bd040636c9ca362bb28fcb92ac7add5e80aa70f6c63c278a40dd611b804d",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/equipment/charms.json",
+      "url": "https://mhdatalab.com/db/wilds/equipment/charms.json?v=968bef1e",
+      "versionHash": "968bef1e",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 13914,
+      "sha256": "3a6cf81f02a7fdfe010e075603bbd0c6feede63a4bdb4c9a263524a718629309",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/equipment/specialized_tools.json",
+      "url": "https://mhdatalab.com/db/wilds/equipment/specialized_tools.json?v=968bef1e",
+      "versionHash": "968bef1e",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 95993,
+      "sha256": "1fbd42c7417b0d20d96710a071ae2ac116ec905df55027b7b959b1c6a1db1d9a",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/item/items.json",
+      "url": "https://mhdatalab.com/db/wilds/item/items.json?v=494f02ae",
+      "versionHash": "494f02ae",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 275879,
+      "sha256": "a25f9b4377c969c389e4a652742fa7b3f12348d389d76527563d293241ed5c70",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/gs.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/gs.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": "\"c3b25149730357667517c9b29f39c491\"",
+      "lastModified": "Wed, 23 Dec 2026 17:27:51 GMT",
+      "compressedBytes": 13879,
+      "decompressedBytes": 130574,
+      "sha256": "161ef41b5da059b7ad09b65acefd039c7827a1e55bc2a29f9e3623595dad1dbb",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/ls.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/ls.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 128037,
+      "sha256": "f4bba70ee41159f517cee275516c788b7d454b2aebdadcdc2996fe264c3ccbef",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/db.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/db.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 128788,
+      "sha256": "08be731d646d11533ac4894f20981ee80d575869dc0b3592d6a65456b0d0c7db",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/sns.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/sns.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 137757,
+      "sha256": "caf05376a65a79e8cb1c61fc141a20374505dd633741f60fc441c45ebdc0b340",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/hammer.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/hammer.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 119294,
+      "sha256": "8636195bcc9bd9cc50eb2b36f976ae9dc86edbb50d5ed382a17a78066e0fd7d0",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/hh.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/hh.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 127143,
+      "sha256": "dd1aa1b5db53778b2bfb88c07a240d5999c54895e317027090ab6eb13db579a6",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/lance.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/lance.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 121794,
+      "sha256": "4da8a3c627c72f64147032977c3863ea96bf71edd15eae8e8d3024892e50bd72",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/gl.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/gl.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 121109,
+      "sha256": "4ffcb22dfa703cfcf8a3c4527f9862cfd28ead38ea199d2ecc1221257f742bd7",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/sa.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/sa.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 116223,
+      "sha256": "0cfb387a3fb457d91858f1106ceb246769382fd91d16b06545cfa7abf38ea423",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/cb.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/cb.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 123279,
+      "sha256": "3c95a2d386ea88c4c2f23893a87e22fe8d49c0c4e9588582c1cc520577355eca",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/ig.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/ig.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 129515,
+      "sha256": "3a2537734755c83f8cb96244a0910756674fafff10b9d950393d2b3de01c117f",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/bow.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/bow.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 110670,
+      "sha256": "9a6de4bd529cc3392351374cdeee4fe19dd4e3eb7755480424b8bc0c16b26319",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/lbg.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/lbg.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 156451,
+      "sha256": "4d840e8f69550b988c7611fd6dd1793b4614d3b40d967ae6a535fe51776a7f94",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    },
+    {
+      "path": "data/raw/mhdatalab/weapon/hbg.json",
+      "url": "https://mhdatalab.com/db/wilds/weapon/hbg.json?v=bde5b159",
+      "versionHash": "bde5b159",
+      "encoding": "br",
+      "etag": null,
+      "lastModified": null,
+      "compressedBytes": null,
+      "decompressedBytes": 153629,
+      "sha256": "e91ac13cc5f6e6e58482950e3d5720cd7cd811f3836be7816a17ea9b4a4baf88",
+      "fetchedAt": "2026-12-24T11:13:57Z"
+    }
+  ],
+  "dataQualitySummary": {
+    "decorations.json": {
+      "total": 361,
+      "withId": 361,
+      "withSlotLevel": 361,
+      "withRarity": 361,
+      "dualSkill": 173,
+      "missing": {
+        "id": 0,
+        "slotLevel": 0,
+        "rarity": 0,
+        "skillLevel": 0,
+        "skillName": 0
+      },
+      "warnings": [
+        {
+          "code": "DATABASE_ID_NOT_GAME_VERIFIED",
+          "severity": "warning",
+          "message": "mhdatalab 提供的数字 id 尚未与当前游戏/模组版本的 REFramework dump 核对；导入前需确认。",
+          "requires_confirmation": true
+        }
+      ]
+    },
+    "skills.json": {
+      "totalSkills": 246,
+      "totalSeries": 42,
+      "setSkills": 25,
+      "groupSkills": 17,
+      "maxLevelNull": 0,
+      "legacySeriesMerged": 0,
+      "warnings": [
+        {
+          "code": "SERIES_THRESHOLD_CROSS_CHECK",
+          "severity": "info",
+          "message": "套装/组合阈值来自 mhdatalab；若游戏版本更新导致技能调整，需以实机或 dump 复核。",
+          "requires_confirmation": false
+        }
+      ]
+    },
+    "armor.json": {
+      "pieces": 714,
+      "series": 194,
+      "piecesWithSlots": 539,
+      "piecesWithSkills": 714,
+      "bonusMarkers": {
+        "piecesWithBonusMarkers": 614,
+        "totalMarkers": 920,
+        "wildcardMarkers": 10
+      },
+      "missing": {
+        "id": 0,
+        "slots": 175,
+        "skills": 0,
+        "part": 0
+      },
+      "warnings": [
+        {
+          "code": "DATABASE_ID_NOT_GAME_VERIFIED",
+          "severity": "warning",
+          "message": "防具数字 id 来自 mhdatalab；导入前需用 REFramework dump/实机核对。",
+          "requires_confirmation": true
+        }
+      ]
+    },
+    "charms.json": {
+      "total": 187,
+      "withId": 187,
+      "withSkills": 183,
+      "fixedWithoutSlotsField": 187,
+      "warnings": [
+        {
+          "code": "CHARM_SLOTS_NOT_AVAILABLE",
+          "severity": "info",
+          "message": "固定护石在 mhdatalab 中没有孔位字段；若截图显示护石孔位，需以截图/实机或随机护石规则为准，不要臆造孔位。",
+          "requires_confirmation": false
+        },
+        {
+          "code": "RANDOM_CHARM_DECODE_UNVERIFIED",
+          "severity": "warning",
+          "message": "随机护石 skillPoints 的编码未完全确认；随机技能/孔位组合需游戏内或 REFramework dump 核实。",
+          "requires_confirmation": true
+        }
+      ]
+    },
+    "random_charm_rules.json": {},
+    "weapons.json": {
+      "total": 1188,
+      "withId": 1188,
+      "withSlots": 996,
+      "withSkills": 1090,
+      "withStatusSources": 125,
+      "missing": {
+        "id": 0,
+        "slots": 192,
+        "skills": 98
+      },
+      "warnings": [
+        {
+          "code": "DATABASE_ID_NOT_GAME_VERIFIED",
+          "severity": "warning",
+          "message": "武器数字 id 来自 mhdatalab；导入前需用 REFramework dump/实机核对。",
+          "requires_confirmation": true
+        }
+      ]
+    }
+  },
+  "supersededSources": {
+    "version": "0.2.0",
+    "pages": {
+      "decorations": {
+        "url": "https://mhwilds.kiranico.com/zh/data/decorations",
+        "fetchedAt": "2026-12-24T09:22:34Z",
+        "sha256": "533cede41649cb13ad23b5330439e0e5f372af94df531df7aef36b054cacdb6a",
+        "cacheFile": "decorations.html"
+      },
+      "skills": {
+        "url": "https://mhwilds.kiranico.com/zh/data/skills",
+        "fetchedAt": "2026-12-24T09:22:34Z",
+        "sha256": "b2a3144cd7da0e54431a82b2fb245470ae7e819c3110b9c225baa9b839a4d349",
+        "cacheFile": "skills.html"
+      },
+      "charms": {
+        "url": "https://mhwilds.kiranico.com/zh/data/charms",
+        "fetchedAt": "2026-12-24T09:22:34Z",
+        "sha256": "9a14559935fd06032b88d0767dbfcb49965d92931681d55205f224dfd66ca52b",
+        "cacheFile": "charms.html"
+      },
+      "armor-series": {
+        "url": "https://mhwilds.kiranico.com/zh/data/armor-series",
+        "fetchedAt": "2026-12-24T09:22:34Z",
+        "sha256": "a39e595a73bf1f9695a4bfb373b8bc3a37b0389207e459b8be3029258925a35e",
+        "cacheFile": "armor-series.html"
+      },
+      "weapons": {
+        "url": "https://mhwilds.kiranico.com/zh/data/weapons",
+        "fetchedAt": "2026-12-24T09:22:34Z",
+        "sha256": "fca6353f81bf727266648d6a2f37f90ba75add7556550c710bd7af981c547068",
+        "cacheFile": "weapons.html"
+      }
+    },
+    "updatedAt": "2026-12-24T09:22:34Z"
+  }
+}

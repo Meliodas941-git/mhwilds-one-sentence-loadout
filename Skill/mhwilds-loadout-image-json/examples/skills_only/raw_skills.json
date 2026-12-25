@@ -1,0 +1,63 @@
+{
+  "source": "image",
+  "screenshot_pages": ["skills_page_1", "skills_page_2"],
+  "player": {
+    "name": "示例玩家",
+    "hr": null,
+    "source": "image",
+    "confidence": 0.8
+  },
+  "skills": [
+    {"name": "超会心", "level": 4, "source": "image", "confidence": 0.98, "raw_text": "超会心 Lv4"},
+    {"name": "看破", "level": 3, "source": "image", "confidence": 0.98, "raw_text": "看破 Lv3"},
+    {"name": "龙属性攻击强化", "level": 3, "source": "image", "confidence": 0.96, "raw_text": "龙属性攻击强化 Lv3"},
+    {"name": "刚刃打磨", "level": 3, "source": "image", "confidence": 0.96, "raw_text": "刚刃打磨 Lv3"},
+    {"name": "强化持续", "level": 1, "source": "image", "confidence": 0.95, "raw_text": "强化持续 Lv1"},
+    {"name": "无伤", "level": 5, "source": "image", "confidence": 0.98, "raw_text": "无伤 Lv5"},
+    {"name": "弱点特效", "level": 5, "source": "image", "confidence": 0.98, "raw_text": "弱点特效 Lv5"},
+    {"name": "挑战者", "level": 4, "source": "image", "confidence": 0.98, "raw_text": "挑战者 Lv4"},
+    {"name": "体术", "level": 3, "source": "image", "confidence": 0.96, "raw_text": "体术 Lv3"},
+    {"name": "道具使用强化", "level": 3, "source": "image", "confidence": 0.96, "raw_text": "道具使用强化 Lv3"},
+    {"name": "巧击", "level": 2, "source": "image", "confidence": 0.95, "raw_text": "巧击 Lv2"},
+    {"name": "连击", "level": 2, "source": "image", "confidence": 0.95, "raw_text": "连击 Lv2"},
+    {"name": "锁刃刺击", "level": 2, "source": "image", "confidence": 0.96, "raw_text": "锁刃刺击 Lv2"},
+    {"name": "耳塞", "level": 2, "source": "image", "confidence": 0.96, "raw_text": "耳塞 Lv2"},
+    {"name": "快吃", "level": 2, "source": "image", "confidence": 0.96, "raw_text": "快吃 Lv2"},
+    {"name": "跑者", "level": 1, "source": "image", "confidence": 0.95, "raw_text": "跑者 Lv1"},
+    {"name": "适应水域·油泥", "level": 1, "source": "image", "confidence": 0.9, "raw_text": "适应水域·油泥 Lv1"},
+    {"name": "缓冲", "level": 1, "source": "image", "confidence": 0.95, "raw_text": "缓冲 Lv1"}
+  ],
+  "series_skills": [
+    {
+      "name": "巨戟龙的默示录",
+      "source": "image",
+      "confidence": 0.95,
+      "thresholds": [
+        {"pieces": 2, "skill": "宣战呼应Ⅰ"},
+        {"pieces": 4, "skill": "宣战呼应Ⅱ"}
+      ]
+    },
+    {
+      "name": "锁刃龙之饥饿",
+      "source": "image",
+      "confidence": 0.95,
+      "thresholds": [
+        {"pieces": 2, "skill": "加速再生Ⅰ"},
+        {"pieces": 4, "skill": "加速再生Ⅱ"}
+      ]
+    }
+  ],
+  "weapon": {"name": null, "source": "unknown", "confidence": null},
+  "armor": [],
+  "charm": {"name": null, "source": "unknown", "confidence": null},
+  "unknown": ["weapon", "armor", "charm", "slots", "decorations", "artian_data"],
+  "unresolved_names": [],
+  "warnings": [
+    {
+      "code": "EQUIPMENT_DATA_MISSING",
+      "severity": "warning",
+      "message": "只有技能页和系列技能页，没有武器、防具、护石、孔位或珠子信息；不能生成唯一装备方案。",
+      "requires_confirmation": true
+    }
+  ]
+}

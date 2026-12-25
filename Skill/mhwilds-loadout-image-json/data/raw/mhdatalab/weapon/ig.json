@@ -1,0 +1,7097 @@
+[
+  {
+    "id": 1,
+    "name": "希望虫棍Ⅰ",
+    "description": "为调查东部地区而特别制作的操虫棍。不仅可以操控猎虫，也是一件轻便灵活的武器。",
+    "modelImageId": 1,
+    "rarity": 1,
+    "attack": 90,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        40,
+        60,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        40,
+        110,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftRecipe": {
+      "materials": [],
+      "zenny": 200
+    },
+    "craftUnlockConditions": {},
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 1
+  },
+  {
+    "id": 2,
+    "name": "希望虫棍Ⅱ",
+    "description": "为调查东部地区而特别制作的操虫棍。不仅可以操控猎虫，也是一件轻便灵活的武器。",
+    "modelImageId": 1,
+    "rarity": 1,
+    "attack": 100,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        40,
+        50,
+        40,
+        70,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        50,
+        40,
+        120,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 53,
+          "name": "铁矿石",
+          "quantity": 2
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {},
+    "isFinal": false,
+    "kinsectLevel": 1
+  },
+  {
+    "id": 3,
+    "name": "希望虫棍Ⅲ",
+    "description": "为调查东部地区而特别制作的操虫棍。不仅可以操控猎虫，也是一件轻便灵活的武器。",
+    "modelImageId": 1,
+    "rarity": 3,
+    "attack": 130,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        50,
+        90,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        50,
+        140,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 55,
+          "name": "辉龙石",
+          "quantity": 3
+        },
+        {
+          "itemId": 54,
+          "name": "燕雀石",
+          "quantity": 2
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "002180",
+        "name": "赤诚所向",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 3
+  },
+  {
+    "id": 4,
+    "name": "希望虫棍Ⅳ",
+    "description": "为调查东部地区而特别制作的操虫棍。不仅可以操控猎虫，也是一件轻便灵活的武器。",
+    "modelImageId": 1,
+    "rarity": 5,
+    "attack": 160,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        60,
+        70,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        60,
+        70,
+        110,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 56,
+          "name": "灵鹤石",
+          "quantity": 4
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 5
+  },
+  {
+    "id": 5,
+    "name": "希望虫棍Ⅴ",
+    "description": "为调查东部地区而特别制作的操虫棍。不仅可以操控猎虫，也是一件轻便灵活的武器。",
+    "modelImageId": 1,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        50,
+        80,
+        50,
+        60,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        50,
+        80,
+        50,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 582,
+          "name": "白鸠石",
+          "quantity": 5
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "008055",
+        "name": "冻峰飓风",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 73,
+    "name": "期冀虫棍",
+    "description": "通过实地调查而改良的希望虫棍。持此棍者胸怀希望，纵横翱翔于长空。",
+    "modelImageId": 1,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        50,
+        60,
+        40,
+        90,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        50,
+        60,
+        40,
+        140,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 40,
+    "name": "护火龙棍Ⅰ",
+    "description": "以护火龙的素材制作的操虫棍。能带给持有者如熊熊烈火一般绝不屈服的斗志。",
+    "modelImageId": 40,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 12,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        90,
+        60,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        90,
+        60,
+        100,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 31,
+        "name": "达人艺",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 400,
+          "name": "护火龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 402,
+          "name": "护火龙的翼膜",
+          "quantity": 2
+        },
+        {
+          "itemId": 593,
+          "name": "火炎袋",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 4
+  },
+  {
+    "id": 41,
+    "name": "护火龙棍Ⅱ",
+    "description": "以护火龙的素材制作的操虫棍。能带给持有者如熊熊烈火一般绝不屈服的斗志。",
+    "modelImageId": 40,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 17,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        100,
+        50,
+        50,
+        50,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        100,
+        50,
+        50,
+        70,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 31,
+        "name": "达人艺",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 410,
+          "name": "护火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 408,
+          "name": "护火龙的翼",
+          "quantity": 5
+        },
+        {
+          "itemId": 706,
+          "name": "护火龙的逆鳞",
+          "quantity": 1
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 410,
+        "name": "护火龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 42,
+    "name": "护火龙棍【白妙】",
+    "description": "强化后的护火龙棍。在皓白之力的涌流中，可以感受到高贵的王者之魂。",
+    "modelImageId": 40,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 20,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        130,
+        50,
+        50,
+        40,
+        30,
+        0
+      ],
+      "full": [
+        50,
+        130,
+        50,
+        50,
+        40,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 31,
+        "name": "达人艺",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 407,
+          "name": "护火龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 705,
+          "name": "护火龙的红玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 455,
+          "name": "护龙的上等鳞",
+          "quantity": 6
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 11,
+    "name": "钢铁疾风Ⅰ",
+    "description": "为了避免造成不必要的伤害而特别调整过的操虫棍。能通过两头形状各异的刀刃产生离心力。",
+    "modelImageId": 11,
+    "rarity": 2,
+    "attack": 120,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        20,
+        40,
+        90,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        20,
+        40,
+        90,
+        100,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 54,
+          "name": "燕雀石",
+          "quantity": 1
+        },
+        {
+          "itemId": 57,
+          "name": "大地结晶",
+          "quantity": 2
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "001075",
+        "name": "前往森林",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 2
+  },
+  {
+    "id": 12,
+    "name": "钢铁疾风Ⅱ",
+    "description": "为了避免造成不必要的伤害而特别调整过的操虫棍。能通过两头形状各异的刀刃产生离心力。",
+    "modelImageId": 11,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        20,
+        60,
+        90,
+        80,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        20,
+        60,
+        90,
+        130,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 578,
+          "name": "光水晶",
+          "quantity": 1
+        },
+        {
+          "itemId": 583,
+          "name": "结冰金属",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004270",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 4
+  },
+  {
+    "id": 13,
+    "name": "钢铁疾风Ⅲ",
+    "description": "为了避免造成不必要的伤害而特别调整过的操虫棍。能通过两头形状各异的刀刃产生离心力。",
+    "modelImageId": 11,
+    "rarity": 6,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        20,
+        70,
+        90,
+        60,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        20,
+        70,
+        90,
+        60,
+        110,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 582,
+          "name": "白鸠石",
+          "quantity": 4
+        },
+        {
+          "itemId": 698,
+          "name": "雪光金属",
+          "quantity": 3
+        },
+        {
+          "itemId": 655,
+          "name": "尖龙骨",
+          "quantity": 3
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 14,
+    "name": "铬钢疾风",
+    "description": "利用稀有钢铁进一步强化的钢铁疾风。能施展出疾风般的连击。",
+    "modelImageId": 11,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        20,
+        60,
+        90,
+        70,
+        50,
+        60,
+        0
+      ],
+      "full": [
+        20,
+        60,
+        90,
+        70,
+        50,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 579,
+          "name": "璀璨水晶",
+          "quantity": 1
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 43,
+    "name": "冻峰金属棍Ⅰ",
+    "description": "以冻峰龙素材制作的操虫棍，能够放出寒气。挥舞之时能卷起风霜，无差别地冻结周围的一切。",
+    "modelImageId": 43,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 32,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        40,
+        30,
+        100,
+        110,
+        30,
+        0
+      ],
+      "full": [
+        40,
+        40,
+        30,
+        100,
+        110,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 425,
+          "name": "冻峰龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 422,
+          "name": "冻峰龙的尖爪",
+          "quantity": 5
+        },
+        {
+          "itemId": 421,
+          "name": "冻峰龙的冻凝壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 707,
+          "name": "冻峰龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "008055",
+        "name": "冻峰飓风",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 44,
+    "name": "断崖金属棍",
+    "description": "冻峰金属棍的强化版，散发出宛如雪岭般的光辉。寒霜包覆的利刃能将猎物冻结，封印在冰壁之中。",
+    "modelImageId": 43,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 35,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        40,
+        20,
+        80,
+        120,
+        50,
+        0
+      ],
+      "full": [
+        40,
+        40,
+        20,
+        80,
+        120,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 423,
+          "name": "冻峰龙的层角",
+          "quantity": 4
+        },
+        {
+          "itemId": 420,
+          "name": "冻峰龙的坚壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 424,
+          "name": "冻峰龙的冰玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 45,
+    "name": "异界三钴杵Ⅰ",
+    "description": "使用护凶爪龙素材制作的操虫棍。是将屈服于渴望的野兽本能化为实体的武器。",
+    "modelImageId": 45,
+    "rarity": 4,
+    "attack": 140,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 16,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        70,
+        80,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        70,
+        130,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 426,
+          "name": "护凶爪龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 428,
+          "name": "护凶爪龙的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 429,
+          "name": "护凶爪龙的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0113_51_0",
+        "name": "护凶爪龙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 4
+  },
+  {
+    "id": 46,
+    "name": "异界三钴杵Ⅱ",
+    "description": "使用护凶爪龙素材制作的操虫棍。是将屈服于渴望的野兽本能化为实体的武器。",
+    "modelImageId": 45,
+    "rarity": 6,
+    "attack": 170,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 21,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        70,
+        70,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        70,
+        70,
+        110,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 438,
+          "name": "护凶爪龙狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 435,
+          "name": "护凶爪龙的尖爪",
+          "quantity": 12
+        },
+        {
+          "itemId": 431,
+          "name": "护凶爪龙的逆鳞",
+          "quantity": 2
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 2
+        }
+      ],
+      "zenny": 20000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 438,
+          "name": "护凶爪龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 435,
+          "name": "护凶爪龙的尖爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 431,
+          "name": "护凶爪龙的逆鳞",
+          "quantity": 1
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 438,
+        "name": "护凶爪龙狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 438,
+        "name": "护凶爪龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 47,
+    "name": "遗戒",
+    "description": "强化后的异界三钴杵。饥渴的凶兽撕裂轮回，将此永不满足的器物残留在人间。",
+    "modelImageId": 45,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        80,
+        80,
+        90,
+        50,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        80,
+        80,
+        90,
+        50,
+        0
+      ],
+      "handicraftSegments": []
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 436,
+          "name": "护凶爪龙的锐牙",
+          "quantity": 6
+        },
+        {
+          "itemId": 437,
+          "name": "护凶爪龙的宝玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 455,
+          "name": "护龙的上等鳞",
+          "quantity": 6
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 24,
+    "name": "沙海长刃Ⅰ",
+    "description": "使用沙海龙素材制作的操虫棍。重量偏向于前端，想要随心所欲挥舞需要专门的训练。",
+    "modelImageId": 24,
+    "rarity": 2,
+    "attack": 110,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 10,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        30,
+        30,
+        90,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        30,
+        30,
+        90,
+        100,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 81,
+          "name": "沙海龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 82,
+          "name": "沙海龙的头壳",
+          "quantity": 1
+        },
+        {
+          "itemId": 595,
+          "name": "水袋",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0151_00_0",
+        "name": "沙海龙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 2
+  },
+  {
+    "id": 25,
+    "name": "沙海长刃Ⅱ",
+    "description": "使用沙海龙素材制作的操虫棍。重量偏向于前端，想要随心所欲挥舞需要专门的训练。",
+    "modelImageId": 24,
+    "rarity": 4,
+    "attack": 150,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 12,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        30,
+        100,
+        80,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        30,
+        100,
+        130,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 392,
+          "name": "护辟兽的爪",
+          "quantity": 1
+        },
+        {
+          "itemId": 80,
+          "name": "沙海龙的甲壳",
+          "quantity": 2
+        },
+        {
+          "itemId": 83,
+          "name": "沙海龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 4
+  },
+  {
+    "id": 26,
+    "name": "沙海长刃Ⅲ",
+    "description": "使用沙海龙素材制作的操虫棍。重量偏向于前端，想要随心所欲挥舞需要专门的训练。",
+    "modelImageId": 24,
+    "rarity": 5,
+    "attack": 160,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 15,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        30,
+        30,
+        110,
+        90,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        30,
+        30,
+        110,
+        90,
+        90,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 315,
+          "name": "沙海龙狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 314,
+          "name": "沙海龙的尖头壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 596,
+          "name": "大水袋",
+          "quantity": 4
+        },
+        {
+          "itemId": 704,
+          "name": "沙海龙的黑珍珠",
+          "quantity": 2
+        }
+      ],
+      "zenny": 10000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 315,
+          "name": "沙海龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 314,
+          "name": "沙海龙的尖头壳",
+          "quantity": 2
+        },
+        {
+          "itemId": 596,
+          "name": "大水袋",
+          "quantity": 2
+        },
+        {
+          "itemId": 704,
+          "name": "沙海龙的黑珍珠",
+          "quantity": 1
+        }
+      ],
+      "zenny": 5000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 315,
+        "name": "沙海龙狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 315,
+        "name": "沙海龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 5
+  },
+  {
+    "id": 27,
+    "name": "沙海长刃Ⅳ",
+    "description": "使用沙海龙素材制作的操虫棍。重量偏向于前端，想要随心所欲挥舞需要专门的训练。",
+    "modelImageId": 24,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 17,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        30,
+        30,
+        110,
+        90,
+        70,
+        20,
+        0
+      ],
+      "full": [
+        30,
+        30,
+        110,
+        90,
+        70,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 335,
+          "name": "波衣龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 313,
+          "name": "沙海龙的坚壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 335,
+        "name": "波衣龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 28,
+    "name": "跃动沙海棍",
+    "description": "能于荒野自由自在舞动的沙海长刃强化版。为了提升威力，层层叠加素材，增强了刀刃的重量。",
+    "modelImageId": 28,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 20,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        30,
+        30,
+        100,
+        80,
+        70,
+        40,
+        0
+      ],
+      "full": [
+        30,
+        30,
+        100,
+        80,
+        70,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 312,
+          "name": "沙海龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 334,
+          "name": "波衣龙的水玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 29,
+    "name": "煌雷棍Ⅰ",
+    "description": "带有煌雷龙雷电的操虫棍。自带不怒而威的气势，据说在暴风骤雨中举起它能引发落雷。",
+    "modelImageId": 29,
+    "rarity": 3,
+    "attack": 140,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 12,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        10,
+        10,
+        140,
+        90,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        10,
+        10,
+        140,
+        140,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      },
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 139,
+          "name": "煌雷龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 142,
+          "name": "煌雷龙的雷晶爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 141,
+          "name": "煌雷龙的电角",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0156_00_0",
+        "name": "煌雷龙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 3
+  },
+  {
+    "id": 30,
+    "name": "煌雷棍Ⅱ",
+    "description": "带有煌雷龙雷电的操虫棍。自带不怒而威的气势，据说在暴风骤雨中举起它能引发落雷。",
+    "modelImageId": 29,
+    "rarity": 5,
+    "attack": 170,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 15,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        10,
+        10,
+        120,
+        100,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        10,
+        10,
+        120,
+        100,
+        110,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      },
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 536,
+          "name": "雌火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 104,
+          "name": "雌火龙的翼膜",
+          "quantity": 3
+        },
+        {
+          "itemId": 579,
+          "name": "璀璨水晶",
+          "quantity": 1
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0001_00_0",
+        "name": "雌火龙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 5
+  },
+  {
+    "id": 31,
+    "name": "煌雷棍Ⅲ",
+    "description": "带有煌雷龙雷电的操虫棍。自带不怒而威的气势，据说在暴风骤雨中举起它能引发落雷。",
+    "modelImageId": 29,
+    "rarity": 7,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 17,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        10,
+        10,
+        110,
+        80,
+        80,
+        60,
+        0
+      ],
+      "full": [
+        10,
+        10,
+        110,
+        80,
+        80,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      },
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 352,
+          "name": "煌雷龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 350,
+          "name": "煌雷龙的苍雷晶爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 143,
+          "name": "煌雷龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 144,
+          "name": "煌雷龙的逆鳞",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 352,
+        "name": "煌雷龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 32,
+    "name": "煌雷霹雳棍",
+    "description": "强化后的煌雷棍。迸发吧！雷电！乘着狂暴的气流，以雷霆之漩涡肆虐战场！",
+    "modelImageId": 29,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 20,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        10,
+        10,
+        100,
+        70,
+        70,
+        90,
+        0
+      ],
+      "full": [
+        10,
+        10,
+        100,
+        70,
+        70,
+        140,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      },
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 348,
+          "name": "煌雷龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 349,
+          "name": "煌雷龙的雷电角",
+          "quantity": 4
+        },
+        {
+          "itemId": 351,
+          "name": "煌雷龙的雷玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 15,
+    "name": "缠蛙棍Ⅰ",
+    "description": "使用缠蛙素材制作的操虫棍。棍身的造型设计有助于使用者在空中平衡重心，行动自如。",
+    "modelImageId": 15,
+    "rarity": 1,
+    "attack": 110,
+    "affinity": 0,
+    "defense": 15,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        10,
+        110,
+        30,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        10,
+        110,
+        80,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 87,
+          "name": "缠蛙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 85,
+          "name": "缠蛙的皮",
+          "quantity": 2
+        },
+        {
+          "itemId": 84,
+          "name": "缠蛙的颚",
+          "quantity": 1
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0152_00_0",
+        "name": "缠蛙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 1
+  },
+  {
+    "id": 16,
+    "name": "缠蛙棍Ⅱ",
+    "description": "使用缠蛙素材制作的操虫棍。棍身的造型设计有助于使用者在空中平衡重心，行动自如。",
+    "modelImageId": 15,
+    "rarity": 3,
+    "attack": 150,
+    "affinity": 0,
+    "defense": 15,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        80,
+        10,
+        120,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        80,
+        10,
+        120,
+        90,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 337,
+          "name": "沼喷龙的爪",
+          "quantity": 1
+        },
+        {
+          "itemId": 86,
+          "name": "缠蛙的缠甲",
+          "quantity": 2
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0155_00_0",
+        "name": "沼喷龙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 3
+  },
+  {
+    "id": 17,
+    "name": "缠蛙棍Ⅲ",
+    "description": "使用缠蛙素材制作的操虫棍。棍身的造型设计有助于使用者在空中平衡重心，行动自如。",
+    "modelImageId": 15,
+    "rarity": 5,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 15,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        20,
+        110,
+        80,
+        20,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        20,
+        110,
+        80,
+        70,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 297,
+          "name": "缠蛙狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 293,
+          "name": "缠蛙的上等鳞",
+          "quantity": 10
+        },
+        {
+          "itemId": 294,
+          "name": "缠蛙的大颚",
+          "quantity": 6
+        }
+      ],
+      "zenny": 8000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 297,
+          "name": "缠蛙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 293,
+          "name": "缠蛙的上等鳞",
+          "quantity": 5
+        },
+        {
+          "itemId": 294,
+          "name": "缠蛙的大颚",
+          "quantity": 3
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 5
+  },
+  {
+    "id": 18,
+    "name": "缠蛙棍Ⅳ",
+    "description": "使用缠蛙素材制作的操虫棍。棍身的造型设计有助于使用者在空中平衡重心，行动自如。",
+    "modelImageId": 15,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 15,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        10,
+        120,
+        100,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        60,
+        10,
+        120,
+        100,
+        110,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 335,
+          "name": "波衣龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 296,
+          "name": "缠蛙的坚缠甲",
+          "quantity": 6
+        },
+        {
+          "itemId": 98,
+          "name": "锐利的牙",
+          "quantity": 6
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 335,
+        "name": "波衣龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 74,
+    "name": "缠蛙强跃棍",
+    "description": "用优质素材制作的改良版缠蛙棍。无论在地上还是空中，伴随着沙砾的连击都将永不停歇。",
+    "modelImageId": 74,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": 0,
+    "defense": 15,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        10,
+        100,
+        90,
+        90,
+        0,
+        0
+      ],
+      "full": [
+        60,
+        10,
+        100,
+        90,
+        90,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 295,
+          "name": "缠蛙的上等皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 48,
+    "name": "护锁刃戟Ⅰ",
+    "description": "以护龙素材制作的操虫棍。据说每当挥舞刃戟之时，善恶的界限便会从手中滑落。",
+    "modelImageId": 48,
+    "rarity": 4,
+    "attack": 170,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 12,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        30,
+        80,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        30,
+        80,
+        90,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 454,
+          "name": "护龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 664,
+          "name": "护龙的毛皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 607,
+          "name": "护龙的血",
+          "quantity": 1
+        },
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_50_0",
+        "name": "护锁刃龙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 4
+  },
+  {
+    "id": 49,
+    "name": "护锁刃戟Ⅱ",
+    "description": "以护龙素材制作的操虫棍。据说每当挥舞刃戟之时，善恶的界限便会从手中滑落。",
+    "modelImageId": 48,
+    "rarity": 6,
+    "attack": 210,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 15,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        60,
+        80,
+        60,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        60,
+        80,
+        70,
+        40,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 455,
+          "name": "护龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 665,
+          "name": "护龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 3
+        },
+        {
+          "itemId": 62,
+          "name": "古老龙骨",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 50,
+    "name": "护锁刃戟·陶尔",
+    "description": "强化之后的护锁刃戟。即使在悠久的时光中已经遗忘了挑战的理由，依然心无旁骛地挥舞着戟刃。",
+    "modelImageId": 48,
+    "rarity": 8,
+    "attack": 240,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 18,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        70,
+        50,
+        70,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        70,
+        50,
+        70,
+        70,
+        40,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 463,
+          "name": "无情锁刃甲",
+          "quantity": 4
+        },
+        {
+          "itemId": 456,
+          "name": "锁刃龙的尾巴",
+          "quantity": 2
+        },
+        {
+          "itemId": 465,
+          "name": "锁刃龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 69,
+    "name": "锁刃戟Ⅰ",
+    "description": "使用锁刃龙素材制作的操虫棍。据说此戟曾为古代骑士所用，骑士博爱，守护着一切生灵。",
+    "modelImageId": 69,
+    "rarity": 7,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 22,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        50,
+        80,
+        80,
+        40,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        50,
+        80,
+        80,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 466,
+          "name": "锁刃龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 459,
+          "name": "锁刃龙的上等鳞",
+          "quantity": 4
+        },
+        {
+          "itemId": 462,
+          "name": "锁刃龙的白毛",
+          "quantity": 2
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 75,
+    "name": "锁刃戟·陶尔",
+    "description": "锁刃戟的强化版。在战乱之世中，那位骑士依然一边祈祷着百姓的安宁，一边指引着人民。",
+    "modelImageId": 69,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        50,
+        70,
+        70,
+        60,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        50,
+        70,
+        70,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 460,
+          "name": "锁刃龙的坚铠壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 464,
+          "name": "锁刃龙的尖角",
+          "quantity": 3
+        },
+        {
+          "itemId": 465,
+          "name": "锁刃龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 9
+  },
+  {
+    "id": 6,
+    "name": "骨制虫棍Ⅰ",
+    "description": "用骨素材制成，外表朴素的操虫棍。根据今后的改良，有可能变为强力的武器。",
+    "modelImageId": 6,
+    "rarity": 1,
+    "attack": 110,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        120,
+        10,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        40,
+        10
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 58,
+          "name": "谜之骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": {},
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 1
+  },
+  {
+    "id": 7,
+    "name": "骨制虫棍Ⅱ",
+    "description": "用骨素材制成，外表朴素的操虫棍。根据今后的改良，有可能变为强力的武器。",
+    "modelImageId": 6,
+    "rarity": 2,
+    "attack": 130,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        40,
+        110,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        40,
+        130,
+        30,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 59,
+          "name": "硬质骨头",
+          "quantity": 2
+        },
+        {
+          "itemId": 489,
+          "name": "怪物体液",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "001075",
+        "name": "前往森林",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 3
+  },
+  {
+    "id": 8,
+    "name": "骨制虫棍Ⅲ",
+    "description": "用骨素材制成，外表朴素的操虫棍。根据今后的改良，有可能变为强力的武器。",
+    "modelImageId": 6,
+    "rarity": 4,
+    "attack": 170,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        100,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        100,
+        90,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004270",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 5
+  },
+  {
+    "id": 9,
+    "name": "骨制虫棍Ⅳ",
+    "description": "用骨素材制成，外表朴素的操虫棍。根据今后的改良，有可能变为强力的武器。",
+    "modelImageId": 6,
+    "rarity": 6,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        80,
+        110,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        80,
+        160,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 658,
+          "name": "坚固的巨骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 61,
+          "name": "粗兽骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 10,
+    "name": "舞空长刃",
+    "description": "保留了简单的外观，不断进行改良强化的骨制虫棍。适合所有人使用。",
+    "modelImageId": 6,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        60,
+        70,
+        110,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        60,
+        70,
+        160,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 5
+        },
+        {
+          "itemId": 62,
+          "name": "古老龙骨",
+          "quantity": 1
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 10
+  },
+  {
+    "id": 37,
+    "name": "赫炎三叉戟Ⅰ",
+    "description": "蕴含赫猿兽之力的操虫棍。伴随着连绵不绝的爆破连击卷起热浪，连空气也一并焚尽。",
+    "modelImageId": 37,
+    "rarity": 3,
+    "attack": 130,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "blast",
+        "value": 12,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        70,
+        70,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        70,
+        120,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 363,
+          "name": "赫猿兽的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 365,
+          "name": "赫猿兽的背甲",
+          "quantity": 2
+        },
+        {
+          "itemId": 367,
+          "name": "赫炎结晶",
+          "quantity": 1
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0159_00_0",
+        "name": "赫猿兽"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 3
+  },
+  {
+    "id": 38,
+    "name": "赫炎三叉戟Ⅱ",
+    "description": "蕴含赫猿兽之力的操虫棍。伴随着连绵不绝的爆破连击卷起热浪，连空气也一并焚尽。",
+    "modelImageId": 37,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "blast",
+        "value": 15,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        90,
+        40,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        90,
+        40,
+        110,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 375,
+          "name": "赫猿兽狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 372,
+          "name": "赫猿兽的坚甲",
+          "quantity": 3
+        },
+        {
+          "itemId": 373,
+          "name": "大赫炎结晶",
+          "quantity": 2
+        },
+        {
+          "itemId": 368,
+          "name": "赫猿兽的骨髓",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 375,
+        "name": "赫猿兽狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 39,
+    "name": "赫炎叉戟·跋陀罗",
+    "description": "得授真名的赫炎三叉戟。匠人得到天启，在三支枪头中注满救世之愿。",
+    "modelImageId": 37,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "blast",
+        "value": 18,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        50,
+        90,
+        40,
+        60,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        50,
+        90,
+        40,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 371,
+          "name": "赫猿兽的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 374,
+          "name": "赫猿兽的延髓",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 19,
+    "name": "刺花棍Ⅰ",
+    "description": "不愧于刺花蜘蛛之名的华丽操虫棍。若是不想被麻痹，可得留神盯紧它的舞步。",
+    "modelImageId": 19,
+    "rarity": 1,
+    "attack": 100,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 10,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        40,
+        40,
+        70,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        40,
+        40,
+        120,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 273,
+          "name": "刺花蜘蛛的甲壳",
+          "quantity": 3
+        },
+        {
+          "itemId": 603,
+          "name": "刺花蜘蛛的粘液",
+          "quantity": 2
+        },
+        {
+          "itemId": 274,
+          "name": "刺花蜘蛛的爪",
+          "quantity": 1
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0154_00_0",
+        "name": "刺花蜘蛛"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 1
+  },
+  {
+    "id": 20,
+    "name": "刺花棍Ⅱ",
+    "description": "不愧于刺花蜘蛛之名的华丽操虫棍。若是不想被麻痹，可得留神盯紧它的舞步。",
+    "modelImageId": 19,
+    "rarity": 3,
+    "attack": 120,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 12,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        70,
+        40,
+        30,
+        110,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        40,
+        30,
+        160,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      },
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 515,
+          "name": "影蜘蛛的爪",
+          "quantity": 1
+        },
+        {
+          "itemId": 277,
+          "name": "刺花蜘蛛的绒毛",
+          "quantity": 2
+        },
+        {
+          "itemId": 275,
+          "name": "刺花蜘蛛的尾棘",
+          "quantity": 1
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0070_00_0",
+        "name": "影蜘蛛"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 4
+  },
+  {
+    "id": 21,
+    "name": "刺花棍Ⅲ",
+    "description": "不愧于刺花蜘蛛之名的华丽操虫棍。若是不想被麻痹，可得留神盯紧它的舞步。",
+    "modelImageId": 19,
+    "rarity": 5,
+    "attack": 150,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 15,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        40,
+        30,
+        100,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        40,
+        30,
+        100,
+        110,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      },
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 310,
+          "name": "刺花蜘蛛狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 604,
+          "name": "刺花蜘蛛的浓粘液",
+          "quantity": 10
+        },
+        {
+          "itemId": 308,
+          "name": "刺花蜘蛛的锐爪",
+          "quantity": 6
+        }
+      ],
+      "zenny": 8000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 310,
+          "name": "刺花蜘蛛狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 604,
+          "name": "刺花蜘蛛的浓粘液",
+          "quantity": 5
+        },
+        {
+          "itemId": 308,
+          "name": "刺花蜘蛛的锐爪",
+          "quantity": 3
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 22,
+    "name": "刺花棍Ⅳ",
+    "description": "不愧于刺花蜘蛛之名的华丽操虫棍。若是不想被麻痹，可得留神盯紧它的舞步。",
+    "modelImageId": 19,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 17,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        40,
+        30,
+        90,
+        60,
+        60,
+        0
+      ],
+      "full": [
+        70,
+        40,
+        30,
+        90,
+        60,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      },
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 3
+        },
+        {
+          "itemId": 306,
+          "name": "刺花蜘蛛的上等绒毛",
+          "quantity": 6
+        },
+        {
+          "itemId": 309,
+          "name": "刺花蜘蛛的上等尾棘",
+          "quantity": 4
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 656,
+        "name": "坚龙骨"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 9
+  },
+  {
+    "id": 23,
+    "name": "毒蛛刺花棍",
+    "description": "更美丽、更锋利的刺花棍。若还珍惜自己的性命，切不可被它的舞步迷了心窍。",
+    "modelImageId": 23,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 20,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        40,
+        30,
+        60,
+        40,
+        110,
+        0
+      ],
+      "full": [
+        70,
+        40,
+        30,
+        60,
+        40,
+        160,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      },
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 307,
+          "name": "刺花蜘蛛的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 490,
+          "name": "怪物浓液",
+          "quantity": 4
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 10
+  },
+  {
+    "id": 33,
+    "name": "潜行虫棍Ⅰ",
+    "description": "实现了柔韧强度的操虫棍。拔刀后棍身上的凸起会展开，并喷撒出影蜘蛛的气味分子。",
+    "modelImageId": 33,
+    "rarity": 3,
+    "attack": 120,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "sleep",
+        "value": 12,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        70,
+        40,
+        30,
+        110,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        40,
+        30,
+        160,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 513,
+          "name": "影蜘蛛的甲壳",
+          "quantity": 3
+        },
+        {
+          "itemId": 515,
+          "name": "影蜘蛛的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 605,
+          "name": "睡眠袋",
+          "quantity": 1
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0070_00_0",
+        "name": "影蜘蛛"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 4
+  },
+  {
+    "id": 34,
+    "name": "潜行虫棍Ⅱ",
+    "description": "实现了柔韧强度的操虫棍。拔刀后棍身上的凸起会展开，并喷撒出影蜘蛛的气味分子。",
+    "modelImageId": 33,
+    "rarity": 5,
+    "attack": 150,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "sleep",
+        "value": 15,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        40,
+        30,
+        100,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        40,
+        30,
+        100,
+        110,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 521,
+          "name": "影蜘蛛狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 519,
+          "name": "影蜘蛛的锐爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 606,
+          "name": "昏睡袋",
+          "quantity": 3
+        }
+      ],
+      "zenny": 5000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 521,
+        "name": "影蜘蛛狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 35,
+    "name": "潜行虫棍Ⅲ",
+    "description": "实现了柔韧强度的操虫棍。拔刀后棍身上的凸起会展开，并喷撒出影蜘蛛的气味分子。",
+    "modelImageId": 33,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "sleep",
+        "value": 17,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        40,
+        30,
+        90,
+        60,
+        60,
+        0
+      ],
+      "full": [
+        70,
+        40,
+        30,
+        90,
+        60,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 2
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 425,
+          "name": "冻峰龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 520,
+          "name": "影蜘蛛的上等棘",
+          "quantity": 5
+        },
+        {
+          "itemId": 480,
+          "name": "影蜘蛛的坚钳角",
+          "quantity": 2
+        },
+        {
+          "itemId": 490,
+          "name": "怪物浓液",
+          "quantity": 3
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 425,
+        "name": "冻峰龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 9
+  },
+  {
+    "id": 36,
+    "name": "隐秘潜行虫棍",
+    "description": "潜行虫棍的强化型。某个擅长操虫的情报组织成员在使用后，收获了累累战果。",
+    "modelImageId": 33,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "sleep",
+        "value": 20,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        40,
+        30,
+        60,
+        40,
+        110,
+        0
+      ],
+      "full": [
+        70,
+        40,
+        30,
+        60,
+        40,
+        160,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 2
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 518,
+          "name": "影蜘蛛的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 10
+  },
+  {
+    "id": 51,
+    "name": "怪鸟矛Ⅰ",
+    "description": "此操虫棍的设计灵感，来源于朝着猎物飞奔而去的怪鸟。鲜艳的装饰鼓舞着猎手。",
+    "modelImageId": 51,
+    "rarity": 5,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 26,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        90,
+        100,
+        50,
+        60,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        90,
+        100,
+        50,
+        80,
+        30,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 527,
+          "name": "怪鸟狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 526,
+          "name": "怪鸟的翼",
+          "quantity": 3
+        },
+        {
+          "itemId": 524,
+          "name": "怪鸟的耳",
+          "quantity": 2
+        },
+        {
+          "itemId": 522,
+          "name": "怪鸟的上等鳞",
+          "quantity": 5
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0008_00_0",
+        "name": "怪鸟"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 52,
+    "name": "怪鸟矛Ⅱ",
+    "description": "此操虫棍的设计灵感，来源于朝着猎物飞奔而去的怪鸟。鲜艳的装饰鼓舞着猎手。",
+    "modelImageId": 51,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 32,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        110,
+        30,
+        70,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        110,
+        30,
+        70,
+        60,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 389,
+          "name": "狱焰蛸狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 525,
+          "name": "巨大的喙",
+          "quantity": 4
+        },
+        {
+          "itemId": 594,
+          "name": "爆炎袋",
+          "quantity": 4
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 389,
+        "name": "狱焰蛸狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 9
+  },
+  {
+    "id": 53,
+    "name": "赤甲大嘴之怪鸟矛",
+    "description": "挥动尖锐大嘴，发起突然袭击的怪鸟矛强化型。没有任何办法能逃离那张大嘴。",
+    "modelImageId": 51,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 35,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        120,
+        20,
+        60,
+        50,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        120,
+        20,
+        60,
+        60,
+        40,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 523,
+          "name": "怪鸟的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 388,
+          "name": "狱焰蛸的炎玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 10
+  },
+  {
+    "id": 57,
+    "name": "护雷白杖Ⅰ",
+    "description": "使用护雷颚龙素材制作的操虫棍。唯有能以理性抑制蛮勇之力者方可使用。",
+    "modelImageId": 57,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 21,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        100,
+        100,
+        60,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        100,
+        100,
+        70,
+        40,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 584,
+          "name": "护雷颚龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 483,
+          "name": "护雷颚龙的锐牙",
+          "quantity": 5
+        },
+        {
+          "itemId": 485,
+          "name": "护雷颚龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 598,
+          "name": "电击袋",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0100_51_0",
+        "name": "护雷颚龙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 58,
+    "name": "狂暴护雷杖",
+    "description": "护雷白杖的强化版。具备强大到足以扭曲常理的力量。如果沉溺于这份力量，也会自取灭亡。",
+    "modelImageId": 57,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        90,
+        120,
+        40,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        90,
+        120,
+        40,
+        60,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 484,
+          "name": "护雷颚龙的上等鼻骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 482,
+          "name": "护雷颚龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 486,
+          "name": "护雷颚龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 54,
+    "name": "公主宝器Ⅰ",
+    "description": "使用了高贵雌火龙素材的操虫棍。散发着品格的华丽装饰象征贵族的无上权威。",
+    "modelImageId": 54,
+    "rarity": 5,
+    "attack": 160,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 12,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        40,
+        90,
+        50,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        40,
+        90,
+        100,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 2
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 536,
+          "name": "雌火龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 104,
+          "name": "雌火龙的翼膜",
+          "quantity": 3
+        },
+        {
+          "itemId": 105,
+          "name": "雌火龙的上等棘",
+          "quantity": 2
+        },
+        {
+          "itemId": 102,
+          "name": "雌火龙的上等鳞",
+          "quantity": 5
+        }
+      ],
+      "zenny": 5000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0001_00_0",
+        "name": "雌火龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 5
+  },
+  {
+    "id": 55,
+    "name": "公主宝器Ⅱ",
+    "description": "使用了高贵雌火龙素材的操虫棍。散发着品格的华丽装饰象征贵族的无上权威。",
+    "modelImageId": 54,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 15,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        80,
+        40,
+        110,
+        30,
+        50,
+        0
+      ],
+      "full": [
+        40,
+        80,
+        40,
+        110,
+        30,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 352,
+          "name": "煌雷龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 103,
+          "name": "雌火龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 411,
+          "name": "火龙的延髓",
+          "quantity": 1
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 352,
+        "name": "煌雷龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 56,
+    "name": "女王宝器",
+    "description": "美丽的东西总是有毒……这把公主宝器的强化形态诉说着关于美的残酷真相。",
+    "modelImageId": 54,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 18,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        80,
+        30,
+        100,
+        30,
+        70,
+        0
+      ],
+      "full": [
+        40,
+        80,
+        30,
+        100,
+        30,
+        120,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 102,
+          "name": "雌火龙的上等鳞",
+          "quantity": 5
+        },
+        {
+          "itemId": 106,
+          "name": "雌火龙的红玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 65,
+    "name": "火龙棍Ⅰ",
+    "description": "用火龙素材制造而成的操虫棍。裹挟着火炎的一击，正是王者的炽热愤怒。",
+    "modelImageId": 65,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 21,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        70,
+        40,
+        30,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        70,
+        40,
+        30,
+        110,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 561,
+          "name": "火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 557,
+          "name": "火龙的坚壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 558,
+          "name": "火龙的翼",
+          "quantity": 4
+        },
+        {
+          "itemId": 411,
+          "name": "火龙的延髓",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0002_00_0",
+        "name": "火龙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 66,
+    "name": "火龙棍【炎舞】",
+    "description": "火龙棍得到强化，蕴藏的王者之怒也濒临喷发。其猛击将化作焚尽大地的火焰之舞。",
+    "modelImageId": 65,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        70,
+        50,
+        40,
+        40,
+        50,
+        0
+      ],
+      "full": [
+        100,
+        70,
+        50,
+        40,
+        40,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 556,
+          "name": "火龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 559,
+          "name": "火龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 560,
+          "name": "火龙的红玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 67,
+    "name": "狙击of戏法Ⅰ",
+    "description": "不祥之棍，据说其中寄宿着被屠黑蚀龙的悔恨。只要一摆出攻击架势，周围就会卷起瘴气。",
+    "modelImageId": 67,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 20,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 16,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        80,
+        60,
+        30,
+        50,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        80,
+        60,
+        30,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 569,
+          "name": "黑蚀龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 565,
+          "name": "黑蚀龙的锐惨爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 566,
+          "name": "黑蚀龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 418,
+          "name": "狂龙结晶碎片",
+          "quantity": 5
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0071_00_0",
+        "name": "黑蚀龙"
+      }
+    },
+    "isFinal": false,
+    "kinsectLevel": 9
+  },
+  {
+    "id": 68,
+    "name": "狙击of变幻",
+    "description": "持续扩散的瘴气将笼罩整个世界，化作灾祸的温床。狙击of戏法的强化版本。",
+    "modelImageId": 67,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 20,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 20,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        90,
+        50,
+        30,
+        80,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        90,
+        50,
+        30,
+        130,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 567,
+          "name": "黑蚀龙的尖触角",
+          "quantity": 2
+        },
+        {
+          "itemId": 568,
+          "name": "黑蚀龙的暗玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 570,
+          "name": "狂龙结晶",
+          "quantity": 5
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 10
+  },
+  {
+    "id": 59,
+    "name": "暴雪棍Ⅰ",
+    "description": "能施展出如同最狂放的暴风雪般连击的雪狮子王操虫棍。无视一切狂风，纵横飞舞。",
+    "modelImageId": 59,
+    "rarity": 6,
+    "attack": 200,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 14,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        30,
+        90,
+        80,
+        50,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        30,
+        90,
+        80,
+        100,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 541,
+          "name": "雪狮子王狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 538,
+          "name": "雪狮子王的锐牙",
+          "quantity": 5
+        },
+        {
+          "itemId": 539,
+          "name": "雪狮子王的胡须",
+          "quantity": 4
+        },
+        {
+          "itemId": 577,
+          "name": "雪狮子的刚毛",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0022_00_0",
+        "name": "雪狮子王"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 60,
+    "name": "皓白暴雪棍",
+    "description": "暴雪棍的强化版。使用者可获猴神般跳跃之力，跨越岛屿，横渡海洋。",
+    "modelImageId": 59,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 18,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        30,
+        90,
+        80,
+        50,
+        50,
+        0
+      ],
+      "full": [
+        50,
+        30,
+        90,
+        80,
+        50,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 537,
+          "name": "雪狮子王的刚毛",
+          "quantity": 6
+        },
+        {
+          "itemId": 540,
+          "name": "雪狮子王的尾巴",
+          "quantity": 4
+        },
+        {
+          "itemId": 424,
+          "name": "冻峰龙的冰玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 10
+  },
+  {
+    "id": 61,
+    "name": "铠龙坚骨棍Ⅰ",
+    "description": "用铠龙的骨头制成的操虫棍。尖端的铠龙头部装饰，让人联想到铠龙的猛烈冲刺。",
+    "modelImageId": 61,
+    "rarity": 6,
+    "attack": 220,
+    "affinity": -15,
+    "defense": 30,
+    "element": [
+      {
+        "type": "blast",
+        "value": 19,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        90,
+        70,
+        80,
+        60,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        90,
+        70,
+        80,
+        90,
+        20,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        30,
+        20
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 547,
+          "name": "铠龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 546,
+          "name": "铠龙的翼",
+          "quantity": 5
+        },
+        {
+          "itemId": 543,
+          "name": "铠龙的头壳",
+          "quantity": 3
+        },
+        {
+          "itemId": 544,
+          "name": "铠龙的坚胸壳",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0005_00_0",
+        "name": "铠龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 5
+  },
+  {
+    "id": 62,
+    "name": "铠龙焦土棍",
+    "description": "铠龙坚骨棍的强化版。喷射强力火焰，开辟道路。其所到之处只留下焦土一片。",
+    "modelImageId": 61,
+    "rarity": 8,
+    "attack": 250,
+    "affinity": -15,
+    "defense": 30,
+    "element": [
+      {
+        "type": "blast",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        70,
+        70,
+        70,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        80,
+        70,
+        70,
+        70,
+        110,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 542,
+          "name": "铠龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 545,
+          "name": "铠龙的延髓",
+          "quantity": 1
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 70,
+    "name": "机械刃棍Ⅰ",
+    "description": "由发现的武器碎片组成的古代刃棍。据说它展开的螺旋形状实际上是某种生物的设计图。",
+    "modelImageId": 70,
+    "rarity": 6,
+    "attack": 170,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        40,
+        60,
+        80,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        80,
+        40,
+        60,
+        80,
+        60,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 71,
+    "name": "机械刃棍Ⅱ",
+    "description": "由发现的武器碎片组成的古代刃棍。据说它展开的螺旋形状实际上是某种生物的设计图。",
+    "modelImageId": 70,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        20,
+        0
+      ],
+      "full": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 72,
+    "name": "双重螺旋",
+    "description": "有着潜藏性能的太古刃棍。修复后的双螺旋描绘的究竟是进化的希望，还是……",
+    "modelImageId": 70,
+    "rarity": 8,
+    "attack": 190,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        20,
+        0
+      ],
+      "full": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 76,
+    "name": "白炽棍卡提勒Ⅰ",
+    "description": "由白炽龙素材锻造，冠以清澄繁荣之名的操虫棍。镶嵌的宝珠清浊兼容吸收一切能量绽放光芒。",
+    "modelImageId": 76,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 10,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        90,
+        40,
+        90,
+        40,
+        50,
+        40,
+        0
+      ],
+      "full": [
+        90,
+        40,
+        90,
+        40,
+        50,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 187,
+        "name": "白炽奔流",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 710,
+          "name": "白炽龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 712,
+          "name": "白炽龙的多层壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 713,
+          "name": "白炽龙的栅状爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 715,
+          "name": "白炽龙的晶尾",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 710,
+        "name": "白炽龙狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 6
+  },
+  {
+    "id": 77,
+    "name": "炽光棍卡提勒",
+    "description": "卡提勒自天上传下意志——渴求繁荣的高傲者啊，宝珠卷起的漩涡当引领汝直至终焉。",
+    "modelImageId": 76,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 15,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        90,
+        40,
+        90,
+        40,
+        30,
+        60,
+        0
+      ],
+      "full": [
+        90,
+        40,
+        90,
+        40,
+        30,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 187,
+        "name": "白炽奔流",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 714,
+          "name": "白炽龙的晶角",
+          "quantity": 3
+        },
+        {
+          "itemId": 719,
+          "name": "黑炽瘤块",
+          "quantity": 4
+        },
+        {
+          "itemId": 717,
+          "name": "白耀的造龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 710,
+        "name": "白炽龙狩猎证 S"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 79,
+    "name": "狐薙刀【秋风引枝露】Ⅰ",
+    "description": "至死都陪伴在主君身边的武士所遗留的风雅薙刀。凛丽花刃追随清风，驱马驰骋战场之上。",
+    "modelImageId": 79,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 18,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        60,
+        40,
+        40,
+        60,
+        20,
+        0
+      ],
+      "full": [
+        80,
+        60,
+        40,
+        40,
+        60,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 185,
+        "name": "浸水刃纹",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 720,
+          "name": "泡狐龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 722,
+          "name": "泡狐龙的上等紫毛",
+          "quantity": 5
+        },
+        {
+          "itemId": 723,
+          "name": "泡狐龙的尖爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 726,
+          "name": "泡狐龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0082_00_0",
+        "name": "泡狐龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 80,
+    "name": "薹草长薙之漩涡",
+    "description": "狐薙刀【秋风引枝露】强化型。只要不断于荒野上经受旋风的洗礼。风雅薙刀之华终将盛开。",
+    "modelImageId": 79,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 23,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        60,
+        40,
+        40,
+        60,
+        70,
+        0
+      ],
+      "full": [
+        80,
+        60,
+        40,
+        40,
+        60,
+        120,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 185,
+        "name": "浸水刃纹",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 724,
+          "name": "泡狐龙的上等锦鳍",
+          "quantity": 4
+        },
+        {
+          "itemId": 727,
+          "name": "上等起泡滑液",
+          "quantity": 4
+        },
+        {
+          "itemId": 728,
+          "name": "泡狐龙的水玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0082_00_0",
+        "name": "泡狐龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 9
+  },
+  {
+    "id": 63,
+    "name": "虫棍河鼓二Ⅰ",
+    "description": "其刀刃锐可劈风的千刃龙操虫棍。此棍的特征是两端侧突起的利爪，可扫空一切障碍。",
+    "modelImageId": 63,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 25,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        100,
+        50,
+        80,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        100,
+        50,
+        80,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 200,
+        "name": "刃鳞研装",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 555,
+          "name": "千刃龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 550,
+          "name": "千刃龙的刻爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 553,
+          "name": "千刃龙的尖翼爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 551,
+          "name": "千刃龙的枪尾",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0077_00_0",
+        "name": "千刃龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 9
+  },
+  {
+    "id": 64,
+    "name": "叛棍河鼓二",
+    "description": "虫棍河鼓二的强化型。反逆者之棍奔驰于战场，将不共戴天的猎物撕裂。",
+    "modelImageId": 63,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 25,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        100,
+        50,
+        50,
+        30,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        100,
+        50,
+        50,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 200,
+        "name": "刃鳞研装",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 552,
+          "name": "千刃龙的伐刀角",
+          "quantity": 3
+        },
+        {
+          "itemId": 549,
+          "name": "千刃龙的飞刃",
+          "quantity": 5
+        },
+        {
+          "itemId": 554,
+          "name": "千刃龙的反逆鳞",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0077_00_0",
+        "name": "千刃龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 10
+  },
+  {
+    "id": 83,
+    "name": "雷棍三叉戟Ⅰ",
+    "description": "海龙的三叉戟棍，随手一挥就能卷起足以劈山裂谷的雷霆万钧。",
+    "modelImageId": 83,
+    "rarity": 7,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        50,
+        40,
+        100,
+        40,
+        50,
+        0
+      ],
+      "full": [
+        70,
+        50,
+        40,
+        100,
+        40,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 197,
+        "name": "耐性变换【雷】",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 729,
+          "name": "海龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 731,
+          "name": "海龙的上等皮",
+          "quantity": 5
+        },
+        {
+          "itemId": 735,
+          "name": "海龙的锐爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 734,
+          "name": "海龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0046_00_0",
+        "name": "海龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 7
+  },
+  {
+    "id": 84,
+    "name": "雷叉棍海龙戟",
+    "description": "强化版的雷棍三叉戟。雷击是海神怒火的具象，可轻而易举粉碎万物。",
+    "modelImageId": 83,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        40,
+        30,
+        80,
+        60,
+        80,
+        0
+      ],
+      "full": [
+        60,
+        40,
+        30,
+        80,
+        60,
+        130,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 197,
+        "name": "耐性变换【雷】",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 733,
+          "name": "海龙的尖角",
+          "quantity": 3
+        },
+        {
+          "itemId": 732,
+          "name": "海龙的背电壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 736,
+          "name": "海龙的苍玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0046_00_0",
+        "name": "海龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 93,
+    "name": "先锋团长杖",
+    "description": "模仿库纳法村鹭鹰龙骑手所用的长杖制作而成，原本是授予能够独当一面的骑手的证明。",
+    "modelImageId": 93,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        110,
+        40,
+        110,
+        90,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        110,
+        40,
+        110,
+        100,
+        40,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      },
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 555,
+          "name": "千刃龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 550,
+          "name": "千刃龙的刻爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 56,
+          "name": "灵鹤石",
+          "quantity": 3
+        },
+        {
+          "itemId": 503,
+          "name": "护鹭鹰龙的上等羽毛",
+          "quantity": 3
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "mission": {
+        "id": "720020",
+        "name": "天气晴朗，偶有沙尘暴",
+        "category": "main"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 9
+  },
+  {
+    "id": 94,
+    "name": "先锋团长杖【皆传】",
+    "description": "长期使用的先锋团长杖达到极致。与鹭鹰龙心意相通时挥舞的姿态，可谓人龙一体。",
+    "modelImageId": 93,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        30,
+        100,
+        100,
+        20,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        30,
+        100,
+        100,
+        20,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      },
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 553,
+          "name": "千刃龙的尖翼爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 582,
+          "name": "白鸠石",
+          "quantity": 3
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      },
+      "mission": {
+        "id": "720020",
+        "name": "天气晴朗，偶有沙尘暴",
+        "category": "main"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 10
+  },
+  {
+    "id": 81,
+    "name": "欧米茄之杖",
+    "description": "此操虫棍的造型模仿了某个自律型兵器生成的武器。使出的连击会源源不断地击中目标。",
+    "modelImageId": 81,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 18,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        30,
+        70,
+        30,
+        80,
+        40,
+        0
+      ],
+      "full": [
+        100,
+        30,
+        70,
+        30,
+        80,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 218,
+        "name": "协作程序",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 737,
+          "name": "欧米茄数据1.0",
+          "quantity": 1
+        },
+        {
+          "itemId": 738,
+          "name": "欧米茄的螺丝",
+          "quantity": 8
+        },
+        {
+          "itemId": 740,
+          "name": "欧米茄的机械腿",
+          "quantity": 6
+        },
+        {
+          "itemId": 744,
+          "name": "欧米茄的炽热核",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 745,
+        "name": "欧米茄数据2.0"
+      },
+      "keyMonster": {
+        "em": "em0166_00_0",
+        "name": "游星欧米茄"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 82,
+    "name": "欧米茄之杖·真",
+    "description": "历经无数次战斗实现进化的欧米茄之杖。生成的光弹之雨能够扫清一切障碍。",
+    "modelImageId": 81,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 23,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        20,
+        60,
+        20,
+        80,
+        70,
+        0
+      ],
+      "full": [
+        100,
+        20,
+        60,
+        20,
+        80,
+        120,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 218,
+        "name": "协作程序",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 745,
+          "name": "欧米茄数据2.0",
+          "quantity": 1
+        },
+        {
+          "itemId": 739,
+          "name": "欧米茄的弹簧",
+          "quantity": 7
+        },
+        {
+          "itemId": 741,
+          "name": "欧米茄的透镜",
+          "quantity": 5
+        },
+        {
+          "itemId": 743,
+          "name": "欧米茄的转轴",
+          "quantity": 5
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 745,
+        "name": "欧米茄数据2.0"
+      },
+      "keyMonster": {
+        "em": "em0166_00_0",
+        "name": "游星欧米茄"
+      }
+    },
+    "isFinal": true,
+    "kinsectLevel": 9
+  },
+  {
+    "id": 86,
+    "name": "堕世之泪双重螺旋",
+    "description": "吞噬隐藏性能的异形之暗泪。弃置崩坏的螺旋，以悲泣浸染希望。",
+    "modelImageId": 86,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": -10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        20,
+        0
+      ],
+      "full": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 87,
+    "name": "堕世之泪双重螺旋",
+    "description": "吞噬隐藏性能的异形之暗泪。弃置崩坏的螺旋，以悲泣浸染希望。",
+    "modelImageId": 86,
+    "rarity": 8,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        140,
+        40,
+        40,
+        50,
+        70,
+        10,
+        0
+      ],
+      "full": [
+        140,
+        40,
+        40,
+        50,
+        70,
+        60,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "kinsectLevel": 8
+  },
+  {
+    "id": 88,
+    "name": "堕世之泪双重螺旋",
+    "description": "吞噬隐藏性能的异形之暗泪。弃置崩坏的螺旋，以悲泣浸染希望。",
+    "modelImageId": 86,
+    "rarity": 8,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        20,
+        0
+      ],
+      "full": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "kinsectLevel": 8
+  }
+]

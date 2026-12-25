@@ -1,0 +1,462 @@
+{
+  "version": "0.2.0-test.14",
+  "status": "verified_name_typeid_mod_format_restoration_limits_dynamic_candidates",
+  "source": "weaponTypeId 来自本机 REFramework 库 _CatLib/const.lua 的 _M.WeaponType（Wilds 顺序）；基底名称/变体来自 data/weapons.json 的巨戟机械记录（2026-12-24 快照）；复原词条数量与 EX 上限来自公开资料/社区实测经验规则（2026-12-25 整理）。",
+  "notes": [
+    "Wilds 武器类型枚举顺序与旧作不同：GreatSword=0, SwordShield=1, DualBlades=2, LongSword=3, Hammer=4, HuntingHorn=5, Lance=6, Gunlance=7, SwitchAxe=8, ChargeBlade=9, InsectGlaive=10, Bow=11, HeavyBowgun=12, LightBowgun=13。",
+    "同一把巨戟机械武器的 3 个数据库变体按会心区分：攻击激化 -10、会心激化 +15、属性激化 0；mod v4.7 会按 performance 中的激化类型重新定位正确变体。",
+    "reinforcement 组合来自 2026-12-24 实机可用的巨戟机械配装示例与 mod 已识别的复原词条名称；这是内置的理想模板，不是随机鉴定结果。",
+    "复原强化规则（社区观测，非官方文档）：同词条 EX 最多 2 条；原始机械武器同类别数量上限为攻击 5、属性 4、会心 3、锋利度/装填 2。全 5 条为不同类别 EX 的模板（如攻击 EX×2 + 会心 EX×2 + 属性 EX×1）不违反这些限制。",
+    "游戏更新后只需更新 data/weapons.json 与本文件的基底/词条表，再由用户触发更新，不在生成配装时自动 dump。",
+    "v0.5.4-test.8/9：groupSkill 固定为组合技能类别（armor.json groupBonus，如霸主之魂），seriesSkill 固定为系列技能类别（armor.json setBonus，如巨戟龙的默示录/黑蚀龙之力）；实际组合由 artian_attached_skills.json 按武器分支动态评估。",
+    "reinforcementVariants 为按武器/物理属性分支维护的合法复原词条候选池；搜索器逐条校验 EX≤2 与分类总数上限，再按 restorationScoringWeights 近似面板评分选出最高者，不再固定单一模板。",
+    "v0.5.4-test.10：复原词条候选池按玩法分支（playstyle/ammoType/focus/技能/查询推断）选择，不再仅凭 element 是否有值判断；物理/属性无法唯一判定时同时评估两套候选池，并以完整配装综合分选优。element 仅作属性标签（如麻痹属性 + 攻击激化 + 通常弹 → 物理分支）。",
+    "v0.5.4-test.13：按 2026-12-25 游戏内 Artian Bonus 名称表修正复原词条候选——游戏只有属性强化Ⅰ/Ⅱ/EX、锋利度／装填强化Ⅰ/EX，不存在属性强化Ⅲ（以及锋利度／装填强化Ⅱ/Ⅲ）；旧模板中的属性强化Ⅲ已改为属性强化Ⅱ并去重，validator 按 gradeWhitelist 拒绝游戏内不存在的等级。"
+  ],
+  "restorationRules": {
+    "status": "community_observed",
+    "maxExPerCategory": 2,
+    "maxCountPerCategory": {
+      "基础攻击力强化": 5,
+      "属性强化": 4,
+      "会心率强化": 3,
+      "锋利度/装填强化": 2
+    },
+    "gradeWhitelist": {
+      "基础攻击力强化": [
+        "Ⅰ",
+        "Ⅱ",
+        "Ⅲ",
+        "EX"
+      ],
+      "会心率强化": [
+        "Ⅰ",
+        "Ⅱ",
+        "Ⅲ",
+        "EX"
+      ],
+      "属性强化": [
+        "Ⅰ",
+        "Ⅱ",
+        "EX"
+      ],
+      "锋利度/装填强化": [
+        "Ⅰ",
+        "EX"
+      ]
+    }
+  },
+  "weaponTypeIds": {
+    "gs": 0,
+    "sns": 1,
+    "db": 2,
+    "ls": 3,
+    "hammer": 4,
+    "hh": 5,
+    "lance": 6,
+    "gl": 7,
+    "sa": 8,
+    "cb": 9,
+    "ig": 10,
+    "bow": 11,
+    "hbg": 12,
+    "lbg": 13
+  },
+  "bases": {
+    "gs": "忘却之碑英勇大剑",
+    "ls": "斩罪武具次元刀",
+    "db": "永别破镜之钥",
+    "sns": "破灭祷词之凿",
+    "hammer": "禁戒牢狱汪克尔",
+    "hh": "暗黑舞姬音响",
+    "lance": "天涯圣枪摩天楼",
+    "gl": "预兆先知创世纪",
+    "sa": "邪念征服锯刃",
+    "cb": "代价的深渊齿轮",
+    "ig": "堕世之泪双重螺旋",
+    "bow": "亡国的丘比特之足",
+    "lbg": "荆冠受难英魂灭尽",
+    "hbg": "战栗统治抓取者"
+  },
+  "defaults": {
+    "groupSkill": "霸主之魂",
+    "seriesSkill": "巨戟龙的默示录",
+    "production": [
+      "基础攻击力增强",
+      "基础攻击力增强",
+      "基础攻击力增强"
+    ],
+    "reinforcement": {
+      "melee_elemental": [
+        "属性强化EX",
+        "属性强化EX",
+        "属性强化Ⅱ",
+        "属性强化Ⅱ",
+        "锋利度/装填强化EX"
+      ],
+      "melee_physical": [
+        "锋利度/装填强化EX",
+        "基础攻击力强化EX",
+        "基础攻击力强化EX",
+        "会心率强化EX",
+        "基础攻击力强化Ⅲ"
+      ],
+      "bow_elemental": [
+        "基础攻击力强化EX",
+        "基础攻击力强化EX",
+        "会心率强化EX",
+        "会心率强化EX",
+        "属性强化EX"
+      ],
+      "bow_physical": [
+        "基础攻击力强化EX",
+        "基础攻击力强化EX",
+        "会心率强化EX",
+        "会心率强化EX",
+        "锋利度/装填强化EX"
+      ],
+      "gunner_elemental": [
+        "基础攻击力强化EX",
+        "基础攻击力强化EX",
+        "会心率强化EX",
+        "锋利度/装填强化EX",
+        "锋利度/装填强化EX"
+      ],
+      "gunner_physical": [
+        "基础攻击力强化EX",
+        "基础攻击力强化EX",
+        "会心率强化EX",
+        "锋利度/装填强化EX",
+        "基础攻击力强化Ⅲ"
+      ]
+    }
+  },
+  "restorationScoringWeights": {
+    "melee": {
+      "attack": 0.05,
+      "affinity": 0.18,
+      "element": 0.15,
+      "sharpnessOrReload": 0.15
+    },
+    "bow": {
+      "attack": 0.05,
+      "affinity": 0.18,
+      "element": 0.16,
+      "sharpnessOrReload": 0.04
+    },
+    "gunner": {
+      "attack": 0.05,
+      "affinity": 0.18,
+      "element": 0.15,
+      "sharpnessOrReload": 0.12
+    }
+  },
+  "restorationVariants": {
+    "melee_physical": [
+      {
+        "id": "melee_phys_attack2_crit_sharp_attack3",
+        "slots": [
+          "锋利度/装填强化EX",
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "基础攻击力强化Ⅲ"
+        ],
+        "status": "community_observed",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "社区校服常见 EX+Ⅲ 混合；保留攻击 EX×2 与 1 条锋利 EX。"
+      },
+      {
+        "id": "melee_phys_attack2_crit2_attack3",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "会心率强化EX",
+          "基础攻击力强化Ⅲ"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "双会心 EX 面板候选；由评分与锋利候选对比。"
+      },
+      {
+        "id": "melee_phys_attack2_crit_sharp_crit3",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "锋利度/装填强化EX",
+          "会心率强化Ⅲ"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "会心 EX+Ⅲ 混合，替代攻击Ⅲ。"
+      },
+      {
+        "id": "melee_phys_attack_crit2_sharp_attack3",
+        "slots": [
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "会心率强化EX",
+          "锋利度/装填强化EX",
+          "基础攻击力强化Ⅲ"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "攻击 EX×1 + 会心 EX×2 + 攻击Ⅲ，适合高会心补正流派。"
+      }
+    ],
+    "melee_elemental": [
+      {
+        "id": "melee_elem_attr2_attr2_sharp",
+        "slots": [
+          "属性强化EX",
+          "属性强化EX",
+          "属性强化Ⅱ",
+          "属性强化Ⅱ",
+          "锋利度/装填强化EX"
+        ],
+        "status": "community_observed",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "旧默认属性模板，属性总条数 4 合法。"
+      },
+      {
+        "id": "melee_elem_attr2_attr3_attack_sharp",
+        "slots": [
+          "属性强化EX",
+          "属性强化EX",
+          "属性强化Ⅱ",
+          "基础攻击力强化EX",
+          "锋利度/装填强化EX"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "属性 3 条 + 攻击 EX，兼顾物理面。"
+      },
+      {
+        "id": "melee_elem_attr2_attack2_sharp",
+        "slots": [
+          "属性强化EX",
+          "属性强化EX",
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "锋利度/装填强化EX"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "物理面板更高的混合属性方案。"
+      }
+    ],
+    "bow_elemental": [
+      {
+        "id": "bow_elem_attack2_crit2_attr",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "会心率强化EX",
+          "属性强化EX"
+        ],
+        "status": "community_observed",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "旧默认弓属性模板。"
+      },
+      {
+        "id": "bow_elem_attack2_attr2_crit",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "属性强化EX",
+          "属性强化EX",
+          "会心率强化EX"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "更偏属性强化的均衡候选。"
+      },
+      {
+        "id": "bow_elem_attr2_attr3x2_crit",
+        "slots": [
+          "属性强化EX",
+          "属性强化EX",
+          "属性强化Ⅱ",
+          "属性强化Ⅱ",
+          "会心率强化EX"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "属性 4 条上限 + 会心 EX，属性端最高候选之一。"
+      },
+      {
+        "id": "bow_elem_attack_attr2_attr3_crit",
+        "slots": [
+          "基础攻击力强化EX",
+          "属性强化EX",
+          "属性强化EX",
+          "属性强化Ⅱ",
+          "会心率强化EX"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "攻击 EX 与 3 条属性混合。"
+      }
+    ],
+    "bow_physical": [
+      {
+        "id": "bow_phys_attack2_crit2_attack3",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "会心率强化EX",
+          "基础攻击力强化Ⅲ"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "物理弓不依赖锋利/装填，改补攻击Ⅲ。"
+      },
+      {
+        "id": "bow_phys_attack2_crit2_crit3",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "会心率强化EX",
+          "会心率强化Ⅲ"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "会心类别 3 条上限候选。"
+      },
+      {
+        "id": "bow_phys_attack2_crit_sharp_attack3",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "锋利度/装填强化EX",
+          "基础攻击力强化Ⅲ"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "沿用近战物理候选作对照。"
+      }
+    ],
+    "gunner_elemental": [
+      {
+        "id": "gunner_elem_attack2_crit_reload2",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "锋利度/装填强化EX",
+          "锋利度/装填强化EX"
+        ],
+        "status": "community_observed",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "旧默认弩属性模板，装填类别 2 条上限。"
+      },
+      {
+        "id": "gunner_elem_attr2_attr3x2_reload",
+        "slots": [
+          "属性强化EX",
+          "属性强化EX",
+          "属性强化Ⅱ",
+          "属性强化Ⅱ",
+          "锋利度/装填强化EX"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "属性 4 条上限 + 1 条装填。"
+      },
+      {
+        "id": "gunner_elem_attr2_attack2_reload",
+        "slots": [
+          "属性强化EX",
+          "属性强化EX",
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "锋利度/装填强化EX"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "属性 2 条 + 攻击 2 条 + 装填。"
+      },
+      {
+        "id": "gunner_elem_attr2_crit2_reload",
+        "slots": [
+          "属性强化EX",
+          "属性强化EX",
+          "会心率强化EX",
+          "会心率强化EX",
+          "锋利度/装填强化EX"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "属性 2 条 + 会心 2 条 + 装填。"
+      }
+    ],
+    "gunner_physical": [
+      {
+        "id": "gunner_phys_attack2_crit_reload_attack3",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "锋利度/装填强化EX",
+          "基础攻击力强化Ⅲ"
+        ],
+        "status": "community_observed",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "旧默认弩物理模板。"
+      },
+      {
+        "id": "gunner_phys_attack2_crit_reload2",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "锋利度/装填强化EX",
+          "锋利度/装填强化EX"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "装填 2 条上限，适合装填收益高的弩流派。"
+      },
+      {
+        "id": "gunner_phys_attack2_crit2_attack3",
+        "slots": [
+          "基础攻击力强化EX",
+          "基础攻击力强化EX",
+          "会心率强化EX",
+          "会心率强化EX",
+          "基础攻击力强化Ⅲ"
+        ],
+        "status": "database_legal_candidate",
+        "source": "community_pattern_2026-12 + local_restoration_rules",
+        "gameVerified": false,
+        "note": "纯输出面板候选。"
+      }
+    ]
+  }
+}

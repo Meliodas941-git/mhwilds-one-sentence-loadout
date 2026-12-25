@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "pages": {
+    "decorations": {
+      "url": "https://mhwilds.kiranico.com/zh/data/decorations",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "sha256": "533cede41649cb13ad23b5330439e0e5f372af94df531df7aef36b054cacdb6a",
+      "cacheFile": "decorations.html"
+    },
+    "skills": {
+      "url": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "sha256": "b2a3144cd7da0e54431a82b2fb245470ae7e819c3110b9c225baa9b839a4d349",
+      "cacheFile": "skills.html"
+    },
+    "charms": {
+      "url": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "sha256": "9a14559935fd06032b88d0767dbfcb49965d92931681d55205f224dfd66ca52b",
+      "cacheFile": "charms.html"
+    },
+    "armor-series": {
+      "url": "https://mhwilds.kiranico.com/zh/data/armor-series",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "sha256": "a39e595a73bf1f9695a4bfb373b8bc3a37b0389207e459b8be3029258925a35e",
+      "cacheFile": "armor-series.html"
+    },
+    "weapons": {
+      "url": "https://mhwilds.kiranico.com/zh/data/weapons",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "sha256": "fca6353f81bf727266648d6a2f37f90ba75add7556550c710bd7af981c547068",
+      "cacheFile": "weapons.html"
+    }
+  },
+  "updatedAt": "2026-12-24T09:22:34Z"
+}

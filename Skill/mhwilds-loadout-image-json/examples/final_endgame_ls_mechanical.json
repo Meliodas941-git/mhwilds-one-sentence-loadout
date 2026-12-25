@@ -1,0 +1,1264 @@
+{
+  "format": "wilds-mod-loadout-1",
+  "version": 4,
+  "name": "太刀终盘毕业",
+  "meta": {
+    "input_level": "L4_user_requested_database_template",
+    "confidence": "database_template_with_inferred_rolls",
+    "ready_to_import": true,
+    "direct_template": true,
+    "requires_dump": false,
+    "user_confirmed_inference": true,
+    "confirmation_note": "按用户请求由内置数据表/巨戟机械理想模板直接生成；无需 REFramework dump。珠子、固定护石孔位与机械词条属于模板候选，导入前请备份存档并在空槽预览。",
+    "confirmed_fields": [],
+    "inferred_fields": [
+      "decorationAssignments",
+      "seriesActivation",
+      "mhdatalabSnapshotIds",
+      "skillGapCalculation",
+      "idealArtianTemplateRolls",
+      "idealArtianPerformanceType",
+      "idealArtianGroupSkillPair",
+      "artianAttachedSkillDynamicSelection",
+      "artianRestorationDynamicSelection",
+      "r8RandomCharm",
+      "defaultSubWeaponHorn"
+    ],
+    "missing_fields": [],
+    "warnings": [
+      "DECORATIONS_INFERRED: 珠子方案由技能缺口/余孔优先级与本地珠子表生成；属于模板候选，导入前请备份存档并在空槽预览。",
+      "DECORATIONS_REMAINING_FILLED: 硬性必带技能满足后，余孔已按当前武器打法优先级（核心输出→次级输出→舒适→生存）补珠，且未突破技能上限；珠子为模板候选，导入前请备份存档并在空槽预览。",
+      "R8_RANDOM_CHARM_INFERRED: 当前护石为按 R8 鉴定护石技能池/孔模板生成的盛世护石候选（攻击/拔刀技/挑战者等组合及 3 个 1 级槽为理论合法组合，随机鉴定不可被本地证明）；导入前务必在游戏内核对护石实际技能与孔位。",
+      "ARTIAN_IDEAL_TEMPLATE_DEFAULT: 终盘未指定武器，已默认生成巨戟机械武器理想模板（真实数据库基底 name/id/weaponTypeId/3×3 孔位 + mod artian 字段）；词条为内置目标模板，不是实机随机鉴定记录，导入后可在游戏内核对面板。",
+      "ARTIAN_ATTACHED_SKILL_INFERRED: 机械附加技能 pair（groupSkill=组合技能 / seriesSkill=系列技能）为 community_observed 模板候选，inferred=true；导入前需在游戏内重抽/核对。",
+      "DEFAULT_SUBWEAPON_HORN_ADDED: 未指定副武器，按物理配装默认补充副武器「护锁刃笛·加拉哈德」并补合法珠子 攻击珠Ⅲ【3】 / 超心珠Ⅲ【3】 / 攻击珠【1】；这是模板建议，可在游戏内自行更换；传 subWeaponPolicy=\"none\" 可关闭。"
+    ],
+    "evaluatedBranches": [
+      "physical"
+    ],
+    "searchBranch": "physical",
+    "subWeaponBranch": "physical"
+  },
+  "weapon": {
+    "slotIndex": 0,
+    "name": "斩罪武具次元刀",
+    "weaponTypeId": 3,
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "decos": [
+      "攻击珠Ⅲ【3】",
+      "利刃·匠珠【3】",
+      "超心珠Ⅱ【2】"
+    ],
+    "id": 91,
+    "rarity": 8,
+    "artian": {
+      "gogma": true,
+      "performance": "龙属性类型 · 攻击激化类型",
+      "production": [
+        "基础攻击力增强",
+        "基础攻击力增强",
+        "基础攻击力增强"
+      ],
+      "groupSkill": "霸主之魂",
+      "seriesSkill": "凶爪龙之力",
+      "reinforcement": [
+        "基础攻击力强化EX",
+        "基础攻击力强化EX",
+        "会心率强化EX",
+        "锋利度/装填强化EX",
+        "会心率强化Ⅲ"
+      ],
+      "inferred": true
+    }
+  },
+  "subWeapon": {
+    "slotIndex": 7,
+    "name": "护锁刃笛·加拉哈德",
+    "weaponType": "狩猎笛",
+    "weaponTypeId": 5,
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "decos": [
+      "攻击珠Ⅲ【3】",
+      "超心珠Ⅲ【3】",
+      "攻击珠【1】"
+    ],
+    "id": 46,
+    "rarity": 8,
+    "source": "default_subweapon_template",
+    "branch": "physical",
+    "note": "显式指定副武器；未提供的装饰珠按默认模板补位。"
+  },
+  "armor": [
+    {
+      "slotIndex": 1,
+      "name": "冻峰龙头盔γ",
+      "part": 0,
+      "upgrade": "max",
+      "slots": [
+        3,
+        3
+      ],
+      "decos": [
+        "痛击珠【3】",
+        "逆上珠【2】",
+        null
+      ],
+      "id": 736,
+      "rarity": 8
+    },
+    {
+      "slotIndex": 2,
+      "name": "护凶爪龙铠甲β",
+      "part": 1,
+      "upgrade": "max",
+      "slots": [
+        3,
+        3
+      ],
+      "decos": [
+        "逆上珠【2】",
+        "逆上珠【2】",
+        null
+      ],
+      "id": 400,
+      "rarity": 6
+    },
+    {
+      "slotIndex": 3,
+      "name": "冻峰龙腕甲γ",
+      "part": 2,
+      "upgrade": "max",
+      "slots": [
+        2
+      ],
+      "decos": [
+        "逆上珠【2】",
+        null,
+        null
+      ],
+      "id": 738,
+      "rarity": 8
+    },
+    {
+      "slotIndex": 4,
+      "name": "海龙腰甲β",
+      "part": 3,
+      "upgrade": "max",
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "decos": [
+        "逆上珠【2】",
+        "逆袭珠【2】",
+        "抗狂珠【1】"
+      ],
+      "id": 699,
+      "rarity": 7
+    },
+    {
+      "slotIndex": 5,
+      "name": "海龙护腿β",
+      "part": 4,
+      "upgrade": "max",
+      "slots": [
+        1
+      ],
+      "decos": [
+        "抗狂珠【1】",
+        null,
+        null
+      ],
+      "id": 700,
+      "rarity": 7
+    }
+  ],
+  "charm": {
+    "slotIndex": 6,
+    "name": "盛世护石",
+    "decos": [
+      "超心珠【1】",
+      "抗狂珠【1】",
+      "速纳珠【1】"
+    ],
+    "random": true,
+    "custom": true,
+    "skillNames": {
+      "超会心": 1,
+      "拔刀术【技】": 1,
+      "攻击": 1
+    },
+    "charmRank": 8,
+    "rarity": 8,
+    "charmTypeId": 192,
+    "slotLevels": [
+      1,
+      1,
+      1
+    ],
+    "slotCode": "1111",
+    "id": 212
+  },
+  "decoration_assignments": [
+    {
+      "slotRef": {
+        "source": "weapon",
+        "part": null,
+        "slotIndex": 2,
+        "level": 3,
+        "slotType": "weapon"
+      },
+      "decoration": {
+        "id": 7,
+        "name": "超心珠Ⅱ【2】",
+        "slotLevel": 2,
+        "skills": [
+          {
+            "name": "超会心",
+            "level": 2,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 8
+          }
+        ],
+        "allowedOn": "weapon",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "weapon",
+        "part": null,
+        "slotIndex": 0,
+        "level": 3,
+        "slotType": "weapon"
+      },
+      "decoration": {
+        "id": 2,
+        "name": "攻击珠Ⅲ【3】",
+        "slotLevel": 3,
+        "skills": [
+          {
+            "name": "攻击",
+            "level": 3,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 1
+          }
+        ],
+        "allowedOn": "weapon",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "weapon",
+        "part": null,
+        "slotIndex": 1,
+        "level": 3,
+        "slotType": "weapon"
+      },
+      "decoration": {
+        "id": 206,
+        "name": "利刃·匠珠【3】",
+        "slotLevel": 3,
+        "skills": [
+          {
+            "name": "利刃",
+            "level": 3,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 27
+          },
+          {
+            "name": "匠",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 26
+          }
+        ],
+        "allowedOn": "weapon",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "armor",
+        "part": "head",
+        "slotIndex": 0,
+        "level": 3,
+        "slotType": "armor"
+      },
+      "decoration": {
+        "id": 126,
+        "name": "痛击珠【3】",
+        "slotLevel": 3,
+        "skills": [
+          {
+            "name": "弱点特效",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 9
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "armor",
+        "part": "head",
+        "slotIndex": 1,
+        "level": 3,
+        "slotType": "armor"
+      },
+      "decoration": {
+        "id": 125,
+        "name": "逆上珠【2】",
+        "slotLevel": 2,
+        "skills": [
+          {
+            "name": "怨恨",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 2
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "armor",
+        "part": "body",
+        "slotIndex": 0,
+        "level": 3,
+        "slotType": "armor"
+      },
+      "decoration": {
+        "id": 125,
+        "name": "逆上珠【2】",
+        "slotLevel": 2,
+        "skills": [
+          {
+            "name": "怨恨",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 2
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "armor",
+        "part": "body",
+        "slotIndex": 1,
+        "level": 3,
+        "slotType": "armor"
+      },
+      "decoration": {
+        "id": 125,
+        "name": "逆上珠【2】",
+        "slotLevel": 2,
+        "skills": [
+          {
+            "name": "怨恨",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 2
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "armor",
+        "part": "arms",
+        "slotIndex": 0,
+        "level": 2,
+        "slotType": "armor"
+      },
+      "decoration": {
+        "id": 125,
+        "name": "逆上珠【2】",
+        "slotLevel": 2,
+        "skills": [
+          {
+            "name": "怨恨",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 2
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "armor",
+        "part": "waist",
+        "slotIndex": 0,
+        "level": 2,
+        "slotType": "armor"
+      },
+      "decoration": {
+        "id": 125,
+        "name": "逆上珠【2】",
+        "slotLevel": 2,
+        "skills": [
+          {
+            "name": "怨恨",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 2
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "armor",
+        "part": "waist",
+        "slotIndex": 1,
+        "level": 2,
+        "slotType": "armor"
+      },
+      "decoration": {
+        "id": 167,
+        "name": "逆袭珠【2】",
+        "slotLevel": 2,
+        "skills": [
+          {
+            "name": "逆袭",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 6
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "armor",
+        "part": "waist",
+        "slotIndex": 2,
+        "level": 1,
+        "slotType": "armor"
+      },
+      "decoration": {
+        "id": 190,
+        "name": "抗狂珠【1】",
+        "slotLevel": 1,
+        "skills": [
+          {
+            "name": "无我之境",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 88
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "armor",
+        "part": "legs",
+        "slotIndex": 0,
+        "level": 1,
+        "slotType": "armor"
+      },
+      "decoration": {
+        "id": 190,
+        "name": "抗狂珠【1】",
+        "slotLevel": 1,
+        "skills": [
+          {
+            "name": "无我之境",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 88
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "charm",
+        "part": null,
+        "slotIndex": 0,
+        "level": 1,
+        "slotType": "weapon",
+        "slotTypeInferred": false
+      },
+      "decoration": {
+        "id": 6,
+        "name": "超心珠【1】",
+        "slotLevel": 1,
+        "skills": [
+          {
+            "name": "超会心",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 8
+          }
+        ],
+        "allowedOn": "weapon",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "charm",
+        "part": null,
+        "slotIndex": 1,
+        "level": 1,
+        "slotType": "armor",
+        "slotTypeInferred": false
+      },
+      "decoration": {
+        "id": 190,
+        "name": "抗狂珠【1】",
+        "slotLevel": 1,
+        "skills": [
+          {
+            "name": "无我之境",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 88
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "charm",
+        "part": null,
+        "slotIndex": 2,
+        "level": 1,
+        "slotType": "armor",
+        "slotTypeInferred": false
+      },
+      "decoration": {
+        "id": 84,
+        "name": "速纳珠【1】",
+        "slotLevel": 1,
+        "skills": [
+          {
+            "name": "纳刀术",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 100
+          }
+        ],
+        "allowedOn": "armor",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "subWeapon",
+        "part": null,
+        "slotIndex": 0,
+        "level": 3,
+        "slotType": "weapon"
+      },
+      "decoration": {
+        "id": 2,
+        "name": "攻击珠Ⅲ【3】",
+        "slotLevel": 3,
+        "skills": [
+          {
+            "name": "攻击",
+            "level": 3,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 1
+          }
+        ],
+        "allowedOn": "weapon",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "subWeapon",
+        "part": null,
+        "slotIndex": 1,
+        "level": 3,
+        "slotType": "weapon"
+      },
+      "decoration": {
+        "id": 8,
+        "name": "超心珠Ⅲ【3】",
+        "slotLevel": 3,
+        "skills": [
+          {
+            "name": "超会心",
+            "level": 3,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 8
+          }
+        ],
+        "allowedOn": "weapon",
+        "source": "inferred",
+        "verified": false
+      }
+    },
+    {
+      "slotRef": {
+        "source": "subWeapon",
+        "part": null,
+        "slotIndex": 2,
+        "level": 1,
+        "slotType": "weapon"
+      },
+      "decoration": {
+        "id": 0,
+        "name": "攻击珠【1】",
+        "slotLevel": 1,
+        "skills": [
+          {
+            "name": "攻击",
+            "level": 1,
+            "levelSource": "mhdatalab_decoration_skill",
+            "skillId": 1
+          }
+        ],
+        "allowedOn": "weapon",
+        "source": "inferred",
+        "verified": false
+      }
+    }
+  ],
+  "analysis": {
+    "skillTotals": {
+      "攻势": 2,
+      "耳塞": 1,
+      "因祸得福": 3,
+      "弱点特效": 5,
+      "精神抖擞": 1,
+      "力量解放": 1,
+      "超会心": 4,
+      "拔刀术【技】": 1,
+      "攻击": 4,
+      "束缚反攻Ⅰ": 1,
+      "毅力【果断】": 1,
+      "连击强化Ⅰ": 1,
+      "苍雷一闪Ⅰ": 1,
+      "利刃": 3,
+      "匠": 1,
+      "怨恨": 5,
+      "逆袭": 1,
+      "无我之境": 3,
+      "纳刀术": 1
+    },
+    "skillContributions": {
+      "armor": {
+        "攻势": 2,
+        "耳塞": 1,
+        "因祸得福": 3,
+        "弱点特效": 4,
+        "精神抖擞": 1,
+        "力量解放": 1
+      },
+      "charm": {
+        "超会心": 1,
+        "拔刀术【技】": 1,
+        "攻击": 1
+      },
+      "weapon": {},
+      "series": {
+        "束缚反攻Ⅰ": 1,
+        "毅力【果断】": 1,
+        "连击强化Ⅰ": 1,
+        "苍雷一闪Ⅰ": 1
+      },
+      "raw": {
+        "攻势": 2,
+        "耳塞": 1,
+        "因祸得福": 3,
+        "弱点特效": 4,
+        "精神抖擞": 1,
+        "力量解放": 1,
+        "超会心": 1,
+        "拔刀术【技】": 1,
+        "攻击": 1,
+        "束缚反攻Ⅰ": 1,
+        "毅力【果断】": 1,
+        "连击强化Ⅰ": 1,
+        "苍雷一闪Ⅰ": 1
+      },
+      "capped": {
+        "攻势": 2,
+        "耳塞": 1,
+        "因祸得福": 3,
+        "弱点特效": 4,
+        "精神抖擞": 1,
+        "力量解放": 1,
+        "超会心": 1,
+        "拔刀术【技】": 1,
+        "攻击": 1,
+        "束缚反攻Ⅰ": 1,
+        "毅力【果断】": 1,
+        "连击强化Ⅰ": 1,
+        "苍雷一闪Ⅰ": 1
+      },
+      "overCap": []
+    },
+    "requiredSkillGaps": {
+      "超会心": 2
+    },
+    "preferredSkillGaps": {},
+    "preferredTargets": {},
+    "seriesValidation": {
+      "setBonuses": [
+        {
+          "bonusSkillId": 179,
+          "kind": "set",
+          "rawSkillName": "冻峰龙之反叛",
+          "seriesNames": [
+            "冻峰龙α",
+            "冻峰龙β",
+            "冻峰龙γ"
+          ],
+          "currentPieces": 2,
+          "contributors": [
+            {
+              "part": "head",
+              "pieceId": 736,
+              "pieceName": "冻峰龙头盔γ",
+              "seriesName": "冻峰龙γ",
+              "rawMarkerName": "冻峰龙之反叛"
+            },
+            {
+              "part": "arms",
+              "pieceId": 738,
+              "pieceName": "冻峰龙腕甲γ",
+              "seriesName": "冻峰龙γ",
+              "rawMarkerName": "冻峰龙之反叛"
+            }
+          ],
+          "thresholds": [
+            {
+              "requiredPieces": 2,
+              "skillLevel": 1,
+              "skillName": "束缚反攻Ⅰ",
+              "activated": true,
+              "selected": true,
+              "superseded": false,
+              "nameFallback": false
+            },
+            {
+              "requiredPieces": 4,
+              "skillLevel": 2,
+              "skillName": "束缚反攻Ⅱ",
+              "activated": false,
+              "selected": false,
+              "superseded": false,
+              "nameFallback": false
+            }
+          ],
+          "activatedSkills": {
+            "束缚反攻Ⅰ": 1
+          }
+        },
+        {
+          "bonusSkillId": 174,
+          "kind": "set",
+          "rawSkillName": "凶爪龙之力",
+          "seriesNames": [
+            "护凶爪龙β",
+            "护凶爪龙",
+            "护凶爪龙α"
+          ],
+          "currentPieces": 2,
+          "contributors": [
+            {
+              "part": "body",
+              "pieceId": 400,
+              "pieceName": "护凶爪龙铠甲β",
+              "seriesName": "护凶爪龙β",
+              "rawMarkerName": "凶爪龙之力"
+            }
+          ],
+          "thresholds": [
+            {
+              "requiredPieces": 2,
+              "skillLevel": 1,
+              "skillName": "连击强化Ⅰ",
+              "activated": true,
+              "selected": true,
+              "superseded": false,
+              "nameFallback": false
+            },
+            {
+              "requiredPieces": 4,
+              "skillLevel": 2,
+              "skillName": "连击强化Ⅱ",
+              "activated": false,
+              "selected": false,
+              "superseded": false,
+              "nameFallback": false
+            }
+          ],
+          "activatedSkills": {
+            "连击强化Ⅰ": 1
+          }
+        },
+        {
+          "bonusSkillId": 195,
+          "kind": "set",
+          "rawSkillName": "海龙的涡雷",
+          "seriesNames": [
+            "苍世武士α",
+            "海龙β",
+            "海龙α"
+          ],
+          "currentPieces": 2,
+          "contributors": [
+            {
+              "part": "waist",
+              "pieceId": 699,
+              "pieceName": "海龙腰甲β",
+              "seriesName": "海龙β",
+              "rawMarkerName": "海龙的涡雷"
+            },
+            {
+              "part": "legs",
+              "pieceId": 700,
+              "pieceName": "海龙护腿β",
+              "seriesName": "海龙β",
+              "rawMarkerName": "海龙的涡雷"
+            }
+          ],
+          "thresholds": [
+            {
+              "requiredPieces": 2,
+              "skillLevel": 1,
+              "skillName": "苍雷一闪Ⅰ",
+              "activated": true,
+              "selected": true,
+              "superseded": false,
+              "nameFallback": false
+            },
+            {
+              "requiredPieces": 4,
+              "skillLevel": 2,
+              "skillName": "苍雷一闪Ⅱ",
+              "activated": false,
+              "selected": false,
+              "superseded": false,
+              "nameFallback": false
+            }
+          ],
+          "activatedSkills": {
+            "苍雷一闪Ⅰ": 1
+          }
+        }
+      ],
+      "groupBonuses": [
+        {
+          "bonusSkillId": 188,
+          "kind": "group",
+          "rawSkillName": "霸主之魂",
+          "seriesNames": [
+            "冻峰龙γ",
+            "狱焰蛸γ",
+            "锁刃龙γ",
+            "波衣龙γ",
+            "煌雷龙γ"
+          ],
+          "currentPieces": 3,
+          "contributors": [
+            {
+              "part": "head",
+              "pieceId": 736,
+              "pieceName": "冻峰龙头盔γ",
+              "seriesName": "冻峰龙γ",
+              "rawMarkerName": "霸主之魂"
+            },
+            {
+              "part": "arms",
+              "pieceId": 738,
+              "pieceName": "冻峰龙腕甲γ",
+              "seriesName": "冻峰龙γ",
+              "rawMarkerName": "霸主之魂"
+            }
+          ],
+          "thresholds": [
+            {
+              "requiredPieces": 3,
+              "skillLevel": 1,
+              "skillName": "毅力【果断】",
+              "activated": true,
+              "selected": true,
+              "superseded": false,
+              "nameFallback": false
+            }
+          ],
+          "activatedSkills": {
+            "毅力【果断】": 1
+          }
+        },
+        {
+          "bonusSkillId": 167,
+          "kind": "group",
+          "rawSkillName": "护龙之守护",
+          "seriesNames": [
+            "护火龙β",
+            "护鹭鹰龙β",
+            "纯洁龙β",
+            "护辟兽β",
+            "护凶爪龙β",
+            "护锁刃龙β",
+            "机械α",
+            "护雷颚龙β"
+          ],
+          "currentPieces": 1,
+          "contributors": [
+            {
+              "part": "body",
+              "pieceId": 400,
+              "pieceName": "护凶爪龙铠甲β",
+              "seriesName": "护凶爪龙β",
+              "rawMarkerName": "护龙之守护"
+            }
+          ],
+          "thresholds": [
+            {
+              "requiredPieces": 3,
+              "skillLevel": 1,
+              "skillName": "龙都的庇护",
+              "activated": false,
+              "selected": false,
+              "superseded": false,
+              "nameFallback": false
+            }
+          ],
+          "activatedSkills": {}
+        },
+        {
+          "bonusSkillId": 161,
+          "kind": "group",
+          "rawSkillName": "皮革制品之顺滑",
+          "seriesNames": [
+            "毒怪鸟β",
+            "沼喷龙头套α",
+            "泡歌鸮α",
+            "海龙β",
+            "锯带龙β",
+            "缠蛙β",
+            "沼喷龙β",
+            "钳速龙β",
+            "暗器蛸β"
+          ],
+          "currentPieces": 2,
+          "contributors": [
+            {
+              "part": "waist",
+              "pieceId": 699,
+              "pieceName": "海龙腰甲β",
+              "seriesName": "海龙β",
+              "rawMarkerName": "皮革制品之顺滑"
+            },
+            {
+              "part": "legs",
+              "pieceId": 700,
+              "pieceName": "海龙护腿β",
+              "seriesName": "海龙β",
+              "rawMarkerName": "皮革制品之顺滑"
+            }
+          ],
+          "thresholds": [
+            {
+              "requiredPieces": 3,
+              "skillLevel": 1,
+              "skillName": "滑行强化",
+              "activated": false,
+              "selected": false,
+              "superseded": false,
+              "nameFallback": false
+            }
+          ],
+          "activatedSkills": {}
+        }
+      ],
+      "activatedSkills": {
+        "束缚反攻Ⅰ": 1,
+        "毅力【果断】": 1,
+        "连击强化Ⅰ": 1,
+        "苍雷一闪Ⅰ": 1
+      },
+      "verified": true,
+      "countingPolicy": "按 bonusMarkers 的 skillId 计数：同怪 α/β 合并；同组组合技能合并；巨戟龙α/β 单件的额外系列标记计为对应系列 1 件；未触发时不计入技能。",
+      "note": "套装/组合技能由本地 mhdatalab 阈值计算；实际发动以游戏内显示为准。"
+    },
+    "activatedBonuses": [
+      {
+        "bonusName": "霸主之魂",
+        "kind": "group",
+        "currentPieces": 3,
+        "requirePieces": 3,
+        "activatedSkill": "毅力【果断】",
+        "activatedLevel": 1,
+        "activatedSkills": {
+          "毅力【果断】": 1
+        },
+        "contributors": [
+          "冻峰龙头盔γ",
+          "冻峰龙腕甲γ",
+          "机械武器(groupSkill)"
+        ]
+      },
+      {
+        "bonusName": "冻峰龙之反叛",
+        "kind": "series",
+        "currentPieces": 2,
+        "requirePieces": 2,
+        "activatedSkill": "束缚反攻Ⅰ",
+        "activatedLevel": 1,
+        "activatedSkills": {
+          "束缚反攻Ⅰ": 1
+        },
+        "contributors": [
+          "冻峰龙头盔γ",
+          "冻峰龙腕甲γ"
+        ]
+      },
+      {
+        "bonusName": "凶爪龙之力",
+        "kind": "series",
+        "currentPieces": 2,
+        "requirePieces": 2,
+        "activatedSkill": "连击强化Ⅰ",
+        "activatedLevel": 1,
+        "activatedSkills": {
+          "连击强化Ⅰ": 1
+        },
+        "contributors": [
+          "护凶爪龙铠甲β",
+          "机械武器(seriesSkill)"
+        ]
+      },
+      {
+        "bonusName": "海龙的涡雷",
+        "kind": "series",
+        "currentPieces": 2,
+        "requirePieces": 2,
+        "activatedSkill": "苍雷一闪Ⅰ",
+        "activatedLevel": 1,
+        "activatedSkills": {
+          "苍雷一闪Ⅰ": 1
+        },
+        "contributors": [
+          "海龙腰甲β",
+          "海龙护腿β"
+        ]
+      }
+    ],
+    "overCap": [],
+    "overCapPenalty": 0.0,
+    "slotLayout": [
+      {
+        "source": "weapon",
+        "part": null,
+        "slotIndex": 0,
+        "level": 3,
+        "slotType": "weapon"
+      },
+      {
+        "source": "weapon",
+        "part": null,
+        "slotIndex": 1,
+        "level": 3,
+        "slotType": "weapon"
+      },
+      {
+        "source": "weapon",
+        "part": null,
+        "slotIndex": 2,
+        "level": 3,
+        "slotType": "weapon"
+      },
+      {
+        "source": "armor",
+        "part": "head",
+        "slotIndex": 0,
+        "level": 3,
+        "slotType": "armor"
+      },
+      {
+        "source": "armor",
+        "part": "head",
+        "slotIndex": 1,
+        "level": 3,
+        "slotType": "armor"
+      },
+      {
+        "source": "armor",
+        "part": "body",
+        "slotIndex": 0,
+        "level": 3,
+        "slotType": "armor"
+      },
+      {
+        "source": "armor",
+        "part": "body",
+        "slotIndex": 1,
+        "level": 3,
+        "slotType": "armor"
+      },
+      {
+        "source": "armor",
+        "part": "arms",
+        "slotIndex": 0,
+        "level": 2,
+        "slotType": "armor"
+      },
+      {
+        "source": "armor",
+        "part": "waist",
+        "slotIndex": 0,
+        "level": 2,
+        "slotType": "armor"
+      },
+      {
+        "source": "armor",
+        "part": "waist",
+        "slotIndex": 1,
+        "level": 2,
+        "slotType": "armor"
+      },
+      {
+        "source": "armor",
+        "part": "waist",
+        "slotIndex": 2,
+        "level": 1,
+        "slotType": "armor"
+      },
+      {
+        "source": "armor",
+        "part": "legs",
+        "slotIndex": 0,
+        "level": 1,
+        "slotType": "armor"
+      },
+      {
+        "source": "charm",
+        "part": null,
+        "slotIndex": 0,
+        "level": 1,
+        "slotType": "weapon",
+        "slotTypeInferred": false
+      },
+      {
+        "source": "charm",
+        "part": null,
+        "slotIndex": 1,
+        "level": 1,
+        "slotType": "armor",
+        "slotTypeInferred": false
+      },
+      {
+        "source": "charm",
+        "part": null,
+        "slotIndex": 2,
+        "level": 1,
+        "slotType": "armor",
+        "slotTypeInferred": false
+      }
+    ],
+    "availableSlots": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "defenseMax": 466,
+    "decorationCovered": true,
+    "fullSlotCoverage": true,
+    "unfilledSlots": [],
+    "artianVariantId": "ls_physical_03_凶爪龙之力",
+    "artianAttachedSkillSelection": {
+      "id": "ls_physical_03_凶爪龙之力",
+      "groupSkill": "霸主之魂",
+      "seriesSkill": "凶爪龙之力",
+      "groupSkillId": 188,
+      "seriesSkillId": 174,
+      "priority": 92.0,
+      "status": "community_observed",
+      "source": "artian_attached_skills_candidate",
+      "sourceDetail": "skill_policies.json#setBonuses + community_build_collection_2026-12-24",
+      "legalInDatabase": true,
+      "gameVerified": false,
+      "evidence": "社区终盘校服/策略表常见系列骨架；仅表示规则合法与候选方向，随机鉴定仍需实机重抽核对。",
+      "branch": "physical",
+      "playstyle": null,
+      "focus": "attack",
+      "inferred": true
+    },
+    "setScore": 705.0,
+    "finalSkillScore": 562.8,
+    "finalCompositeScore": 1303.15
+  },
+  "searchContext": {
+    "format": "mhwilds-loadout-search-test",
+    "version": "0.5.4-test.14",
+    "query": "太刀终盘毕业",
+    "filters": null,
+    "evaluatedBranches": [
+      "physical"
+    ],
+    "defaultMechanical": true
+  }
+}

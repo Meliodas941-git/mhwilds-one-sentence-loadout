@@ -1,0 +1,3556 @@
+[
+  {
+    "id": 1,
+    "name": "隐身衣装",
+    "iconId": 74,
+    "iconColor": 14,
+    "description": "可以在一定时间躲过怪物的视线。发动攻击或受到伤害时，效果会立即结束。",
+    "duration": 120,
+    "cooldown": 300,
+    "effect": {
+      "kind": "ghillie",
+      "stealthRules": [
+        [
+          {
+            "kind": "text",
+            "text": "隐身衣装能让猎人避开大多数怪物的视线。即使被能识破隐身的怪物发现，衣装仍可对其他怪物生效。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "除列出的怪物外，部分剧情还会让指定怪物暂时无视隐身。"
+          }
+        ]
+      ],
+      "breakRules": [
+        [
+          {
+            "kind": "text",
+            "text": "武器攻击判定生效或发出攻击请求时，隐身就会解除，即使挥空也一样。另有部分动作要命中有效目标才会解除隐身。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "一般攻击未被防住且伤害大于零时，会解除隐身。判定使用防壁吸收前的伤害，因此"
+          },
+          {
+            "kind": "skill",
+            "id": 222,
+            "name": "巨戟龙的默示录"
+          },
+          {
+            "kind": "text",
+            "text": "的「宣战呼应Ⅱ」防壁即使吸收了全部伤害，也无法保住隐身效果。"
+          }
+        ],
+        [
+          {
+            "kind": "statusEffect",
+            "id": "blastblight",
+            "name": "爆破"
+          },
+          {
+            "kind": "text",
+            "text": "异常倒计时结束时的爆炸也会解除隐身。单纯的咆哮、风压和震动不会解除隐身。"
+          }
+        ]
+      ],
+      "ignoringMonsters": [
+        {
+          "em": "em0164_50_0",
+          "name": "白炽龙",
+          "type": "large"
+        },
+        {
+          "em": "em0078_00_0",
+          "name": "巨戟龙",
+          "type": "large"
+        },
+        {
+          "em": "em0166_00_0",
+          "name": "游星欧米茄",
+          "type": "large"
+        },
+        {
+          "em": "em1165_00_0",
+          "name": "微型欧米茄",
+          "type": "small"
+        },
+        {
+          "em": "em0070_00_0",
+          "name": "影蜘蛛",
+          "type": "large",
+          "condition": [
+            {
+              "kind": "text",
+              "text": "仅限"
+            },
+            {
+              "kind": "monster",
+              "id": "em0166_00_0",
+              "name": "游星欧米茄"
+            },
+            {
+              "kind": "text",
+              "text": "战中的克隆体"
+            }
+          ]
+        }
+      ]
+    },
+    "unlock": {
+      "kind": "fixed-item",
+      "mission": {
+        "id": "001045",
+        "name": "与风音共存之村",
+        "category": "main"
+      },
+      "npcName": "补给物资负责人杰克",
+      "delivery": {
+        "id": 288,
+        "name": "新鲜蜂蜜"
+      },
+      "steps": [
+        {
+          "kind": "delivery",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "在主线"
+            },
+            {
+              "kind": "mission",
+              "id": "001045",
+              "name": "与风音共存之村",
+              "category": "main"
+            },
+            {
+              "kind": "text",
+              "text": "中向补给物资负责人杰克交付"
+            },
+            {
+              "kind": "item",
+              "id": 288,
+              "name": "新鲜蜂蜜"
+            }
+          ]
+        },
+        {
+          "kind": "acquire",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "对话结束后自动获得，此后作为常备衣装，无法拆卸"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "name": "不动衣装",
+    "iconId": 74,
+    "iconColor": 2,
+    "description": "减少所受伤害，消除受到伤害时的硬直，并获得风压无效、听觉保护、以及耐震效果。",
+    "duration": 90,
+    "cooldown": 600,
+    "effect": {
+      "kind": "rocksteady",
+      "damageReduction": 0.6,
+      "hitTimeCost": 9,
+      "stunBuildupPrevented": true,
+      "flashStunStillApplies": true,
+      "hitTimeCostRules": [
+        [
+          {
+            "kind": "text",
+            "text": "未防住非友方攻击时，减伤和防壁吸收前的伤害必须大于零，才会额外消耗衣装时间。即使"
+          },
+          {
+            "kind": "skill",
+            "id": 222,
+            "name": "巨戟龙的默示录"
+          },
+          {
+            "kind": "text",
+            "text": "的「宣战呼应Ⅱ」防壁吸收了全部伤害，符合条件的攻击仍会扣时。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "单纯的咆哮、风压、震动和闪光不会扣时。被大型怪物抓住期间，常规受击也不会额外扣时。"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "blastblight",
+            "name": "爆破"
+          },
+          {
+            "kind": "text",
+            "text": "异常倒计时结束时的爆炸会单独触发扣时判定。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "衣装每次更新时只检查一次是否扣时。两次更新之间连续受击，最多额外扣时一次。"
+          }
+        ]
+      ],
+      "damageRules": [
+        [
+          {
+            "kind": "text",
+            "text": "一般攻击直接命中时，先合计物理伤害与属性伤害，再按比例减免。连续命中的招式逐次计算减伤。"
+          }
+        ],
+        [
+          {
+            "kind": "statusEffect",
+            "id": "blastblight",
+            "name": "爆破"
+          },
+          {
+            "kind": "text",
+            "text": "异常倒计时结束时的爆炸也能减伤。防御时承受的削血和强制力尽判定不受这项减伤影响。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "火焰攻击直接命中时可以减伤。"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "fireblight",
+            "name": "火属性异常"
+          },
+          {
+            "kind": "text",
+            "text": "引起的后续烧伤照常扣血，也不会额外消耗衣装时间。"
+          }
+        ],
+        [
+          {
+            "kind": "statusEffect",
+            "id": "poison",
+            "name": "毒"
+          },
+          {
+            "kind": "text",
+            "text": "、"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "bleeding",
+            "name": "裂伤状态"
+          },
+          {
+            "kind": "text",
+            "text": "、"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "frenzy",
+            "name": "狂龙症"
+          },
+          {
+            "kind": "text",
+            "text": "发病后在病毒区域内的扣血，以及地面火焰、热气等按间隔造成的体力损失，同样不享受减伤，也不会额外消耗衣装时间。"
+          }
+        ]
+      ],
+      "armorRules": [
+        [
+          {
+            "kind": "text",
+            "text": "穿着时可抵抗一般攻击造成的后仰、击飞，以及咆哮、风压和震动。大型怪物的捕食仍能抓住猎人。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "触发衣装减伤时，这次攻击的普通"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "stun",
+            "name": "昏厥"
+          },
+          {
+            "kind": "text",
+            "text": "积蓄归零。"
+          },
+          {
+            "kind": "text",
+            "text": "受到"
+          },
+          {
+            "kind": "monster",
+            "id": "em0009_00_0",
+            "name": "毒怪鸟"
+          },
+          {
+            "kind": "text",
+            "text": "等怪物的闪光攻击时，仍可能陷入"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "flash-stun",
+            "name": "闪光昏厥"
+          },
+          {
+            "kind": "text",
+            "text": "。"
+          }
+        ]
+      ],
+      "reactionRules": [
+        [
+          {
+            "kind": "text",
+            "text": "霸体仍会受到异常状态影响。猎人处于"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "paralysis",
+            "name": "麻痹"
+          },
+          {
+            "kind": "text",
+            "text": "、"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "sleep",
+            "name": "睡眠"
+          },
+          {
+            "kind": "text",
+            "text": "、"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "stun",
+            "name": "昏厥"
+          },
+          {
+            "kind": "text",
+            "text": "、"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "frostblight",
+            "name": "冻结异常"
+          },
+          {
+            "kind": "text",
+            "text": "或"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "webbed",
+            "name": "丝线束缚"
+          },
+          {
+            "kind": "text",
+            "text": "的异常动作期间，受击反应由当前动作决定，符合条件的伤害仍会减免。"
+          }
+        ],
+        [
+          {
+            "kind": "statusEffect",
+            "id": "webbed",
+            "name": "丝线束缚"
+          },
+          {
+            "kind": "text",
+            "text": "本身会抵消部分较轻的受击反应，猎人受击后仍被缚住。部分击飞攻击则会解除束缚。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "搬运爆桶时，若未受到障壁保护，特定攻击仍可使猎人轻微后仰。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "衣装无法消除腰深水域和油泥造成的减速，也无法抵消浊流对移动距离的影响。"
+          }
+        ]
+      ]
+    },
+    "unlock": {
+      "kind": "smithy",
+      "dialogueId": 6190,
+      "facility": {
+        "id": 276593312,
+        "name": "加工商"
+      },
+      "npc": {
+        "id": -1444742784,
+        "name": "杰玛"
+      },
+      "mission": {
+        "kind": "quest-cleared",
+        "matchAll": true,
+        "entries": [
+          {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main",
+            "quest": {
+              "id": "003260",
+              "name": "悄然而来的黑炎",
+              "questType": 0,
+              "objectiveType": 1,
+              "stars": 3
+            }
+          }
+        ]
+      },
+      "prerequisite": {
+        "kind": "dialogue",
+        "dialogueId": 1009,
+        "npc": {
+          "id": -1444742784,
+          "name": "杰玛"
+        },
+        "mission": {
+          "id": "002170",
+          "name": "赤诚所向",
+          "category": "main"
+        },
+        "topic": "铠玉强化和护石制作"
+      },
+      "steps": [
+        {
+          "kind": "prerequisite",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "完成主线"
+            },
+            {
+              "kind": "mission",
+              "id": "002170",
+              "name": "赤诚所向",
+              "category": "main"
+            },
+            {
+              "kind": "text",
+              "text": "后，听杰玛介绍铠玉强化和护石制作"
+            }
+          ]
+        },
+        {
+          "kind": "mission",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "完成主线"
+            },
+            {
+              "kind": "mission",
+              "id": "003260",
+              "name": "上古火炎",
+              "category": "main"
+            },
+            {
+              "kind": "text",
+              "text": "中的任务"
+            },
+            {
+              "kind": "quest",
+              "id": "003260",
+              "name": "悄然而来的黑炎",
+              "questType": 0,
+              "objectiveType": 1,
+              "stars": 3
+            }
+          ]
+        },
+        {
+          "kind": "facility",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "「加工商」设施可用"
+            }
+          ]
+        },
+        {
+          "kind": "acquire",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "与杰玛交谈领取"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "name": "再生衣装",
+    "iconId": 74,
+    "iconColor": 12,
+    "description": "体力在一定时间内持续回复。",
+    "duration": 80,
+    "cooldown": 600,
+    "effect": {
+      "kind": "regeneration",
+      "heal": 1,
+      "healInterval": 2,
+      "rapidHealDelay": 4,
+      "rapidHealTotal": 150,
+      "rapidHealDuration": 5,
+      "rapidHealPerSecond": 30,
+      "hitHealRate": 0.1,
+      "fallbackHitHeal": 1,
+      "hitHealEffectInterval": 0.5,
+      "periodicHealRules": [
+        [
+          {
+            "kind": "text",
+            "text": "穿上衣装后，猎人会定期回复体力。周期回复独立计时，受击时照常进行，快速回复期间也能生效。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "技能"
+          },
+          {
+            "kind": "skill",
+            "id": 64,
+            "name": "体力回复量提升"
+          },
+          {
+            "kind": "text",
+            "text": "对三种回复均有效。"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 15,
+            "name": "餐点医疗术",
+            "iconId": 7
+          },
+          {
+            "kind": "text",
+            "text": "可使该技能的有效等级提高 1 级，最高按 3 级计算。"
+          }
+        ]
+      ],
+      "rapidHealRules": [
+        [
+          {
+            "kind": "text",
+            "text": "等待时间结束后，体力会持续快速回复，最多回到体力上限。快速回复结束后重新计时。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "非友方攻击触发受击判定时，快速回复中断，等待时间从头计算。即使体力没有减少，也会重置计时。"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "blastblight",
+            "name": "爆破"
+          },
+          {
+            "kind": "text",
+            "text": "异常倒计时结束时的爆炸也会重置等待时间。"
+          }
+        ],
+        [
+          {
+            "kind": "statusEffect",
+            "id": "poison",
+            "name": "毒"
+          },
+          {
+            "kind": "text",
+            "text": "等持续扣血效果只要没有触发受击判定，就不会重置等待时间。"
+          }
+        ]
+      ],
+      "hitHealRules": [
+        [
+          {
+            "kind": "text",
+            "text": "命中有效目标时，招式的原始物理动作值、原始固定威力和属性值中至少有一项大于零，才能触发回复。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "将原始物理动作值与原始固定威力相加，再乘以命中回复倍率。属性值只参与触发判定，面板攻击力和最终伤害不影响回复量。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "基础回复量可以小于 1 点。例如两项合计为 5 时，回复 0.5 点。两项均为零、只有属性值大于零时，回复 1 点。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "连续命中可以逐次回复体力。特效播放间隔不限制回复次数。"
+          }
+        ]
+      ]
+    },
+    "unlock": {
+      "kind": "smithy",
+      "dialogueId": 6191,
+      "facility": {
+        "id": 276593312,
+        "name": "加工商"
+      },
+      "npc": {
+        "id": -1444742784,
+        "name": "杰玛"
+      },
+      "mission": {
+        "kind": "quest-cleared",
+        "matchAll": true,
+        "entries": [
+          {
+            "id": "005350",
+            "name": "生命的循环",
+            "category": "main",
+            "quest": {
+              "id": "005350",
+              "name": "潜于虚空的猎人",
+              "questType": 0,
+              "objectiveType": 1,
+              "stars": 3
+            }
+          }
+        ]
+      },
+      "prerequisite": {
+        "kind": "mantle",
+        "dialogueId": 6190,
+        "mantleId": 2
+      },
+      "steps": [
+        {
+          "kind": "prerequisite",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "完成领取"
+            },
+            {
+              "kind": "specializedTool",
+              "id": 2,
+              "name": "不动衣装",
+              "iconId": 74,
+              "iconColor": 2
+            },
+            {
+              "kind": "text",
+              "text": "的对话"
+            }
+          ]
+        },
+        {
+          "kind": "mission",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "完成主线"
+            },
+            {
+              "kind": "mission",
+              "id": "005350",
+              "name": "生命的循环",
+              "category": "main"
+            },
+            {
+              "kind": "text",
+              "text": "中的任务"
+            },
+            {
+              "kind": "quest",
+              "id": "005350",
+              "name": "潜于虚空的猎人",
+              "questType": 0,
+              "objectiveType": 1,
+              "stars": 3
+            }
+          ]
+        },
+        {
+          "kind": "facility",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "「加工商」设施可用"
+            }
+          ]
+        },
+        {
+          "kind": "acquire",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "与杰玛交谈领取"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "name": "回避衣装",
+    "iconId": 74,
+    "iconColor": 1,
+    "description": "若于怪物攻击前的瞬间回避，会触发特殊的回避行动，无伤躲过攻击。此外，成功触发特殊回避行动时，攻击力会暂时上升，衍生动作也会变化。",
+    "duration": 105,
+    "cooldown": 600,
+    "effect": {
+      "kind": "evasion",
+      "triggerRules": [
+        [
+          {
+            "kind": "text",
+            "text": "穿着回避衣装使出适用的翻滚、垫步等动作时，猎人会在短时间内获得无敌效果。衣装的判定范围随猎人移动。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "在触发窗口内，来袭攻击与判定范围重叠即为回避成功。手势动作的判定和强制力尽攻击除外。提前离开攻击范围、全程没有接触攻击判定时，无法获得攻击加成。"
+          }
+        ]
+      ],
+      "successRules": [
+        [
+          {
+            "kind": "text",
+            "text": "通过通用判定避开攻击时，无敌时间从这一刻重新计算。此时仍在地面且动作允许切换，就会转入特殊回避。持械时，部分武器的派生招式或操作时机会随之改变。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "双剑的精准回避和弓的看破回避沿用武器自身的成功效果。以上回避成功后都会提高物理攻击力，重复触发会刷新持续时间，倍率不叠加。脱下衣装或衣装时间耗尽时，加成随之消失。"
+          }
+        ]
+      ],
+      "attackRate": 1.2,
+      "buffDuration": 10,
+      "successInvulnerability": 0.6,
+      "triggerWindow": 0.35,
+      "dualBladesBaseWindow": 0.15,
+      "bowBaseWindow": 0.25,
+      "dualBladesArmorDuration": 0.5,
+      "bowArmorDuration": 1,
+      "weaponWindowRate": 1.2,
+      "dodgeLevels": [
+        {
+          "level": 0,
+          "windowRate": 1,
+          "rollFrames": 13,
+          "stepFrames": 10,
+          "justDodgeFrames": 14,
+          "buffDodgeFrames": 32
+        },
+        {
+          "level": 1,
+          "windowRate": 1.05,
+          "rollFrames": 15,
+          "stepFrames": 12,
+          "justDodgeFrames": 16,
+          "buffDodgeFrames": 32
+        },
+        {
+          "level": 2,
+          "windowRate": 1.1,
+          "rollFrames": 17,
+          "stepFrames": 14,
+          "justDodgeFrames": 18,
+          "buffDodgeFrames": 32
+        },
+        {
+          "level": 3,
+          "windowRate": 1.15,
+          "rollFrames": 19,
+          "stepFrames": 16,
+          "justDodgeFrames": 20,
+          "buffDodgeFrames": 32
+        },
+        {
+          "level": 4,
+          "windowRate": 1.2,
+          "rollFrames": 22,
+          "stepFrames": 19,
+          "justDodgeFrames": 23,
+          "buffDodgeFrames": 32
+        },
+        {
+          "level": 5,
+          "windowRate": 1.25,
+          "rollFrames": 25,
+          "stepFrames": 22,
+          "justDodgeFrames": 26,
+          "buffDodgeFrames": 32
+        }
+      ],
+      "windowRules": [
+        [
+          {
+            "kind": "text",
+            "text": "两表均按"
+          },
+          {
+            "kind": "skill",
+            "id": 96,
+            "name": "回避性能"
+          },
+          {
+            "kind": "text",
+            "text": "的实际生效等级计算，最高为 5 级。"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 8,
+            "name": "餐点回避术【小】",
+            "iconId": 10
+          },
+          {
+            "kind": "text",
+            "text": "和"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 9,
+            "name": "餐点回避术【大】",
+            "iconId": 10
+          },
+          {
+            "kind": "text",
+            "text": "分别增加 2 级和 3 级，两者取较高值。发动"
+          },
+          {
+            "kind": "skill",
+            "id": 183,
+            "name": "泡狐龙之力"
+          },
+          {
+            "kind": "text",
+            "text": "的「泡沫之舞Ⅱ」并处于泡沫状态时再加 3 级。"
+          }
+        ]
+      ],
+      "dualBladesRules": [
+        [
+          {
+            "kind": "text",
+            "text": "鬼人化或鬼人强化状态下，用鬼人回避躲过攻击，成功时触发精准回避并进入鬼人闪身状态。仅有鬼人强化时，鬼人回避会消耗鬼人槽。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "鬼人闪身状态下再次使出带攻击的回避时，成功避开攻击才能刷新衣装的攻击加成。"
+          }
+        ]
+      ],
+      "bowRules": [
+        [
+          {
+            "kind": "text",
+            "text": "瞄准时用蓄力步避开攻击，可触发看破回避，回复耐力和巧工箭槽。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "未瞄准时，保持蓄力、松开左摇杆再按回避键，使出的蓄力后撤步适用通用判定。瞄准时向后使出的蓄力步仍按看破回避判定。"
+          }
+        ]
+      ],
+      "sheathedDodge": "普通翻滚。成功后仍为收刀状态",
+      "retainedDodges": [
+        {
+          "action": "回避中离地",
+          "condition": "翻滚或垫步越过台阶、坡沿等地形，在原有判定结束前离地，来袭攻击此时才与判定范围重叠。单纯跳下或滑下斜坡不会产生这段判定。"
+        },
+        {
+          "action": "豪鬼的阿修罗闪空",
+          "condition": "用阿修罗闪空避开攻击，各方向及指令输入的前移均保留原动作。"
+        }
+      ],
+      "excludedActions": [
+        {
+          "actions": [
+            "紧急回避（飞扑）",
+            "直接起跳或下落",
+            "搬运时的回避",
+            "攀墙回避",
+            "骑乘鹭鹰龙时的回避"
+          ]
+        },
+        {
+          "weaponId": "ls",
+          "actions": [
+            "看破斩",
+            "看破斩·旋",
+            "居合拔刀气刃斩",
+            "下骑攻击"
+          ]
+        },
+        {
+          "weaponId": "sns",
+          "actions": [
+            "后撤步"
+          ]
+        },
+        {
+          "weaponId": "hammer",
+          "actions": [
+            "蓄力垫步（拉绳）"
+          ]
+        },
+        {
+          "weaponId": "hh",
+          "actions": [
+            "抵消之曲的后撤"
+          ]
+        },
+        {
+          "weaponId": "lance",
+          "actions": [
+            "蓄力反击"
+          ]
+        },
+        {
+          "weaponId": "ig",
+          "actions": [
+            "撑杆跳跃",
+            "空中回避"
+          ]
+        },
+        {
+          "weaponId": "lbg",
+          "actions": [
+            "垫步速射",
+            "垫步装填"
+          ]
+        }
+      ],
+      "weaponDodges": [
+        {
+          "weaponId": "gs",
+          "trigger": "普通翻滚、集中模式下的各方向回避",
+          "commonActions": {
+            "sheathe": "unavailable",
+            "slinger": "late",
+            "whetstone": "unavailable"
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "冲撞攻击"
+                }
+              ],
+              "special": [
+                {
+                  "name": "强蓄力斩",
+                  "condition": "按住蓄力，松开出招"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "横扫斩"
+                }
+              ],
+              "special": [
+                {
+                  "name": "强力横扫斩"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "ls",
+          "trigger": "普通翻滚、各方向回避",
+          "commonActions": {
+            "sheathe": "unavailable",
+            "slinger": "available",
+            "whetstone": "unavailable"
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "气刃斩Ⅰ",
+                  "condition": "短按"
+                }
+              ],
+              "special": [
+                {
+                  "name": "气刃斩Ⅲ"
+                }
+              ]
+            }
+          ],
+          "sameActionChanges": [
+            {
+              "actions": [
+                "气刃蓄力"
+              ],
+              "condition": "按住气刃斩键蓄力",
+              "normal": "从「气刃斩Ⅱ」起步",
+              "special": "从「气刃斩Ⅲ」起步"
+            }
+          ]
+        },
+        {
+          "weaponId": "sns",
+          "trigger": "普通翻滚、各方向回避",
+          "commonActions": {
+            "sheathe": "unavailable",
+            "slinger": "late",
+            "whetstone": "unavailable",
+            "note": [
+              {
+                "kind": "text",
+                "text": "在普通回避时可直接发射"
+              },
+              {
+                "kind": "item",
+                "id": 475,
+                "name": "投射器重贯穿弹"
+              },
+              {
+                "kind": "text",
+                "text": "等重型投射弹，特殊回避时只能在动作后段发射"
+              },
+              {
+                "kind": "item",
+                "id": 192,
+                "name": "投射器贯穿弹"
+              },
+              {
+                "kind": "text",
+                "text": "等普通投射弹。"
+              }
+            ]
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "上捞斩"
+                }
+              ],
+              "special": [
+                {
+                  "name": "突进斩"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "突进斩"
+                }
+              ],
+              "special": [
+                {
+                  "name": "旋风刈",
+                  "condition": "短按"
+                },
+                {
+                  "name": "蓄力下刺斩",
+                  "condition": "长按，直接使出连段末尾的强力版本"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "后撤步",
+                  "condition": "向后推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "盾攻击"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "使用道具",
+                  "condition": "按住格挡键使用砥石、陷阱或大桶爆弹等道具"
+                }
+              ],
+              "special": "unavailable"
+            }
+          ]
+        },
+        {
+          "weaponId": "db",
+          "trigger": "通常状态下的普通翻滚",
+          "commonActions": {
+            "sheathe": "unavailable",
+            "slinger": "added",
+            "whetstone": "unavailable",
+            "note": [
+              {
+                "kind": "text",
+                "text": "在通常状态下由翻滚转入特殊回避后可直接发射投射弹，鬼人回避不适用。"
+              }
+            ]
+          }
+        },
+        {
+          "weaponId": "hammer",
+          "trigger": "普通翻滚、各方向回避",
+          "commonActions": {
+            "sheathe": "end",
+            "slinger": "unavailable",
+            "whetstone": "unavailable"
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "纵挥Ⅰ",
+                  "condition": "未蓄力，原地"
+                },
+                {
+                  "name": "横挥",
+                  "condition": "未蓄力，推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "蓄力撩击",
+                  "condition": "无需预先蓄力"
+                }
+              ]
+            },
+            {
+              "normal": "unavailable",
+              "special": [
+                {
+                  "name": "回旋攻击",
+                  "condition": "未蓄力时同时按下两个攻击键"
+                }
+              ]
+            }
+          ],
+          "sameActionChanges": [
+            {
+              "actions": [
+                "蓄力"
+              ],
+              "condition": "回避时按住蓄力键",
+              "normal": "回避结束后开始蓄力",
+              "special": "回避中即可开始蓄力"
+            }
+          ]
+        },
+        {
+          "weaponId": "hh",
+          "trigger": "普通翻滚、各方向回避",
+          "commonActions": {
+            "sheathe": "end",
+            "slinger": "unavailable",
+            "whetstone": "end"
+          }
+        },
+        {
+          "weaponId": "lance",
+          "trigger": "各方向垫步、长后撤步",
+          "commonActions": {
+            "sheathe": "unavailable",
+            "slinger": "unavailable",
+            "whetstone": "unavailable"
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "上段突刺Ⅰ",
+                  "condition": "只按住上段突刺键"
+                }
+              ],
+              "special": [
+                {
+                  "name": "蓄力反击",
+                  "condition": "无需按住格挡键，松开上段突刺键反击"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "格挡冲刺",
+                  "condition": "推摇杆"
+                }
+              ],
+              "special": "unavailable"
+            }
+          ],
+          "sameActionChanges": [
+            {
+              "actions": [
+                "回避"
+              ],
+              "condition": "耐力充足时连续垫步",
+              "normal": "计入本次，最多连续垫步 3 次",
+              "special": "重置次数，之后最多再垫步 3 次"
+            }
+          ]
+        },
+        {
+          "weaponId": "gl",
+          "trigger": "各方向垫步、长后撤步",
+          "commonActions": {
+            "sheathe": "unavailable",
+            "slinger": "late",
+            "whetstone": "unavailable"
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "上捞斩"
+                }
+              ],
+              "special": [
+                {
+                  "name": "敲打"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "踏步上突刺",
+                  "condition": "向前推摇杆"
+                },
+                {
+                  "name": "水平突刺Ⅰ",
+                  "condition": "向左或向右推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "移动横扫斩",
+                  "condition": "向对应方向移动"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "格挡突刺Ⅰ"
+                }
+              ],
+              "special": "unavailable"
+            }
+          ],
+          "sameActionChanges": [
+            {
+              "actions": [
+                "龙击炮"
+              ],
+              "condition": "紧接回避发动，不计「炮术」和格挡带来的蓄力缩短效果",
+              "normal": "蓄力 3 秒",
+              "special": "蓄力 1.2 秒"
+            },
+            {
+              "actions": [
+                "垫步"
+              ],
+              "condition": "耐力充足时连续垫步",
+              "normal": "计入本次，最多连续垫步 2 次",
+              "special": "重置次数，之后最多再垫步 2 次"
+            }
+          ]
+        },
+        {
+          "weaponId": "sa",
+          "trigger": "斧模式和剑模式下的翻滚、垫步",
+          "commonActions": {
+            "sheathe": "late",
+            "slinger": "late",
+            "whetstone": "unavailable"
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "斧：突进斩",
+                  "condition": "集中模式，向左、右或后推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "斧：直斩"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "斧：后撤斩",
+                  "condition": "集中模式，向后推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "斧：突进直斩"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "剑：变形后撤斩",
+                  "condition": "集中模式下垫步后，向后推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "剑：变形斩",
+                  "condition": "不后撤"
+                }
+              ]
+            }
+          ],
+          "sameActionChanges": [
+            {
+              "actions": [
+                "斧：变形斩"
+              ],
+              "condition": "翻滚或向前回避后，斩击槽足够变形，接招时摇杆回中",
+              "normal": "先移动再出斩",
+              "special": "直接出斩"
+            },
+            {
+              "actions": [
+                "剑：直斩"
+              ],
+              "condition": "翻滚或垫步后，接招时推摇杆",
+              "normal": "向对应方向移动出斩",
+              "special": "固定使用摇杆回中时的出斩动作"
+            },
+            {
+              "actions": [
+                "剑：二连斩"
+              ],
+              "condition": "翻滚或垫步后接招",
+              "normal": "先做过渡动作，再使出二连斩",
+              "special": "省去过渡动作，直接使出二连斩"
+            }
+          ]
+        },
+        {
+          "weaponId": "cb",
+          "trigger": "剑模式和斧模式下的翻滚、侧移及后撤回避",
+          "commonActions": {
+            "sheathe": "late",
+            "slinger": "late",
+            "whetstone": "unavailable"
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "剑：回旋斩",
+                  "condition": "向左或向右回避后"
+                }
+              ],
+              "special": [
+                {
+                  "name": "剑：回斩"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "剑：移动斩",
+                  "condition": "向左或向右回避后，再推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "蓄力",
+                  "condition": "保持剑模式，转入蓄力"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "斧：左右移动斩",
+                  "condition": "集中模式，向左或向右推摇杆"
+                },
+                {
+                  "name": "斧：后退斩",
+                  "condition": "集中模式，向后推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "斧：突进敲打"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "斧：属性解放斩Ⅰ",
+                  "condition": "集中模式，向左、右或后推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "斧：突进属性解放斩Ⅰ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "ig",
+          "trigger": "地面翻滚、各方向地面回避",
+          "commonActions": {
+            "sheathe": "unavailable",
+            "slinger": "available",
+            "whetstone": "unavailable"
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "连续上捞斩",
+                  "condition": "三色精华未集齐，原地"
+                }
+              ],
+              "special": [
+                {
+                  "name": "袈裟斩"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "强化连续上捞斩",
+                  "condition": "三色精华齐全，原地"
+                }
+              ],
+              "special": [
+                {
+                  "name": "强化袈裟斩"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "移动斩",
+                  "condition": "三色精华未集齐，推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "移动连斩"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "强化移动斩",
+                  "condition": "三色精华齐全，推摇杆"
+                }
+              ],
+              "special": [
+                {
+                  "name": "强化移动连斩"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "飞身跃入斩",
+                  "condition": "三色精华未集齐，向前推摇杆，短按"
+                },
+                {
+                  "name": "回避斩",
+                  "condition": "三色精华未集齐，向后推摇杆，短按"
+                }
+              ],
+              "special": [
+                {
+                  "name": "横扫斩"
+                }
+              ]
+            },
+            {
+              "normal": [
+                {
+                  "name": "飞身跃入斩",
+                  "condition": "三色精华齐全，向前推摇杆，短按"
+                },
+                {
+                  "name": "回避斩",
+                  "condition": "三色精华齐全，向后推摇杆，短按"
+                }
+              ],
+              "special": [
+                {
+                  "name": "强化横扫斩"
+                }
+              ]
+            }
+          ],
+          "sameActionChanges": [
+            {
+              "actions": [
+                "急袭斩",
+                "强化急袭斩"
+              ],
+              "condition": "吸收红色精华，地面回避后同时短按两个攻击键。三色精华齐全时使出「强化急袭斩」。长按蓄力后松开时，按实际蓄力阶段出招。",
+              "normal": "0 蓄（未蓄力）",
+              "special": "直接以 2 蓄（满蓄力）出招"
+            }
+          ]
+        },
+        {
+          "weaponId": "lbg",
+          "trigger": "翻滚、普通垫步、滑行",
+          "commonActions": {
+            "sheathe": "available",
+            "slinger": "available",
+            "whetstone": "notApplicable"
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "切换模式",
+                  "condition": "翻滚或滑行中可切换一般模式与速射模式"
+                }
+              ],
+              "special": "noModeSwitch"
+            },
+            {
+              "normal": [
+                {
+                  "name": "起爆龙弹",
+                  "condition": "翻滚、普通垫步或滑行后，起爆龙弹可用"
+                },
+                {
+                  "name": "装填附着龙弹",
+                  "condition": "翻滚、普通垫步或滑行后，附着龙弹可用"
+                }
+              ],
+              "special": "unavailable"
+            },
+            {
+              "normal": [
+                {
+                  "name": "滑行",
+                  "condition": "普通垫步后，推摇杆再次回避"
+                }
+              ],
+              "special": "unavailable"
+            },
+            {
+              "normal": [
+                {
+                  "name": "垫步速射",
+                  "condition": "速射模式下滑行时瞄准，推摇杆并同时按射击和回避键，弹匣内有可速射的弹药"
+                },
+                {
+                  "name": "垫步装填",
+                  "condition": "同一操作，弹匣已空且可装填"
+                }
+              ],
+              "special": "unavailable"
+            }
+          ]
+        },
+        {
+          "weaponId": "hbg",
+          "trigger": "翻滚、各方向垫步、精准格挡后的垫步",
+          "commonActions": {
+            "sheathe": "available",
+            "slinger": "available",
+            "whetstone": "notApplicable"
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "切换模式",
+                  "condition": "翻滚中可切换一般模式与龙热模式"
+                }
+              ],
+              "special": "noModeSwitch"
+            }
+          ]
+        },
+        {
+          "weaponId": "bow",
+          "trigger": "普通翻滚、垫步、蓄力后撤步",
+          "commonActions": {
+            "sheathe": "unavailable",
+            "slinger": "available",
+            "whetstone": "notApplicable",
+            "note": [
+              {
+                "kind": "text",
+                "text": "在未瞄准时用蓄力后撤步触发特殊回避，可直接发射投射弹，仍无法直接收刀。"
+              }
+            ]
+          },
+          "followUpChanges": [
+            {
+              "normal": [
+                {
+                  "name": "迅雷闪击",
+                  "condition": "翻滚后，耐力充足"
+                }
+              ],
+              "special": [
+                {
+                  "name": "刚射"
+                }
+              ]
+            }
+          ],
+          "sameActionChanges": [
+            {
+              "actions": [
+                "蓄力"
+              ],
+              "condition": "未瞄准时使出蓄力后撤步，持续按住蓄力键",
+              "normal": "保留蓄力进度",
+              "special": "重新蓄力"
+            }
+          ]
+        }
+      ]
+    },
+    "unlock": {
+      "kind": "smithy",
+      "dialogueId": 6192,
+      "facility": {
+        "id": 276593312,
+        "name": "加工商"
+      },
+      "npc": {
+        "id": -1444742784,
+        "name": "杰玛"
+      },
+      "mission": {
+        "kind": "mission-completed",
+        "matchAll": true,
+        "entries": [
+          {
+            "id": "006025",
+            "name": "龙谷潜影",
+            "category": "main"
+          }
+        ]
+      },
+      "prerequisite": {
+        "kind": "mantle",
+        "dialogueId": 6191,
+        "mantleId": 3
+      },
+      "steps": [
+        {
+          "kind": "prerequisite",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "完成领取"
+            },
+            {
+              "kind": "specializedTool",
+              "id": 3,
+              "name": "再生衣装",
+              "iconId": 74,
+              "iconColor": 12
+            },
+            {
+              "kind": "text",
+              "text": "的对话"
+            }
+          ]
+        },
+        {
+          "kind": "mission",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "完成主线"
+            },
+            {
+              "kind": "mission",
+              "id": "006025",
+              "name": "龙谷潜影",
+              "category": "main"
+            }
+          ]
+        },
+        {
+          "kind": "facility",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "「加工商」设施可用"
+            }
+          ]
+        },
+        {
+          "kind": "acquire",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "与杰玛交谈领取"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "name": "蚀攻衣装",
+    "iconId": 74,
+    "iconColor": 21,
+    "description": "装备时体力持续减少，但会心率提升，各种武器的性能也会得到强化。持续命中怪物会进入克服状态，进一步提升攻击力和会心率。",
+    "duration": 90,
+    "cooldown": 600,
+    "effect": {
+      "kind": "corrupted",
+      "infectRules": [
+        [
+          {
+            "kind": "text",
+            "text": "穿上衣装后，会心率提高 5 个百分点，每秒扣除 3 点体力，最低保留 1 点。其他伤害仍可使猎人力尽。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "衣装单独扣血时会清除已有红血，本次损失的体力也无法自然回复。"
+          }
+        ],
+        [
+          {
+            "kind": "skill",
+            "id": 222,
+            "name": "巨戟龙的默示录"
+          },
+          {
+            "kind": "text",
+            "text": "的「宣战呼应Ⅱ」防壁生效时，每次改扣 3 点防壁耐久，保留体力和红血。这次扣除不计入"
+          },
+          {
+            "kind": "skill",
+            "id": 72,
+            "name": "力量解放"
+          },
+          {
+            "kind": "text",
+            "text": "的累计伤害。"
+          }
+        ]
+      ],
+      "overcomeRules": [
+        [
+          {
+            "kind": "text",
+            "text": "累计 30 点后，衣装在下一次更新时停止扣血，物理攻击力变为 1.05 倍。会心率加成由 5 个百分点提高到 10 个百分点。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "衣装与"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "frenzy",
+            "name": "狂龙症"
+          },
+          {
+            "kind": "text",
+            "text": "分别累计克服进度。克服衣装不会解除异常状态，也不会因此发动"
+          },
+          {
+            "kind": "skill",
+            "id": 86,
+            "name": "因祸得福"
+          },
+          {
+            "kind": "text",
+            "text": "。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "近战和弓的追加攻击、弓及弩炮的量表强化从穿上衣装时就生效。克服后强化继续生效，轻弩和重弩不会再次获得穿上时的一次性量表补充。"
+          }
+        ]
+      ],
+      "pointRules": [
+        [
+          {
+            "kind": "text",
+            "text": "每次有效命中的克服点数＝（本次物理威力＋固定威力）× 命中系数。武器和通用攻击按 0.1 计算，猎虫按 0.05 计算，各次所得点数可以累加。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "例如，本次物理攻击力为 200，招式动作值为 40，没有会心、固定威力或其他修正时，物理威力为 200 × 40%＝80，可积累 8 点。猎虫以相同威力命中可积累 4 点。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "正会心及"
+          },
+          {
+            "kind": "skill",
+            "id": 8,
+            "name": "超会心"
+          },
+          {
+            "kind": "text",
+            "text": "、"
+          },
+          {
+            "kind": "skill",
+            "id": 29,
+            "name": "心眼"
+          },
+          {
+            "kind": "text",
+            "text": "、"
+          },
+          {
+            "kind": "skill",
+            "id": 30,
+            "name": "钝器能手"
+          },
+          {
+            "kind": "text",
+            "text": "等技能对物理威力的加成也会提高克服点数。肉质和锋利度的伤害补正、属性伤害不直接计入，不能用画面显示的伤害换算。"
+          }
+        ],
+        [
+          {
+            "kind": "skill",
+            "id": 88,
+            "name": "无我之境"
+          },
+          {
+            "kind": "text",
+            "text": "与"
+          },
+          {
+            "kind": "skill",
+            "id": 78,
+            "name": "集中"
+          },
+          {
+            "kind": "text",
+            "text": "均不提高衣装的克服系数。"
+          },
+          {
+            "kind": "skill",
+            "id": 78,
+            "name": "集中"
+          },
+          {
+            "kind": "text",
+            "text": "对武器自身的蓄力和量表仍然有效。"
+          }
+        ]
+      ],
+      "healthRules": [
+        [
+          {
+            "kind": "text",
+            "text": "以 150 点满体力为例，持续处于克服前阶段，期间没有防壁、回复或其他伤害。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "第 33 次扣血后剩余 51 点体力，满足"
+          },
+          {
+            "kind": "skill",
+            "id": 73,
+            "name": "火场怪力"
+          },
+          {
+            "kind": "text",
+            "text": "的 35% 体力条件。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "第 44 次扣血后累计损失 132 点体力。若"
+          },
+          {
+            "kind": "skill",
+            "id": 72,
+            "name": "力量解放"
+          },
+          {
+            "kind": "text",
+            "text": "尚未发动且从零开始累计伤害，此时达到 131 点的发动门槛。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "第 47 次扣血后剩余 9 点体力，满足"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 35,
+            "name": "餐点火场怪力",
+            "iconId": 9
+          },
+          {
+            "kind": "text",
+            "text": "的 10 点体力条件。两种火场怪力同时生效时，攻击力倍率取较高值。"
+          }
+        ]
+      ],
+      "meleeRules": [
+        [
+          {
+            "kind": "text",
+            "text": "穿上衣装后，使用下列招式便会在指定阶段追加攻击，克服前后均有效。追加攻击使用面板攻击力，可以会心，不消耗锋利度。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "追加次数按一次出招计算，同一行的招式分别适用。各项数值按追加攻击的先后顺序列出，不含招式本身。每次追加攻击单独判定命中，目标离开攻击范围时会落空。"
+          }
+        ]
+      ],
+      "bowNotes": [
+        "普通蓄力、曲射蓄力和命中时，巧工箭槽的积蓄量提高。",
+        "用「发射」或「蓄力射击」射出普通箭，每支命中的箭最多追加一次攻击。表中次数按一次发射的箭全部命中计算，动作值和倍率均按每次追加攻击列出。",
+        "使用贯通瓶时无法追加攻击。「引导箭」本身以及「迅雷闪击」「刚射」「刚连射」「曲射」也无法触发。"
+      ],
+      "overcomeThreshold": 30,
+      "weaponPointRate": 0.1,
+      "commonPointRate": 0.1,
+      "kinsectPointRate": 0.05,
+      "infectAffinity": 5,
+      "overcomeAffinity": 10,
+      "overcomeAttackRate": 1.05,
+      "infectSlipDamage": {
+        "interval": 1,
+        "health": 3
+      },
+      "overcomeSlipDamage": {
+        "interval": 0,
+        "health": 0
+      },
+      "minimumHealth": 1,
+      "bowGaugeRate": 2,
+      "heavyBowgunGaugeRecovery": 50,
+      "heavyBowgunGaugeRate": 1.5,
+      "lightBowgunGaugeRecovery": 50,
+      "lightBowgunGaugeRate": 1.5,
+      "meleeWeapons": [
+        {
+          "weaponId": "gs",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "「直斩」和「蓄力斩」均有一次基础追加攻击。「强蓄力斩」和「真·蓄力斩」从蓄力第 1 阶段开始追加攻击。三种蓄力斩达到第 3 阶段时各多一次追加攻击。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "「真·蓄力斩」的追加攻击只出现在第二击。第一击命中弱点触发强击时，追加攻击的次数和动作值保持不变。"
+              }
+            ]
+          ],
+          "elementRate": 0.3,
+          "statusRate": 0.3,
+          "attacks": [
+            {
+              "names": [
+                "直斩"
+              ],
+              "condition": "未蓄力",
+              "hits": [
+                {
+                  "motionValue": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "蓄力斩"
+              ],
+              "condition": "蓄力第 1、2 阶段",
+              "hits": [
+                {
+                  "motionValue": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "蓄力斩"
+              ],
+              "condition": "蓄力第 3 阶段",
+              "hits": [
+                {
+                  "motionValue": 5
+                },
+                {
+                  "motionValue": 10
+                }
+              ]
+            },
+            {
+              "names": [
+                "强蓄力斩"
+              ],
+              "condition": "蓄力第 1、2 阶段",
+              "hits": [
+                {
+                  "motionValue": 10
+                }
+              ]
+            },
+            {
+              "names": [
+                "强蓄力斩"
+              ],
+              "condition": "蓄力第 3 阶段",
+              "hits": [
+                {
+                  "motionValue": 10
+                },
+                {
+                  "motionValue": 10
+                }
+              ]
+            },
+            {
+              "names": [
+                "真·蓄力斩",
+                "真·蓄力斩（强击）"
+              ],
+              "condition": "蓄力第 1、2 阶段，仅第二击",
+              "hits": [
+                {
+                  "motionValue": 10
+                }
+              ]
+            },
+            {
+              "names": [
+                "真·蓄力斩",
+                "真·蓄力斩（强击）"
+              ],
+              "condition": "蓄力第 3 阶段，仅第二击",
+              "hits": [
+                {
+                  "motionValue": 10
+                },
+                {
+                  "motionValue": 10
+                }
+              ]
+            },
+            {
+              "names": [
+                "攀登下落斩"
+              ],
+              "condition": "落地时",
+              "hits": [
+                {
+                  "motionValue": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "sns",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "「劈斩」到「斜劈斩」的四刀均可触发追加攻击。以「斜劈斩」接回「劈斩」时仍然有效。"
+              }
+            ]
+          ],
+          "elementRate": 1,
+          "statusRate": 1,
+          "attacks": [
+            {
+              "names": [
+                "劈斩",
+                "横斩",
+                "斜上捞斩",
+                "斜劈斩"
+              ],
+              "condition": "原地和移动连段均适用",
+              "hits": [
+                {
+                  "motionValue": 7
+                }
+              ]
+            },
+            {
+              "names": [
+                "突进斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 8
+                }
+              ]
+            },
+            {
+              "names": [
+                "上捞斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 6
+                }
+              ]
+            },
+            {
+              "names": [
+                "反击斩"
+              ],
+              "condition": "精准格挡后",
+              "hits": [
+                {
+                  "motionValue": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "db",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "鬼人化时，部分追加攻击可积攒鬼人槽。表中百分比以满槽为准，实际积蓄量受"
+              },
+              {
+                "kind": "skill",
+                "id": 78,
+                "name": "集中"
+              },
+              {
+                "kind": "text",
+                "text": "加成。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "同一帧内只有首次有效命中可积攒鬼人槽。例如「鬼人六连斩」最后两次追加攻击同时命中时，两次伤害分别结算，鬼人槽只积蓄一次。"
+              }
+            ]
+          ],
+          "elementRate": 0.3,
+          "statusRate": 0.3,
+          "attacks": [
+            {
+              "names": [
+                "二连斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 2
+                },
+                {
+                  "motionValue": 2
+                }
+              ]
+            },
+            {
+              "names": [
+                "二连回斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 2
+                },
+                {
+                  "motionValue": 2
+                }
+              ]
+            },
+            {
+              "names": [
+                "车轮斩"
+              ],
+              "condition": "第一击一次，最后双刀各一次",
+              "hits": [
+                {
+                  "motionValue": 2
+                },
+                {
+                  "motionValue": 2
+                },
+                {
+                  "motionValue": 3
+                }
+              ]
+            },
+            {
+              "names": [
+                "上捞斩"
+              ],
+              "condition": "通常动作，例如从「挥斩」派生",
+              "hits": [
+                {
+                  "motionValue": 2
+                }
+              ]
+            },
+            {
+              "names": [
+                "上捞斩"
+              ],
+              "condition": "鬼人化时的动作，例如从「鬼人突进连斩」派生",
+              "hits": [
+                {
+                  "motionValue": 2,
+                  "gauge": {
+                    "kind": "demon",
+                    "value": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "鬼人反手斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 2,
+                  "gauge": {
+                    "kind": "demon",
+                    "value": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "鬼人二连斩"
+              ],
+              "condition": "前后两击各一次",
+              "hits": [
+                {
+                  "motionValue": 4,
+                  "gauge": {
+                    "kind": "demon",
+                    "value": 0.05
+                  }
+                },
+                {
+                  "motionValue": 2,
+                  "gauge": {
+                    "kind": "demon",
+                    "value": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "鬼人六连斩"
+              ],
+              "condition": "最后双刀各一次",
+              "hits": [
+                {
+                  "motionValue": 3,
+                  "gauge": {
+                    "kind": "demon",
+                    "value": 0.1
+                  }
+                },
+                {
+                  "motionValue": 3,
+                  "gauge": {
+                    "kind": "demon",
+                    "value": 0.1
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "鬼人突进连斩"
+              ],
+              "condition": "最后双刀各一次",
+              "hits": [
+                {
+                  "motionValue": 2,
+                  "gauge": {
+                    "kind": "demon",
+                    "value": 0.05
+                  }
+                },
+                {
+                  "motionValue": 2,
+                  "gauge": {
+                    "kind": "demon",
+                    "value": 0.05
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "ls",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "「直斩」的第一刀和第二刀追加动作值不同。练气槽为红色时，普通连段改用赤刃斩。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "从「气刃蓄力」派生「气刃大回旋斩」时，若练气槽非红色且练气不足满槽的 20%，本体和追加攻击的物理威力均减半。表中已计入这项修正。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "表中练气积蓄为占满槽的基础比例，受"
+              },
+              {
+                "kind": "skill",
+                "id": 78,
+                "name": "集中"
+              },
+              {
+                "kind": "text",
+                "text": "加成。练气槽为红色或招式消耗练气时，追加攻击不积攒练气。同一帧只计算首次有效命中。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "「气刃大回旋斩」本体落空时，追加攻击命中也能使练气槽颜色提升一级。同一次出招最多提升一级。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "红色练气槽下，「气刃大回旋斩」和「赤刃旋转斩」的本体与追加攻击共用一次时间回复。每次进入红色后，前三次分别可回复 10、5、3 秒，之后不再回复，剩余时间以满槽为限。"
+              }
+            ]
+          ],
+          "elementRate": 0.3,
+          "statusRate": 0.3,
+          "attacks": [
+            {
+              "names": [
+                "直斩"
+              ],
+              "condition": "练气槽非红色，连段第一刀",
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "spirit",
+                    "value": 0.26
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "直斩"
+              ],
+              "condition": "练气槽非红色，连段第二刀",
+              "hits": [
+                {
+                  "motionValue": 3,
+                  "gauge": {
+                    "kind": "spirit",
+                    "value": 0.3
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "逆袈裟斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 6,
+                  "gauge": {
+                    "kind": "spirit",
+                    "value": 0.23
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "赤刃斩Ⅰ"
+              ],
+              "condition": "最后一击",
+              "hits": [
+                {
+                  "motionValue": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "赤刃斩Ⅱ"
+              ],
+              "condition": "最后一击",
+              "hits": [
+                {
+                  "motionValue": 3
+                }
+              ]
+            },
+            {
+              "names": [
+                "赤刃斩Ⅲ"
+              ],
+              "condition": "最后一击",
+              "hits": [
+                {
+                  "motionValue": 7
+                }
+              ]
+            },
+            {
+              "names": [
+                "气刃大回旋斩"
+              ],
+              "condition": "练气槽非红色，从「气刃蓄力」派生时需有至少 20% 练气",
+              "hits": [
+                {
+                  "motionValue": 6
+                }
+              ]
+            },
+            {
+              "names": [
+                "气刃大回旋斩"
+              ],
+              "condition": "从「气刃蓄力」派生，练气槽非红色且练气不足 20%",
+              "hits": [
+                {
+                  "motionValue": 3
+                }
+              ]
+            },
+            {
+              "names": [
+                "气刃大回旋斩"
+              ],
+              "condition": "练气槽为红色",
+              "hits": [
+                {
+                  "motionValue": 6
+                }
+              ]
+            },
+            {
+              "names": [
+                "赤刃旋转斩"
+              ],
+              "condition": "向前旋转斩击时",
+              "hits": [
+                {
+                  "motionValue": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "hammer",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "「回旋攻击」过程中，接入「回旋横挥」「回旋返挥」或「回旋强撩击」时才有相应的追加攻击。昏厥积蓄按命中头部时的基础值列出。"
+              }
+            ]
+          ],
+          "elementRate": 0.3,
+          "statusRate": 0.3,
+          "attacks": [
+            {
+              "names": [
+                "猛挥"
+              ],
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "返挥"
+              ],
+              "hits": [
+                {
+                  "motionValue": 3,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "横挥"
+              ],
+              "hits": [
+                {
+                  "motionValue": 3,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "纵挥Ⅰ"
+              ],
+              "hits": [
+                {
+                  "motionValue": 8,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "纵挥Ⅱ"
+              ],
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "撩击"
+              ],
+              "hits": [
+                {
+                  "motionValue": 20,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "蓄力返挥"
+              ],
+              "hits": [
+                {
+                  "motionValue": 6,
+                  "stun": 3
+                }
+              ]
+            },
+            {
+              "names": [
+                "回旋横挥"
+              ],
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "回旋返挥"
+              ],
+              "hits": [
+                {
+                  "motionValue": 10,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "回旋强撩击"
+              ],
+              "hits": [
+                {
+                  "motionValue": 20,
+                  "stun": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "hh",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "「敲打」只在第二击追加攻击，接「敲打追击」后还可再追加一次。昏厥积蓄按命中头部时的基础值列出。"
+              }
+            ]
+          ],
+          "elementRate": 0.3,
+          "statusRate": 0.3,
+          "attacks": [
+            {
+              "names": [
+                "左挥"
+              ],
+              "hits": [
+                {
+                  "motionValue": 8,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "右挥"
+              ],
+              "hits": [
+                {
+                  "motionValue": 9,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "前方攻击"
+              ],
+              "hits": [
+                {
+                  "motionValue": 9,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "后方攻击"
+              ],
+              "hits": [
+                {
+                  "motionValue": 11,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "敲打"
+              ],
+              "condition": "第二击",
+              "hits": [
+                {
+                  "motionValue": 11,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "敲打追击"
+              ],
+              "hits": [
+                {
+                  "motionValue": 8,
+                  "stun": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "连音攻击"
+              ],
+              "condition": "起手挥击时",
+              "hits": [
+                {
+                  "motionValue": 7,
+                  "stun": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "lance",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "「中段突刺Ⅰ」至「中段突刺Ⅲ」都能触发追加攻击。「上段突刺Ⅰ」至「上段突刺Ⅲ」和「格挡突刺」没有对应的追加攻击。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "「精准格挡」成功时，盾牌自动反击也有追加攻击，命中头部可积蓄 20 点昏厥值。"
+              }
+            ]
+          ],
+          "elementRate": 0.3,
+          "statusRate": 0.3,
+          "attacks": [
+            {
+              "names": [
+                "中段突刺Ⅰ",
+                "中段突刺Ⅱ"
+              ],
+              "condition": "包括移动中段突刺",
+              "hits": [
+                {
+                  "motionValue": 4
+                }
+              ]
+            },
+            {
+              "names": [
+                "中段突刺Ⅲ"
+              ],
+              "hits": [
+                {
+                  "motionValue": 6
+                }
+              ]
+            },
+            {
+              "names": [
+                "三段突刺"
+              ],
+              "condition": "仅第三刺",
+              "hits": [
+                {
+                  "motionValue": 10
+                }
+              ]
+            },
+            {
+              "names": [
+                "还击突刺"
+              ],
+              "condition": "格挡、精准格挡或角力后",
+              "hits": [
+                {
+                  "motionValue": 4
+                }
+              ]
+            },
+            {
+              "names": [
+                "精准格挡"
+              ],
+              "condition": "盾牌自动反击时",
+              "hits": [
+                {
+                  "motionValue": 4,
+                  "stun": 20,
+                  "usesPanelElement": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "gl",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "「龙杭炮」向正上方刺出时没有追加攻击。「炮击」「蓄力炮击」和「格挡突刺Ⅰ」至「格挡突刺Ⅲ」也无法触发。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "龙击槽最多储存两发。表中百分比以一发「龙击炮」所需的量为准，受"
+              },
+              {
+                "kind": "skill",
+                "id": 78,
+                "name": "集中"
+              },
+              {
+                "kind": "text",
+                "text": "加成。"
+              }
+            ]
+          ],
+          "elementRate": 0.3,
+          "statusRate": 0.3,
+          "attacks": [
+            {
+              "names": [
+                "水平突刺Ⅰ",
+                "水平突刺Ⅱ"
+              ],
+              "condition": "包括移动水平突刺",
+              "hits": [
+                {
+                  "motionValue": 4,
+                  "gauge": {
+                    "kind": "wyvernFire",
+                    "value": 0.02
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "踏步上突刺",
+                "上捞斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "wyvernFire",
+                    "value": 0.02
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "敲打"
+              ],
+              "hits": [
+                {
+                  "motionValue": 12,
+                  "gauge": {
+                    "kind": "wyvernFire",
+                    "value": 0.04
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "横扫斩",
+                "移动横扫斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 8,
+                  "gauge": {
+                    "kind": "wyvernFire",
+                    "value": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "龙杭炮"
+              ],
+              "condition": "水平或斜向前上方刺入时，仅限物理攻击",
+              "hits": [
+                {
+                  "motionValue": 3,
+                  "gauge": {
+                    "kind": "wyvernFire",
+                    "value": 0.03
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "sa",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "斧攻击可积攒斩击槽。剑攻击在尚未进入高输出状态时可积攒觉醒槽。表中列出每次追加命中的基础点数，实际积蓄量受"
+              },
+              {
+                "kind": "skill",
+                "id": 78,
+                "name": "集中"
+              },
+              {
+                "kind": "text",
+                "text": "、武器状态和瓶种影响。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "「剑：二连斩」「剑：飞天连击」「剑：反击上捞斩」没有衣装追加攻击。"
+              }
+            ]
+          ],
+          "elementRate": 0.3,
+          "statusRate": 0.3,
+          "attacks": [
+            {
+              "names": [
+                "斧：直斩"
+              ],
+              "condition": "包括移动中以斧模式拔刀攻击",
+              "hits": [
+                {
+                  "motionValue": 8,
+                  "gauge": {
+                    "kind": "slash",
+                    "value": 5
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：横斩",
+                "剑：变形斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "slash",
+                    "value": 5
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：突进斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 4,
+                  "gauge": {
+                    "kind": "slash",
+                    "value": 5
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：螺旋充填斩"
+              ],
+              "condition": "前后两击各一次",
+              "hits": [
+                {
+                  "motionValue": 4,
+                  "gauge": {
+                    "kind": "slash",
+                    "value": 5
+                  }
+                },
+                {
+                  "motionValue": 6,
+                  "gauge": {
+                    "kind": "slash",
+                    "value": 5
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：横扫变形斩"
+              ],
+              "condition": "仅变为剑模式后的最后一击，中途装填时不触发",
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "awakening",
+                    "value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：变形斩"
+              ],
+              "condition": "变为剑模式后斩击",
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "awakening",
+                    "value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "剑：直斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "awakening",
+                    "value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "剑：跳跃斩",
+                "斧：跳跃变形斩",
+                "剑：攀登二连斩"
+              ],
+              "condition": "落地后接入「剑：直斩」时，仅直斩部分生效",
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "awakening",
+                    "value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "剑：右上捞斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "awakening",
+                    "value": 1
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "剑：左上捞斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "awakening",
+                    "value": 2
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "cb",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "剑模式的追加攻击可积攒剑击能量，受"
+              },
+              {
+                "kind": "skill",
+                "id": 78,
+                "name": "集中"
+              },
+              {
+                "kind": "text",
+                "text": "加成。「剑：蓄力二连斩」本身没有追加攻击。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "从零能量起手，不带"
+              },
+              {
+                "kind": "skill",
+                "id": 78,
+                "name": "集中"
+              },
+              {
+                "kind": "text",
+                "text": "时，「剑：蓄力二连斩」两段命中积攒 18＋9 点，接「剑：回旋斩」再加 9 点，共 36 点，达到黄瓶。"
+              }
+            ],
+            [
+              {
+                "kind": "text",
+                "text": "「剑：回旋斩」的追加攻击也命中时，再加 20 点，合计 56 点，超过红瓶门槛 46 点。此时可用「充能」装瓶。克服前后均可使用这套连段。"
+              }
+            ]
+          ],
+          "elementRate": 0.3,
+          "statusRate": 0.3,
+          "attacks": [
+            {
+              "names": [
+                "剑：牵制斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 2,
+                  "gauge": {
+                    "kind": "swordEnergy",
+                    "value": 3
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "剑：回斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 3,
+                  "gauge": {
+                    "kind": "swordEnergy",
+                    "value": 3
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "剑：突进斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 3,
+                  "gauge": {
+                    "kind": "swordEnergy",
+                    "value": 3
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "剑：回旋斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "swordEnergy",
+                    "value": 20
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：变形斩",
+                "属性强化回旋斩"
+              ],
+              "condition": "仅变为剑模式后的回旋斩击",
+              "hits": [
+                {
+                  "motionValue": 5,
+                  "gauge": {
+                    "kind": "swordEnergy",
+                    "value": 20
+                  }
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：敲打"
+              ],
+              "condition": "收刀时直接以斧模式拔刀攻击",
+              "hits": [
+                {
+                  "motionValue": 9
+                }
+              ]
+            },
+            {
+              "names": [
+                "剑：变形斩",
+                "斧：直斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 9
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：突进敲打"
+              ],
+              "hits": [
+                {
+                  "motionValue": 8
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：上捞斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 6
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：后退斩",
+                "斧：左移动斩",
+                "斧：右移动斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 7
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：属性解放斩Ⅰ",
+                "斧：突进属性解放斩Ⅰ"
+              ],
+              "hits": [
+                {
+                  "motionValue": 9
+                }
+              ]
+            },
+            {
+              "names": [
+                "斧：属性解放斩Ⅱ"
+              ],
+              "condition": "前后两次斩击各追加一次",
+              "hits": [
+                {
+                  "motionValue": 6
+                },
+                {
+                  "motionValue": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "weaponId": "ig",
+          "rules": [
+            [
+              {
+                "kind": "text",
+                "text": "「连续上捞斩」和「二连斩」的前后两击各有一次追加攻击。取得三色精华后，「强化连续上捞斩」「强化袈裟斩」「强化二连斩」只在最后一击追加攻击。"
+              }
+            ]
+          ],
+          "elementRate": 0.3,
+          "statusRate": 0.3,
+          "attacks": [
+            {
+              "names": [
+                "连续上捞斩"
+              ],
+              "condition": "前后两击各一次",
+              "hits": [
+                {
+                  "motionValue": 3
+                },
+                {
+                  "motionValue": 2
+                }
+              ]
+            },
+            {
+              "names": [
+                "袈裟斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 3
+                }
+              ]
+            },
+            {
+              "names": [
+                "二连斩"
+              ],
+              "condition": "前后两击各一次",
+              "hits": [
+                {
+                  "motionValue": 3
+                },
+                {
+                  "motionValue": 4
+                }
+              ]
+            },
+            {
+              "names": [
+                "飞身跃入斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 5
+                }
+              ]
+            },
+            {
+              "names": [
+                "移动斩",
+                "强化移动斩"
+              ],
+              "hits": [
+                {
+                  "motionValue": 3
+                }
+              ]
+            },
+            {
+              "names": [
+                "移动连斩",
+                "强化移动连斩"
+              ],
+              "condition": "向指定方向移动，前后两击各一次",
+              "hits": [
+                {
+                  "motionValue": 3
+                },
+                {
+                  "motionValue": 4
+                }
+              ]
+            },
+            {
+              "names": [
+                "强化连续上捞斩"
+              ],
+              "condition": "仅最后一击",
+              "hits": [
+                {
+                  "motionValue": 7
+                }
+              ]
+            },
+            {
+              "names": [
+                "强化袈裟斩"
+              ],
+              "condition": "仅最后一击",
+              "hits": [
+                {
+                  "motionValue": 8
+                }
+              ]
+            },
+            {
+              "names": [
+                "强化二连斩"
+              ],
+              "condition": "仅最后一击",
+              "hits": [
+                {
+                  "motionValue": 10
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bowAttacks": [
+        {
+          "name": "发射",
+          "condition": "普通箭，蓄力第 1 阶段",
+          "arrows": 1,
+          "motionValue": 2,
+          "elementRate": 0.2,
+          "statusRate": 0.2
+        },
+        {
+          "name": "蓄力射击",
+          "condition": "普通箭，蓄力第 2 阶段",
+          "arrows": 2,
+          "motionValue": 2,
+          "elementRate": 0.35,
+          "statusRate": 0.35
+        },
+        {
+          "name": "蓄力射击",
+          "condition": "普通箭，蓄力第 3 阶段",
+          "arrows": 3,
+          "motionValue": 2,
+          "elementRate": 0.5,
+          "statusRate": 0.5
+        },
+        {
+          "name": "发射",
+          "condition": "追踪「引导箭」的普通箭，各蓄力阶段均适用",
+          "arrows": 3,
+          "motionValue": 3,
+          "elementRate": 0.5,
+          "statusRate": 0.5
+        }
+      ]
+    },
+    "unlock": {
+      "kind": "smithy",
+      "dialogueId": 6193,
+      "facility": {
+        "id": 276593312,
+        "name": "加工商"
+      },
+      "npc": {
+        "id": -1444742784,
+        "name": "杰玛"
+      },
+      "mission": {
+        "kind": "mission-completed",
+        "matchAll": true,
+        "entries": [
+          {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        ]
+      },
+      "prerequisite": {
+        "kind": "mantle",
+        "dialogueId": 6192,
+        "mantleId": 4
+      },
+      "steps": [
+        {
+          "kind": "prerequisite",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "完成领取"
+            },
+            {
+              "kind": "specializedTool",
+              "id": 4,
+              "name": "回避衣装",
+              "iconId": 74,
+              "iconColor": 1
+            },
+            {
+              "kind": "text",
+              "text": "的对话"
+            }
+          ]
+        },
+        {
+          "kind": "mission",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "完成主线"
+            },
+            {
+              "kind": "mission",
+              "id": "010115",
+              "name": "狂界",
+              "category": "main"
+            }
+          ]
+        },
+        {
+          "kind": "facility",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "「加工商」设施可用"
+            }
+          ]
+        },
+        {
+          "kind": "acquire",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "与杰玛交谈领取"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

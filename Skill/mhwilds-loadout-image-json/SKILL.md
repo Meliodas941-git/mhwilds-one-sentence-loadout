@@ -1,0 +1,274 @@
+---
+name: mhwilds-loadout-image-json
+description: 将《怪物猎人：荒野》的终盘目标、配装截图或技能需求转换为 WildsLoadoutsManager v4.9 可直接导入的配装 JSON。v0.5.4-test.14 默认终盘毕业优先生成巨戟机械武器（14 类武器基底 + weaponTypeId + artian 字段）与 R8 鉴定护石候选；机械玩法分支按 playstyle/ammoType/artian.focus/查询/技能推断（element 仅作属性标签；无法判定时各分支独立跑护石→防具/孔位→装饰珠→复原词条→机械 pair 全流程并按完整配装综合分选优），输出实际发动的套装/组合技能摘要 activatedBonuses 与技能溢出 overCap/罚分明细，装饰珠枚举做等价去重与支配剪枝，支持指定必带/偏好技能、太刀怨恨/逆袭权重、打法优先级余孔补珠、套装权重、护石兜底与严格校验；test.14 起终盘防具按 R5/R6 限界突破后孔位配装，未指定副武器时物理默认护锁刃笛·加拉哈德、属性默认断崖金属风琴并补满合法武器珠（主武器撞车自动换备选笛，可显式覆盖或关闭）；安装后可直接生成 JSON，不要求、不触发 REFramework dump。
+---
+
+# MHWilds Loadout Image to JSON (v0.5.4-test.14)
+
+作者：@Meliodas哒
+
+把“终盘毕业 / 指定武器类型 / 指定技能”或配装截图，直接转成 WildsLoadoutsManager **v4.9**（沿用 `wilds-mod-loadout-1` 字段）可直接导入的 JSON。
+
+## 数据来源与离线校验声明（必须遵守）
+
+- **数据来源与署名**：本 Skill 的图鉴快照与配装数据来自 **B站 UP主「微笑の星灵」** 维护的猎人工坊 **mhdatalab**。
+  - mhdatalab 配装器：https://mhdatalab.com/wilds/set-builder
+  - 数据基址：https://mhdatalab.com/db/wilds/
+- **离线校验、不依赖网页**：Skill 的配装校验并不依赖某个网页，而是用 Skill 内自带的本地脚本 `scripts/validate_loadout.py`，对照打包在 `data/` 里的本地快照数据做离线校验，不联网。
+- 生成、导出与校验流程均不自动联网；只有用户显式运行 `scripts/fetch_mhdatalab_data.py` 刷新快照时才会联网。向用户介绍本 Skill、撰写简介或发布说明时，必须保留对 B站 UP主「微笑の星灵」与 mhdatalab 的署名。
+- 完整声明、数据条款与再分发说明见 `NOTICE.md`。
+
+## 最重要：默认行为（0.5.4-test.14）
+
+1. **终盘默认机械武器 + 玩法分支驱动**：`stage=endgame/final`、未指定具体武器、未关闭机械时，自动生成**巨戟机械武器理想模板**；先用 `playstyle` / `ammoType` / `artian.focus` / 查询关键词 / 技能推断玩法分支，再按该分支的附加技能候选池生成多个合法 `groupSkill/seriesSkill` 变体，复用同一批防具/护石/孔位分别计算实际套装发动、必带缺口、加权技能与余孔输出，综合分最高的变体作为 rank 1。`element` 只作属性标签（如 `麻痹属性 + 攻击激化 + 通常弹` 仍走物理分支）；无法唯一判定（如只给 `element=龙` 未写玩法/激化）时同时评估物理与属性两套附加技能/复原词条候选。常规固定武器保留为对照。无需用户先提 `artian`。
+2. **默认 R8 鉴定护石（B 方案）**：默认 `charmPolicy="r8_random"`，从 `data/random_charm_rules.json` 的 R8 盛世护石技能池/孔模板枚举候选：`charmRank=8`、`charmTypeId=192`、`slotLevels=[1,1,1]`（武器1 + 防具1 + 防具1）、`random=true/custom=true`。护石与武器/防具共同分摊技能、护石槽参与珠子装箱；导入前需游戏内核对实机护石。固定生产护石兜底：请求写 `charmPolicy="highest_production"`（或 `preferProductionCharm=true`），优先最高稀有度 R8 生产护石。
+3. **余孔必补珠（打法优先级）**：硬性必带缺口满足后，所有剩余合法孔按 `data/playstyle_jewel_priority.json` 的当前武器玩法分支（物理/属性）权重贪心补满：**武器打法核心输出 → 次级输出 → 舒适 → 生存**；不突破技能上限，武器孔/防具孔/护石孔类型不可混装。输出 `fullSlotCoverage`、`unfilledSlots` 与 `DECORATIONS_REMAINING_FILLED`。该分支优先由 `playstyle/ammoType/focus` 推断，element 单独存在时沿用属性策略作为首选但机械候选仍双分支评估。
+4. **套装权重可调 + 字段语义固定**：`set_bonus_weight`（0–3，默认 1.0）接入防具束搜索与候选评分；机械武器的 **`groupSkill` 是组合技能**（`armor.json groupBonus`，如霸主之魂），**`seriesSkill` 是系列技能**（`armor.json setBonus`，如巨戟龙的默示录/黑蚀龙之力），各按 1 件计入模板套装搜索（`countingPolicy=verified_template`），实际发动以游戏内显示为准。
+5. **复原词条按玩法分支动态评分**：不再写死单一模板，也不再只按 `element` 是否有值选池；`data/artian_mechanical_bases.json` 的 `restorationVariants` 按近战/弓/弩×物理/属性维护合法候选池，但分支由 `playstyle` / `ammoType` / `focus` / 查询/技能推断决定（如麻痹通常弹 + 攻击激化 → `gunner_physical`，不选属性强化）。逐条校验 EX≤2 与分类总数上限（攻击 5 / 属性 4 / 会心 3 / 锋利度·装填 2），再按 `restorationScoringWeights` 选近似面板收益最高者；支持 EX+Ⅲ 混合与属性 EX 堆叠。分支不明确时同时评估两池，以完整配装综合分选优；显式 `artian.reinforcement` 仍最高优先。
+6. **不触发、不要求 dump**：安装 skill 后直接跑本地脚本即可生成 → 导出 → 校验 → 得到可导入 JSON；不要要求用户先做 REFramework dump 或提供游戏截图。只有显式 `verifyDump=true` / `核对游戏 dump` 才提示需另行提供 dump 核对，默认路径完全无 dump。
+7. **仍诚实标注边界**：机械 `weapon.artian.inferred=true` 表示“内置理想词条模板/自动候选评分”，自动附加技能 pair 与动态复原词条都不是实机随机鉴定记录；R8 护石是“按官方技能池/孔模板枚举的理论合法组合”，不是实机鉴定记录；`meta.ready_to_import=true` 表示“通过本地快照与 mod v4.7 字段校验，可直接尝试导入”，不等于 14 类全部实机实测。
+8. **只读本地 + 离线校验 + 导入前提醒**：脚本默认不联网、不写游戏存档、不调用 WildsLoadouts；校验由 `scripts/validate_loadout.py` 读取随包 `data/` 内的本地快照完成，不依赖任何网页；导入前备份存档，先用空槽位导入并在游戏内预览，确认后再保存。
+9. **默认副武器与主副冲突保护（test.14）**：未指定副武器时，物理/攻击/会心激化默认 `slotIndex=7` **护锁刃笛·加拉哈德**（id 46，孔 [3,3,1]，`攻击珠Ⅲ【3】/超心珠Ⅲ【3】/攻击珠【1】`）；属性激化默认 **断崖金属风琴**（冻峰龙冰笛最终强化，id 40，冰 50，孔 [3,2,1]，`鼓笛·攻击珠【3】/攻击珠Ⅱ【2】/攻击珠【1】`）。**完全相同的武器（同名且同属性，或同 id/类型）绝不允许主副重复**：主武器与候选笛同名时按候选链换下一把不冲突的笛（物理→`锁刃笛·加拉哈德`，属性→`雷笛雷电角`）；显式 `subWeapon` 与主武器相同也会被替换。**同基底 Artian 机械武器但属性不同（如主武器 龙属性 永别破镜之钥 + 副武器 火属性 永别破镜之钥）属于合法不同武器**：支持 `subWeaponPreference:"different_element"`，默认按 火→水→雷→冰→龙→火 的顺序把主武器同基底复制为下一属性并设 `inferred=true`，也可用 `subWeaponElement` 指定副武器属性；副武器珠子会镜像主武器孔位/珠子，并把属性珠替换为对应属性武器珠（含 `破龙·昂扬珠→火炎·昂扬珠` 这类组合珠，其他武器珠保留）。显式同基底不同属性副武器也会保留，并被自动替换错误的属性珠。显式非笛副武器按自身属性补合法武器珠（火/水/雷/冰/龙/毒/麻痹/睡眠/爆破）。任何副武器珠子都强制 `allowedOn=weapon` 且等级不超过孔位，传入的防具珠/超等级珠会被剔除并替换；`validate_loadout.py` 的 `SUBWEAPON_DUPLICATES_MAIN` 只在“同名且同属性/同 id 类型”时报错。`subWeaponPolicy:"none"` 可关闭默认副武器；副武器技能不计入主配装技能合计。
+10. **终盘限界突破孔位（test.14）**：`stage=endgame/final` 时护甲按 TU4 限界突破后孔位搜索和装珠：R5 前 3 槽各 +1（封顶 3、缺槽补 Lv1），R6 前 2 槽同样处理，R7/R8 不变；`data/armor.json` 的 `slotsTranscended` 保存该派生孔位。要按基础未突破孔位出装可传 `transcendArmor: false`（或 `armorSlots: "base"`）。`validate_loadout.py` 对防具同时接受基础孔位与限界突破孔位。
+
+> **test.11 修订**：保留 test.10 的玩法分支与系列/组合技能综合评分；修复 `scripts/enumerate_decorations.py` 在纯防具孔辅助珠场景下展开大量零贡献珠、耗尽搜索节点误报硬缺口无法覆盖的问题，并新增组合/系列技能实际发动回归断言。
+
+> **test.12 修订**：① 输出 `activatedBonuses`（组合/系列技能名、当前/阈值件数、实际发动技能与贡献装备，机械武器以 `机械武器(groupSkill)` / `机械武器(seriesSkill)` 标记）；② 分支不明确时每个分支拥有独立技能种子、套装规则、护石候选、`armor_pool` 与珠子/复原/机械 pair 评估，最终按完整配装 `finalCompositeScore` 选优并输出 `evaluatedBranches` / `branchSearchConfigs`；③ 技能有效分只算 `min(level,maxLevel)`，每溢出 1 级扣 15 分并输出 `overCap` / `overCapPenalty` 与 `SKILL_OVER_CAP_PENALTY` 警告；④ 装饰珠枚举合并等价候选并按孔级/缺口增益/无关技能做支配剪枝；⑤ 查询关键词新增校服、速射、刚射、通常弹流、贯通流、怨恨流、拔刀流；⑥ `validate_loadout.py` 校验 `activatedBonuses` / `overCap` / `overCapPenalty` / `evaluatedBranches`。
+
+> **test.14 修订**：① 终盘防具改用 R5/R6 限界突破后孔位（`slotsTranscended`），解决旧配装按突破孔位写珠但 Mod 只升到基础孔位导致高等级珠被游戏拒绝、显示为空的问题；② 未指定副武器时自动补默认笛子与合法武器珠（物理→护锁刃笛·加拉哈德；属性→断崖金属风琴），支持 `subWeapon` 显式覆盖与 `subWeaponPolicy="none"` 关闭；③ 主副武器同名冲突保护：显式/默认副武器与主武器同名时一律改选不冲突的笛子，新增 `subWeaponPreference:"different_element"` 可选同类型不同属性 R8 武器并按该武器属性补属性武器珠；任何副武器传入的防具珠/超孔珠均剔除并替换为合法武器珠；④ 导出 `subWeapon`（slotIndex 7）及 `source="subWeapon"` 的珠子分配，`validate_loadout.py` 新增 `SUBWEAPON_DUPLICATES_MAIN` 并校验 id/名称/类型/孔位/珠子但不把副武器技能计入主配装技能合计，兼容 R5/R6 基础与突破两种防具孔位；⑤ 复原词条按游戏实机原名表加等级白名单（属性强化仅 Ⅰ/Ⅱ/EX、锋利度/装填强化仅 Ⅰ/EX），移除非法的「属性强化Ⅲ」候选与变体，validator 拒绝游戏内不存在的等级。配套 Mod v4.9.1 删除“复制主武器到 slot7”兜底并内置 `allowedOn`/孔级静态校验。测试共 120 项。
+
+### 何时不用默认机械
+
+- 用户明确说“不要机械/素材过渡/指定具体武器”→ 按常规武器或指定武器处理（`constraints.weaponName`、`preferMechanical=false`、`artian.mode="none"`）。
+- 用户提供截图/已确认实例并要求按图还原 → 走截图/实例流程，不覆盖其真实词条。
+- 游戏版本更新导致表过期 → 由用户触发更新 `data/`，不要在生成配装时自动 dump 或联网抓取。
+
+## 直接生成流程（推荐，默认终盘）
+
+### 1) 写请求 JSON
+
+```json
+{
+  "query": "太刀终盘毕业",
+  "weaponType": "太刀",
+  "element": "龙",
+  "playstyle": "elemental",
+  "stage": "endgame",
+  "requiredSkills": [
+    {"name": "弱点特效", "level": 3},
+    {"name": "超会心", "level": 3}
+  ],
+  "preferredSkills": ["怨恨", "逆袭", "攻击", "连击"],
+  "charmPolicy": "r8_random",
+  "set_bonus_weight": 1.0,
+  "constraints": {
+    "maxCandidates": 3,
+    "maxWeapons": 3,
+    "maxCharms": 24,
+    "maxDecorationPlans": 4
+  }
+}
+```
+
+- `charmPolicy`：默认 `r8_random`（R8 盛世护石鉴定护石，B 方案）；需要固定生产护石兜底时写 `highest_production`（或 `preferProductionCharm: true`）。
+- `set_bonus_weight`：0–3，默认 `1.0`；调高更偏向 `skill_policies.json` 中的套装/组合技能，调低回到纯技能/孔位评分。超出范围会截断并告警。
+- `verifyDump`：默认 `false`（不触发 dump）；仅显式设为 `true` 时追加“请提供 dump 核对”的 warning。
+
+- `weaponType` / `weaponTypeKey`：中文或缩写均可（`太刀/ls`、`双刀/db`、`轻弩/lbg`、`弓/bow`…）。
+- `element`：可选；`fire/water/ice/thunder/dragon` 或 `poison/paralysis/sleep/blast`（中文亦可）。它决定武器属性标签与 `X属性类型`，**不再单独决定机械词条分支**。
+- `playstyle` / `ammoType`（可选，推荐给弩/弓/异常武器写明）：`physical/raw/normal/pierce/spread/elemental/attribute/status` 或中文 `物理流/攻击流/通常弹/贯通弹/散弹/属性弹/属性瓶/异常弹/麻痹弹` 等。`playstyle` 与 `ammoType` 都接受别名；`ammoType` 也可写 `normal/pierce/spread/elemental/status`。
+- `artian.focus`（可选）：`攻击激化` / `会心激化` / `属性激化`（或 `attack/affinity/attribute`），优先级高于查询推断，用于机械激化类型与分支判定。
+- `artian.branch`（可选）：强制 `physical` / `elemental` 分支；一般不需要写。与 `playstyle/ammoType` 或 `focus` 冲突时会给出 `ARTIAN_STYLE_FOCUS_CONFLICT` 并遵循显式 focus（attack/attribute）分支。
+- `requiredSkills`：硬需求；可对象 `{name, level}` 或字符串（仅给名时按 maxLevel 推断并告警）。
+- `preferredSkills`：排序偏好，不强制；光束/最终评分会按 `skill_policies.json` 的 preferred 顺序与 `playstyle_jewel_priority.json` 权重给分。
+- `forbiddenSkills`：排除技能。
+- `constraints`：`maxWeapons/maxCharms/beamWidth/topPiecesPerPart/maxArmorStates/maxCandidates/maxDecorationPlans`、`searchMode` 等。默认 `searchMode="fast"`（`maxCharms=16 / beamWidth=800 / maxArmorStates=2000 / maxCandidates=6`）；需要更宽备选时写 `searchMode="thorough"`（`24 / 1200 / 3000 / 12`）或直接覆盖单项。
+- 机械附加技能/复原词条（一般不用手动写）：`artian: {maxAttachedSkillVariants, branch, groupSkill, seriesSkill, reinforcement, performance, production, focus, confirmedInstance}`。
+  - 默认自动模式：先按请求/查询/技能解析玩法分支（见上），再从 `data/artian_attached_skills.json` 对应武器×物理/属性候选池取前 `maxAttachedSkillVariants`（默认 4，上限 8）个合法 pair 分别评分；无法唯一判定时对 physical 与 elemental 两池分别取候选（每池最多 4），全部一起评分；rank 1 为综合分最高者，全部标记 `inferred=true`。
+  - 显式指定 `groupSkill`/`seriesSkill`：强制使用指定 pair（省略一侧时用该分支最高优先级候选补齐），并校验 `groupSkill∈groupBonus`、`seriesSkill∈setBonus`；写反或未知名称会直接拒绝构建。
+  - 显式指定 `reinforcement`：逐条校验 5 条词条合法性与 EX/分类数量上限，并覆盖所有分支；不指定则按玩法分支从 `restorationVariants` 动态评分选择（branch 不明确时两池各选最优并随完整配装评分）。
+- 关闭机械：`preferMechanical: false` 或 `constraints.preferMechanical: false`。
+- 副武器：默认按物理/属性自动配笛子与珠子；显式指定用 `subWeapon: {"name": "护锁刃笛·加拉哈德", "decos": [...]}`（可只写 name），关闭默认写 `subWeaponPolicy: "none"`。
+- 防具孔位：终盘默认限界突破孔位；需要基础孔位写 `transcendArmor: false` 或 `armorSlots: "base"`。
+- `research`：可选；不联网。需要联网攻略时由 Agent 先检索并填入 `research.webClaims`。
+
+### 2) 搜索并导出 review
+
+```bash
+python scripts/build_loadout_search.py request.json \
+  --output search-result.json \
+  --export-review-dir review
+```
+
+`search-result.json` 中主候选（rank 1）即为综合评分最高的机械变体（有可识别 weaponType 时）；`artianAttachedSkillEvaluation` 保留所有变体的 pre/final 评分与选中 pair，`candidates[].skillTotals` 是**装入珠子后的最终技能**，`skillTotalsBeforeDecorations` 才是防具/护石/武器/套装基础技能。`warnings` 会含 `GOG_ARTIAN_TEMPLATE_DEFAULT`、`ARTIAN_TEMPLATE_SEED_USED`、`ARTIAN_ATTACHED_SKILL_*` 与 `ARTIAN_RESTORATION_*`。`review/review_01_<id>.json` 已标 `ready_to_import=true`、`user_confirmed_inference=true`，可直接进入导出（无需额外确认步骤）。
+
+### 3) 导出 mod v4.9 最终 JSON（使用 wilds-mod-loadout-1 格式）
+
+```bash
+python scripts/build_loadout_json.py review/review_01_91.json out/01_太刀终盘毕业.json
+```
+
+导出会生成 mod 真正读取的结构：
+
+- 顶层：`format: "wilds-mod-loadout-1"`、`version: 4`、`name`（无 `01_` 等排序前缀）。
+- `weapon`：`slotIndex: 0`、`name`、`weaponTypeId`（0–13）、`slots`、`decos`（固定 3 格字符串/null，按槽位序号对齐）；机械武器带 `artian` 对象。
+- `artian`：`gogma`、`performance`、`production`（3 项）、**`groupSkill`（组合技能，如霸主之魂）**、**`seriesSkill`（系列技能，如巨戟龙的默示录/黑蚀龙之力）**、`reinforcement`（5 项）、`inferred`（最终 mod JSON 保持 v4.7 既有字段）；搜索结果 `weapon.artianSpec` 与审查载荷 `weapon.artian` 另含玩法分支审计信息 `branch`、`focus`、`playstyle`、`variantId`、`attachedSkillSelection`、`restorationSelection`。
+- `subWeapon`（test.14，`slotIndex: 7`）：默认副武器笛子，含 `name/weaponTypeId/slots/decos/id/rarity/source/branch/note`；`subWeaponPolicy="none"` 时省略。珠子分配 `slotRef.source="subWeapon"`，不参与主配装技能合计。
+- `armor`：按头/胸/腕/腰/腿顺序，`slotIndex: 1..5`、`part: 0..4`、`upgrade: "max"`、`decos` 固定 3 格字符串/null；终盘搜索使用限界突破后 `slots`（R5/R6）。
+- `charm`：`slotIndex: 6`、`name`、`skillNames` 映射 `{技能名: 等级}`、`decos` 3 格。R8 鉴定护石额外输出 mod v4.7 字段：`random: true`、`custom: true`、`charmRank: 8`、`charmTypeId: 192`、`slotLevels: [1,1,1]`、`slotCode: "1111"`；固定生产护石为 `random: false`、`charmRank/rarity`，无孔位数据时 `decos` 填 null。
+- 珠子 `decos` 固定 3 格字符串/null，按 `slotIndex` 对齐；余孔会按打法优先级补满，`analysis.fullSlotCoverage` 与 `analysis.unfilledSlots` 可审计。
+- 额外保留 `decoration_assignments` / `analysis` 供审计，mod 忽略。
+
+### 4) 校验（必须通过后再交付）
+
+```bash
+python scripts/validate_loadout.py out/01_太刀终盘毕业.json
+```
+
+- `ok: true` 且 `errors: []` 才可交付。
+- 校验覆盖：format/version、武器/副武器/防具/护石与快照 name+id、武器/副武器 `weaponTypeId`、副武器孔位与珠子（`SUBWEAPON_*` 错误码）、R5/R6 防具基础或限界突破孔位均接受、孔位数量/等级、珠子孔级与武器/防具/护石孔型（R8 护石槽第 1 个为武器孔、后 2 个为防具孔）、`decos` 按 slotIndex 与 `decoration_assignments` 对齐、机械 `artian` 字段（performance 格式、production×3、reinforcement×5 合法词条、**同词条 EX≤2 与分类总数上限：攻击 5 / 属性 4 / 会心 3 / 锋利度·装填 2**、**`groupSkill` 必须属于 `armor.json groupBonus`、`seriesSkill` 必须属于 `setBonus`，写反/未知分别报 `ARTIAN_GROUP_SKILL_INVALID` / `ARTIAN_SERIES_SKILL_INVALID`**）、**R8 护石技能池/等级/孔模板严格匹配（错误码 `R8_CHARM_TEMPLATE_VIOLATION` / `R8_CHARM_SLOT_VIOLATION`）**、护石技能计入总技能上限。
+- 复原词条规则来自 `data/artian_mechanical_bases.json` 的 `restorationRules`（社区观测口径）：允许 5 条全 EX，但必须分布在不同类别且每类 EX 不超 2（例如 攻击EX×2 + 会心EX×2 + 属性EX×1 合法；攻击EX×3 非法）。
+- 超上限技能点（例如 4/3）按游戏内封顶 3/3 生效，只记 `SKILL_LEVEL_OVER_CAP` warning，不阻断导入。
+- 通过校验会给 `DATABASE_SNAPSHOT_CHECKED` warning（本地快照校验通过；无需 dump）。不要再输出“必须 REFramework dump”一类阻断要求。
+
+## 14 类巨戟机械基底与 weaponTypeId
+
+数据文件：`data/artian_mechanical_bases.json`（基底名与 `data/weapons.json` 中真实记录匹配，均带 3×3 孔位；按会心/属性方向选变体）。
+
+| key | weaponTypeId | 基底名 |
+|---|---|---|
+| gs | 0 | 忘却之碑英勇大剑 |
+| sns | 1 | 破灭祷词之凿 |
+| db | 2 | 永别破镜之钥 |
+| ls | 3 | 斩罪武具次元刀 |
+| hammer | 4 | 禁戒牢狱汪克尔 |
+| hh | 5 | 暗黑舞姬音响 |
+| lance | 6 | 天涯圣枪摩天楼 |
+| gl | 7 | 预兆先知创世纪 |
+| sa | 8 | 邪念征服锯刃 |
+| cb | 9 | 代价的深渊齿轮 |
+| ig | 10 | 堕世之泪双重螺旋 |
+| bow | 11 | 亡国的丘比特之足 |
+| lbg | 13 | 荆冠受难英魂灭尽 |
+| hbg | 12 | 战栗统治抓取者 |
+
+> `lbg` 基底以 `data/artian_mechanical_bases.json` 为准。
+
+### 动态理想模板与候选池（0.5.4-test.14）
+
+- `production`：默认 `["基础攻击力增强","基础攻击力增强","基础攻击力增强"]`。
+- **语义固定**：`groupSkill` = 组合技能（`armor.json groupBonus`，如 `霸主之魂`）；`seriesSkill` = 系列技能（`armor.json setBonus`，如 `黑蚀龙之力`、`巨戟龙的默示录`）。字段不再写反，显式指定时也会校验分类。
+- **玩法分支优先于 element**：
+  - 明确 `artian.focus=攻击激化` → physical；`属性激化` → elemental（标记 `focus` 可覆盖 playstyle/ammoType 冲突并告警）。
+  - 明确 `playstyle/ammoType` → 物理类（`normal` 通常弹、`pierce` 贯通、`spread` 散弹、`raw/physical`）走 physical；`elemental/attribute` 或 `属性弹/属性瓶` 走 elemental；`status/异常弹` 标为待判定。
+  - 查询关键词（如“麻痹 攻击激化 通常弹轻弩”）与 required/preferred 技能（如“通常弹·通常箭强化” / “属性攻击强化、会心击【属性】”）可自动推断分支。
+  - 只给 `element`、未给玩法和激化时：同时评估 physical 与 elemental 两池（每池默认取前 4 个 pair），**test.12 起两分支各自独立生成护石候选、套装规则、珠子权重与 `armor_pool`，再分别评估复原词条与机械 pair**，最终按完整配装 `finalCompositeScore` 选优，并输出 `ARTIAN_BRANCH_AMBIGUOUS_BOTH`、`ARTIAN_BRANCH_SEPARATE_SEARCH`、`evaluatedBranches` 与 `branchSearchConfigs`。
+  - 查询关键词补充：`校服`/`怨恨流`/`拔刀流`→物理；`通常弹流`/`速射`→通常弹；`贯通流`→贯通弹；`刚射`/`散弹`→散弹；`属性弹` 优先于 `速射`。
+  - `element` 只作为武器属性标签：例如 `element=麻痹` + `攻击激化` + `通常弹` → performance `麻痹属性类型 · 攻击激化类型`，但 `artianSpec.branch=physical`，复原走 `gunner_physical`，不选属性强化。
+- **附加技能动态候选**：`data/artian_attached_skills.json` 按 14 类武器 × 物理/属性建立合法候选池（pool 结构保留，分支由上述规则解析；含 `status`、`source`、`priority`、`evidence` 与 `branchSelection` 说明）。默认按分支取优先级前 4 个 pair（可用 `artian.maxAttachedSkillVariants` 调到最多 8），分别用同一批防具/护石/孔位计算实际 bonusCounts→套装技能、必带缺口、加权技能分、余孔输出与最终 `finalCompositeScore`，最高者为 rank 1。所有自动候选标记 `inferred=true`、`gameVerified=false`，导入前需在游戏内重抽核对。
+- **复原词条动态评分**：`data/artian_mechanical_bases.json` 的 `restorationVariants` 覆盖 `melee/bow/gunner × physical/elemental`，如物理近战支持 `攻击EX×2+会心EX+锋利/装填EX+会心Ⅲ` 等高分会心 EX+Ⅲ 混合；属性分支支持 `属性EX×2+属性Ⅱ×2+锋利/装填EX` 等属性 4 条上限方案（游戏只有属性强化Ⅰ/Ⅱ/EX、锋利度/装填强化Ⅰ/EX，不存在属性强化Ⅲ，候选按 `restorationRules.gradeWhitelist` 校验）。`restorationScoringWeights` 按近战/弓/弩分支给 `attack/affinity/element/sharpnessOrReload` 近似面板权重，得最高分者入选；每条候选都校验 EX≤2 与分类总数上限。输出 `restorationSelections` 保留各分支评估，`restoration` 为 rank 1 实际使用的词条。
+- **太刀权重校正（test.8/9）**：`skill_policies.json` 与 `playstyle_jewel_priority.json` 中太刀（物理与属性）把 `怨恨`、`逆袭` 排在 `连击` 前；`compile_skill_weights` 把 preferred 顺序与 playstyle 权重合并进束搜索和最终评分，珠子补孔顺序也按同一权重。
+- **套装摘要与溢出罚分（test.12）**：候选与 review `analysis` 输出 `activatedBonuses`（仅列实际达到阈值且有发动技能的系列/组合技能，含贡献件与机械武器标记）；技能有效分按 `min(level,maxLevel)` 计算，每溢出 1 级扣 15 分，输出 `overCap`（skill/rawLevel/maxLevel/overLevel/penalty）与 `overCapPenalty`。`build_loadout_json.py` 会把这些分析字段和 `meta.evaluatedBranches/searchBranch` 带入最终 JSON。
+- 以上均为内置目标模板/候选评分，`inferred: true`；不代表真实随机鉴定结果。机械 `groupSkill` / `seriesSkill` 各按 1 件计入套装搜索（`countingPolicy=verified_template`），最终是否发动仍以游戏内显示为准。
+
+## 截图 / 手动配装模式（保留）
+
+当用户提供装备/护石/珠子截图或文本而非目标搜索时：
+
+1. 按 `templates/raw_recognition.json` 记录字段与来源（`image/text/database/inferred/unknown`）。
+2. 名称归一化：`scripts/normalize_names.py`、`data/skills.json`；无法匹配不要猜，写入 `unresolved_names`。
+3. 缺珠子/孔位时可用 `scripts/enumerate_decorations.py` 或搜索器枚举候选，保留 `source=inferred` 与 `DECORATIONS_INFERRED`。test.11 起 `search()` 会跳过对当前缺口零贡献的珠子候选并预计算技能映射，纯防具孔辅助珠场景不会因展开无关珠子耗尽节点而误报 `DECORATION_CANNOT_COVER`。
+4. 固定生产护石在快照中无孔位（`slots=null`），不要臆造固定护石孔；目标搜索模式默认 R8 鉴定护石，按 `data/random_charm_rules.json` 严格匹配技能池/孔模板生成，截图还原模式则以用户图中实际护石技能/孔位为准并如实记录来源。
+5. 同样用 `build_loadout_json.py` 导出 + `validate_loadout.py` 校验；用户提供已确认实例时按其真实词条覆盖 `artian`，将 `inferred` 改为 `false`。
+6. 手动/截图 review 如无 `subWeapon` 且未写 `subWeaponPolicy="none"`，`build_loadout_json.py` 也会按物理/属性自动补默认副武器笛子（物理/属性推断规则同上）；原截图 R6 防具已按限界突破孔位数珠子时，校验同时接受基础与突破孔位。
+
+## 搜索/排序口径
+
+- 武器：按 weaponType、属性/异常、`isFinal`、策略特征过滤；筛完为空会放宽并告警。
+- 防具束搜索：按必带/偏好技能、防御、孔位、`set_bonus_weight` 加权的套装评分；初始 `bonusCounts` 含首选机械变体的 `groupSkill/seriesSkill` 各 1 件（`groupSkill` 走 groupBonus，`seriesSkill` 走 setBonus）。`compile_skill_weights` 把 preferred 顺序权重和 playstyle 权重合并入束搜索与 final skill score；默认 `searchMode="fast"` 用预计算未来部位上限 + 缓存防具状态提速；零候选先切 `searchMode="thorough"` 或增大 `beamWidth/topPiecesPerPart/maxArmorStates`，不要解释为“没有配装”。
+- 护石：默认生成并评估 R8 盛世护石鉴定候选（技能池精确匹配：每个技能等级必须落在对应池；孔模板合法且默认最高 3×1 孔），不同技能组合分别保留；`charmPolicy="highest_production"` 时只选固定生产护石并优先 R8/高等级。
+- 机械附加技能多变量评估：为每个合法 pair 生成独立 `variantId`（保留真实数据库武器 id），复用同一批 `armor_pool` 分别重算实际 bonusCounts→系列/组合技能、`setScore`、加权技能分、必带/preferred 缺口与余孔输出；所有机械变体各物化一个最佳状态，装珠后用 `finalCompositeScore = setScore + finalSkillScore + weaponScore` 排序，最高分变体进入 rank 1（其余变体记录在 `artianAttachedSkillEvaluation.evaluatedPairs`，不重复占输出候选）。`materializedCandidate` 的 `skillTotals` 为装入珠子后的最终技能。
+- 套装/组合技能：按 `bonusSkillId` 计数（α/β 混穿可累计；跨系列标记单独计；机械武器 `groupSkill`(groupBonus) 与 `seriesSkill`(setBonus) 各计 1 件）；实际发动以游戏内显示为准。
+- 复原词条：按玩法分支决定候选池（physical/elemental），先校验候选合法（EX≤2、分类总数上限），再按 `restorationScoringWeights[family]` 计算近似面板分，最高者入选；多分支时每个分支各自选最优后再随完整配装评分；显式 `artian.reinforcement` 强制使用并做同样校验。输出 `restorationSelection` / `restorationSelections` 记录分支、选择模式、评分和候选评估摘要。
+- 珠子装箱：带 `slotType`（weapon/armor）过滤，先 DFS 覆盖必带缺口，再按 `playstyle_jewel_priority.json` 贪心填满余孔（核心输出→次级输出→舒适→生存），不超技能上限；`DECORATIONS_INFERRED` / `DECORATIONS_REMAINING_FILLED` 提示模板候选。
+- 候选排序（test.12）：先看要求是否可由装备或珠子满足（`requiredMet or decorationCovered`），再优先 `isMechanicalDefault`；随后按装珠后剩余必带缺口、**完整配装 `finalCompositeScore`（已扣溢出罚分）**、preferred 缺口、`setScore`、防御排序。机械多 variant 中只在最终输出保留最高分 pair，因此默认终盘 rank 1 是综合评分最优的机械模板；双分支也按同一完整配装综合分选优。
+- 装饰珠枚举（test.12）：`search()` 跳过零贡献候选后，合并等价候选并按「孔级不更高、缺口增益逐项不低于、无关技能点数不多于」做支配剪枝；护石/武器/防具孔类型过滤保持不变。
+- 机械搜索数值（`productionBonuses/restorationBonuses` 映射）只用于排序，不折算成普通技能点；套装技能贡献作为模板件数参与搜索，不冒充实机验证。
+
+## 常用警告代码
+
+| 代码 | 级别 | 含义 |
+|---|---|---|
+| `GOG_ARTIAN_TEMPLATE_DEFAULT` | info | 终盘默认已使用巨戟机械理想模板，常规武器保留对照 |
+| `ARTIAN_TEMPLATE_SEED_USED` | info | 已生成 mod v4.7 `artian` 模板字段；非实机随机鉴定记录 |
+| `ARTIAN_IDEAL_TEMPLATE_DEFAULT` | info | review meta 中标注默认机械模板来源与边界 |
+| `ARTIAN_BRANCH_SEPARATE_SEARCH` | info | test.12 双分支已分别独立完成护石/防具/孔位/珠子/复原/机械 pair 全流程评估 |
+| `DEFAULT_SUBWEAPON_HORN_ADDED` | info | 未指定副武器，已按物理/属性补默认笛子并补合法武器珠（模板建议，可覆盖或关闭） |
+| `SUBWEAPON_SKILLS_NOT_COUNTED` | info | 副武器（slot7）仅备用，不参与主配装技能合计校验 |
+| `SUBWEAPON_SLOT_MISMATCH` / `SUBWEAPON_NOT_IN_DATABASE` / `SUBWEAPON_TYPE_ID_MISMATCH` | error | 副武器孔位/数据库/类型 ID 与快照不符 |
+| `SKILL_OVER_CAP_PENALTY` | warning | 技能原始点数超过上限，已按每级 15 分扣分并输出 overCap 明细 |
+| `GOG_ARTIAN_TEMPLATE_NOT_USED` | info | 指定了武器/关闭机械/非终盘，本次未使用默认机械 |
+| `ARTIAN_DEFAULT_WEAPON_TYPE_REQUIRED` | warning | 未给可识别 weaponType，无法确定机械基底 |
+| `ARTIAN_BASE_UNRESOLVED` / `ARTIAN_BASE_NOT_IN_DATABASE` | warning | 基底映射缺失或快照中找不到基底名 |
+| `ARTIAN_BRANCH_RESOLVED` | info | 已按 playstyle/ammoType/focus/查询/技能推断为单一机械分支（physical/elemental） |
+| `ARTIAN_BRANCH_AMBIGUOUS_BOTH` | warning | 分支不明确，已同时评估物理与属性两套附加技能/复原词条候选并以完整配装综合分选优 |
+| `ARTIAN_STYLE_FOCUS_CONFLICT` | warning | playstyle/ammoType 与显式 focus 冲突，已按显式 focus 选分支 |
+| `ARTIAN_ATTACHED_SKILL_AUTO_CANDIDATES` | info | 已按玩法分支候选池生成多个合法附加技能 pair 并复用同一批防具/护石/孔位评估 |
+| `ARTIAN_ATTACHED_SKILL_INFERRED` | warning | 自动附加技能 pair 为模板候选（inferred），需游戏内重抽核对 |
+| `ARTIAN_ATTACHED_SKILL_SELECTED` | info | rank 1 机械附件 pair 及各变体综合评分结果 |
+| `ARTIAN_ATTACHED_SKILL_EXPLICIT` | info | 已强制使用请求指定的附加技能 pair（分类校验通过） |
+| `ARTIAN_RESTORATION_DYNAMIC_SELECTED` | info | 复原词条已从对应玩法分支候选池动态评分选择（inferred；多分支时逐分支记录） |
+| `ARTIAN_RESTORATION_EXPLICIT` | info | 已使用请求指定的 5 条复原词条并通过规则校验 |
+| `ARTIAN_RESTORATION_INVALID` / `ARTIAN_RESTORATION_UNKNOWN` / `ARTIAN_RESTORATION_GRADE_INVALID` | error | 复原词条数量/名称/等级非法 |
+| `ARTIAN_RESTORATION_EX_LIMIT` / `ARTIAN_RESTORATION_COUNT_LIMIT` | error | 复原候选违反同类 EX≤2 或分类总数上限 |
+| `ARTIAN_GROUP_SKILL_INVALID` / `ARTIAN_SERIES_SKILL_INVALID` | error | groupSkill 不是 groupBonus 组合技能或 seriesSkill 不是 setBonus 系列技能（含字段写反） |
+| `ARTIAN_BUILD_REJECTED` | error | 显式机械 pair/复原词条校验失败，脚本拒绝写入输出 |
+| `ARTIAN_ATTACHED_SKILL_MISMATCH` / `ARTIAN_ATTACHED_SKILL_INFERRED_MISMATCH` | error | artian 主字段与 attachedSkillSelection 审计字段不一致或 inferred 状态矛盾 |
+| `DECORATIONS_INFERRED` | warning | 珠子为按缺口/孔位枚举/余孔补珠的模板候选 |
+| `DECORATIONS_REMAINING_FILLED` | info | 硬性缺口满足后已按武器打法优先级补满余孔 |
+| `DECORATION_EMPTY_SLOTS` | warning | 仍有合法孔位没有不超上限的珠子可补 |
+| `R8_RANDOM_CHARM_INFERRED` | warning | 当前护石是 R8 技能池/孔模板生成的鉴定护石候选，非实机鉴定记录 |
+| `R8_RANDOM_CHARM_VALIDATED` | warning | 校验通过：R8 技能组合命中官方技能池模板且槽位合法 |
+| `R8_CHARM_TEMPLATE_VIOLATION` | error | 随机护石技能/等级不匹配 R8 技能池模板 |
+| `R8_CHARM_SLOT_VIOLATION` | error | 随机护石槽位等级/类型不匹配 R8 孔模板 |
+| `HIGHEST_PRODUCTION_CHARM_FALLBACK` | info | 已切换到最高等级固定生产护石兜底路线 |
+| `SET_BONUS_WEIGHT_CLAMPED` | warning | `set_bonus_weight` 超出 0–3，已截断 |
+| `DUMP_CHECK_REQUESTED` | warning | 显式请求核对 dump；本 skill 默认不运行 dump |
+| `CHARM_SLOTS_NOT_AVAILABLE` | warning | 固定生产护石表无孔位，未计入护石孔 |
+| `SERIES_BONUS_VALIDATED` | info | 套装/组合技能已按本地阈值计算 |
+| `WEB_RESEARCH_SKIPPED` | info | 本次未联网；联网研究为可选 |
+| `POLICY_SEED_USED` / `POLICY_SET_SEED_USED` | info | 用户未指定技能时用了启发式策略预填 |
+| `REQUIRED_LEVEL_INFERRED` | warning | 必带技能只给名未给等级，按 maxLevel 处理 |
+| `SKILL_LEVEL_OVER_CAP` | warning | 技能点超过上限，游戏内按上限生效；不阻断导入 |
+| `DECORATION_SLOT_INCOMPATIBLE` | error | 珠子孔级或武器/防具孔型不匹配 |
+| `WEAPON_TYPE_ID_MISMATCH` | error | weaponTypeId 与武器类型不符 |
+| `INVALID_ARTIAN_FIELDS` | error | artian performance/production/reinforcement 等字段非法 |
+| `ARTIAN_EX_COUNT_EXCEEDED` | error | 同一复原词条的 EX 超过 2 条（如 攻击EX×3） |
+| `ARTIAN_CATEGORY_COUNT_EXCEEDED` | error | 同一类复原词条总数超过上限：攻击 5 / 属性 4 / 会心 3 / 锋利度·装填 2 |
+| `FLAT_DECOS_MISMATCH` | error | `decos` 与 `decoration_assignments` 按 slotIndex 不一致 |
+| `INFERRED_NOT_CONFIRMED` / `MISSING_FIELDS_NOT_RESOLVED` | error | 未确认或有缺失却标记 ready_to_import=true |
+| `DATABASE_SNAPSHOT_CHECKED` | warning | 已按内置快照与 mod 字段规则校验通过；无需 dump |
+
+## 数据与更新（仅在用户要求时）
+
+- 内置数据：`data/weapons.json`（1188 把）、`data/armor.json`（714 件/194 系列）、`data/decorations.json`（361 珠）、`data/charms.json`（187 固定护石）、`data/skills.json`（246 条技能/42 系列）、`data/skill_policies.json`（14 类武器启发式 + 太刀 test.8/9 权重）、`data/playstyle_jewel_priority.json`（14 类武器×物理/属性余孔珠子优先级 + 太刀怨恨/逆袭排序，test.10 分支说明）、`data/random_charm_rules.json`（R8 随机护石技能池/孔模板）、`data/artian_attached_skills.json`（14×2 附加技能 pair 候选池，groupBonus/setBonus 分类校验，含 `branchSelection` test.10 说明）、`data/artian_build_templates.json`、`data/artian_weapon_overrides.json`、`data/artian_mechanical_bases.json`（含 `defaults` 正确语义、`restorationVariants`、`restorationScoringWeights`、`restorationRules`，test.10 分支说明）。
+- mhdatalab 快照抓取时间 2026-12-24；原始压缩响应保存在 `data/raw/mhdatalab/`。
+- 游戏更新后由用户触发刷新（不要在生成配装时自动做）：
+
+```bash
+python scripts/fetch_mhdatalab_data.py --build
+python scripts/fetch_mhdatalab_data.py --only decorations,weapon/gs
+python scripts/fetch_mhdatalab_data.py --discover --build
+```
+
+- 若新版本改动巨戟机械基底名、weaponTypeId 或词条名，手动更新 `data/artian_mechanical_bases.json` 后重跑测试。
+- `scripts/import_reframework_dump.py` 仅为可选手动补表工具；默认流程**不需要**也不调用 dump。
+- 旧 Kiranico 脚本仅审计历史，不用于枚举。
+
+## 边界
+
+- 本 Skill：目标搜索、截图/文本结构化、名称归一化、技能缺口、珠子装箱、机械模板、校验、JSON 导出。
+- WildsLoadoutsManager v4.9 Lua mod（v4.9 起写入 R5/R6 限界突破并自动补默认副武器笛）：扫描 `reframework/data/WildsLoadouts/*.json`，解析并导入/生成装备、珠子、护石；它读取本 Skill 导出的字段结构。
+- 本 Skill 不写存档、不保证每个词条组合是实机随机鉴定所得；版本更新/实机差异由用户导入前备份并在游戏内核对。
+
+安装、打包与使用示例见 `README.md`；数据来源与版权声明见 `NOTICE.md`。

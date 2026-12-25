@@ -1,0 +1,6778 @@
+{
+  "version": "0.3.0",
+  "note": "技能名、maxLevel、各级描述、套装/组合阈值来自 mhdatalab。set/group 技能的每级名称（如 大力士Ⅰ）已作为独立可匹配条目，父级系列名（如 辟兽之力）保留在 series。",
+  "count": 246,
+  "seriesCount": 42,
+  "dataQuality": {
+    "totalSkills": 246,
+    "totalSeries": 42,
+    "setSkills": 25,
+    "groupSkills": 17,
+    "maxLevelNull": 0,
+    "legacySeriesMerged": 0,
+    "warnings": [
+      {
+        "code": "SERIES_THRESHOLD_CROSS_CHECK",
+        "severity": "info",
+        "message": "套装/组合阈值来自 mhdatalab；若游戏版本更新导致技能调整，需以实机或 dump 复核。",
+        "requires_confirmation": false
+      }
+    ]
+  },
+  "source": "mhdatalab",
+  "sourceUrl": "https://mhdatalab.com/wilds/set-builder",
+  "dataUrl": "https://mhdatalab.com/db/wilds/skill/skills.json?v=4ded1f13",
+  "rawSnapshot": "data/raw/mhdatalab/skill/skills.json",
+  "fetchedAt": "2026-12-24T11:13:57Z",
+  "contentEncoding": "br",
+  "etag": "\"cee7d5bda94e8fee2417d847ffc89a6c\"",
+  "lastModified": "Wed, 23 Dec 2026 17:27:51 GMT",
+  "compressedBytes": 13793,
+  "decompressedBytes": 112792,
+  "sha256": "8a766158905b42de1fd1324478486f436b9e77ad786830f01c96dc794f9b0dc5",
+  "verified": true,
+  "idPolicy": "数字 id、孔位、技能等级均来自 mhdatalab 原始快照；导入 WildsLoadouts 前仍建议用 REFramework dump 或实机核对游戏/模组版本。",
+  "skills": {
+    "攻击": {
+      "id": 1,
+      "gameId": 1,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "weapon",
+      "description": "提高玩家的攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "基础攻击力+3",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "基础攻击力+5",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "基础攻击力+7",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "攻击力变为1.02倍后，基础攻击力+8",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "攻击力变为1.04倍后，基础攻击力+9",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "怨恨": {
+      "id": 2,
+      "gameId": 1359821952,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "体力槽有红色部分时，提升攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，基础攻击力+5",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，基础攻击力+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，基础攻击力+15",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "技能发动时，基础攻击力+20",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "技能发动时，基础攻击力+25",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "巧击": {
+      "id": 3,
+      "gameId": 1174975744,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "回避时，若时机正好与怪物的攻击重合，提升一定时间内的攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，基础攻击力+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，基础攻击力+15",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，基础攻击力+20",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "技能发动时，基础攻击力+25",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "技能发动时，基础攻击力+30",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "攻击守势": {
+      "id": 4,
+      "gameId": -181127504,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "抓准时机格挡成功时，会提升一定时间的攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，攻击力变为1.05倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，攻击力变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，攻击力变为1.15倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "无伤": {
+      "id": 5,
+      "gameId": 2106877312,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "体力全满时，提升攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，基础攻击力+3",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，基础攻击力+6",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，基础攻击力+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "技能发动时，基础攻击力+15",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "技能发动时，基础攻击力+20",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "逆袭": {
+      "id": 6,
+      "gameId": 280489184,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "被击飞后，一定时间内攻击力提升。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，基础攻击力+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，基础攻击力+15，小幅延长效果时间",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，基础攻击力+25，延长效果时间",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "看破": {
+      "id": 7,
+      "gameId": -2096489472,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "weapon",
+      "description": "提升会心率。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "会心率+4%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "会心率+8%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "会心率+12%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "会心率+16%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "会心率+20%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "超会心": {
+      "id": 8,
+      "gameId": -1607763456,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "weapon",
+      "description": "提升会心攻击的伤害。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "会心攻击时的伤害倍率增强为1.28倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "会心攻击时的伤害倍率增强为1.31倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "会心攻击时的伤害倍率增强为1.34倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "会心攻击时的伤害倍率增强为1.37倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "会心攻击时的伤害倍率增强为1.4倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "弱点特效": {
+      "id": 9,
+      "gameId": -397570464,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "攻击怪物时，若攻击对该部位颇为有效，会心率会提升。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "攻击有效部位时，会心率+5%攻击伤口时，会心率再+3%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "攻击有效部位时，会心率+10%攻击伤口时，会心率再+5%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "攻击有效部位时，会心率+15%攻击伤口时，会心率再+10%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "攻击有效部位时，会心率+20%攻击伤口时，会心率再+15%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "攻击有效部位时，会心率+30%攻击伤口时，会心率再+20%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "拔刀术【技】": {
+      "id": 10,
+      "gameId": 686533440,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "拔刀行动后，一定时间内提高会心率。（骑乘鹭鹰龙时不会发动）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "会心率+50%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "会心率+75%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "会心率+100%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "精神抖擞": {
+      "id": 11,
+      "gameId": 632127488,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "维持耐力槽全满状态一段时间后，会心率会提升。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "效果发动时，会心率+10%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "效果发动时，会心率+20%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "效果发动时，会心率+30%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "火属性攻击强化": {
+      "id": 13,
+      "gameId": -562534336,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "强化火属性之力。（武器属性值的强化存在上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "火属性攻击值+40",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "火属性攻击值变为1.1倍后，火属性攻击值+50",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "火属性攻击值变为1.2倍后，火属性攻击值+60",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "水属性攻击强化": {
+      "id": 14,
+      "gameId": 508916704,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "强化水属性之力。（武器属性值的强化存在上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "水属性攻击值+40",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "水属性攻击值变为1.1倍后，水属性攻击值+50",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "水属性攻击值变为1.2倍后，水属性攻击值+60",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "冰属性攻击强化": {
+      "id": 15,
+      "gameId": 1268070400,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "强化冰属性之力。（武器属性值的强化存在上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "冰属性攻击值+40",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "冰属性攻击值变为1.1倍后，冰属性攻击值+50",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "冰属性攻击值变为1.2倍后，冰属性攻击值+60",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "雷属性攻击强化": {
+      "id": 16,
+      "gameId": 1452140672,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "强化雷属性之力。（武器属性值的强化存在上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "雷属性攻击值+40",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "雷属性攻击值变为1.1倍后，雷属性攻击值+50",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "雷属性攻击值变为1.2倍后，雷属性攻击值+60",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "龙属性攻击强化": {
+      "id": 17,
+      "gameId": -776946176,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "强化龙属性之力。（武器属性值的强化存在上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "龙属性攻击值+40",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "龙属性攻击值变为1.1倍后，龙属性攻击值+50",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "龙属性攻击值变为1.2倍后，龙属性攻击值+60",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "毒属性强化": {
+      "id": 18,
+      "gameId": -1716324608,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "强化毒属性累积值。（武器属性值的强化存在上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "毒累积值变为1.05倍后，毒累积值+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "毒累积值变为1.1倍后，毒累积值+20",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "毒累积值变为1.2倍后，毒累积值+50",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "麻痹属性强化": {
+      "id": 19,
+      "gameId": -1863702144,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "强化麻痹属性累积值。（武器属性值的强化存在上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "麻痹累积值变为1.05倍后，麻痹累积值+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "麻痹累积值变为1.1倍后，麻痹累积值+20",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "麻痹累积值变为1.2倍后，麻痹累积值+50",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "睡眠属性强化": {
+      "id": 20,
+      "gameId": 166057120,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "强化睡眠属性累积值。（武器属性值的强化存在上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "睡眠累积值变为1.05倍后，睡眠累积值+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "睡眠累积值变为1.1倍后，睡眠累积值+20",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "睡眠累积值变为1.2倍后，睡眠累积值+50",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "爆破属性强化": {
+      "id": 21,
+      "gameId": -844978880,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "强化爆破属性累积值。（武器属性值的强化存在上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "爆破累积值变为1.05倍后，爆破累积值+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "爆破累积值变为1.1倍后，爆破累积值+20",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "爆破累积值变为1.2倍后，爆破累积值+50",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "会心击【属性】": {
+      "id": 22,
+      "gameId": 313598432,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "提升会心攻击时造成的属性伤害。（火、水、雷、冰、龙）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "效果发动时，略微提升属性伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "效果发动时，提升属性伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "效果发动时，大幅提升属性伤害",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "会心击【特殊】": {
+      "id": 23,
+      "gameId": -168922880,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "提升会心攻击时造成的状态异常值。（麻痹、毒、睡眠、爆破）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微提升会心攻击时施加的状态异常值",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "提升会心攻击时施加的状态异常值",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅提升会心攻击时施加的状态异常值",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "蓄力大师": {
+      "id": 24,
+      "gameId": -1475134080,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "蓄力攻击的属性值和状态异常累积值上升。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微提升蓄力攻击的属性攻击值与状态异常累积值",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "提升蓄力攻击的属性攻击值与状态异常累积值",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅提升蓄力攻击的属性攻击值与状态异常累积值",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "属性变换": {
+      "id": 25,
+      "gameId": 2083363072,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "受到属性攻击后会发动，在一定时间内获得与龙属性相关的效果。（效果结束后，需要经过一定时间才能再次发动）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "效果发动时，略微提升龙属性攻击值，累积属性伤害后，追加造成龙属性伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "效果发动时，提升龙属性攻击值，累积属性伤害后，追加造成较多龙属性伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "效果发动时，进一步提升龙属性攻击值，累积属性伤害后，追加造成更多龙属性伤害",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "匠": {
+      "id": 26,
+      "gameId": 1160639488,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "weapon",
+      "description": "延长武器的锋利度槽。（不会超过上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "武器锋利度+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "武器锋利度+20",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "武器锋利度+30",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "武器锋利度+40",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "武器锋利度+50",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "利刃": {
+      "id": 27,
+      "gameId": 1050520384,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "抑制锋利度消耗。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "有10%概率不会消耗锋利度",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "有25%概率不会消耗锋利度",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "有50%概率不会消耗锋利度",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "刚刃打磨": {
+      "id": 28,
+      "gameId": 1500129152,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "打磨武器后，一定时间内锋利度不会降低。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "效果发动时，30秒内不会消耗锋利度",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "效果发动时，60秒内不会消耗锋利度",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "效果发动时，90秒内不会消耗锋利度",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "心眼": {
+      "id": 29,
+      "gameId": 1594792704,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "攻击不易被弹开，对坚硬部位的攻击威力上升。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "攻击50%概率不会被弹开，对坚硬部位的攻击威力变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "攻击100%概率不会被弹开，对坚硬部位的攻击威力变为1.15倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "攻击100%概率不会被弹开，对坚硬部位的攻击威力变为1.3倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "钝器能手": {
+      "id": 30,
+      "gameId": 397306144,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "锋利度较差时，造成的伤害提升。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "锋利度黄色或以下时，造成的伤害变为1.05倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "锋利度黄色或以下时，造成的伤害变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "锋利度绿色或以下时，造成的伤害变为1.1倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "达人艺": {
+      "id": 31,
+      "gameId": 1389859584,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "抑制会心攻击时的锋利度消耗。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "效果发动时，有80%概率不会消耗锋利度",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "通常弹·通常箭强化": {
+      "id": 32,
+      "gameId": -1961297152,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "提升弩炮的通常弹与弓的通常射击、飞燕射击的攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微提升上述弹药和箭矢的威力",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "贯穿弹·龙之箭强化": {
+      "id": 33,
+      "gameId": 552982656,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "提升弩炮的贯穿弹与弓的龙之箭、龙之千矢的攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微提升上述弹药和箭矢的威力",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "散弹·刚射强化": {
+      "id": 34,
+      "gameId": -2123993856,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "提升弩炮的散弹与弓的刚射、迅雷闪击的攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微提升上述弹药和箭矢的威力",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "弹道强化": {
+      "id": 35,
+      "gameId": -420608864,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "扩大弹药、箭矢可击出最大威力的范围。技能等级提升时威力也会上升。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微拓展最佳距离",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "拓展最佳距离",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅拓展最佳距离，提升在最佳距离命中的射击威力",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "速射强化": {
+      "id": 36,
+      "gameId": -1507579776,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "强化轻弩炮的速射威力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "速射弹的威力变为1.05倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "首发迅击": {
+      "id": 37,
+      "gameId": 1711950720,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "提升弩炮的装填速度，并在装填至全满后提升首发弹药的威力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "小幅提升弩炮的装填速度及满足条件的弹药威力",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "提升弩炮的装填速度及满足条件的弹药威力",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅提升弩炮的装填速度及满足条件的弹药威力",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "强四射击": {
+      "id": 38,
+      "gameId": 1613139840,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "弩炮和弓装填瓶后，提升第4及第6发射击的攻击力，以及第4发及后续射击的会心率。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "满足条件时，略微提升射击的会心率及攻击力",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "满足条件时，小幅提升射击的会心率及攻击力",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "满足条件时，提升射击的会心率及攻击力",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "特殊射击强化": {
+      "id": 39,
+      "gameId": -160562336,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "weapon",
+      "description": "提升弩炮的特殊弹药与弓的龙之箭、龙之千矢、引导箭的威力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "小幅提升上述弹药和箭矢的威力",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "提升上述弹药和箭矢的威力",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "毒瓶追加": {
+      "id": 40,
+      "gameId": 919683456,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "装备弓时，可装填毒瓶。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "将可装填毒瓶",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "麻痹瓶追加": {
+      "id": 41,
+      "gameId": -676967744,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "装备弓时，可装填麻痹瓶。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "将可装填麻痹瓶",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "睡眠瓶追加": {
+      "id": 42,
+      "gameId": 169998480,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "装备弓时，可装填睡眠瓶。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "将可装填睡眠瓶",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "爆破瓶追加": {
+      "id": 43,
+      "gameId": -2022542848,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "装备弓时，可装填爆破瓶。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "将可装填爆破瓶",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "减气瓶追加": {
+      "id": 44,
+      "gameId": -181774400,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "装备弓时，可装填减气瓶。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "将可装备减气瓶",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "防御": {
+      "id": 46,
+      "gameId": 1077686656,
+      "aliases": [],
+      "maxLevel": 7,
+      "category": "armor",
+      "description": "提高玩家的防御力。等级提高后，也会影响耐性值。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "防御力+5",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "防御力+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "防御力变为1.05倍后，防御力+10",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "防御力变为1.05倍后，防御力+20，全属性耐性+3",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "防御力变为1.08倍后，防御力+20，全属性耐性值+3",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 6,
+          "name": null,
+          "description": "防御力变为1.08倍后，防御力+35，全属性耐性值+5",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 7,
+          "name": null,
+          "description": "防御力变为1.1倍后，防御力+35，全属性耐性值+5",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "精灵加护": {
+      "id": 47,
+      "gameId": 1346775424,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "一定概率减少玩家受到的伤害。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "效果发动时，伤害减轻15%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "效果发动时，伤害减轻30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "效果发动时，伤害减轻50%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "火耐性": {
+      "id": 48,
+      "gameId": 1425756032,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "提高玩家的火耐性。等级提高后，也会影响防御力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "火耐性+6",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "火耐性+12",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "火耐性+20、防御力+10",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "水耐性": {
+      "id": 49,
+      "gameId": 383104832,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "提高玩家的水耐性。等级提高后，也会影响防御力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "水耐性+6",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "水耐性+12",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "水耐性+20、防御力+10",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "雷耐性": {
+      "id": 50,
+      "gameId": 2143068800,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "提高玩家的雷耐性。等级提高后，也会影响防御力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "雷耐性+6",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "雷耐性+12",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "雷耐性+20、防御力+10",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "冰耐性": {
+      "id": 51,
+      "gameId": 652161472,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "提高玩家的冰耐性。等级提高后，也会影响防御力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "冰耐性+6",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "冰耐性+12",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "冰耐性+20、防御力+10",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "龙耐性": {
+      "id": 52,
+      "gameId": -2125233152,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "提高玩家的龙耐性。等级提高后，也会影响防御力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "龙耐性+6",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "龙耐性+12",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "龙耐性+20、防御力+10",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "毒耐性": {
+      "id": 53,
+      "gameId": 1459579264,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "减少中毒状态时受到的伤害。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "减少受到中毒伤害的次数",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "大幅减少受到中毒伤害的次数",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "不会进入中毒状态",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "麻痹耐性": {
+      "id": 54,
+      "gameId": 522288832,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "缩短麻痹状态的时间。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "麻痹状态持续时间减少30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "麻痹状态持续时间减少60%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "不会进入麻痹状态",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "睡眠耐性": {
+      "id": 55,
+      "gameId": -193031552,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "缩短睡眠状态的时间。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "睡眠状态持续时间减少30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "睡眠状态持续时间减少60%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "不会进入睡眠状态",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "防御力下降耐性": {
+      "id": 56,
+      "gameId": 1522518528,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "拥有对防御力下降的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "防御力下降状态的时间减少50％",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "防御力下降状态的时间减少75％",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "不会陷入防御力下降状态",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "属性异常耐性": {
+      "id": 57,
+      "gameId": -568838336,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "拥有对所有属性异常的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "全属性异常的效果时间减少50%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "全属性异常的效果时间减少75%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "使全属性异常无效",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "昏厥耐性": {
+      "id": 58,
+      "gameId": 705317568,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "缩短昏厥状态的时间。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "昏厥状态持续时间减少30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "昏厥状态持续时间减少60%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "不会进入昏厥状态",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "裂伤耐性": {
+      "id": 59,
+      "gameId": 1940820864,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "拥有对裂伤状态的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "减轻裂伤状态造成的伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "大幅减轻裂伤状态造成的伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "不会陷入裂伤状态",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "束缚耐性": {
+      "id": 60,
+      "gameId": 1966172160,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "获得丝线束缚状态及冻结状态的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "加快从丝线束缚状态及冻结状态回复的速度",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "极大加快从丝线束缚状态及冻结状态回复的速度",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "不会陷入丝线束缚状态和冻结状态",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "爆破异常耐性": {
+      "id": 61,
+      "gameId": 820385792,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "拥有对爆破异常的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "延迟爆破时间减轻爆破时受到的伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "进一步延迟爆破时间大幅减轻爆破时受到的伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "不会陷入爆破异常",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "恶臭耐性": {
+      "id": 62,
+      "gameId": -411441344,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "armor",
+      "description": "拥有对恶臭状态的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "恶臭状态持续时间减少50%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "不会陷入恶臭状态",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "适应环境": {
+      "id": 63,
+      "gameId": 424768352,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "armor",
+      "description": "获得对炎热，寒冷及会造成伤害的地形的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "使炎热、寒冷的影响无效",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "使地形造成的伤害无效",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "体力回复量提升": {
+      "id": 64,
+      "gameId": -1235658624,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "提高体力回复时的回复量。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微增加回复量",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "小幅增加回复量",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅增加回复量",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "回复速度": {
+      "id": 65,
+      "gameId": -1121468544,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "提升受伤时体力槽红色部分的回复速度。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "红色槽的自动回复速度变为2倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "红色槽的自动回复速度变为3倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "红色槽的自动回复速度变为4倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "环境利用知识": {
+      "id": 66,
+      "gameId": -593005376,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "使用可任意发动效果的环境物时，能够追加回复体力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "回复50体力",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "回复80体力",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "回复100体力",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "体术": {
+      "id": 67,
+      "gameId": -1689391744,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "进行回避等消耗固定耐力的行动时，减少所需的耐力消耗量。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "固定耐力消耗量减少10%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "固定耐力消耗量减少20%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "固定耐力消耗量减少30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "固定耐力消耗量减少40%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "固定耐力消耗量减少50%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "耐力急速回复": {
+      "id": 68,
+      "gameId": -315492576,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "加快耐力的回复速度。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "回复速度变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "回复速度变为1.3倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "回复速度变为1.5倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "跑者": {
+      "id": 69,
+      "gameId": -682586176,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "进行冲刺等逐渐消耗耐力的行动时，减少所需的耐力消耗量。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "持续耐力消耗量减少15%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "持续耐力消耗量减少30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "持续耐力消耗量减少50%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "饥饿耐性": {
+      "id": 70,
+      "gameId": 2045149568,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "抑制耐力槽上限随时间减少。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "减少的间隔时间延长50%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "减少的间隔时间延长100%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "耐力最大值不会减少",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "挑战者": {
+      "id": 71,
+      "gameId": 1865909632,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "战斗中的大型怪物发怒时，提升攻击力与会心率。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，基础攻击力+4会心率+3%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，基础攻击力+8会心率+5%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，基础攻击力+12会心率+7%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "技能发动时，基础攻击力+16会心率+10%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "技能发动时，基础攻击力+20会心率+15%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "力量解放": {
+      "id": 72,
+      "gameId": 1763191040,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "满足特定条件后，一定时间内提升会心率，减少耐力消耗量。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，会心率+10%耐力消耗量减少30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，会心率+20%耐力消耗量减少30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，会心率+30%耐力消耗量减少50%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "技能发动时，会心率+40%耐力消耗量减少50%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "技能发动时，会心率+50%耐力消耗量减少50%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "火场怪力": {
+      "id": 73,
+      "gameId": 422666624,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "体力在最大值的35%以下时，提高防御力与攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，防御力+50",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，攻击力变为1.05倍，防御力+50",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，攻击力变为1.05倍，防御力+100",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "技能发动时，攻击力变为1.1倍，防御力+100",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "技能发动时，攻击力变为1.3倍，不再有防御力上升效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "连击": {
+      "id": 74,
+      "gameId": 565867136,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "攻击连续命中时，攻击力和属性值会阶段性上升。（上升效果因武器种类而异）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "攻击命中后一定时间内，略微提升基础攻击力和属性攻击值；连续发动5次效果会提升",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "小幅强化连续发动5次后的提升效果",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "进一步强化连续发动5次后的提升效果",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "大幅强化连续发动5次后的提升效果",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "极大幅强化连续发动5次后的提升效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "攻势": {
+      "id": 75,
+      "gameId": 27684744,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "对陷入毒、麻痹状态的大型怪物提升攻击力和会心率。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "对于陷入毒或麻痹状态的大型怪物基础攻击力+6",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "对于陷入毒或麻痹状态的大型怪物基础攻击力+8、会心率+5%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "对于陷入毒或麻痹状态的大型怪物基础攻击力+10，会心率+10%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "对于陷入毒或麻痹状态的大型怪物基础攻击力+12，会心率+15%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "对于陷入毒或麻痹状态的大型怪物基础攻击力+15，会心率+20%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "锁刃刺击": {
+      "id": 76,
+      "gameId": -856322816,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "更容易造成创伤。以攻击累积伤害后，会追加造成无属性伤害。（部分攻击除外）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微提升造成创伤的概率，并额外造成无属性伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "小幅提升造成创伤的概率，并略微提升额外造成的无属性伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "提升造成创伤的概率，并小幅提升额外造成的无属性伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "大幅提升造成创伤的概率，并提升额外造成的无属性伤害",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "极大幅提升造成创伤的概率，并大幅提升额外造成的无属性伤害",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "指示随从": {
+      "id": 77,
+      "gameId": 1934955136,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "强化随从的攻击力与防御力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "随从的攻击力与防御力变为1.05倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "随从的攻击力与防御力变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "随从的攻击力与防御力变为1.15倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "随从的攻击力与防御力变为1.2倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "随从的攻击力与防御力变为1.25倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "集中": {
+      "id": 78,
+      "gameId": -283334048,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "加快蓄力攻击的蓄力速度，太刀、双剑、铳枪、斩斧、盾斧、弓、弩炮的槽更易积攒。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微提升槽的上升率，蓄力时间缩短5%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "小幅提升槽的上升率，蓄力时间缩短10%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "提升槽的上升率，蓄力时间缩短15%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "强化持续": {
+      "id": 79,
+      "gameId": 691199232,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "持有太刀、双剑、斩斧、盾斧、操虫棍时发动，延长其强化状态的持续时间。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "小幅延长强化时间",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "延长强化时间",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅延长强化时间",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "拔刀术【力】": {
+      "id": 80,
+      "gameId": -1946345856,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "追加／强化武器拔刀攻击引起昏厥的能力，攻击力也会小幅提升。（骑乘鹭鹰龙时不会发动）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微附加引起昏厥的能力武器拔刀攻击的基础攻击力+3",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "附加引起昏厥的能力武器拔刀攻击的基础攻击力+5",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅附加引起昏厥的能力武器拔刀攻击的基础攻击力+7",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "击晕术": {
+      "id": 81,
+      "gameId": -893407296,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "容易令怪物陷入昏厥状态。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "昏厥威力变为1.2倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "昏厥威力变为1.3倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "昏厥威力变为1.4倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "夺取耐力": {
+      "id": 82,
+      "gameId": 1758661504,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "提高特定攻击使怪物疲劳的效果。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "减气威力变为1.2倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "减气威力变为1.3倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "减气威力变为1.4倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "炮术": {
+      "id": 83,
+      "gameId": -596764096,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "提高铳枪的炮击、龙击炮、盾斧的瓶攻击、穿甲榴弹等伴随爆炸的攻击的威力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "小幅提升对象的攻击威力小幅提升龙击炮的发射速度炮击的火属性攻击值+30",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "提升对象的攻击威力提升龙击炮的发射速度炮击的火属性攻击值+60",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅提升对象的攻击威力大幅提升龙击炮的发射速度炮击的火属性攻击值+90",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "高速变形": {
+      "id": 84,
+      "gameId": -1961116288,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "提升斩斧与盾斧变形动作的速度与威力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "速度变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "速度变为1.2倍变形攻击的威力变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "速度变为1.3倍变形攻击的威力变为1.2倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "破坏王": {
+      "id": 85,
+      "gameId": 1470960256,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "更容易破坏大型怪物的部位，并提升集中弱点攻击破坏伤口时的伤害。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "部位破坏的积蓄值与满足条件时造成的伤害变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "部位破坏的积蓄值与满足条件时造成的伤害变为1.2倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "部位破坏的积蓄值与满足条件时造成的伤害变为1.3倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "因祸得福": {
+      "id": 86,
+      "gameId": -1700743296,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "解除状态异常或属性异常后，一定时间内提升属性值和状态异常值。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，略微提升属性攻击值和状态异常累积值",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，提升属性攻击值和状态异常累积值",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，大幅提升属性攻击值和状态异常累积值",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "急袭": {
+      "id": 87,
+      "gameId": -171796848,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "成功对大型怪物发动奇袭攻击时，提升一定时间内的攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，攻击力变为1.05倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，攻击力变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，攻击力变为1.15倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "无我之境": {
+      "id": 88,
+      "gameId": -1662120192,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "感染狂龙病毒时会容易克服，并提升克服状态时的会心率。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "感染狂龙病毒时会略微容易克服，克服状态时的会心率+3%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "感染狂龙病毒时会更容易克服，克服状态时的会心率+6%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "感染狂龙病毒时会非常容易克服，克服状态时的会心率+10%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "属性吸收": {
+      "id": 89,
+      "gameId": 1489568384,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "受到属性攻击后会发动，在一定时间内获得与属性相关的效果。（效果结束后，需要经过一定时间才能再次发动）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "技能发动时，略微提升属性攻击值，发动时所受攻击属性的耐性值+4",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "技能发动时，小幅提升属性攻击值，发动时所受攻击属性的耐性值+6",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "技能发动时，提升属性攻击值，发动时所受攻击属性的耐性值+8",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "吹笛名人": {
+      "id": 90,
+      "gameId": -1237438336,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "weapon",
+      "description": "延长狩猎笛旋律效果的时间。（技能效果会于切换武器后失效）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "延长狩猎笛的旋律效果时间增加体力回复量的上升率",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "进一步延长狩猎笛的旋律效果时间",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "蓄击强化": {
+      "id": 91,
+      "gameId": 353114912,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "大锤的蓄力攻击命中时，提升引发昏厥的能力，并增加伤害。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "飞燕": {
+      "id": 92,
+      "gameId": 402237312,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "强化跳跃攻击。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "跳跃攻击的威力变为1.1倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "钻研": {
+      "id": 93,
+      "gameId": 1639440000,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "armor",
+      "description": "攻击力和防御力随任务时间推移而上升。（30分钟后达到增幅上限）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "毒伤害强化": {
+      "id": 94,
+      "gameId": -1629629184,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "延长使怪物陷入中毒状态的时间。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "中毒状态的时间变为1.2倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "格挡性能": {
+      "id": 95,
+      "gameId": -307644128,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "格挡时不易后仰，并减少耐力消耗。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微减少所受攻击的威力格挡的耐力消耗减少15%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "减少所受攻击的威力格挡的耐力消耗减少30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅减少所受攻击的威力格挡的耐力消耗减少50％",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "回避性能": {
+      "id": 96,
+      "gameId": 144660544,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "延长回避时的无敌时间。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "极略微延长无敌时间",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "略微延长无敌时间",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "延长无敌时间",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "大幅延长无敌时间",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "极大幅延长无敌时间",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "回避距离提升": {
+      "id": 97,
+      "gameId": 673822976,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "延长回避时的移动距离。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微延长回避距离",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "延长回避距离",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅延长回避距离",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "耳塞": {
+      "id": 98,
+      "gameId": 192746944,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "拥有对大型怪物咆哮的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "减轻咆哮【小】的影响",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "使咆哮【小】无效，减轻咆哮【大】的影响",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "使咆哮【小】【大】无效",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "格挡强化": {
+      "id": 99,
+      "gameId": -1674114176,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "减少格挡时所受伤害，并可以格挡原本无法格挡的攻击。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "减少伤害10%，满足条件时再减少20%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "减少伤害20%，满足条件时再减少30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "减少伤害30%，满足条件时再减少50%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "纳刀术": {
+      "id": 100,
+      "gameId": -1073401280,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "加快收起武器的速度。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "略微提升速度",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "提升速度",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "大幅提升速度",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "风压耐性": {
+      "id": 101,
+      "gameId": -895828480,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "拥有对风压的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "使风压【小】无效，风压【大】的影响减半",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "使风压【小】【大】无效，龙风压的影响减半",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "使全部的风压无效",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "耐震": {
+      "id": 102,
+      "gameId": -609509888,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "拥有对地面震动的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "使震动【极小】无效，震动【小】影响减半",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "使震动【极小】和【小】无效，震动【大】影响大幅减轻",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "使全部的震动无效",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "减轻胆怯": {
+      "id": 103,
+      "gameId": 742695104,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "减轻受到小伤害时的硬直。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "使后仰无效",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "使后仰无效，将坐倒在地减轻为后仰",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "使后仰、坐倒在地无效",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "威吓": {
+      "id": 104,
+      "gameId": 1472632704,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "即使被小型怪物发现，也不容易进入战斗状态。（对甲虫种等部分怪物无效）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "即使被发现也不容易进入战斗状态",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "即使被发现也几乎不会进入战斗状态",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "即使被发现也不会进入战斗状态",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "快吃": {
+      "id": 105,
+      "gameId": 634068352,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "加快食用肉及道具的速度。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "进食速度小幅加快",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "进食速度加快",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "进食速度大幅加快",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "炮弹装填": {
+      "id": 106,
+      "gameId": 802725120,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "weapon",
+      "description": "对于铳枪和盾斧，加快弹药与瓶的装填速度，并提高装填数和充能数。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "加快弹药与瓶的装填速度",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "进一步加快弹药与瓶的装填速度，铳枪装填数+1，提高盾斧的充能数",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "适应水域·油泥": {
+      "id": 107,
+      "gameId": -201445760,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "armor",
+      "description": "获得对水域、油泥及水流造成的移动限制的耐性。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "使水域、油泥的移动限制与浊流的影响无效，并缓和龙骨油的移动限制",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "追加使波浪的影响无效",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "缓冲": {
+      "id": 108,
+      "gameId": -632440576,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "armor",
+      "description": "攻击命中同伴，或受到同伴的攻击时，均不会产生受击反应。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "飞身跃入": {
+      "id": 109,
+      "gameId": -1304512512,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "armor",
+      "description": "可以向着大型怪物进行飞扑回避。同时会延长飞跃距离。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "可发动技能",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "跳跃铁人": {
+      "id": 110,
+      "gameId": 78208296,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "armor",
+      "description": "跳跃中即使遭受攻击，也不会后仰。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "跳跃中不会后仰",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "攀岩者": {
+      "id": 111,
+      "gameId": -692636288,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "armor",
+      "description": "攀爬藤蔓时，减少各类动作的耐力消耗。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "攀爬耐力消耗量减少50％",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "广域化": {
+      "id": 112,
+      "gameId": 894530496,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "某些道具的效果会影响到一定范围内的同伴。随着等级提升，效果的范围和强度也会增加。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "给予周围的同伴1/3的效果",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "给予大范围内的同伴1/3的效果",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "给予大范围内的同伴2/3的效果",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "给予极大范围内的同伴2/3的效果",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "给予极大范围内的同伴相同的效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "整备": {
+      "id": 113,
+      "gameId": 469540352,
+      "aliases": [],
+      "maxLevel": 5,
+      "category": "armor",
+      "description": "缩短特殊装备的冷却时间。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "冷却时间缩短10%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "冷却时间缩短20%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "冷却时间缩短30%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "冷却时间缩短40%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 5,
+          "name": null,
+          "description": "冷却时间缩短50%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "炸弹客": {
+      "id": 114,
+      "gameId": -857543744,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "提高爆弹类道具的伤害。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "威力变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "威力变为1.2倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "威力变为1.3倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "最爱蘑菇": {
+      "id": 115,
+      "gameId": -481419552,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "可以吃下平常无法食用的蘑菇，获得有益的效果。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "可食用蓝蘑菇与毒菇",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "追加可食用硝化伞菇与麻痹菇",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "追加可食用曼陀罗、鬼硝化伞菇与心跳加速菇。",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "道具使用强化": {
+      "id": 116,
+      "gameId": -1684613760,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "延长部分道具的效果时间。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "效果时间变为1.1倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "效果时间变为1.25倍",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "效果时间变为1.5倍",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "满足感": {
+      "id": 117,
+      "gameId": 850626240,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "使用饮食类道具时，有一定概率不会消耗，可以再次使用。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "效果发动概率10%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "效果发动概率25%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "效果发动概率45%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "砥石使用高速化": {
+      "id": 118,
+      "gameId": 1444935552,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "weapon",
+      "description": "缩短砥石的使用时间。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "省略打磨动作1次",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "省略打磨动作2次",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "闪光强化": {
+      "id": 120,
+      "gameId": -257693696,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "armor",
+      "description": "增强主动引发的闪光的效果。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "提升闪光效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "植生学": {
+      "id": 121,
+      "gameId": 860517760,
+      "aliases": [],
+      "maxLevel": 4,
+      "category": "armor",
+      "description": "增加药草等消耗道具的取得数。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "草系消耗道具的取得数+1",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "追加果实、种子系消耗道具的取得数+1",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "追加虫系消耗道具的取得数+1",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 4,
+          "name": null,
+          "description": "追加菇系消耗道具的取得数+1",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "地质学": {
+      "id": 122,
+      "gameId": 595870656,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "armor",
+      "description": "增加从采集点获得的道具数量。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "骸骨采集点的取得数+1",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "追加特产采集点的取得数+1",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "追加矿石采掘点的取得数+1",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "昆虫标本达人": {
+      "id": 123,
+      "gameId": 898284480,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "armor",
+      "description": "以攻击讨伐昆虫型的小型怪物后，必定会留下可供剥取的尸体。（部分怪物除外）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "猎人生活": {
+      "id": 124,
+      "gameId": 1845834112,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "armor",
+      "description": "提升垂钓、烤肉和搬运的技术。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "提升垂钓、烤肉和搬运的技术",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "甲虫之直觉": {
+      "id": 156,
+      "gameId": 1968728576,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "蜂蜜猎人",
+          "description": "提升在原野采集蜂蜜时的取得数",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "蜂蜜猎人": {
+      "id": 156,
+      "gameId": 1968728576,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "提升在原野采集蜂蜜时的取得数",
+      "parentSeries": "甲虫之直觉",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "甲虫之拟态": {
+      "id": 157,
+      "gameId": 1685697920,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "隐藏移动",
+          "description": "加快蹲下移动的速度，更难被大型怪物发现",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "隐藏移动": {
+      "id": 157,
+      "gameId": 1685697920,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "加快蹲下移动的速度，更难被大型怪物发现",
+      "parentSeries": "甲虫之拟态",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "铺鳞之技法": {
+      "id": 158,
+      "gameId": 1487598336,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "骑乘名人",
+          "description": "更容易骑乘怪物，且更容易在骑乘状态下成功",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "骑乘名人": {
+      "id": 158,
+      "gameId": 1487598336,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "更容易骑乘怪物，且更容易在骑乘状态下成功",
+      "parentSeries": "铺鳞之技法",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "叠鳞之工艺": {
+      "id": 159,
+      "gameId": -1664678272,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "振奋",
+          "description": "体力降低至40%或以下时，减少一定时间内的耐力消耗量",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "振奋": {
+      "id": 159,
+      "gameId": -1664678272,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "体力降低至40%或以下时，减少一定时间内的耐力消耗量",
+      "parentSeries": "叠鳞之工艺",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "皮革制品之柔韧": {
+      "id": 160,
+      "gameId": -1648695680,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "采集达人",
+          "description": "采集行动的速度加快，采集和剥取时即使遭受攻击，也不会后仰",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "采集达人": {
+      "id": 160,
+      "gameId": -1648695680,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "采集行动的速度加快，采集和剥取时即使遭受攻击，也不会后仰",
+      "parentSeries": "皮革制品之柔韧",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "皮革制品之顺滑": {
+      "id": 161,
+      "gameId": 451472896,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "滑行强化",
+          "description": "利用地形滑行后，提升一定时间内的会心率",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "滑行强化": {
+      "id": 161,
+      "gameId": 451472896,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "利用地形滑行后，提升一定时间内的会心率",
+      "parentSeries": "皮革制品之顺滑",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "毛皮之昂扬": {
+      "id": 162,
+      "gameId": 1998066176,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "不屈",
+          "description": "任务期间每次力尽倒下后，提升攻击力与防御力（最多2次）",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "不屈": {
+      "id": 162,
+      "gameId": 1998066176,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "任务期间每次力尽倒下后，提升攻击力与防御力（最多2次）",
+      "parentSeries": "毛皮之昂扬",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "毛皮之诱惑": {
+      "id": 163,
+      "gameId": 583598144,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "佯动",
+          "description": "攻击命中时，能更加吸引怪物的注意",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "佯动": {
+      "id": 163,
+      "gameId": 583598144,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "攻击命中时，能更加吸引怪物的注意",
+      "parentSeries": "毛皮之诱惑",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "霸主之骄傲": {
+      "id": 164,
+      "gameId": -1769550080,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "激励",
+          "description": "发动对一定范围内同伴生效的效果时（如旋律效果），将附加一定时间内攻击力上升的效果",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "激励": {
+      "id": 164,
+      "gameId": -1769550080,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "发动对一定范围内同伴生效的效果时（如旋律效果），将附加一定时间内攻击力上升的效果",
+      "parentSeries": "霸主之骄傲",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "霸主之愤慨": {
+      "id": 165,
+      "gameId": 2107855744,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "死里逃生",
+          "description": "陷入状态异常时提升攻击力",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "死里逃生": {
+      "id": 165,
+      "gameId": 2107855744,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "陷入状态异常时提升攻击力",
+      "parentSeries": "霸主之愤慨",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "护龙之脉动": {
+      "id": 166,
+      "gameId": -1305836672,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "龙乳活性",
+          "description": "接近龙乳结晶时，提升红色槽及耐力的回复速度",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "龙乳活性": {
+      "id": 166,
+      "gameId": -1305836672,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "接近龙乳结晶时，提升红色槽及耐力的回复速度",
+      "parentSeries": "护龙之脉动",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "护龙之守护": {
+      "id": 167,
+      "gameId": -2041451904,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "龙都的庇护",
+          "description": "位于龙都遗迹时，减轻受到的属性伤害及特殊伤害",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "龙都的庇护": {
+      "id": 167,
+      "gameId": -2041451904,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "位于龙都遗迹时，减轻受到的属性伤害及特殊伤害",
+      "parentSeries": "护龙之守护",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "前辈之指引": {
+      "id": 168,
+      "gameId": -1642078720,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "探索者之幸运",
+          "description": "提高活跃化采集点的发生率",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "探索者之幸运": {
+      "id": 168,
+      "gameId": -1642078720,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "提高活跃化采集点的发生率",
+      "parentSeries": "前辈之指引",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "辟兽之力": {
+      "id": 169,
+      "gameId": -62248528,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "大力士Ⅰ",
+          "description": "角力或抵消成功时，一定时间内基础攻击力+10",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "大力士Ⅱ",
+          "description": "角力或抵消成功时，一定时间内基础攻击力+25",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "大力士Ⅰ": {
+      "id": 169,
+      "gameId": -62248528,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "角力或抵消成功时，一定时间内基础攻击力+10",
+      "parentSeries": "辟兽之力",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "大力士Ⅱ": {
+      "id": 169,
+      "gameId": -62248528,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "角力或抵消成功时，一定时间内基础攻击力+25",
+      "parentSeries": "辟兽之力",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "火龙之力": {
+      "id": 170,
+      "gameId": -3666104,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "灼热化Ⅰ",
+          "description": "攻击命中时，有一定概率额外造成火属性伤害",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "灼热化Ⅱ",
+          "description": "提升额外造成的火属性伤害",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "灼热化Ⅰ": {
+      "id": 170,
+      "gameId": -3666104,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "攻击命中时，有一定概率额外造成火属性伤害",
+      "parentSeries": "火龙之力",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "灼热化Ⅱ": {
+      "id": 170,
+      "gameId": -3666104,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "提升额外造成的火属性伤害",
+      "parentSeries": "火龙之力",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "暗器蛸之力": {
+      "id": 171,
+      "gameId": -1468066176,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "蛮勇的餐桌Ⅰ",
+          "description": "食用烤熟的肉等道具后，一定时间内基础攻击力+15",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "蛮勇的餐桌Ⅱ",
+          "description": "食用烤熟的肉等道具后，一定时间内基础攻击力+30",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "蛮勇的餐桌Ⅰ": {
+      "id": 171,
+      "gameId": -1468066176,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "食用烤熟的肉等道具后，一定时间内基础攻击力+15",
+      "parentSeries": "暗器蛸之力",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "蛮勇的餐桌Ⅱ": {
+      "id": 171,
+      "gameId": -1468066176,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "食用烤熟的肉等道具后，一定时间内基础攻击力+30",
+      "parentSeries": "暗器蛸之力",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "铠龙之守护": {
+      "id": 172,
+      "gameId": -418246240,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "无伤重装Ⅰ",
+          "description": "体力全满时，所受伤害减少20%",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "无伤重装Ⅱ",
+          "description": "体力全满时，所受伤害减少35%",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "无伤重装Ⅰ": {
+      "id": 172,
+      "gameId": -418246240,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "体力全满时，所受伤害减少20%",
+      "parentSeries": "铠龙之守护",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "无伤重装Ⅱ": {
+      "id": 172,
+      "gameId": -418246240,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "体力全满时，所受伤害减少35%",
+      "parentSeries": "铠龙之守护",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "雪狮子王之斗志": {
+      "id": 173,
+      "gameId": 741102208,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "战嚎Ⅰ",
+          "description": "使用肢体动作“咆哮”时，在一定时间内小幅提升周围成员的攻击力。随从与支援猎人所受的效果较大。",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "战嚎Ⅱ",
+          "description": "使用肢体动作“咆哮”时，在一定时间内提升周围成员的攻击力。随从与支援猎人所受的效果较大。",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "战嚎Ⅰ": {
+      "id": 173,
+      "gameId": 741102208,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "使用肢体动作“咆哮”时，在一定时间内小幅提升周围成员的攻击力。随从与支援猎人所受的效果较大。",
+      "parentSeries": "雪狮子王之斗志",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "战嚎Ⅱ": {
+      "id": 173,
+      "gameId": 741102208,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "使用肢体动作“咆哮”时，在一定时间内提升周围成员的攻击力。随从与支援猎人所受的效果较大。",
+      "parentSeries": "雪狮子王之斗志",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "凶爪龙之力": {
+      "id": 174,
+      "gameId": 918165056,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "连击强化Ⅰ",
+          "description": "“连击”技能效果发动时，延长其有效时间，且基础攻击力+8",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "连击强化Ⅱ",
+          "description": "“连击”技能效果发动时，进一步延长其有效时间，且基础攻击力+18",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "连击强化Ⅰ": {
+      "id": 174,
+      "gameId": 918165056,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "“连击”技能效果发动时，延长其有效时间，且基础攻击力+8",
+      "parentSeries": "凶爪龙之力",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "连击强化Ⅱ": {
+      "id": 174,
+      "gameId": 918165056,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "“连击”技能效果发动时，进一步延长其有效时间，且基础攻击力+18",
+      "parentSeries": "凶爪龙之力",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "雷颚龙之斗志": {
+      "id": 175,
+      "gameId": -1768553344,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "无穷尽Ⅰ",
+          "description": "获得额外耐力槽",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "无穷尽Ⅱ",
+          "description": "获得更长的额外耐力槽",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "无穷尽Ⅰ": {
+      "id": 175,
+      "gameId": -1768553344,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "获得额外耐力槽",
+      "parentSeries": "雷颚龙之斗志",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "无穷尽Ⅱ": {
+      "id": 175,
+      "gameId": -1768553344,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "获得更长的额外耐力槽",
+      "parentSeries": "雷颚龙之斗志",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "波衣龙之守护": {
+      "id": 176,
+      "gameId": 2104075392,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "守护之液纱Ⅰ",
+          "description": "使用特殊装备时，提升一定时间内的防御力",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "守护之液纱Ⅱ",
+          "description": "使用特殊装备时，大幅提升一定时间内的防御力和耐性值",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "守护之液纱Ⅰ": {
+      "id": 176,
+      "gameId": 2104075392,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "使用特殊装备时，提升一定时间内的防御力",
+      "parentSeries": "波衣龙之守护",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "守护之液纱Ⅱ": {
+      "id": 176,
+      "gameId": 2104075392,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "使用特殊装备时，大幅提升一定时间内的防御力和耐性值",
+      "parentSeries": "波衣龙之守护",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "煌雷龙之力": {
+      "id": 177,
+      "gameId": 539707072,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "万雷轰鸣Ⅰ",
+          "description": "小幅延长“力量解放”技能的发动时间",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "万雷轰鸣Ⅱ",
+          "description": "延长“力量解放”技能的发动时间",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "万雷轰鸣Ⅰ": {
+      "id": 177,
+      "gameId": 539707072,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "小幅延长“力量解放”技能的发动时间",
+      "parentSeries": "煌雷龙之力",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "万雷轰鸣Ⅱ": {
+      "id": 177,
+      "gameId": 539707072,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "延长“力量解放”技能的发动时间",
+      "parentSeries": "煌雷龙之力",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "狱焰蛸之反叛": {
+      "id": 178,
+      "gameId": 1980404096,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "恨击Ⅰ",
+          "description": "“怨恨”技能发动时，造成少量额外伤害",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "恨击Ⅱ",
+          "description": "“怨恨”技能发动时，造成额外伤害",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "恨击Ⅰ": {
+      "id": 178,
+      "gameId": 1980404096,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "“怨恨”技能发动时，造成少量额外伤害",
+      "parentSeries": "狱焰蛸之反叛",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "恨击Ⅱ": {
+      "id": 178,
+      "gameId": 1980404096,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "“怨恨”技能发动时，造成额外伤害",
+      "parentSeries": "狱焰蛸之反叛",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "冻峰龙之反叛": {
+      "id": 179,
+      "gameId": -215826112,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "束缚反攻Ⅰ",
+          "description": "从丝线束缚状态或冻结状态回复，从束缚攻击解放，或者在角力后，提升一定时间内的攻击力",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "束缚反攻Ⅱ",
+          "description": "从丝线束缚状态或冻结状态回复，从束缚攻击解放，或者在角力后，大幅提升一定时间内的攻击力",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "束缚反攻Ⅰ": {
+      "id": 179,
+      "gameId": -215826112,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "从丝线束缚状态或冻结状态回复，从束缚攻击解放，或者在角力后，提升一定时间内的攻击力",
+      "parentSeries": "冻峰龙之反叛",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "束缚反攻Ⅱ": {
+      "id": 179,
+      "gameId": -215826112,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "从丝线束缚状态或冻结状态回复，从束缚攻击解放，或者在角力后，大幅提升一定时间内的攻击力",
+      "parentSeries": "冻峰龙之反叛",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "黑蚀龙之力": {
+      "id": 180,
+      "gameId": 722735744,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "黑蚀一体Ⅰ",
+          "description": "狩猎大型怪物时会感染狂龙病毒",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "黑蚀一体Ⅱ",
+          "description": "狩猎大型怪物时会感染狂龙病毒，并提升攻击力；克服狂龙症后，攻击力进一步提升",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "黑蚀一体Ⅰ": {
+      "id": 180,
+      "gameId": 722735744,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "狩猎大型怪物时会感染狂龙病毒",
+      "parentSeries": "黑蚀龙之力",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "黑蚀一体Ⅱ": {
+      "id": 180,
+      "gameId": 722735744,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "狩猎大型怪物时会感染狂龙病毒，并提升攻击力；克服狂龙症后，攻击力进一步提升",
+      "parentSeries": "黑蚀龙之力",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "锁刃龙之饥饿": {
+      "id": 181,
+      "gameId": -964369920,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "加速再生Ⅰ",
+          "description": "攻击不断命中怪物时，小幅回复体力（回复量依武器种类而异）",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "加速再生Ⅱ",
+          "description": "攻击不断命中怪物时，回复体力（回复量依武器种类而异）",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "加速再生Ⅰ": {
+      "id": 181,
+      "gameId": -964369920,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "攻击不断命中怪物时，小幅回复体力（回复量依武器种类而异）",
+      "parentSeries": "锁刃龙之饥饿",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "加速再生Ⅱ": {
+      "id": 181,
+      "gameId": -964369920,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "攻击不断命中怪物时，回复体力（回复量依武器种类而异）",
+      "parentSeries": "锁刃龙之饥饿",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "护锁刃龙之命脉": {
+      "id": 182,
+      "gameId": -1432692352,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "破坏冲动Ⅰ",
+          "description": "破坏大型怪物的伤口时，小幅回复体力",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "破坏冲动Ⅱ",
+          "description": "破坏大型怪物的伤口时，回复体力",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "破坏冲动Ⅰ": {
+      "id": 182,
+      "gameId": -1432692352,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "破坏大型怪物的伤口时，小幅回复体力",
+      "parentSeries": "护锁刃龙之命脉",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "破坏冲动Ⅱ": {
+      "id": 182,
+      "gameId": -1432692352,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "破坏大型怪物的伤口时，回复体力",
+      "parentSeries": "护锁刃龙之命脉",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "泡狐龙之力": {
+      "id": 183,
+      "gameId": -403054144,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "泡沫之舞Ⅰ",
+          "description": "不会进入泡沫状态【大】。回避数次后将陷入泡沫状态【小】。",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "泡沫之舞Ⅱ",
+          "description": "发动与Ⅰ同样的效果。强化泡沫状态下的回避能力。",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "泡沫之舞Ⅰ": {
+      "id": 183,
+      "gameId": -403054144,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "不会进入泡沫状态【大】。回避数次后将陷入泡沫状态【小】。",
+      "parentSeries": "泡狐龙之力",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "泡沫之舞Ⅱ": {
+      "id": 183,
+      "gameId": -403054144,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "发动与Ⅰ同样的效果。强化泡沫状态下的回避能力。",
+      "parentSeries": "泡狐龙之力",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "浸水刃纹": {
+      "id": 185,
+      "gameId": -847539392,
+      "aliases": [],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "身体淋湿或在泡沫状态下时，一定时间内提高会心率。（满足对应条件后，效果可重复发动）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "身体淋湿时，会心率提升3%泡沫状态时，会心率提升7%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 2,
+          "name": null,
+          "description": "身体淋湿时，会心率提升6%泡沫状态时，会心率提升14%",
+          "setPiecesRequired": null
+        },
+        {
+          "level": 3,
+          "name": null,
+          "description": "身体淋湿时，会心率提升9%泡沫状态时，会心率提升21%",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "白炽龙之脉动": {
+      "id": 186,
+      "gameId": -555494336,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "超回复力Ⅰ",
+          "description": "持续缓慢回复体力，直至体力槽上限（体力槽即使没有红色部分也会回复）",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "超回复力Ⅱ",
+          "description": "持续回复体力，直至体力槽上限（体力槽即使没有红色部分也会回复）",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "超回复力Ⅰ": {
+      "id": 186,
+      "gameId": -555494336,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "持续缓慢回复体力，直至体力槽上限（体力槽即使没有红色部分也会回复）",
+      "parentSeries": "白炽龙之脉动",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "超回复力Ⅱ": {
+      "id": 186,
+      "gameId": -555494336,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "持续回复体力，直至体力槽上限（体力槽即使没有红色部分也会回复）",
+      "parentSeries": "白炽龙之脉动",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "白炽奔流": {
+      "id": 187,
+      "gameId": 576193792,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "攻击命中时，有一定概率额外造成伤害。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果（若与灼热同时使用，则不会发动灼热效果，但会追加火属性伤害）",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "霸主之魂": {
+      "id": 188,
+      "gameId": 1484575872,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "毅力【果断】",
+          "description": "减轻致命伤害一次，并于发动前提升攻击力、降低防御力；发动后提升防御力与耐性值",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "毅力【果断】": {
+      "id": 188,
+      "gameId": 1484575872,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "减轻致命伤害一次，并于发动前提升攻击力、降低防御力；发动后提升防御力与耐性值",
+      "parentSeries": "霸主之魂",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "花舞祈祷": {
+      "id": 190,
+      "gameId": -911441792,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "大地之恩惠【花舞】Ⅰ",
+          "description": "在花舞之仪期间，任务报酬中将追加特殊道具（任务途中无法发动）",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "大地之恩惠【花舞】Ⅱ",
+          "description": "在花舞之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "大地之恩惠【花舞】Ⅰ": {
+      "id": 190,
+      "gameId": -911441792,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "在花舞之仪期间，任务报酬中将追加特殊道具（任务途中无法发动）",
+      "parentSeries": "花舞祈祷",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "大地之恩惠【花舞】Ⅱ": {
+      "id": 190,
+      "gameId": -911441792,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "在花舞之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+      "parentSeries": "花舞祈祷",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "拳之极者": {
+      "id": 192,
+      "gameId": 4554,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "杀意之波动",
+          "description": "强化特殊动作的威力，可通过斗气迸放抵消，成功后一定时间内将获得进一步强化。",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "杀意之波动": {
+      "id": 192,
+      "gameId": 4554,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "强化特殊动作的威力，可通过斗气迸放抵消，成功后一定时间内将获得进一步强化。",
+      "parentSeries": "拳之极者",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "饭团": {
+      "id": 194,
+      "gameId": 10503,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "armor",
+      "description": "豪鬼专用动作的攻击力和造成昏厥的威力提升。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "海龙的涡雷": {
+      "id": 195,
+      "gameId": 16835,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "苍雷一闪Ⅰ",
+          "description": "以攻击累积伤害后，会额外造成雷属性伤害，在一定时间内提高会心率。（部分攻击除外）",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "苍雷一闪Ⅱ",
+          "description": "发动与Ⅰ同样的效果，额外造成的雷属性伤害会有所提高，并略微延长提高会心率的效果持续时间。",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "苍雷一闪Ⅰ": {
+      "id": 195,
+      "gameId": 16835,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "以攻击累积伤害后，会额外造成雷属性伤害，在一定时间内提高会心率。（部分攻击除外）",
+      "parentSeries": "海龙的涡雷",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "苍雷一闪Ⅱ": {
+      "id": 195,
+      "gameId": 16835,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "发动与Ⅰ同样的效果，额外造成的雷属性伤害会有所提高，并略微延长提高会心率的效果持续时间。",
+      "parentSeries": "海龙的涡雷",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "耐性变换【雷】": {
+      "id": 197,
+      "gameId": 30201,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "按雷属性耐性值提升武器的属性攻击值，雷属性耐性值越高，上升幅度越大。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "千刃龙的斗志": {
+      "id": 198,
+      "gameId": 30992,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "千刃闪身Ⅰ",
+          "description": "延长“巧击”技能的效果时间。此外，发动期间如果再次满足条件，会略微延长效果时间。（仅限一次）",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "千刃闪身Ⅱ",
+          "description": "发动与Ⅰ同样的效果，发动期间如果再次满足条件，还将提升攻击力。",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "千刃闪身Ⅰ": {
+      "id": 198,
+      "gameId": 30992,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "延长“巧击”技能的效果时间。此外，发动期间如果再次满足条件，会略微延长效果时间。（仅限一次）",
+      "parentSeries": "千刃龙的斗志",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "千刃闪身Ⅱ": {
+      "id": 198,
+      "gameId": 30992,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "发动与Ⅰ同样的效果，发动期间如果再次满足条件，还将提升攻击力。",
+      "parentSeries": "千刃龙的斗志",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "刃鳞研装": {
+      "id": 200,
+      "gameId": 25070,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "拔刀后，若回避正好与怪物攻击的时机重合，能获得特殊的锋利度。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "刃鳞增装": {
+      "id": 201,
+      "gameId": 3504,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "拔刀后，若回避正好与怪物攻击的时机重合，能获得特殊装填的弹药／瓶。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "祭典巡礼": {
+      "id": 202,
+      "gameId": 13941,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "剥取名人",
+          "description": "任务期间素材剥取次数+1（任务途中无法发动）",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "剥取名人": {
+      "id": 202,
+      "gameId": 13941,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "任务期间素材剥取次数+1（任务途中无法发动）",
+      "parentSeries": "祭典巡礼",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "踊火祈祷": {
+      "id": 204,
+      "gameId": 8694,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "大地之恩惠【踊火】Ⅰ",
+          "description": "在踊火之仪期间，任务报酬中将追加特殊道具（任务途中无法发动）",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "大地之恩惠【踊火】Ⅱ",
+          "description": "在踊火之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "大地之恩惠【踊火】Ⅰ": {
+      "id": 204,
+      "gameId": 8694,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "在踊火之仪期间，任务报酬中将追加特殊道具（任务途中无法发动）",
+      "parentSeries": "踊火祈祷",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "大地之恩惠【踊火】Ⅱ": {
+      "id": 204,
+      "gameId": 8694,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "在踊火之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+      "parentSeries": "踊火祈祷",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "梦灯祈祷": {
+      "id": 206,
+      "gameId": 11709,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "大地之恩惠【梦灯】Ⅰ",
+          "description": "在梦灯之仪期间，任务报酬中将追加特殊道具（任务途中无法启用）",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "大地之恩惠【梦灯】Ⅱ",
+          "description": "在梦灯之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "大地之恩惠【梦灯】Ⅰ": {
+      "id": 206,
+      "gameId": 11709,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "在梦灯之仪期间，任务报酬中将追加特殊道具（任务途中无法启用）",
+      "parentSeries": "梦灯祈祷",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "大地之恩惠【梦灯】Ⅱ": {
+      "id": 206,
+      "gameId": 11709,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "在梦灯之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+      "parentSeries": "梦灯祈祷",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "祝谣祈祷": {
+      "id": 208,
+      "gameId": 30815,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "大地之恩惠【祝谣】Ⅰ",
+          "description": "在祝谣之仪期间，任务报酬中将追加特殊道具（任务途中无法发动）",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "大地之恩惠【祝谣】Ⅱ",
+          "description": "在祝谣之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "大地之恩惠【祝谣】Ⅰ": {
+      "id": 208,
+      "gameId": 30815,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "在祝谣之仪期间，任务报酬中将追加特殊道具（任务途中无法发动）",
+      "parentSeries": "祝谣祈祷",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "大地之恩惠【祝谣】Ⅱ": {
+      "id": 208,
+      "gameId": 30815,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "在祝谣之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+      "parentSeries": "祝谣祈祷",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "荣光盛赞": {
+      "id": 210,
+      "gameId": 2237,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "幸运",
+          "description": "增加任务的目标报酬（任务途中无法发动）",
+          "setPiecesRequired": 3
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "幸运": {
+      "id": 210,
+      "gameId": 2237,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "group",
+      "description": "增加任务的目标报酬（任务途中无法发动）",
+      "parentSeries": "荣光盛赞",
+      "setPiecesRequired": 3,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "能量石": {
+      "id": 212,
+      "gameId": 28385,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "获得矿石后，一定时间内攻击力提升。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "矿石的稀有度越高，攻击力提升幅度越大。（存在提升上限）",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "烧烤玉米炮": {
+      "id": 213,
+      "gameId": 1826,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "铳枪的龙击槽红光闪烁时，提高炮击的威力和火属性攻击值。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "炎之大厨": {
+      "id": 214,
+      "gameId": 16931,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "烤肉后回复武器锋利度，一定时间内提升攻击性能。（效果时间与内容会因烤肉结果而异）",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "回避装填": {
+      "id": 215,
+      "gameId": 30828,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "回避时会自动装填当前选择的弹药。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "暗黑": {
+      "id": 216,
+      "gameId": 3813,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "使出第2阶段或以上的部分蓄力斩时，自身将受到伤害。另外在一定时间内提升攻击力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果（发动后一定时间内无法再次发动， 但使出蓄力斩时仍会受到伤害）",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "合成盾": {
+      "id": 217,
+      "gameId": 7506,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "精准格挡成功时，一定时间内提升自身及范围内同伴的防御力。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "协作程序": {
+      "id": 218,
+      "gameId": 31998,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "使用飞天螺旋斩时，一定时间内提升自身及范围内同伴的会心率。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "暗黑骑士之证": {
+      "id": 219,
+      "gameId": 24531,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "暗技",
+          "description": "体力槽有红色部分时，提升属性攻击力；大剑的部分蓄力斩蓄力到第三阶段会获得强化",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "至黑之夜",
+          "description": "可使用特殊动作“至黑之夜”",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "暗技": {
+      "id": 219,
+      "gameId": 24531,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "体力槽有红色部分时，提升属性攻击力；大剑的部分蓄力斩蓄力到第三阶段会获得强化",
+      "parentSeries": "暗黑骑士之证",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "至黑之夜": {
+      "id": 219,
+      "gameId": 24531,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "可使用特殊动作“至黑之夜”",
+      "parentSeries": "暗黑骑士之证",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "欧米茄共鸣": {
+      "id": 220,
+      "gameId": 31540,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "共鸣Ⅰ",
+          "description": "任务开始后，交替发动“共鸣：远”或“共鸣：近”，满足条件时提升攻击力或会心率",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "共鸣Ⅱ",
+          "description": "提升共鸣Ⅰ的效果，以及武器技能“合成盾”或“协作程序”的效果",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "共鸣Ⅰ": {
+      "id": 220,
+      "gameId": 31540,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "任务开始后，交替发动“共鸣：远”或“共鸣：近”，满足条件时提升攻击力或会心率",
+      "parentSeries": "欧米茄共鸣",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "共鸣Ⅱ": {
+      "id": 220,
+      "gameId": 31540,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "提升共鸣Ⅰ的效果，以及武器技能“合成盾”或“协作程序”的效果",
+      "parentSeries": "欧米茄共鸣",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "喵喵棒": {
+      "id": 221,
+      "gameId": 30554,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "会心攻击时，有较低概率获得各种道具",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "巨戟龙的默示录": {
+      "id": 222,
+      "gameId": 5590,
+      "aliases": [],
+      "maxLevel": 2,
+      "category": "set",
+      "description": null,
+      "levels": [
+        {
+          "level": 1,
+          "name": "宣战呼应Ⅰ",
+          "description": "战斗中的大型怪物发怒时，提升属性攻击值。",
+          "setPiecesRequired": 2
+        },
+        {
+          "level": 2,
+          "name": "宣战呼应Ⅱ",
+          "description": "等级Ⅰ的效果提升，并在一定时间内获得可抵挡伤害的防壁。（发动防壁后，需要经过一段冷却时间才能再次发动）",
+          "setPiecesRequired": 4
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "宣战呼应Ⅰ": {
+      "id": 222,
+      "gameId": 5590,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "战斗中的大型怪物发怒时，提升属性攻击值。",
+      "parentSeries": "巨戟龙的默示录",
+      "setPiecesRequired": 2,
+      "level": 1,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "宣战呼应Ⅱ": {
+      "id": 222,
+      "gameId": 5590,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "set",
+      "description": "等级Ⅰ的效果提升，并在一定时间内获得可抵挡伤害的防壁。（发动防壁后，需要经过一段冷却时间才能再次发动）",
+      "parentSeries": "巨戟龙的默示录",
+      "setPiecesRequired": 4,
+      "level": 2,
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "耐性变换【水】": {
+      "id": 223,
+      "gameId": 11481,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "按水属性耐性值提升武器的属性攻击值，水属性耐性值越高，上升幅度越大。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    },
+    "解放镜刃碎片": {
+      "id": 224,
+      "gameId": 12877,
+      "aliases": [],
+      "maxLevel": 1,
+      "category": "weapon",
+      "description": "蓄力至第3阶段的蓄力斩敲打地面时，会对一定范围造成伤害。",
+      "levels": [
+        {
+          "level": 1,
+          "name": null,
+          "description": "发动技能效果",
+          "setPiecesRequired": null
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true,
+      "missingFields": []
+    }
+  },
+  "series": {
+    "甲虫之直觉": {
+      "id": 156,
+      "aliases": [
+        "蜂蜜猎人"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "蜂蜜猎人",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "甲虫之拟态": {
+      "id": 157,
+      "aliases": [
+        "隐藏移动"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "隐藏移动",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "铺鳞之技法": {
+      "id": 158,
+      "aliases": [
+        "骑乘名人"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "骑乘名人",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "叠鳞之工艺": {
+      "id": 159,
+      "aliases": [
+        "振奋"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "振奋",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "皮革制品之柔韧": {
+      "id": 160,
+      "aliases": [
+        "采集达人"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "采集达人",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "皮革制品之顺滑": {
+      "id": 161,
+      "aliases": [
+        "滑行强化"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "滑行强化",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "毛皮之昂扬": {
+      "id": 162,
+      "aliases": [
+        "不屈"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "不屈",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "毛皮之诱惑": {
+      "id": 163,
+      "aliases": [
+        "佯动"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "佯动",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "霸主之骄傲": {
+      "id": 164,
+      "aliases": [
+        "激励"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "激励",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "霸主之愤慨": {
+      "id": 165,
+      "aliases": [
+        "死里逃生"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "死里逃生",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "护龙之脉动": {
+      "id": 166,
+      "aliases": [
+        "龙乳活性"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "龙乳活性",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "护龙之守护": {
+      "id": 167,
+      "aliases": [
+        "龙都的庇护"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "龙都的庇护",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "前辈之指引": {
+      "id": 168,
+      "aliases": [
+        "探索者之幸运"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "探索者之幸运",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "辟兽之力": {
+      "id": 169,
+      "aliases": [
+        "大力士Ⅰ",
+        "大力士Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "大力士Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "大力士Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "火龙之力": {
+      "id": 170,
+      "aliases": [
+        "灼热化Ⅰ",
+        "灼热化Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "灼热化Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "灼热化Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "暗器蛸之力": {
+      "id": 171,
+      "aliases": [
+        "蛮勇的餐桌Ⅰ",
+        "蛮勇的餐桌Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "蛮勇的餐桌Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "蛮勇的餐桌Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "铠龙之守护": {
+      "id": 172,
+      "aliases": [
+        "无伤重装Ⅰ",
+        "无伤重装Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "无伤重装Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "无伤重装Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "雪狮子王之斗志": {
+      "id": 173,
+      "aliases": [
+        "战嚎Ⅰ",
+        "战嚎Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "战嚎Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "战嚎Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "凶爪龙之力": {
+      "id": 174,
+      "aliases": [
+        "连击强化Ⅰ",
+        "连击强化Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "连击强化Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "连击强化Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "雷颚龙之斗志": {
+      "id": 175,
+      "aliases": [
+        "无穷尽Ⅰ",
+        "无穷尽Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "无穷尽Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "无穷尽Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "波衣龙之守护": {
+      "id": 176,
+      "aliases": [
+        "守护之液纱Ⅰ",
+        "守护之液纱Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "守护之液纱Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "守护之液纱Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "煌雷龙之力": {
+      "id": 177,
+      "aliases": [
+        "万雷轰鸣Ⅰ",
+        "万雷轰鸣Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "万雷轰鸣Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "万雷轰鸣Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "狱焰蛸之反叛": {
+      "id": 178,
+      "aliases": [
+        "恨击Ⅰ",
+        "恨击Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "恨击Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "恨击Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "冻峰龙之反叛": {
+      "id": 179,
+      "aliases": [
+        "束缚反攻Ⅰ",
+        "束缚反攻Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "束缚反攻Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "束缚反攻Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "黑蚀龙之力": {
+      "id": 180,
+      "aliases": [
+        "黑蚀一体Ⅰ",
+        "黑蚀一体Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "黑蚀一体Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "黑蚀一体Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "锁刃龙之饥饿": {
+      "id": 181,
+      "aliases": [
+        "加速再生Ⅰ",
+        "加速再生Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "加速再生Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "加速再生Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "护锁刃龙之命脉": {
+      "id": 182,
+      "aliases": [
+        "破坏冲动Ⅰ",
+        "破坏冲动Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "破坏冲动Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "破坏冲动Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "泡狐龙之力": {
+      "id": 183,
+      "aliases": [
+        "泡沫之舞Ⅰ",
+        "泡沫之舞Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "泡沫之舞Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "泡沫之舞Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "白炽龙之脉动": {
+      "id": 186,
+      "aliases": [
+        "超回复力Ⅰ",
+        "超回复力Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "超回复力Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "超回复力Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "霸主之魂": {
+      "id": 188,
+      "aliases": [
+        "毅力【果断】"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "毅力【果断】",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "花舞祈祷": {
+      "id": 190,
+      "aliases": [
+        "大地之恩惠【花舞】Ⅰ",
+        "大地之恩惠【花舞】Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "大地之恩惠【花舞】Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "大地之恩惠【花舞】Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "拳之极者": {
+      "id": 192,
+      "aliases": [
+        "杀意之波动"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "杀意之波动",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "海龙的涡雷": {
+      "id": 195,
+      "aliases": [
+        "苍雷一闪Ⅰ",
+        "苍雷一闪Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "苍雷一闪Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "苍雷一闪Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "千刃龙的斗志": {
+      "id": 198,
+      "aliases": [
+        "千刃闪身Ⅰ",
+        "千刃闪身Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "千刃闪身Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "千刃闪身Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "祭典巡礼": {
+      "id": 202,
+      "aliases": [
+        "剥取名人"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "剥取名人",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "踊火祈祷": {
+      "id": 204,
+      "aliases": [
+        "大地之恩惠【踊火】Ⅰ",
+        "大地之恩惠【踊火】Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "大地之恩惠【踊火】Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "大地之恩惠【踊火】Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "梦灯祈祷": {
+      "id": 206,
+      "aliases": [
+        "大地之恩惠【梦灯】Ⅰ",
+        "大地之恩惠【梦灯】Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "大地之恩惠【梦灯】Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "大地之恩惠【梦灯】Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "祝谣祈祷": {
+      "id": 208,
+      "aliases": [
+        "大地之恩惠【祝谣】Ⅰ",
+        "大地之恩惠【祝谣】Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "大地之恩惠【祝谣】Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "大地之恩惠【祝谣】Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "荣光盛赞": {
+      "id": 210,
+      "aliases": [
+        "幸运"
+      ],
+      "kind": "group",
+      "thresholds": [
+        {
+          "pieces": 3,
+          "skill": "幸运",
+          "level": 1
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "暗黑骑士之证": {
+      "id": 219,
+      "aliases": [
+        "暗技",
+        "至黑之夜"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "暗技",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "至黑之夜",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "欧米茄共鸣": {
+      "id": 220,
+      "aliases": [
+        "共鸣Ⅰ",
+        "共鸣Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "共鸣Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "共鸣Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    "巨戟龙的默示录": {
+      "id": 222,
+      "aliases": [
+        "宣战呼应Ⅰ",
+        "宣战呼应Ⅱ"
+      ],
+      "kind": "set",
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "宣战呼应Ⅰ",
+          "level": 1
+        },
+        {
+          "pieces": 4,
+          "skill": "宣战呼应Ⅱ",
+          "level": 2
+        }
+      ],
+      "source": "mhdatalab",
+      "verified": true
+    }
+  }
+}

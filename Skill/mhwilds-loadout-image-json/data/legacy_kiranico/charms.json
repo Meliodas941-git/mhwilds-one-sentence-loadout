@@ -1,0 +1,3715 @@
+{
+  "version": "0.2.0",
+  "note": "护石名称与描述技能来自 Kiranico；随机技能、等级、孔位、稀有度、id 需游戏内/Charm Editor/REFramework dump 补全。",
+  "source": "kiranico_zh",
+  "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+  "fetchedAt": "2026-12-24T09:22:34Z",
+  "count": 185,
+  "charms": [
+    {
+      "name": "强走护石Ⅰ",
+      "id": null,
+      "slug": "qiang-zou-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "跑者技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动跑者技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "强走护石Ⅱ",
+      "id": null,
+      "slug": "qiang-zou-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "跑者技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动跑者技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "强走护石Ⅲ",
+      "id": null,
+      "slug": "qiang-zou-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "跑者技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动跑者技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "体术护石Ⅰ",
+      "id": null,
+      "slug": "ti-zhu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "体术技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动体术技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "体术护石Ⅱ",
+      "id": null,
+      "slug": "ti-zhu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "体术技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动体术技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "体术护石Ⅲ",
+      "id": null,
+      "slug": "ti-zhu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "体术技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动体术技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "体术护石Ⅳ",
+      "id": null,
+      "slug": "ti-zhu-hu-shi-iv",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "体术技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动体术技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "体术护石Ⅴ",
+      "id": null,
+      "slug": "ti-zhu-hu-shi-v",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "体术技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动体术技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "纳刀护石Ⅰ",
+      "id": null,
+      "slug": "na-dao-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "纳刀术技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动纳刀术技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "纳刀护石Ⅱ",
+      "id": null,
+      "slug": "na-dao-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "纳刀术技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动纳刀术技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "纳刀护石Ⅲ",
+      "id": null,
+      "slug": "na-dao-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "纳刀术技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动纳刀术技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "挑战护石Ⅰ",
+      "id": null,
+      "slug": "tiao-zhan-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "挑战者技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动挑战者技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "挑战护石Ⅱ",
+      "id": null,
+      "slug": "tiao-zhan-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "挑战者技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动挑战者技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "挑战护石Ⅲ",
+      "id": null,
+      "slug": "tiao-zhan-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "挑战者技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动挑战者技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "无伤护石Ⅰ",
+      "id": null,
+      "slug": "wu-shang-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "无伤技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动无伤技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "无伤护石Ⅱ",
+      "id": null,
+      "slug": "wu-shang-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "无伤技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动无伤技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "无伤护石Ⅲ",
+      "id": null,
+      "slug": "wu-shang-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "无伤技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动无伤技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "暴怒护石Ⅰ",
+      "id": null,
+      "slug": "bao-nu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "怨恨技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动怨恨技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "暴怒护石Ⅱ",
+      "id": null,
+      "slug": "bao-nu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "怨恨技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动怨恨技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "暴怒护石Ⅲ",
+      "id": null,
+      "slug": "bao-nu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "怨恨技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动怨恨技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "痛击护石Ⅰ",
+      "id": null,
+      "slug": "tong-ji-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "弱点特效技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动弱点特效技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "痛击护石Ⅱ",
+      "id": null,
+      "slug": "tong-ji-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "弱点特效技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动弱点特效技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "全开护石Ⅰ",
+      "id": null,
+      "slug": "quan-kai-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "力量解放技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动力量解放技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "全开护石Ⅱ",
+      "id": null,
+      "slug": "quan-kai-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "力量解放技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动力量解放技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "全开护石Ⅲ",
+      "id": null,
+      "slug": "quan-kai-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "力量解放技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动力量解放技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "浑身护石Ⅰ",
+      "id": null,
+      "slug": "hun-shen-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "精神抖擞技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动精神抖擞技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "浑身护石Ⅱ",
+      "id": null,
+      "slug": "hun-shen-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "精神抖擞技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动精神抖擞技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "浑身护石Ⅲ",
+      "id": null,
+      "slug": "hun-shen-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "精神抖擞技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动精神抖擞技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "早气护石Ⅰ",
+      "id": null,
+      "slug": "zao-qi-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "耐力急速回复技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动耐力急速回复技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "早气护石Ⅱ",
+      "id": null,
+      "slug": "zao-qi-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "耐力急速回复技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动耐力急速回复技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "早气护石Ⅲ",
+      "id": null,
+      "slug": "zao-qi-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "耐力急速回复技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动耐力急速回复技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "防御护石Ⅰ",
+      "id": null,
+      "slug": "fang-yu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "防御技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动防御技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "防御护石Ⅱ",
+      "id": null,
+      "slug": "fang-yu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "防御技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动防御技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "防御护石Ⅲ",
+      "id": null,
+      "slug": "fang-yu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "防御技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动防御技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "防御护石Ⅳ",
+      "id": null,
+      "slug": "fang-yu-hu-shi-iv",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "防御技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动防御技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "防御护石Ⅴ",
+      "id": null,
+      "slug": "fang-yu-hu-shi-v",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "防御技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动防御技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "加护护石Ⅰ",
+      "id": null,
+      "slug": "jia-hu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "精灵加护技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动精灵加护技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "加护护石Ⅱ",
+      "id": null,
+      "slug": "jia-hu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "精灵加护技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动精灵加护技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "加护护石Ⅲ",
+      "id": null,
+      "slug": "jia-hu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "精灵加护技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动精灵加护技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "治愈护石Ⅰ",
+      "id": null,
+      "slug": "zhi-yu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "体力回复量提升技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动体力回复量提升技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "治愈护石Ⅱ",
+      "id": null,
+      "slug": "zhi-yu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "体力回复量提升技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动体力回复量提升技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "治愈护石Ⅲ",
+      "id": null,
+      "slug": "zhi-yu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "体力回复量提升技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动体力回复量提升技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "早复护石Ⅰ",
+      "id": null,
+      "slug": "zao-fu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "回复速度技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动回复速度技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "早复护石Ⅱ",
+      "id": null,
+      "slug": "zao-fu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "回复速度技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动回复速度技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "早复护石Ⅲ",
+      "id": null,
+      "slug": "zao-fu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "回复速度技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动回复速度技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "快吃护石Ⅰ",
+      "id": null,
+      "slug": "kuai-chi-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "快吃技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动快吃技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "快吃护石Ⅱ",
+      "id": null,
+      "slug": "kuai-chi-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "快吃技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动快吃技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "快吃护石Ⅲ",
+      "id": null,
+      "slug": "kuai-chi-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "快吃技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动快吃技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耳塞护石Ⅰ",
+      "id": null,
+      "slug": "er-sai-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "耳塞技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动耳塞技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耳塞护石Ⅱ",
+      "id": null,
+      "slug": "er-sai-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "耳塞技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动耳塞技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "防风护石Ⅰ",
+      "id": null,
+      "slug": "fang-feng-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "风压耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动风压耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "防风护石Ⅱ",
+      "id": null,
+      "slug": "fang-feng-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "风压耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动风压耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "防风护石Ⅲ",
+      "id": null,
+      "slug": "fang-feng-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "风压耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动风压耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐震护石Ⅰ",
+      "id": null,
+      "slug": "nai-zhen-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "耐震技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动耐震技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐震护石Ⅱ",
+      "id": null,
+      "slug": "nai-zhen-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "耐震技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动耐震技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐震护石Ⅲ",
+      "id": null,
+      "slug": "nai-zhen-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "耐震技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动耐震技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "回避护石Ⅰ",
+      "id": null,
+      "slug": "hui-bi-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "回避性能技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动回避性能技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "回避护石Ⅱ",
+      "id": null,
+      "slug": "hui-bi-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "回避性能技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动回避性能技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "回避护石Ⅲ",
+      "id": null,
+      "slug": "hui-bi-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "回避性能技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动回避性能技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "回避护石Ⅳ",
+      "id": null,
+      "slug": "hui-bi-hu-shi-iv",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "回避性能技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动回避性能技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "跳跃护石Ⅰ",
+      "id": null,
+      "slug": "tiao-yue-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "回避距离提升技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动回避距离提升技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "跳跃护石Ⅱ",
+      "id": null,
+      "slug": "tiao-yue-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "回避距离提升技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动回避距离提升技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "跳跃护石Ⅲ",
+      "id": null,
+      "slug": "tiao-yue-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "回避距离提升技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动回避距离提升技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐火护石Ⅰ",
+      "id": null,
+      "slug": "nai-huo-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "火耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动火耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐火护石Ⅱ",
+      "id": null,
+      "slug": "nai-huo-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "火耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动火耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐火护石Ⅲ",
+      "id": null,
+      "slug": "nai-huo-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "火耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动火耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐水护石Ⅰ",
+      "id": null,
+      "slug": "nai-shui-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "水耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动水耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐水护石Ⅱ",
+      "id": null,
+      "slug": "nai-shui-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "水耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动水耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐水护石Ⅲ",
+      "id": null,
+      "slug": "nai-shui-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "水耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动水耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐雷护石Ⅰ",
+      "id": null,
+      "slug": "nai-lei-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "雷耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动雷耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐雷护石Ⅱ",
+      "id": null,
+      "slug": "nai-lei-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "雷耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动雷耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐雷护石Ⅲ",
+      "id": null,
+      "slug": "nai-lei-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "雷耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动雷耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐冰护石Ⅰ",
+      "id": null,
+      "slug": "nai-bing-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "冰耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动冰耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐冰护石Ⅱ",
+      "id": null,
+      "slug": "nai-bing-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "冰耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动冰耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐冰护石Ⅲ",
+      "id": null,
+      "slug": "nai-bing-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "冰耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动冰耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐龙护石Ⅰ",
+      "id": null,
+      "slug": "nai-long-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "龙耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动龙耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐龙护石Ⅱ",
+      "id": null,
+      "slug": "nai-long-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "龙耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动龙耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐龙护石Ⅲ",
+      "id": null,
+      "slug": "nai-long-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "龙耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动龙耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐属护石Ⅰ",
+      "id": null,
+      "slug": "nai-shu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "属性异常耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动属性异常耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐属护石Ⅱ",
+      "id": null,
+      "slug": "nai-shu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "属性异常耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动属性异常耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐属护石Ⅲ",
+      "id": null,
+      "slug": "nai-shu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "属性异常耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动属性异常耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐毒护石Ⅰ",
+      "id": null,
+      "slug": "nai-du-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "毒耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动毒耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐毒护石Ⅱ",
+      "id": null,
+      "slug": "nai-du-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "毒耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动毒耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐毒护石Ⅲ",
+      "id": null,
+      "slug": "nai-du-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "毒耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动毒耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐麻护石Ⅰ",
+      "id": null,
+      "slug": "nai-ma-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "麻痹耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动麻痹耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐麻护石Ⅱ",
+      "id": null,
+      "slug": "nai-ma-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "麻痹耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动麻痹耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐麻护石Ⅲ",
+      "id": null,
+      "slug": "nai-ma-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "麻痹耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动麻痹耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐眠护石Ⅰ",
+      "id": null,
+      "slug": "nai-mian-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "睡眠耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动睡眠耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐眠护石Ⅱ",
+      "id": null,
+      "slug": "nai-mian-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "睡眠耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动睡眠耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐眠护石Ⅲ",
+      "id": null,
+      "slug": "nai-mian-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "睡眠耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动睡眠耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐绝护石Ⅰ",
+      "id": null,
+      "slug": "nai-jue-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "昏厥耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动昏厥耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐绝护石Ⅱ",
+      "id": null,
+      "slug": "nai-jue-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "昏厥耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动昏厥耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐绝护石Ⅲ",
+      "id": null,
+      "slug": "nai-jue-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "昏厥耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动昏厥耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐爆护石Ⅰ",
+      "id": null,
+      "slug": "nai-bao-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "爆破异常耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动爆破异常耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐爆护石Ⅱ",
+      "id": null,
+      "slug": "nai-bao-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "爆破异常耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动爆破异常耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐爆护石Ⅲ",
+      "id": null,
+      "slug": "nai-bao-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "爆破异常耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动爆破异常耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "植学护石Ⅰ",
+      "id": null,
+      "slug": "zhi-xue-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "植生学技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动植生学技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "植学护石Ⅱ",
+      "id": null,
+      "slug": "zhi-xue-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "植生学技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动植生学技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "植学护石Ⅲ",
+      "id": null,
+      "slug": "zhi-xue-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "植生学技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动植生学技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "植学护石Ⅳ",
+      "id": null,
+      "slug": "zhi-xue-hu-shi-iv",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "植生学技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动植生学技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "地学护石Ⅰ",
+      "id": null,
+      "slug": "di-xue-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "地质学技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动地质学技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "地学护石Ⅱ",
+      "id": null,
+      "slug": "di-xue-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "地质学技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动地质学技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "地学护石Ⅲ",
+      "id": null,
+      "slug": "di-xue-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "地质学技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动地质学技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "重击护石Ⅰ",
+      "id": null,
+      "slug": "zhong-ji-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "破坏王技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动破坏王技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "重击护石Ⅱ",
+      "id": null,
+      "slug": "zhong-ji-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "破坏王技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动破坏王技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "重击护石Ⅲ",
+      "id": null,
+      "slug": "zhong-ji-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "破坏王技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动破坏王技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "爆师护石Ⅰ",
+      "id": null,
+      "slug": "bao-shi-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "炸弹客技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动炸弹客技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "爆师护石Ⅱ",
+      "id": null,
+      "slug": "bao-shi-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "炸弹客技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动炸弹客技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "爆师护石Ⅲ",
+      "id": null,
+      "slug": "bao-shi-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "炸弹客技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动炸弹客技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "嗜菇护石Ⅰ",
+      "id": null,
+      "slug": "shi-gu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "最爱蘑菇技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动最爱蘑菇技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "嗜菇护石Ⅱ",
+      "id": null,
+      "slug": "shi-gu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "最爱蘑菇技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动最爱蘑菇技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "嗜菇护石Ⅲ",
+      "id": null,
+      "slug": "shi-gu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "最爱蘑菇技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动最爱蘑菇技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "持续护石Ⅰ",
+      "id": null,
+      "slug": "chi-xu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "道具使用强化技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动道具使用强化技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "持续护石Ⅱ",
+      "id": null,
+      "slug": "chi-xu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "道具使用强化技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动道具使用强化技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "持续护石Ⅲ",
+      "id": null,
+      "slug": "chi-xu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "道具使用强化技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动道具使用强化技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "友爱护石Ⅰ",
+      "id": null,
+      "slug": "you-ai-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "广域化技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动广域化技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "友爱护石Ⅱ",
+      "id": null,
+      "slug": "you-ai-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "广域化技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动广域化技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "友爱护石Ⅲ",
+      "id": null,
+      "slug": "you-ai-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "广域化技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动广域化技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "友爱护石Ⅳ",
+      "id": null,
+      "slug": "you-ai-hu-shi-iv",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "广域化技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动广域化技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "友爱护石Ⅴ",
+      "id": null,
+      "slug": "you-ai-hu-shi-v",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "广域化技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动广域化技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "小胃口护石Ⅰ",
+      "id": null,
+      "slug": "xiao-wei-kou-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "满足感技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动满足感技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "小胃口护石Ⅱ",
+      "id": null,
+      "slug": "xiao-wei-kou-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "满足感技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动满足感技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "小胃口护石Ⅲ",
+      "id": null,
+      "slug": "xiao-wei-kou-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "满足感技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动满足感技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "底力护石Ⅰ",
+      "id": null,
+      "slug": "di-li-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "火场怪力技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动火场怪力技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "底力护石Ⅱ",
+      "id": null,
+      "slug": "di-li-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "火场怪力技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动火场怪力技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "底力护石Ⅲ",
+      "id": null,
+      "slug": "di-li-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "火场怪力技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动火场怪力技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "底力护石Ⅳ",
+      "id": null,
+      "slug": "di-li-hu-shi-iv",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "火场怪力技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动火场怪力技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐冲护石Ⅰ",
+      "id": null,
+      "slug": "nai-chong-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "减轻胆怯技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动减轻胆怯技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐冲护石Ⅱ",
+      "id": null,
+      "slug": "nai-chong-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "减轻胆怯技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动减轻胆怯技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐冲护石Ⅲ",
+      "id": null,
+      "slug": "nai-chong-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "减轻胆怯技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动减轻胆怯技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "断食护石Ⅰ",
+      "id": null,
+      "slug": "duan-shi-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "饥饿耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动饥饿耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "断食护石Ⅱ",
+      "id": null,
+      "slug": "duan-shi-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "饥饿耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动饥饿耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "断食护石Ⅲ",
+      "id": null,
+      "slug": "duan-shi-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "饥饿耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动饥饿耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "逆袭护石Ⅰ",
+      "id": null,
+      "slug": "ni-xi-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "逆袭技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动逆袭技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "逆袭护石Ⅱ",
+      "id": null,
+      "slug": "ni-xi-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "逆袭技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动逆袭技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "逆袭护石Ⅲ",
+      "id": null,
+      "slug": "ni-xi-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "逆袭技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动逆袭技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "攻势护石Ⅰ",
+      "id": null,
+      "slug": "gong-shi-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "攻势技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动攻势技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "攻势护石Ⅱ",
+      "id": null,
+      "slug": "gong-shi-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "攻势技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动攻势技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "攻势护石Ⅲ",
+      "id": null,
+      "slug": "gong-shi-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "攻势技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动攻势技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "转福护石Ⅰ",
+      "id": null,
+      "slug": "zhuan-fu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "因祸得福技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动因祸得福技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "转福护石Ⅱ",
+      "id": null,
+      "slug": "zhuan-fu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "因祸得福技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动因祸得福技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "转福护石Ⅲ",
+      "id": null,
+      "slug": "zhuan-fu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "因祸得福技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动因祸得福技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "连击护石Ⅰ",
+      "id": null,
+      "slug": "lian-ji-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "连击技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动连击技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "连击护石Ⅱ",
+      "id": null,
+      "slug": "lian-ji-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "连击技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动连击技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "连击护石Ⅲ",
+      "id": null,
+      "slug": "lian-ji-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "连击技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动连击技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "反攻护石Ⅰ",
+      "id": null,
+      "slug": "fan-gong-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "巧击技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动巧击技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "反攻护石Ⅱ",
+      "id": null,
+      "slug": "fan-gong-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "巧击技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动巧击技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "反攻护石Ⅲ",
+      "id": null,
+      "slug": "fan-gong-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "巧击技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动巧击技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "急袭护石Ⅰ",
+      "id": null,
+      "slug": "ji-xi-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "急袭技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动急袭技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "急袭护石Ⅱ",
+      "id": null,
+      "slug": "ji-xi-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "急袭技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动急袭技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "急袭护石Ⅲ",
+      "id": null,
+      "slug": "ji-xi-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "急袭技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动急袭技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐裂护石Ⅰ",
+      "id": null,
+      "slug": "nai-lie-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "裂伤耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动裂伤耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐裂护石Ⅱ",
+      "id": null,
+      "slug": "nai-lie-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "裂伤耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动裂伤耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐裂护石Ⅲ",
+      "id": null,
+      "slug": "nai-lie-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "裂伤耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动裂伤耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐防护石Ⅰ",
+      "id": null,
+      "slug": "nai-fang-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "防御力下降耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动防御力下降耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐防护石Ⅱ",
+      "id": null,
+      "slug": "nai-fang-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "防御力下降耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动防御力下降耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐防护石Ⅲ",
+      "id": null,
+      "slug": "nai-fang-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "防御力下降耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动防御力下降耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "环境护石Ⅰ",
+      "id": null,
+      "slug": "huan-jing-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "环境利用知识技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动环境利用知识技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "环境护石Ⅱ",
+      "id": null,
+      "slug": "huan-jing-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "环境利用知识技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动环境利用知识技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "环境护石Ⅲ",
+      "id": null,
+      "slug": "huan-jing-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "环境利用知识技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动环境利用知识技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "整备护石Ⅰ",
+      "id": null,
+      "slug": "zheng-bei-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "整备技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动整备技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "整备护石Ⅱ",
+      "id": null,
+      "slug": "zheng-bei-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "整备技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动整备技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "整备护石Ⅲ",
+      "id": null,
+      "slug": "zheng-bei-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "整备技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动整备技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "威吓护石Ⅰ",
+      "id": null,
+      "slug": "wei-xia-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "威吓技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动威吓技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "威吓护石Ⅱ",
+      "id": null,
+      "slug": "wei-xia-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "威吓技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动威吓技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "威吓护石Ⅲ",
+      "id": null,
+      "slug": "wei-xia-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "威吓技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动威吓技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐缚护石Ⅰ",
+      "id": null,
+      "slug": "nai-fu-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "束缚耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动束缚耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐缚护石Ⅱ",
+      "id": null,
+      "slug": "nai-fu-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "束缚耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动束缚耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "耐缚护石Ⅲ",
+      "id": null,
+      "slug": "nai-fu-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "束缚耐性技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动束缚耐性技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "锁刃护石Ⅰ",
+      "id": null,
+      "slug": "suo-ren-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "锁刃刺击技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动锁刃刺击技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "锁刃护石Ⅱ",
+      "id": null,
+      "slug": "suo-ren-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "锁刃刺击技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动锁刃刺击技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "属吸护石Ⅰ",
+      "id": null,
+      "slug": "shu-xi-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "属性吸收技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动属性吸收技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "属吸护石Ⅱ",
+      "id": null,
+      "slug": "shu-xi-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "属性吸收技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动属性吸收技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "属变护石Ⅰ",
+      "id": null,
+      "slug": "shu-bian-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "属性变换技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动属性变换技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "属变护石Ⅱ",
+      "id": null,
+      "slug": "shu-bian-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "属性变换技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动属性变换技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "抗狂护石Ⅰ",
+      "id": null,
+      "slug": "kang-kuang-hu-shi-i",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "无我之境技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动无我之境技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "抗狂护石Ⅱ",
+      "id": null,
+      "slug": "kang-kuang-hu-shi-ii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "无我之境技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动无我之境技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "抗狂护石Ⅲ",
+      "id": null,
+      "slug": "kang-kuang-hu-shi-iii",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "无我之境技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动无我之境技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "希望护石",
+      "id": null,
+      "slug": "xi-wang-hu-shi",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "钻研",
+          "level": null,
+          "levelSource": "unknown"
+        },
+        {
+          "name": "体力回复量提升技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动钻研技能和体力回复量提升技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "整备护石Ⅳ",
+      "id": null,
+      "slug": "zheng-bei-hu-shi-iv",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "整备技能的护身符。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动整备技能的护身符。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "饭团护石",
+      "id": null,
+      "slug": "fan-tuan-hu-shi",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "饭团技能的护身符。（斗技大会任务专用）",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "发动饭团技能的护身符。（斗技大会任务专用）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "不明护石",
+      "id": null,
+      "slug": "bu-ming-hu-shi",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "甚至不知道何时制造出的护石。相传能够激发持有者潜藏的能力。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "甚至不知道何时制造出的护石。相传能够激发持有者潜藏的能力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "史传护石",
+      "id": null,
+      "slug": "shi-chuan-hu-shi",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "记载于古代文献一隅的稀有护石。在它的光芒深处，据说还有更多的历史沉睡其中。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "记载于古代文献一隅的稀有护石。在它的光芒深处，据说还有更多的历史沉睡其中。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "秘史护石",
+      "id": null,
+      "slug": "mi-shi-hu-shi",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "藏有尚未解明的历史真相的护石。相传持有者终将触碰到世界的深渊。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "藏有尚未解明的历史真相的护石。相传持有者终将触碰到世界的深渊。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    {
+      "name": "盛世护石",
+      "id": null,
+      "slug": "sheng-shi-hu-shi",
+      "rarity": null,
+      "skills": [
+        {
+          "name": "刻有曾经繁荣的文明之睿智的护石。相传持有者能够瞥见一部分传说。",
+          "level": null,
+          "levelSource": "unknown"
+        }
+      ],
+      "slots": null,
+      "randomSkills": null,
+      "description": "刻有曾经繁荣的文明之睿智的护石。相传持有者能够瞥见一部分传说。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    }
+  ]
+}

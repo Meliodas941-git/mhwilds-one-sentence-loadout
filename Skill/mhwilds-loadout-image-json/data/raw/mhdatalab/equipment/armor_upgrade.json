@@ -1,0 +1,1748 @@
+{
+  "curves": [
+    {
+      "rarity": 1,
+      "normalMaxLevel": 11,
+      "steps": [
+        {
+          "level": 2,
+          "extraDefense": 2,
+          "totalDefenseGain": 2,
+          "pointCost": 10,
+          "totalPoints": 10,
+          "zennyCost": 40,
+          "totalZenny": 40,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 3,
+          "extraDefense": 2,
+          "totalDefenseGain": 4,
+          "pointCost": 10,
+          "totalPoints": 20,
+          "zennyCost": 40,
+          "totalZenny": 80,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 4,
+          "extraDefense": 2,
+          "totalDefenseGain": 6,
+          "pointCost": 10,
+          "totalPoints": 30,
+          "zennyCost": 40,
+          "totalZenny": 120,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 5,
+          "extraDefense": 2,
+          "totalDefenseGain": 8,
+          "pointCost": 10,
+          "totalPoints": 40,
+          "zennyCost": 40,
+          "totalZenny": 160,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 6,
+          "extraDefense": 2,
+          "totalDefenseGain": 10,
+          "pointCost": 10,
+          "totalPoints": 50,
+          "zennyCost": 40,
+          "totalZenny": 200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 7,
+          "extraDefense": 2,
+          "totalDefenseGain": 12,
+          "pointCost": 10,
+          "totalPoints": 60,
+          "zennyCost": 40,
+          "totalZenny": 240,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 8,
+          "extraDefense": 2,
+          "totalDefenseGain": 14,
+          "pointCost": 10,
+          "totalPoints": 70,
+          "zennyCost": 40,
+          "totalZenny": 280,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 9,
+          "extraDefense": 2,
+          "totalDefenseGain": 16,
+          "pointCost": 20,
+          "totalPoints": 90,
+          "zennyCost": 200,
+          "totalZenny": 480,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        },
+        {
+          "level": 10,
+          "extraDefense": 2,
+          "totalDefenseGain": 18,
+          "pointCost": 20,
+          "totalPoints": 110,
+          "zennyCost": 200,
+          "totalZenny": 680,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        },
+        {
+          "level": 11,
+          "extraDefense": 2,
+          "totalDefenseGain": 20,
+          "pointCost": 20,
+          "totalPoints": 130,
+          "zennyCost": 200,
+          "totalZenny": 880,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        }
+      ]
+    },
+    {
+      "rarity": 2,
+      "normalMaxLevel": 11,
+      "steps": [
+        {
+          "level": 2,
+          "extraDefense": 2,
+          "totalDefenseGain": 2,
+          "pointCost": 10,
+          "totalPoints": 10,
+          "zennyCost": 60,
+          "totalZenny": 60,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 3,
+          "extraDefense": 2,
+          "totalDefenseGain": 4,
+          "pointCost": 10,
+          "totalPoints": 20,
+          "zennyCost": 60,
+          "totalZenny": 120,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 4,
+          "extraDefense": 2,
+          "totalDefenseGain": 6,
+          "pointCost": 10,
+          "totalPoints": 30,
+          "zennyCost": 60,
+          "totalZenny": 180,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 5,
+          "extraDefense": 2,
+          "totalDefenseGain": 8,
+          "pointCost": 10,
+          "totalPoints": 40,
+          "zennyCost": 60,
+          "totalZenny": 240,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 6,
+          "extraDefense": 2,
+          "totalDefenseGain": 10,
+          "pointCost": 10,
+          "totalPoints": 50,
+          "zennyCost": 60,
+          "totalZenny": 300,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 7,
+          "extraDefense": 2,
+          "totalDefenseGain": 12,
+          "pointCost": 10,
+          "totalPoints": 60,
+          "zennyCost": 60,
+          "totalZenny": 360,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 8,
+          "extraDefense": 2,
+          "totalDefenseGain": 14,
+          "pointCost": 10,
+          "totalPoints": 70,
+          "zennyCost": 60,
+          "totalZenny": 420,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 9,
+          "extraDefense": 2,
+          "totalDefenseGain": 16,
+          "pointCost": 20,
+          "totalPoints": 90,
+          "zennyCost": 300,
+          "totalZenny": 720,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        },
+        {
+          "level": 10,
+          "extraDefense": 2,
+          "totalDefenseGain": 18,
+          "pointCost": 20,
+          "totalPoints": 110,
+          "zennyCost": 300,
+          "totalZenny": 1020,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        },
+        {
+          "level": 11,
+          "extraDefense": 2,
+          "totalDefenseGain": 20,
+          "pointCost": 20,
+          "totalPoints": 130,
+          "zennyCost": 300,
+          "totalZenny": 1320,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        }
+      ]
+    },
+    {
+      "rarity": 3,
+      "normalMaxLevel": 9,
+      "steps": [
+        {
+          "level": 2,
+          "extraDefense": 2,
+          "totalDefenseGain": 2,
+          "pointCost": 10,
+          "totalPoints": 10,
+          "zennyCost": 80,
+          "totalZenny": 80,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 3,
+          "extraDefense": 2,
+          "totalDefenseGain": 4,
+          "pointCost": 10,
+          "totalPoints": 20,
+          "zennyCost": 80,
+          "totalZenny": 160,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 4,
+          "extraDefense": 2,
+          "totalDefenseGain": 6,
+          "pointCost": 10,
+          "totalPoints": 30,
+          "zennyCost": 80,
+          "totalZenny": 240,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 5,
+          "extraDefense": 2,
+          "totalDefenseGain": 8,
+          "pointCost": 20,
+          "totalPoints": 50,
+          "zennyCost": 80,
+          "totalZenny": 320,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 6,
+          "extraDefense": 2,
+          "totalDefenseGain": 10,
+          "pointCost": 20,
+          "totalPoints": 70,
+          "zennyCost": 80,
+          "totalZenny": 400,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 7,
+          "extraDefense": 2,
+          "totalDefenseGain": 12,
+          "pointCost": 30,
+          "totalPoints": 100,
+          "zennyCost": 400,
+          "totalZenny": 800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        },
+        {
+          "level": 8,
+          "extraDefense": 2,
+          "totalDefenseGain": 14,
+          "pointCost": 30,
+          "totalPoints": 130,
+          "zennyCost": 400,
+          "totalZenny": 1200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        },
+        {
+          "level": 9,
+          "extraDefense": 2,
+          "totalDefenseGain": 16,
+          "pointCost": 30,
+          "totalPoints": 160,
+          "zennyCost": 400,
+          "totalZenny": 1600,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        }
+      ]
+    },
+    {
+      "rarity": 4,
+      "normalMaxLevel": 8,
+      "steps": [
+        {
+          "level": 2,
+          "extraDefense": 2,
+          "totalDefenseGain": 2,
+          "pointCost": 30,
+          "totalPoints": 30,
+          "zennyCost": 100,
+          "totalZenny": 100,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 3,
+          "extraDefense": 2,
+          "totalDefenseGain": 4,
+          "pointCost": 30,
+          "totalPoints": 60,
+          "zennyCost": 100,
+          "totalZenny": 200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 4,
+          "extraDefense": 2,
+          "totalDefenseGain": 6,
+          "pointCost": 30,
+          "totalPoints": 90,
+          "zennyCost": 100,
+          "totalZenny": 300,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 5,
+          "extraDefense": 2,
+          "totalDefenseGain": 8,
+          "pointCost": 30,
+          "totalPoints": 120,
+          "zennyCost": 100,
+          "totalZenny": 400,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 6,
+          "extraDefense": 2,
+          "totalDefenseGain": 10,
+          "pointCost": 30,
+          "totalPoints": 150,
+          "zennyCost": 100,
+          "totalZenny": 500,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "003260",
+            "name": "上古火炎",
+            "category": "main"
+          }
+        },
+        {
+          "level": 7,
+          "extraDefense": 2,
+          "totalDefenseGain": 12,
+          "pointCost": 200,
+          "totalPoints": 350,
+          "zennyCost": 500,
+          "totalZenny": 1000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        },
+        {
+          "level": 8,
+          "extraDefense": 2,
+          "totalDefenseGain": 14,
+          "pointCost": 200,
+          "totalPoints": 550,
+          "zennyCost": 500,
+          "totalZenny": 1500,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "005390",
+            "name": "怪物猎人",
+            "category": "main"
+          }
+        }
+      ]
+    },
+    {
+      "rarity": 5,
+      "normalMaxLevel": 20,
+      "steps": [
+        {
+          "level": 2,
+          "extraDefense": 2,
+          "totalDefenseGain": 2,
+          "pointCost": 200,
+          "totalPoints": 200,
+          "zennyCost": 800,
+          "totalZenny": 800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 3,
+          "extraDefense": 2,
+          "totalDefenseGain": 4,
+          "pointCost": 200,
+          "totalPoints": 400,
+          "zennyCost": 800,
+          "totalZenny": 1600,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 4,
+          "extraDefense": 2,
+          "totalDefenseGain": 6,
+          "pointCost": 200,
+          "totalPoints": 600,
+          "zennyCost": 800,
+          "totalZenny": 2400,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 5,
+          "extraDefense": 2,
+          "totalDefenseGain": 8,
+          "pointCost": 400,
+          "totalPoints": 1000,
+          "zennyCost": 1600,
+          "totalZenny": 4000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "007030",
+            "name": "沉眠之龙与蔷薇之刺",
+            "category": "main"
+          }
+        },
+        {
+          "level": 6,
+          "extraDefense": 2,
+          "totalDefenseGain": 10,
+          "pointCost": 400,
+          "totalPoints": 1400,
+          "zennyCost": 1600,
+          "totalZenny": 5600,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "007030",
+            "name": "沉眠之龙与蔷薇之刺",
+            "category": "main"
+          }
+        },
+        {
+          "level": 7,
+          "extraDefense": 2,
+          "totalDefenseGain": 12,
+          "pointCost": 400,
+          "totalPoints": 1800,
+          "zennyCost": 1600,
+          "totalZenny": 7200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "007030",
+            "name": "沉眠之龙与蔷薇之刺",
+            "category": "main"
+          }
+        },
+        {
+          "level": 8,
+          "extraDefense": 2,
+          "totalDefenseGain": 14,
+          "pointCost": 2000,
+          "totalPoints": 3800,
+          "zennyCost": 3200,
+          "totalZenny": 10400,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "008050",
+            "name": "冻峰飓风",
+            "category": "main"
+          }
+        },
+        {
+          "level": 9,
+          "extraDefense": 2,
+          "totalDefenseGain": 16,
+          "pointCost": 2000,
+          "totalPoints": 5800,
+          "zennyCost": 3200,
+          "totalZenny": 13600,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "008050",
+            "name": "冻峰飓风",
+            "category": "main"
+          }
+        },
+        {
+          "level": 10,
+          "extraDefense": 2,
+          "totalDefenseGain": 18,
+          "pointCost": 2000,
+          "totalPoints": 7800,
+          "zennyCost": 4800,
+          "totalZenny": 18400,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 11,
+          "extraDefense": 2,
+          "totalDefenseGain": 20,
+          "pointCost": 2000,
+          "totalPoints": 9800,
+          "zennyCost": 4800,
+          "totalZenny": 23200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 12,
+          "extraDefense": 2,
+          "totalDefenseGain": 22,
+          "pointCost": 2000,
+          "totalPoints": 11800,
+          "zennyCost": 8000,
+          "totalZenny": 31200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 13,
+          "extraDefense": 2,
+          "totalDefenseGain": 24,
+          "pointCost": 2000,
+          "totalPoints": 13800,
+          "zennyCost": 8000,
+          "totalZenny": 39200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 14,
+          "extraDefense": 2,
+          "totalDefenseGain": 26,
+          "pointCost": 2000,
+          "totalPoints": 15800,
+          "zennyCost": 8000,
+          "totalZenny": 47200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 15,
+          "extraDefense": 2,
+          "totalDefenseGain": 28,
+          "pointCost": 2000,
+          "totalPoints": 17800,
+          "zennyCost": 8000,
+          "totalZenny": 55200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 16,
+          "extraDefense": 2,
+          "totalDefenseGain": 30,
+          "pointCost": 2000,
+          "totalPoints": 19800,
+          "zennyCost": 8000,
+          "totalZenny": 63200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 17,
+          "extraDefense": 2,
+          "totalDefenseGain": 32,
+          "pointCost": 2000,
+          "totalPoints": 21800,
+          "zennyCost": 8000,
+          "totalZenny": 71200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 18,
+          "extraDefense": 2,
+          "totalDefenseGain": 34,
+          "pointCost": 2000,
+          "totalPoints": 23800,
+          "zennyCost": 8000,
+          "totalZenny": 79200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 19,
+          "extraDefense": 2,
+          "totalDefenseGain": 36,
+          "pointCost": 2000,
+          "totalPoints": 25800,
+          "zennyCost": 8000,
+          "totalZenny": 87200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 20,
+          "extraDefense": 2,
+          "totalDefenseGain": 38,
+          "pointCost": 2000,
+          "totalPoints": 27800,
+          "zennyCost": 8000,
+          "totalZenny": 95200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 21,
+          "extraDefense": 2,
+          "totalDefenseGain": 40,
+          "pointCost": 2000,
+          "totalPoints": 29800,
+          "zennyCost": 8000,
+          "totalZenny": 103200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 22,
+          "extraDefense": 2,
+          "totalDefenseGain": 42,
+          "pointCost": 2000,
+          "totalPoints": 31800,
+          "zennyCost": 0,
+          "totalZenny": 103200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 23,
+          "extraDefense": 2,
+          "totalDefenseGain": 44,
+          "pointCost": 2000,
+          "totalPoints": 33800,
+          "zennyCost": 0,
+          "totalZenny": 103200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 24,
+          "extraDefense": 2,
+          "totalDefenseGain": 46,
+          "pointCost": 2000,
+          "totalPoints": 35800,
+          "zennyCost": 0,
+          "totalZenny": 103200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 25,
+          "extraDefense": 2,
+          "totalDefenseGain": 48,
+          "pointCost": 2000,
+          "totalPoints": 37800,
+          "zennyCost": 0,
+          "totalZenny": 103200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 26,
+          "extraDefense": 2,
+          "totalDefenseGain": 50,
+          "pointCost": 2000,
+          "totalPoints": 39800,
+          "zennyCost": 0,
+          "totalZenny": 103200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 27,
+          "extraDefense": 2,
+          "totalDefenseGain": 52,
+          "pointCost": 2000,
+          "totalPoints": 41800,
+          "zennyCost": 0,
+          "totalZenny": 103200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 28,
+          "extraDefense": 2,
+          "totalDefenseGain": 54,
+          "pointCost": 2000,
+          "totalPoints": 43800,
+          "zennyCost": 0,
+          "totalZenny": 103200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        }
+      ],
+      "specialUpgradeCost": 2000
+    },
+    {
+      "rarity": 6,
+      "normalMaxLevel": 16,
+      "steps": [
+        {
+          "level": 2,
+          "extraDefense": 2,
+          "totalDefenseGain": 2,
+          "pointCost": 400,
+          "totalPoints": 400,
+          "zennyCost": 2400,
+          "totalZenny": 2400,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 3,
+          "extraDefense": 2,
+          "totalDefenseGain": 4,
+          "pointCost": 400,
+          "totalPoints": 800,
+          "zennyCost": 2400,
+          "totalZenny": 4800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 4,
+          "extraDefense": 2,
+          "totalDefenseGain": 6,
+          "pointCost": 400,
+          "totalPoints": 1200,
+          "zennyCost": 2400,
+          "totalZenny": 7200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 5,
+          "extraDefense": 2,
+          "totalDefenseGain": 8,
+          "pointCost": 2000,
+          "totalPoints": 3200,
+          "zennyCost": 4800,
+          "totalZenny": 12000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "008050",
+            "name": "冻峰飓风",
+            "category": "main"
+          }
+        },
+        {
+          "level": 6,
+          "extraDefense": 2,
+          "totalDefenseGain": 10,
+          "pointCost": 2000,
+          "totalPoints": 5200,
+          "zennyCost": 4800,
+          "totalZenny": 16800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "008050",
+            "name": "冻峰飓风",
+            "category": "main"
+          }
+        },
+        {
+          "level": 7,
+          "extraDefense": 2,
+          "totalDefenseGain": 12,
+          "pointCost": 2000,
+          "totalPoints": 7200,
+          "zennyCost": 7200,
+          "totalZenny": 24000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 8,
+          "extraDefense": 2,
+          "totalDefenseGain": 14,
+          "pointCost": 5000,
+          "totalPoints": 12200,
+          "zennyCost": 7200,
+          "totalZenny": 31200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 9,
+          "extraDefense": 2,
+          "totalDefenseGain": 16,
+          "pointCost": 5000,
+          "totalPoints": 17200,
+          "zennyCost": 12000,
+          "totalZenny": 43200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 10,
+          "extraDefense": 2,
+          "totalDefenseGain": 18,
+          "pointCost": 5000,
+          "totalPoints": 22200,
+          "zennyCost": 12000,
+          "totalZenny": 55200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 11,
+          "extraDefense": 2,
+          "totalDefenseGain": 20,
+          "pointCost": 5000,
+          "totalPoints": 27200,
+          "zennyCost": 12000,
+          "totalZenny": 67200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 12,
+          "extraDefense": 2,
+          "totalDefenseGain": 22,
+          "pointCost": 5000,
+          "totalPoints": 32200,
+          "zennyCost": 12000,
+          "totalZenny": 79200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 13,
+          "extraDefense": 2,
+          "totalDefenseGain": 24,
+          "pointCost": 5000,
+          "totalPoints": 37200,
+          "zennyCost": 12000,
+          "totalZenny": 91200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 14,
+          "extraDefense": 2,
+          "totalDefenseGain": 26,
+          "pointCost": 5000,
+          "totalPoints": 42200,
+          "zennyCost": 12000,
+          "totalZenny": 103200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 15,
+          "extraDefense": 2,
+          "totalDefenseGain": 28,
+          "pointCost": 5000,
+          "totalPoints": 47200,
+          "zennyCost": 12000,
+          "totalZenny": 115200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 16,
+          "extraDefense": 2,
+          "totalDefenseGain": 30,
+          "pointCost": 5000,
+          "totalPoints": 52200,
+          "zennyCost": 12000,
+          "totalZenny": 127200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 17,
+          "extraDefense": 2,
+          "totalDefenseGain": 32,
+          "pointCost": 5000,
+          "totalPoints": 57200,
+          "zennyCost": 12000,
+          "totalZenny": 139200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 18,
+          "extraDefense": 2,
+          "totalDefenseGain": 34,
+          "pointCost": 5000,
+          "totalPoints": 62200,
+          "zennyCost": 0,
+          "totalZenny": 139200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 19,
+          "extraDefense": 2,
+          "totalDefenseGain": 36,
+          "pointCost": 5000,
+          "totalPoints": 67200,
+          "zennyCost": 0,
+          "totalZenny": 139200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 20,
+          "extraDefense": 2,
+          "totalDefenseGain": 38,
+          "pointCost": 5000,
+          "totalPoints": 72200,
+          "zennyCost": 0,
+          "totalZenny": 139200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 21,
+          "extraDefense": 2,
+          "totalDefenseGain": 40,
+          "pointCost": 5000,
+          "totalPoints": 77200,
+          "zennyCost": 0,
+          "totalZenny": 139200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 22,
+          "extraDefense": 2,
+          "totalDefenseGain": 42,
+          "pointCost": 5000,
+          "totalPoints": 82200,
+          "zennyCost": 0,
+          "totalZenny": 139200,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        }
+      ],
+      "specialUpgradeCost": 3000
+    },
+    {
+      "rarity": 7,
+      "normalMaxLevel": 11,
+      "steps": [
+        {
+          "level": 2,
+          "extraDefense": 2,
+          "totalDefenseGain": 2,
+          "pointCost": 2000,
+          "totalPoints": 2000,
+          "zennyCost": 6400,
+          "totalZenny": 6400,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 3,
+          "extraDefense": 2,
+          "totalDefenseGain": 4,
+          "pointCost": 2000,
+          "totalPoints": 4000,
+          "zennyCost": 6400,
+          "totalZenny": 12800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 4,
+          "extraDefense": 2,
+          "totalDefenseGain": 6,
+          "pointCost": 2000,
+          "totalPoints": 6000,
+          "zennyCost": 6400,
+          "totalZenny": 19200,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 5,
+          "extraDefense": 2,
+          "totalDefenseGain": 8,
+          "pointCost": 5000,
+          "totalPoints": 11000,
+          "zennyCost": 9600,
+          "totalZenny": 28800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 6,
+          "extraDefense": 2,
+          "totalDefenseGain": 10,
+          "pointCost": 10000,
+          "totalPoints": 21000,
+          "zennyCost": 16000,
+          "totalZenny": 44800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 7,
+          "extraDefense": 2,
+          "totalDefenseGain": 12,
+          "pointCost": 10000,
+          "totalPoints": 31000,
+          "zennyCost": 16000,
+          "totalZenny": 60800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 8,
+          "extraDefense": 2,
+          "totalDefenseGain": 14,
+          "pointCost": 10000,
+          "totalPoints": 41000,
+          "zennyCost": 16000,
+          "totalZenny": 76800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "010115",
+            "name": "狂界",
+            "category": "main"
+          }
+        },
+        {
+          "level": 9,
+          "extraDefense": 2,
+          "totalDefenseGain": 16,
+          "pointCost": 10000,
+          "totalPoints": 51000,
+          "zennyCost": 16000,
+          "totalZenny": 92800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 10,
+          "extraDefense": 2,
+          "totalDefenseGain": 18,
+          "pointCost": 10000,
+          "totalPoints": 61000,
+          "zennyCost": 16000,
+          "totalZenny": 108800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 11,
+          "extraDefense": 2,
+          "totalDefenseGain": 20,
+          "pointCost": 10000,
+          "totalPoints": 71000,
+          "zennyCost": 16000,
+          "totalZenny": 124800,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 12,
+          "extraDefense": 2,
+          "totalDefenseGain": 22,
+          "pointCost": 10000,
+          "totalPoints": 81000,
+          "zennyCost": 16000,
+          "totalZenny": 140800,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 13,
+          "extraDefense": 2,
+          "totalDefenseGain": 24,
+          "pointCost": 10000,
+          "totalPoints": 91000,
+          "zennyCost": 0,
+          "totalZenny": 140800,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 14,
+          "extraDefense": 2,
+          "totalDefenseGain": 26,
+          "pointCost": 10000,
+          "totalPoints": 101000,
+          "zennyCost": 0,
+          "totalZenny": 140800,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 15,
+          "extraDefense": 2,
+          "totalDefenseGain": 28,
+          "pointCost": 10000,
+          "totalPoints": 111000,
+          "zennyCost": 0,
+          "totalZenny": 140800,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 16,
+          "extraDefense": 2,
+          "totalDefenseGain": 30,
+          "pointCost": 10000,
+          "totalPoints": 121000,
+          "zennyCost": 0,
+          "totalZenny": 140800,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        }
+      ],
+      "specialUpgradeCost": 5000
+    },
+    {
+      "rarity": 8,
+      "normalMaxLevel": 10,
+      "steps": [
+        {
+          "level": 2,
+          "extraDefense": 2,
+          "totalDefenseGain": 2,
+          "pointCost": 5000,
+          "totalPoints": 5000,
+          "zennyCost": 12000,
+          "totalZenny": 12000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 3,
+          "extraDefense": 2,
+          "totalDefenseGain": 4,
+          "pointCost": 5000,
+          "totalPoints": 10000,
+          "zennyCost": 12000,
+          "totalZenny": 24000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 4,
+          "extraDefense": 2,
+          "totalDefenseGain": 6,
+          "pointCost": 5000,
+          "totalPoints": 15000,
+          "zennyCost": 12000,
+          "totalZenny": 36000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "002170",
+            "name": "赤诚所向",
+            "category": "main"
+          }
+        },
+        {
+          "level": 5,
+          "extraDefense": 2,
+          "totalDefenseGain": 8,
+          "pointCost": 10000,
+          "totalPoints": 25000,
+          "zennyCost": 20000,
+          "totalZenny": 56000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 6,
+          "extraDefense": 2,
+          "totalDefenseGain": 10,
+          "pointCost": 10000,
+          "totalPoints": 35000,
+          "zennyCost": 20000,
+          "totalZenny": 76000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 7,
+          "extraDefense": 2,
+          "totalDefenseGain": 12,
+          "pointCost": 10000,
+          "totalPoints": 45000,
+          "zennyCost": 20000,
+          "totalZenny": 96000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 8,
+          "extraDefense": 2,
+          "totalDefenseGain": 14,
+          "pointCost": 10000,
+          "totalPoints": 55000,
+          "zennyCost": 20000,
+          "totalZenny": 116000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 9,
+          "extraDefense": 2,
+          "totalDefenseGain": 16,
+          "pointCost": 10000,
+          "totalPoints": 65000,
+          "zennyCost": 20000,
+          "totalZenny": 136000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 10,
+          "extraDefense": 2,
+          "totalDefenseGain": 18,
+          "pointCost": 10000,
+          "totalPoints": 75000,
+          "zennyCost": 20000,
+          "totalZenny": 156000,
+          "isSpecialUpgrade": false,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 11,
+          "extraDefense": 2,
+          "totalDefenseGain": 20,
+          "pointCost": 10000,
+          "totalPoints": 85000,
+          "zennyCost": 20000,
+          "totalZenny": 176000,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 12,
+          "extraDefense": 2,
+          "totalDefenseGain": 22,
+          "pointCost": 10000,
+          "totalPoints": 95000,
+          "zennyCost": 0,
+          "totalZenny": 176000,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 13,
+          "extraDefense": 2,
+          "totalDefenseGain": 24,
+          "pointCost": 10000,
+          "totalPoints": 105000,
+          "zennyCost": 0,
+          "totalZenny": 176000,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        },
+        {
+          "level": 14,
+          "extraDefense": 2,
+          "totalDefenseGain": 26,
+          "pointCost": 10000,
+          "totalPoints": 115000,
+          "zennyCost": 0,
+          "totalZenny": 176000,
+          "isSpecialUpgrade": true,
+          "mission": {
+            "id": "011125",
+            "name": "行之所往",
+            "category": "main"
+          }
+        }
+      ],
+      "specialUpgradeCost": 8000
+    }
+  ],
+  "materials": [
+    {
+      "itemId": 622,
+      "name": "铠玉",
+      "points": 10
+    },
+    {
+      "itemId": 623,
+      "name": "上铠玉",
+      "points": 50
+    },
+    {
+      "itemId": 624,
+      "name": "尖铠玉",
+      "points": 200
+    },
+    {
+      "itemId": 625,
+      "name": "坚铠玉",
+      "points": 1000
+    },
+    {
+      "itemId": 654,
+      "name": "重铠玉",
+      "points": 5000
+    }
+  ]
+}

@@ -1,0 +1,7196 @@
+[
+  {
+    "id": 1,
+    "name": "希望大剑Ⅰ",
+    "description": "为调查东部地区而特别制作的大剑。巨大的刀刃挥出全力一击，横扫四合。",
+    "modelImageId": 1,
+    "rarity": 1,
+    "attack": 90,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        60,
+        60,
+        50,
+        30,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        60,
+        60,
+        50,
+        80,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftRecipe": {
+      "materials": [],
+      "zenny": 200
+    },
+    "craftUnlockConditions": {},
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 2,
+    "name": "希望大剑Ⅱ",
+    "description": "为调查东部地区而特别制作的大剑。巨大的刀刃挥出全力一击，横扫四合。",
+    "modelImageId": 1,
+    "rarity": 1,
+    "attack": 100,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        60,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        60,
+        90,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 53,
+          "name": "铁矿石",
+          "quantity": 2
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {},
+    "isFinal": false
+  },
+  {
+    "id": 3,
+    "name": "希望大剑Ⅲ",
+    "description": "为调查东部地区而特别制作的大剑。巨大的刀刃挥出全力一击，横扫四合。",
+    "modelImageId": 1,
+    "rarity": 3,
+    "attack": 130,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        80,
+        60,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        80,
+        110,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 55,
+          "name": "辉龙石",
+          "quantity": 3
+        },
+        {
+          "itemId": 54,
+          "name": "燕雀石",
+          "quantity": 2
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "002180",
+        "name": "赤诚所向",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 4,
+    "name": "希望大剑Ⅳ",
+    "description": "为调查东部地区而特别制作的大剑。巨大的刀刃挥出全力一击，横扫四合。",
+    "modelImageId": 1,
+    "rarity": 5,
+    "attack": 160,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        90,
+        70,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        90,
+        70,
+        80,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 56,
+          "name": "灵鹤石",
+          "quantity": 4
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 5,
+    "name": "希望大剑Ⅴ",
+    "description": "为调查东部地区而特别制作的大剑。巨大的刀刃挥出全力一击，横扫四合。",
+    "modelImageId": 1,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        80,
+        70,
+        60,
+        30,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        80,
+        70,
+        60,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 582,
+          "name": "白鸠石",
+          "quantity": 5
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "008055",
+        "name": "冻峰飓风",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 76,
+    "name": "期冀大剑",
+    "description": "通过实地调查而改良的希望大剑。其全力之一击，将开辟通往希望之路。",
+    "modelImageId": 1,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        80,
+        60,
+        40,
+        60,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        80,
+        60,
+        40,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 28,
+    "name": "白炎翼剑Ⅰ",
+    "description": "以护火龙素材制作的大剑。能带给持有者如熊熊烈火一般绝不屈服的斗志。",
+    "modelImageId": 28,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 28,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        100,
+        60,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        100,
+        60,
+        90,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 31,
+        "name": "达人艺",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 400,
+          "name": "护火龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 402,
+          "name": "护火龙的翼膜",
+          "quantity": 2
+        },
+        {
+          "itemId": 593,
+          "name": "火炎袋",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 29,
+    "name": "白炎翼剑Ⅱ",
+    "description": "以护火龙素材制作的大剑。能带给持有者如熊熊烈火一般绝不屈服的斗志。",
+    "modelImageId": 28,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 34,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        120,
+        50,
+        40,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        120,
+        50,
+        40,
+        60,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 31,
+        "name": "达人艺",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 410,
+          "name": "护火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 408,
+          "name": "护火龙的翼",
+          "quantity": 5
+        },
+        {
+          "itemId": 706,
+          "name": "护火龙的逆鳞",
+          "quantity": 1
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 410,
+        "name": "护火龙狩猎证 S"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 30,
+    "name": "龙翼白炎剑",
+    "description": "强化后的白炎翼剑。在皓白之力的涌流中，可以感受到高贵的王者之魂。",
+    "modelImageId": 28,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 40,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        150,
+        50,
+        40,
+        40,
+        20,
+        0
+      ],
+      "full": [
+        50,
+        150,
+        50,
+        40,
+        40,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 31,
+        "name": "达人艺",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 407,
+          "name": "护火龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 705,
+          "name": "护火龙的红玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 455,
+          "name": "护龙的上等鳞",
+          "quantity": 6
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 22,
+    "name": "破坏者大剑Ⅰ",
+    "description": "为了让新手容易驾驭而经过改良的铁制大剑。由于机动性佳，有许多爱好者。",
+    "modelImageId": 22,
+    "rarity": 2,
+    "attack": 120,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        40,
+        90,
+        20,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        40,
+        90,
+        70,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 54,
+          "name": "燕雀石",
+          "quantity": 1
+        },
+        {
+          "itemId": 57,
+          "name": "大地结晶",
+          "quantity": 2
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "001075",
+        "name": "前往森林",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 23,
+    "name": "破坏者大剑Ⅱ",
+    "description": "为了让新手容易驾驭而经过改良的铁制大剑。由于机动性佳，有许多爱好者。",
+    "modelImageId": 22,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        90,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        90,
+        100,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 578,
+          "name": "光水晶",
+          "quantity": 1
+        },
+        {
+          "itemId": 583,
+          "name": "结冰金属",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004270",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 24,
+    "name": "破坏者大剑Ⅲ",
+    "description": "为了让新手容易驾驭而经过改良的铁制大剑。由于机动性佳，有许多爱好者。",
+    "modelImageId": 22,
+    "rarity": 6,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        90,
+        60,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        90,
+        60,
+        80,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 582,
+          "name": "白鸠石",
+          "quantity": 4
+        },
+        {
+          "itemId": 698,
+          "name": "雪光金属",
+          "quantity": 3
+        },
+        {
+          "itemId": 655,
+          "name": "尖龙骨",
+          "quantity": 3
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 25,
+    "name": "藏钩大剑",
+    "description": "钢制大剑，剑身藏有巨大的钩状刀刃，平时收纳在剑身之中，拔刀时则会伸展而出。",
+    "modelImageId": 25,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        90,
+        70,
+        50,
+        30,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        90,
+        70,
+        50,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 579,
+          "name": "璀璨水晶",
+          "quantity": 1
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 26,
+    "name": "冻峰金属剑Ⅰ",
+    "description": "以冻峰龙素材制作的大剑。巨大的双刃释放出的强大寒气，连周围的空气也会被冻结。",
+    "modelImageId": 26,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 55,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        40,
+        50,
+        100,
+        100,
+        20,
+        0
+      ],
+      "full": [
+        40,
+        40,
+        50,
+        100,
+        100,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 425,
+          "name": "冻峰龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 422,
+          "name": "冻峰龙的尖爪",
+          "quantity": 5
+        },
+        {
+          "itemId": 421,
+          "name": "冻峰龙的冻凝壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 707,
+          "name": "冻峰龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "008055",
+        "name": "冻峰飓风",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 27,
+    "name": "断崖金属剑",
+    "description": "冻峰金属剑的强化版。自冻峰龙的庞大身躯诞生的这把巨剑，甚至能斩断山岭，劈出断崖。",
+    "modelImageId": 26,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 60,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        40,
+        50,
+        80,
+        110,
+        30,
+        0
+      ],
+      "full": [
+        40,
+        40,
+        50,
+        80,
+        110,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 423,
+          "name": "冻峰龙的层角",
+          "quantity": 4
+        },
+        {
+          "itemId": 420,
+          "name": "冻峰龙的坚壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 424,
+          "name": "冻峰龙的冰玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 15,
+    "name": "炎尾大剑Ⅰ",
+    "description": "使用炎尾龙素材制作的大剑。内置特殊装置，只需用力握住剑柄，剑身就会燃起火焰。",
+    "modelImageId": 15,
+    "rarity": 1,
+    "attack": 100,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 14,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        70,
+        10,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        70,
+        60,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 88,
+          "name": "炎尾龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 299,
+          "name": "炎尾龙的引火液",
+          "quantity": 2
+        },
+        {
+          "itemId": 90,
+          "name": "炎尾龙的头冠",
+          "quantity": 1
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0153_00_0",
+        "name": "炎尾龙"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 16,
+    "name": "炎尾大剑Ⅱ",
+    "description": "使用炎尾龙素材制作的大剑。内置特殊装置，只需用力握住剑柄，剑身就会燃起火焰。",
+    "modelImageId": 15,
+    "rarity": 3,
+    "attack": 140,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 18,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        80,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        80,
+        90,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 580,
+          "name": "红莲石",
+          "quantity": 1
+        },
+        {
+          "itemId": 91,
+          "name": "炎尾龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 55,
+          "name": "辉龙石",
+          "quantity": 1
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0155_00_0",
+        "name": "沼喷龙"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 17,
+    "name": "炎尾大剑Ⅲ",
+    "description": "使用炎尾龙素材制作的大剑。内置特殊装置，只需用力握住剑柄，剑身就会燃起火焰。",
+    "modelImageId": 15,
+    "rarity": 5,
+    "attack": 170,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 23,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        80,
+        80,
+        60,
+        10,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        80,
+        80,
+        60,
+        60,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 305,
+          "name": "炎尾龙狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 303,
+          "name": "炎尾龙的浓引火液",
+          "quantity": 10
+        },
+        {
+          "itemId": 304,
+          "name": "炎尾龙的大头冠",
+          "quantity": 6
+        }
+      ],
+      "zenny": 8000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 305,
+          "name": "炎尾龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 303,
+          "name": "炎尾龙的浓引火液",
+          "quantity": 5
+        },
+        {
+          "itemId": 304,
+          "name": "炎尾龙的大头冠",
+          "quantity": 3
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 18,
+    "name": "炎尾大剑Ⅳ",
+    "description": "使用炎尾龙素材制作的大剑。内置特殊装置，只需用力握住剑柄，剑身就会燃起火焰。",
+    "modelImageId": 15,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 27,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        80,
+        100,
+        80,
+        20,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        80,
+        100,
+        80,
+        70,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 389,
+          "name": "狱焰蛸狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 302,
+          "name": "炎尾龙的上等皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 594,
+          "name": "爆炎袋",
+          "quantity": 5
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 389,
+        "name": "狱焰蛸狩猎证 S"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 19,
+    "name": "火种炎尾大剑",
+    "description": "强化后的炎尾龙之剑。萦绕着火焰的巨大剑身释放出全力一击，连大气也为之焦灼。",
+    "modelImageId": 19,
+    "rarity": 8,
+    "attack": 240,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        70,
+        100,
+        80,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        60,
+        70,
+        100,
+        80,
+        90,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 301,
+          "name": "炎尾龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 388,
+          "name": "狱焰蛸的炎玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 65,
+    "name": "麻痹大剑Ⅰ",
+    "description": "漆黑的剑身格外引人注目。造成这种色彩的原因，乃是为了方便麻痹毒浸润而在其表面进行的加工。",
+    "modelImageId": 65,
+    "rarity": 1,
+    "attack": 90,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        130,
+        0,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 273,
+          "name": "刺花蜘蛛的甲壳",
+          "quantity": 3
+        },
+        {
+          "itemId": 603,
+          "name": "刺花蜘蛛的粘液",
+          "quantity": 2
+        },
+        {
+          "itemId": 274,
+          "name": "刺花蜘蛛的爪",
+          "quantity": 1
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0154_00_0",
+        "name": "刺花蜘蛛"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 66,
+    "name": "麻痹大剑Ⅱ",
+    "description": "漆黑的剑身格外引人注目。造成这种色彩的原因，乃是为了方便麻痹毒浸润而在其表面进行的加工。",
+    "modelImageId": 65,
+    "rarity": 3,
+    "attack": 120,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 31,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        60,
+        80,
+        100,
+        10,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        60,
+        80,
+        100,
+        60,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 515,
+          "name": "影蜘蛛的爪",
+          "quantity": 1
+        },
+        {
+          "itemId": 277,
+          "name": "刺花蜘蛛的绒毛",
+          "quantity": 3
+        },
+        {
+          "itemId": 275,
+          "name": "刺花蜘蛛的尾棘",
+          "quantity": 1
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0070_00_0",
+        "name": "影蜘蛛"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 67,
+    "name": "麻痹大剑Ⅲ",
+    "description": "漆黑的剑身格外引人注目。造成这种色彩的原因，乃是为了方便麻痹毒浸润而在其表面进行的加工。",
+    "modelImageId": 65,
+    "rarity": 5,
+    "attack": 150,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 41,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        80,
+        100,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        80,
+        100,
+        100,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 310,
+          "name": "刺花蜘蛛狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 604,
+          "name": "刺花蜘蛛的浓粘液",
+          "quantity": 5
+        },
+        {
+          "itemId": 308,
+          "name": "刺花蜘蛛的锐爪",
+          "quantity": 3
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 68,
+    "name": "麻痹大剑Ⅳ",
+    "description": "漆黑的剑身格外引人注目。造成这种色彩的原因，乃是为了方便麻痹毒浸润而在其表面进行的加工。",
+    "modelImageId": 65,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 47,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        80,
+        100,
+        10,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        80,
+        100,
+        30,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 3
+        },
+        {
+          "itemId": 306,
+          "name": "刺花蜘蛛的上等绒毛",
+          "quantity": 6
+        },
+        {
+          "itemId": 309,
+          "name": "刺花蜘蛛的上等尾棘",
+          "quantity": 4
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 656,
+        "name": "坚龙骨"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 69,
+    "name": "黑痹大剑",
+    "description": "强化版麻痹大剑。黑色蔷薇的花语是“永远的憎恶”。刀刃寄宿着憎恨，能带来永恒的麻痹。",
+    "modelImageId": 65,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 50,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        100,
+        110,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        100,
+        110,
+        30,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 307,
+          "name": "刺花蜘蛛的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 490,
+          "name": "怪物浓液",
+          "quantity": 4
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 39,
+    "name": "骨刃Ⅰ",
+    "description": "以怪物之骨为素材的大剑。拥有着专门摧毁猎物的构造。",
+    "modelImageId": 39,
+    "rarity": 1,
+    "attack": 110,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        100,
+        50,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        100,
+        90,
+        10,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        40,
+        10
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 58,
+          "name": "谜之骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": {},
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 40,
+    "name": "骨刃Ⅱ",
+    "description": "以怪物之骨为素材的大剑。拥有着专门摧毁猎物的构造。",
+    "modelImageId": 39,
+    "rarity": 2,
+    "attack": 130,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        100,
+        30,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 59,
+          "name": "硬质骨头",
+          "quantity": 2
+        },
+        {
+          "itemId": 489,
+          "name": "怪物体液",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "001075",
+        "name": "前往森林",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 41,
+    "name": "骨刃Ⅲ",
+    "description": "以怪物之骨为素材的大剑。拥有着专门摧毁猎物的构造。",
+    "modelImageId": 39,
+    "rarity": 4,
+    "attack": 170,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        90,
+        100,
+        10,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        90,
+        100,
+        60,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004270",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 42,
+    "name": "骨刃Ⅳ",
+    "description": "以怪物之骨为素材的大剑。拥有着专门摧毁猎物的构造。",
+    "modelImageId": 39,
+    "rarity": 6,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        90,
+        80,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        90,
+        130,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 658,
+          "name": "坚固的巨骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 61,
+          "name": "粗兽骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 43,
+    "name": "斩骨大剑",
+    "description": "选用更加优质的骨素材强化的骨刃。锋利度比铁略有不足，但破坏力不减。",
+    "modelImageId": 39,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        80,
+        60,
+        80,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        80,
+        60,
+        130,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 5
+        },
+        {
+          "itemId": 62,
+          "name": "古老龙骨",
+          "quantity": 1
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 44,
+    "name": "狱焰大剑Ⅰ",
+    "description": "能够感受到狱焰蛸力量的大剑。面对这无情劈砍的巨物，怯懦者顷刻间就会沦为猎物。",
+    "modelImageId": 44,
+    "rarity": 4,
+    "attack": 170,
+    "affinity": -15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 27,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        20,
+        100,
+        30,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        20,
+        100,
+        80,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      },
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 376,
+          "name": "狱焰蛸的皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 377,
+          "name": "狱焰蛸的棘",
+          "quantity": 2
+        },
+        {
+          "itemId": 380,
+          "name": "狱焰蛸的油膜",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0158_00_0",
+        "name": "狱焰蛸"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 45,
+    "name": "狱焰大剑Ⅱ",
+    "description": "能够感受到狱焰蛸力量的大剑。面对这无情劈砍的巨物，怯懦者顷刻间就会沦为猎物。",
+    "modelImageId": 44,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": -15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 37,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        20,
+        120,
+        70,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        20,
+        120,
+        70,
+        90,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 389,
+          "name": "狱焰蛸狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 384,
+          "name": "狱焰蛸的上等棘",
+          "quantity": 5
+        },
+        {
+          "itemId": 387,
+          "name": "狱焰蛸的浓油膜",
+          "quantity": 4
+        },
+        {
+          "itemId": 381,
+          "name": "狱焰蛸的髓液",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 389,
+        "name": "狱焰蛸狩猎证 S"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 46,
+    "name": "恶蛸狱焰大剑",
+    "description": "狱焰蛸之剑的强化形态。宛若执掌了生杀予夺之权的炼狱君主，令对手不由怀疑自己是否遭遇了恶魔。",
+    "modelImageId": 44,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": -15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 40,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        20,
+        120,
+        50,
+        50,
+        10,
+        0
+      ],
+      "full": [
+        100,
+        20,
+        120,
+        50,
+        50,
+        60,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 386,
+          "name": "狱焰蛸的暴触手",
+          "quantity": 6
+        },
+        {
+          "itemId": 385,
+          "name": "狱焰蛸的尖角",
+          "quantity": 4
+        },
+        {
+          "itemId": 388,
+          "name": "狱焰蛸的炎玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 33,
+    "name": "影蜘蛛巨剑Ⅰ",
+    "description": "凭借影蜘蛛素材的特殊性质，造就出了这把超越工房技术水平的最先进大剑。",
+    "modelImageId": 33,
+    "rarity": 3,
+    "attack": 120,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "sleep",
+        "value": 21,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        70,
+        70,
+        30,
+        80,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        70,
+        30,
+        130,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 1
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 513,
+          "name": "影蜘蛛的甲壳",
+          "quantity": 3
+        },
+        {
+          "itemId": 515,
+          "name": "影蜘蛛的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 605,
+          "name": "睡眠袋",
+          "quantity": 1
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0070_00_0",
+        "name": "影蜘蛛"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 34,
+    "name": "影蜘蛛巨剑Ⅱ",
+    "description": "凭借影蜘蛛素材的特殊性质，造就出了这把超越工房技术水平的最先进大剑。",
+    "modelImageId": 33,
+    "rarity": 5,
+    "attack": 150,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "sleep",
+        "value": 31,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        70,
+        30,
+        100,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        70,
+        30,
+        100,
+        80,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 1
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 521,
+          "name": "影蜘蛛狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 519,
+          "name": "影蜘蛛的锐爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 606,
+          "name": "昏睡袋",
+          "quantity": 6
+        }
+      ],
+      "zenny": 10000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 521,
+          "name": "影蜘蛛狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 519,
+          "name": "影蜘蛛的锐爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 606,
+          "name": "昏睡袋",
+          "quantity": 3
+        }
+      ],
+      "zenny": 5000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 521,
+        "name": "影蜘蛛狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 521,
+        "name": "影蜘蛛狩猎证 S"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 35,
+    "name": "影蜘蛛巨剑Ⅲ",
+    "description": "凭借影蜘蛛素材的特殊性质，造就出了这把超越工房技术水平的最先进大剑。",
+    "modelImageId": 33,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "sleep",
+        "value": 37,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        70,
+        30,
+        90,
+        60,
+        30,
+        0
+      ],
+      "full": [
+        70,
+        70,
+        30,
+        90,
+        60,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 2
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 425,
+          "name": "冻峰龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 520,
+          "name": "影蜘蛛的上等棘",
+          "quantity": 5
+        },
+        {
+          "itemId": 480,
+          "name": "影蜘蛛的坚钳角",
+          "quantity": 2
+        },
+        {
+          "itemId": 490,
+          "name": "怪物浓液",
+          "quantity": 3
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 425,
+        "name": "冻峰龙狩猎证 S"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 36,
+    "name": "影蜘蛛狂刃",
+    "description": "影蜘蛛巨剑的强化型。除了能够以大剑的重量斩击外，也拥有足以斩裂目标的锋利度。",
+    "modelImageId": 33,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "sleep",
+        "value": 40,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        70,
+        30,
+        60,
+        40,
+        80,
+        0
+      ],
+      "full": [
+        70,
+        70,
+        30,
+        60,
+        40,
+        130,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 2
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 518,
+          "name": "影蜘蛛的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 12,
+    "name": "虚无大剑Ⅰ",
+    "description": "使用暗器蛸素材制作的大剑。奇特的纹样与曲线让对手无法正确判断距离，令人称奇。",
+    "modelImageId": 12,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 20,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        20,
+        110,
+        70,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        20,
+        110,
+        70,
+        100,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 440,
+          "name": "暗器蛸的皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 443,
+          "name": "暗器蛸的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 444,
+          "name": "暗器蛸的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0163_00_0",
+        "name": "暗器蛸"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 13,
+    "name": "虚无大剑Ⅱ",
+    "description": "使用暗器蛸素材制作的大剑。奇特的纹样与曲线让对手无法正确判断距离，令人称奇。",
+    "modelImageId": 12,
+    "rarity": 6,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 26,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        20,
+        110,
+        70,
+        70,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        20,
+        110,
+        70,
+        70,
+        80,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 298,
+          "name": "暗器蛸狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 450,
+          "name": "暗器蛸的尖爪",
+          "quantity": 12
+        },
+        {
+          "itemId": 451,
+          "name": "暗器蛸的锐牙",
+          "quantity": 8
+        },
+        {
+          "itemId": 445,
+          "name": "暗器蛸的髓液",
+          "quantity": 2
+        }
+      ],
+      "zenny": 20000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 298,
+          "name": "暗器蛸狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 450,
+          "name": "暗器蛸的尖爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 451,
+          "name": "暗器蛸的锐牙",
+          "quantity": 4
+        },
+        {
+          "itemId": 445,
+          "name": "暗器蛸的髓液",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 298,
+        "name": "暗器蛸狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 298,
+        "name": "暗器蛸狩猎证 S"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 14,
+    "name": "普林西普之暗大剑",
+    "description": "虚无大剑的强化版。两边刃锋上的不规则凹凸会在切开的皮肤上留下惨烈伤痕。",
+    "modelImageId": 12,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        20,
+        110,
+        50,
+        50,
+        70,
+        50,
+        0
+      ],
+      "full": [
+        20,
+        110,
+        50,
+        50,
+        70,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 448,
+          "name": "黄金硬角质",
+          "quantity": 6
+        },
+        {
+          "itemId": 449,
+          "name": "暗器蛸的上等触手",
+          "quantity": 4
+        },
+        {
+          "itemId": 452,
+          "name": "暗器蛸的暗玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 50,
+    "name": "辟豪剑Ⅰ",
+    "description": "使用辟兽素材削制而成的大剑。以厚重的剑身发出的斩击足以砍倒挡在面前的一切障碍。",
+    "modelImageId": 50,
+    "rarity": 2,
+    "attack": 140,
+    "affinity": -10,
+    "defense": 20,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        90,
+        60,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        90,
+        80,
+        30,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 34,
+          "name": "辟兽的毛",
+          "quantity": 3
+        },
+        {
+          "itemId": 35,
+          "name": "辟兽的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 36,
+          "name": "辟兽的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0150_00_0",
+        "name": "辟兽"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 51,
+    "name": "辟豪剑Ⅱ",
+    "description": "使用辟兽素材削制而成的大剑。以厚重的剑身发出的斩击足以砍倒挡在面前的一切障碍。",
+    "modelImageId": 50,
+    "rarity": 4,
+    "attack": 180,
+    "affinity": -10,
+    "defense": 20,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        90,
+        80,
+        10,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        90,
+        80,
+        60,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 392,
+          "name": "护辟兽的爪",
+          "quantity": 1
+        },
+        {
+          "itemId": 33,
+          "name": "辟兽的皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 52,
+    "name": "辟豪剑Ⅲ",
+    "description": "使用辟兽素材削制而成的大剑。以厚重的剑身发出的斩击足以砍倒挡在面前的一切障碍。",
+    "modelImageId": 50,
+    "rarity": 6,
+    "attack": 210,
+    "affinity": -10,
+    "defense": 20,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        100,
+        140,
+        50,
+        10,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        100,
+        140,
+        50,
+        60,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 321,
+          "name": "辟兽狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 319,
+          "name": "辟兽的锐爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 320,
+          "name": "辟兽的锐牙",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 321,
+        "name": "辟兽狩猎证 S"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 80,
+    "name": "檀君辟豪剑",
+    "description": "面对强化版的辟豪剑，对手唯有战栗。这把大剑会将弱者与绝望一同吞噬。",
+    "modelImageId": 80,
+    "rarity": 8,
+    "attack": 240,
+    "affinity": -10,
+    "defense": 20,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        100,
+        130,
+        50,
+        20,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        100,
+        130,
+        50,
+        30,
+        40,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 318,
+          "name": "辟兽的上等皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 58,
+    "name": "护锁刃大剑Ⅰ",
+    "description": "以护锁刃龙的素材制作的大剑。不可思议的力量从剑柄传来，令一切扑面而来的恐惧烟消云散。",
+    "modelImageId": 58,
+    "rarity": 4,
+    "attack": 170,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 20,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        50,
+        90,
+        10,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        50,
+        90,
+        60,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 454,
+          "name": "护龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 664,
+          "name": "护龙的毛皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 607,
+          "name": "护龙的血",
+          "quantity": 1
+        },
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_50_0",
+        "name": "护锁刃龙"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 59,
+    "name": "护锁刃大剑Ⅱ",
+    "description": "以护锁刃龙的素材制作的大剑。不可思议的力量从剑柄传来，令一切扑面而来的恐惧烟消云散。",
+    "modelImageId": 58,
+    "rarity": 6,
+    "attack": 210,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 26,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        80,
+        90,
+        30,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        80,
+        90,
+        50,
+        30,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 455,
+          "name": "护龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 665,
+          "name": "护龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 3
+        },
+        {
+          "itemId": 62,
+          "name": "古老龙骨",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 60,
+    "name": "护锁刃大剑·兰马洛克",
+    "description": "强化后的护锁刃大剑。无畏之人已无回头之路，仅是全心全力挥剑杀敌。",
+    "modelImageId": 58,
+    "rarity": 8,
+    "attack": 240,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        90,
+        50,
+        80,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        90,
+        50,
+        80,
+        50,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 463,
+          "name": "无情锁刃甲",
+          "quantity": 4
+        },
+        {
+          "itemId": 456,
+          "name": "锁刃龙的尾巴",
+          "quantity": 2
+        },
+        {
+          "itemId": 465,
+          "name": "锁刃龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 61,
+    "name": "锁刃大剑Ⅰ",
+    "description": "使用锁刃龙素材制作的大剑。这把古剑曾为武艺高超，立下无数功勋的骑士所使用。",
+    "modelImageId": 61,
+    "rarity": 7,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 47,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        50,
+        120,
+        70,
+        10,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        50,
+        120,
+        70,
+        60,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 466,
+          "name": "锁刃龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 459,
+          "name": "锁刃龙的上等鳞",
+          "quantity": 4
+        },
+        {
+          "itemId": 462,
+          "name": "锁刃龙的白毛",
+          "quantity": 2
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 81,
+    "name": "锁刃大剑·兰马洛克",
+    "description": "锁刃大剑的强化版。仿佛为了反映出使用者的勇猛，蓄力时会展现出狂野的面貌。",
+    "modelImageId": 61,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 50,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        50,
+        90,
+        80,
+        30,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        50,
+        90,
+        80,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 460,
+          "name": "锁刃龙的坚铠壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 464,
+          "name": "锁刃龙的尖角",
+          "quantity": 3
+        },
+        {
+          "itemId": 465,
+          "name": "锁刃龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 53,
+    "name": "护辟豪剑Ⅰ",
+    "description": "以护辟兽素材制作的大剑。面对拦路之辈无需留情，以神力将其埋葬于大地！",
+    "modelImageId": 53,
+    "rarity": 4,
+    "attack": 180,
+    "affinity": -20,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        120,
+        10,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        120,
+        60,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 390,
+          "name": "护辟兽的毛",
+          "quantity": 3
+        },
+        {
+          "itemId": 392,
+          "name": "护辟兽的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 393,
+          "name": "护辟兽的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 54,
+    "name": "护辟豪剑Ⅱ",
+    "description": "以护辟兽素材制作的大剑。面对拦路之辈无需留情，以神力将其埋葬于大地！",
+    "modelImageId": 53,
+    "rarity": 6,
+    "attack": 220,
+    "affinity": -20,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        110,
+        110,
+        30,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        110,
+        110,
+        80,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 399,
+          "name": "护辟兽狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 397,
+          "name": "护辟兽的锐爪",
+          "quantity": 12
+        },
+        {
+          "itemId": 398,
+          "name": "护辟兽的锐牙",
+          "quantity": 8
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 2
+        }
+      ],
+      "zenny": 20000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 399,
+          "name": "护辟兽狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 397,
+          "name": "护辟兽的锐爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 398,
+          "name": "护辟兽的锐牙",
+          "quantity": 4
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 399,
+        "name": "护辟兽狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 399,
+        "name": "护辟兽狩猎证 S"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 55,
+    "name": "狂暴护辟豪剑",
+    "description": "强化后的辟豪剑。手持此武器之人将成为狂暴的化身，被破坏的冲动所支配。",
+    "modelImageId": 53,
+    "rarity": 8,
+    "attack": 250,
+    "affinity": -20,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        100,
+        100,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        100,
+        100,
+        50,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 395,
+          "name": "护辟兽的刚毛",
+          "quantity": 6
+        },
+        {
+          "itemId": 665,
+          "name": "护龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 9,
+    "name": "斩首刀【鸡】Ⅰ",
+    "description": "宛如怪鸟羽翼的气派大剑。剑身使用了精心加工的素材。",
+    "modelImageId": 9,
+    "rarity": 5,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 45,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        100,
+        70,
+        30,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        100,
+        70,
+        50,
+        30,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      },
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 527,
+          "name": "怪鸟狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 526,
+          "name": "怪鸟的翼",
+          "quantity": 3
+        },
+        {
+          "itemId": 524,
+          "name": "怪鸟的耳",
+          "quantity": 2
+        },
+        {
+          "itemId": 522,
+          "name": "怪鸟的上等鳞",
+          "quantity": 5
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0008_00_0",
+        "name": "怪鸟"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 10,
+    "name": "斩首刀【鸡】Ⅱ",
+    "description": "宛如怪鸟羽翼的气派大剑。剑身使用了精心加工的素材。",
+    "modelImageId": 9,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 55,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        120,
+        50,
+        70,
+        10,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        120,
+        50,
+        70,
+        30,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      },
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 389,
+          "name": "狱焰蛸狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 525,
+          "name": "巨大的喙",
+          "quantity": 4
+        },
+        {
+          "itemId": 594,
+          "name": "爆炎袋",
+          "quantity": 4
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 389,
+        "name": "狱焰蛸狩猎证 S"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 11,
+    "name": "斩首刀【军鸡】",
+    "description": "对斩首刀【鸡】进行细腻加工后的强化版。其美丽程度已经堪称是艺术品。",
+    "modelImageId": 9,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 60,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        110,
+        120,
+        20,
+        80,
+        20,
+        0,
+        0
+      ],
+      "full": [
+        110,
+        120,
+        20,
+        80,
+        30,
+        40,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      },
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 523,
+          "name": "怪鸟的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 388,
+          "name": "狱焰蛸的炎玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 56,
+    "name": "护雷白剑Ⅰ",
+    "description": "使用护雷颚龙素材制作的大剑。唯有能以理性抑制蛮勇之力者方可使用。",
+    "modelImageId": 56,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 44,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        100,
+        130,
+        30,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        100,
+        130,
+        40,
+        40,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 584,
+          "name": "护雷颚龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 483,
+          "name": "护雷颚龙的锐牙",
+          "quantity": 5
+        },
+        {
+          "itemId": 485,
+          "name": "护雷颚龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 598,
+          "name": "电击袋",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0100_51_0",
+        "name": "护雷颚龙"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 57,
+    "name": "狂暴护雷大剑",
+    "description": "护雷白剑的强化版，具备强大到足以扭曲常理的力量。如果沉溺于这份力量，将会自取灭亡。",
+    "modelImageId": 56,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 50,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        90,
+        120,
+        70,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        90,
+        120,
+        70,
+        30,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 484,
+          "name": "护雷颚龙的上等鼻骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 482,
+          "name": "护雷颚龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 486,
+          "name": "护雷颚龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 47,
+    "name": "屠戮者Ⅰ",
+    "description": "据说是残虐之王曾使用过的斧头，人民忌讳提起他的名字。数千种剧毒已经深深浸染它的锋刃。",
+    "modelImageId": 47,
+    "rarity": 5,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 41,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        90,
+        50,
+        120,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        90,
+        50,
+        120,
+        90,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      },
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 533,
+          "name": "毒怪鸟狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 530,
+          "name": "毒怪鸟的翼",
+          "quantity": 3
+        },
+        {
+          "itemId": 531,
+          "name": "毒怪鸟的头",
+          "quantity": 2
+        },
+        {
+          "itemId": 529,
+          "name": "橡胶质的上等皮",
+          "quantity": 5
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0009_00_0",
+        "name": "毒怪鸟"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 48,
+    "name": "屠戮者Ⅱ",
+    "description": "据说是残虐之王曾使用过的斧头，人民忌讳提起他的名字。数千种剧毒已经深深浸染它的锋刃。",
+    "modelImageId": 47,
+    "rarity": 6,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 44,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        90,
+        50,
+        80,
+        70,
+        10,
+        0,
+        0
+      ],
+      "full": [
+        90,
+        50,
+        80,
+        70,
+        60,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      },
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 547,
+          "name": "铠龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 532,
+          "name": "毒怪鸟的尾巴",
+          "quantity": 4
+        },
+        {
+          "itemId": 602,
+          "name": "猛毒袋",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0005_00_0",
+        "name": "铠龙"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 49,
+    "name": "毒王",
+    "description": "本是连制造方法都已被封印的禁忌猛毒。这古老的恐怖已然在此重生。",
+    "modelImageId": 47,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 50,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        90,
+        50,
+        110,
+        70,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        90,
+        50,
+        110,
+        70,
+        80,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      },
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 529,
+          "name": "橡胶质的上等皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 579,
+          "name": "璀璨水晶",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 6,
+    "name": "女武神骨剑Ⅰ",
+    "description": "以骨素材为基础的大剑，使用雌火龙素材进一步强化。能感受到女王的威严与高傲。",
+    "modelImageId": 6,
+    "rarity": 5,
+    "attack": 160,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 21,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        40,
+        120,
+        20,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        40,
+        120,
+        70,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 2
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 536,
+          "name": "雌火龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 104,
+          "name": "雌火龙的翼膜",
+          "quantity": 3
+        },
+        {
+          "itemId": 105,
+          "name": "雌火龙的上等棘",
+          "quantity": 2
+        },
+        {
+          "itemId": 102,
+          "name": "雌火龙的上等鳞",
+          "quantity": 5
+        }
+      ],
+      "zenny": 5000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0001_00_0",
+        "name": "雌火龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 7,
+    "name": "女武神骨剑Ⅱ",
+    "description": "以骨素材为基础的大剑，使用雌火龙素材进一步强化。能感受到女王的威严与高傲。",
+    "modelImageId": 6,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 27,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        80,
+        40,
+        120,
+        50,
+        20,
+        0
+      ],
+      "full": [
+        40,
+        80,
+        40,
+        120,
+        50,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 352,
+          "name": "煌雷龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 103,
+          "name": "雌火龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 411,
+          "name": "火龙的延髓",
+          "quantity": 1
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 352,
+        "name": "煌雷龙狩猎证 S"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 8,
+    "name": "齐格琳德王后",
+    "description": "冠上美丽女王名号的女武神骨剑强化型。甜美的毒素会蚕食猎物的生命。",
+    "modelImageId": 6,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        80,
+        30,
+        120,
+        40,
+        40,
+        0
+      ],
+      "full": [
+        40,
+        80,
+        30,
+        120,
+        40,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 102,
+          "name": "雌火龙的上等鳞",
+          "quantity": 5
+        },
+        {
+          "itemId": 106,
+          "name": "雌火龙的红玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 31,
+    "name": "赤翼Ⅰ",
+    "description": "模仿火龙之翼所打造的大剑。由于素材具备点火效果，其斩击都会伴随着烈焰。",
+    "modelImageId": 31,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 44,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        70,
+        50,
+        50,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        70,
+        50,
+        50,
+        80,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 561,
+          "name": "火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 557,
+          "name": "火龙的坚壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 558,
+          "name": "火龙的翼",
+          "quantity": 4
+        },
+        {
+          "itemId": 411,
+          "name": "火龙的延髓",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0002_00_0",
+        "name": "火龙"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 32,
+    "name": "火龙大剑",
+    "description": "冠上火龙名号的赤翼进化形态。伴随斩击而产生的烈焰，能将一切化为灰烬的炎剑。",
+    "modelImageId": 31,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 50,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        70,
+        50,
+        50,
+        50,
+        30,
+        0
+      ],
+      "full": [
+        100,
+        70,
+        50,
+        50,
+        50,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 556,
+          "name": "火龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 559,
+          "name": "火龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 560,
+          "name": "火龙的红玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 37,
+    "name": "自尊of黑影Ⅰ",
+    "description": "以黑蚀龙素材铸造的漆黑邪剑。被剑上魔眼魅惑者，将永世徘徊于死界。",
+    "modelImageId": 37,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 20,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 37,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        80,
+        70,
+        60,
+        20,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        80,
+        70,
+        60,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 569,
+          "name": "黑蚀龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 565,
+          "name": "黑蚀龙的锐惨爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 566,
+          "name": "黑蚀龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 418,
+          "name": "狂龙结晶碎片",
+          "quantity": 5
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0071_00_0",
+        "name": "黑蚀龙"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 38,
+    "name": "自尊of黑暗",
+    "description": "带来无穷诅咒的自尊of黑影强化型。其斩击将化作召唤死界魔人的狂宴狼烟。",
+    "modelImageId": 37,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 20,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 40,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        80,
+        60,
+        60,
+        50,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        80,
+        60,
+        60,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 567,
+          "name": "黑蚀龙的尖触角",
+          "quantity": 2
+        },
+        {
+          "itemId": 568,
+          "name": "黑蚀龙的暗玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 570,
+          "name": "狂龙结晶",
+          "quantity": 5
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 62,
+    "name": "冷冻旗鱼Ⅰ",
+    "description": "冷冻的大王旗鱼，也是最强钓手的证明。分类是大剑。",
+    "modelImageId": 62,
+    "rarity": 4,
+    "attack": 150,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 50,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        90,
+        90,
+        20,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        90,
+        90,
+        70,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 615,
+          "name": "大王旗鱼的鳍",
+          "quantity": 1
+        },
+        {
+          "itemId": 587,
+          "name": "结冻冰骨",
+          "quantity": 5
+        },
+        {
+          "itemId": 599,
+          "name": "冰结袋",
+          "quantity": 5
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": {
+      "mission": {
+        "id": "004270",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 63,
+    "name": "冷冻旗鱼Ⅱ",
+    "description": "冷冻的大王旗鱼，也是最强钓手的证明。分类是大剑。",
+    "modelImageId": 62,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 60,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        90,
+        110,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        90,
+        110,
+        100,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 658,
+          "name": "坚固的巨骨",
+          "quantity": 5
+        },
+        {
+          "itemId": 698,
+          "name": "雪光金属",
+          "quantity": 5
+        },
+        {
+          "itemId": 600,
+          "name": "冻结袋",
+          "quantity": 4
+        },
+        {
+          "itemId": 615,
+          "name": "大王旗鱼的鳍",
+          "quantity": 2
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false
+  },
+  {
+    "id": 64,
+    "name": "冷冻四鳍旗鱼",
+    "description": "大王旗鱼……我已经舍弃了那名字。我乃冷冻四鳍旗鱼，冷冻旗鱼的强化形态。",
+    "modelImageId": 62,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 70,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        90,
+        110,
+        50,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        90,
+        110,
+        100,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 62,
+          "name": "古老龙骨",
+          "quantity": 1
+        },
+        {
+          "itemId": 424,
+          "name": "冻峰龙的冰玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 615,
+          "name": "大王旗鱼的鳍",
+          "quantity": 3
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 85,
+    "name": "兽颚Ⅰ",
+    "description": "有着传统构造的骨制大剑。由于外观让人联想到肉食类魔兽的下颚，因此冠以兽颚之名。",
+    "modelImageId": 85,
+    "rarity": 6,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        90,
+        110,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        90,
+        110,
+        90,
+        10,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        40,
+        10
+      ]
+    },
+    "skills": [
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 2
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 616,
+          "name": "调查团票",
+          "quantity": 1
+        },
+        {
+          "itemId": 655,
+          "name": "尖龙骨",
+          "quantity": 5
+        },
+        {
+          "itemId": 657,
+          "name": "坚固的骨",
+          "quantity": 5
+        },
+        {
+          "itemId": 589,
+          "name": "良质硬骨",
+          "quantity": 5
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 616,
+        "name": "调查团票"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 86,
+    "name": "巨颚",
+    "description": "兽颚的强化版。在保留强大破坏力的基础上，进一步提升锋利度的传统骨剑。",
+    "modelImageId": 85,
+    "rarity": 8,
+    "attack": 240,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        100,
+        120,
+        50,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        100,
+        120,
+        50,
+        70,
+        10,
+        0
+      ],
+      "handicraftSegments": [
+        40,
+        10
+      ]
+    },
+    "skills": [
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 2
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 5
+        },
+        {
+          "itemId": 62,
+          "name": "古老龙骨",
+          "quantity": 1
+        },
+        {
+          "itemId": 616,
+          "name": "调查团票",
+          "quantity": 2
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 70,
+    "name": "机械大剑Ⅰ",
+    "description": "由发现的武器碎片组成的古代大剑。据说它能根据使用者灌注的力量而改变自身的形态。",
+    "modelImageId": 70,
+    "rarity": 6,
+    "attack": 170,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        40,
+        60,
+        80,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        80,
+        40,
+        60,
+        80,
+        60,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true
+  },
+  {
+    "id": 71,
+    "name": "机械大剑Ⅱ",
+    "description": "由发现的武器碎片组成的古代大剑。据说它能根据使用者灌注的力量而改变自身的形态。",
+    "modelImageId": 70,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        20,
+        0
+      ],
+      "full": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true
+  },
+  {
+    "id": 72,
+    "name": "英勇变形大剑",
+    "description": "有着潜藏性能的太古大剑。恢复全貌之时，才能发现它的真正性能。",
+    "modelImageId": 70,
+    "rarity": 8,
+    "attack": 190,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        20,
+        0
+      ],
+      "full": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true
+  },
+  {
+    "id": 73,
+    "name": "白炽剑维亚Ⅰ",
+    "description": "由白炽龙素材锻造，冠以纯粹荣光之名的大剑。裸露的剑身渴求着献血，永不知足。",
+    "modelImageId": 73,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        40,
+        100,
+        40,
+        50,
+        20,
+        0
+      ],
+      "full": [
+        100,
+        40,
+        100,
+        40,
+        50,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 187,
+        "name": "白炽奔流",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 710,
+          "name": "白炽龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 712,
+          "name": "白炽龙的多层壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 713,
+          "name": "白炽龙的栅状爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 715,
+          "name": "白炽龙的晶尾",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 710,
+        "name": "白炽龙狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 92,
+    "name": "炽光剑维亚",
+    "description": "维亚自天上传下意志——渴求荣光的彷徨者啊，便用汝之巨刃将光明吞噬殆尽罢。",
+    "modelImageId": 73,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        40,
+        100,
+        40,
+        30,
+        40,
+        0
+      ],
+      "full": [
+        100,
+        40,
+        100,
+        40,
+        30,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 187,
+        "name": "白炽奔流",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 714,
+          "name": "白炽龙的晶角",
+          "quantity": 3
+        },
+        {
+          "itemId": 719,
+          "name": "黑炽瘤块",
+          "quantity": 4
+        },
+        {
+          "itemId": 717,
+          "name": "白耀的造龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 710,
+        "name": "白炽龙狩猎证 S"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 77,
+    "name": "狐大剑【夜宿樱花树】Ⅰ",
+    "description": "文武双全的剑士遗留下来的风雅大剑。猎物将在怒放的樱花下身首异处，断绝气息。",
+    "modelImageId": 77,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 35,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        60,
+        40,
+        40,
+        70,
+        10,
+        0
+      ],
+      "full": [
+        80,
+        60,
+        40,
+        40,
+        70,
+        60,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 185,
+        "name": "浸水刃纹",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 720,
+          "name": "泡狐龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 722,
+          "name": "泡狐龙的上等紫毛",
+          "quantity": 5
+        },
+        {
+          "itemId": 723,
+          "name": "泡狐龙的尖爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 726,
+          "name": "泡狐龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0082_00_0",
+        "name": "泡狐龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 78,
+    "name": "茜霞紫剑之朝斩",
+    "description": "狐大剑【夜宿樱花树】强化型。短暂生命在眼前凋零。风雅大剑在旭日照射下，散发淡紫光芒。",
+    "modelImageId": 77,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 45,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        60,
+        40,
+        40,
+        80,
+        50,
+        0
+      ],
+      "full": [
+        80,
+        60,
+        40,
+        40,
+        80,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 185,
+        "name": "浸水刃纹",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 724,
+          "name": "泡狐龙的上等锦鳍",
+          "quantity": 4
+        },
+        {
+          "itemId": 727,
+          "name": "上等起泡滑液",
+          "quantity": 4
+        },
+        {
+          "itemId": 728,
+          "name": "泡狐龙的水玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0082_00_0",
+        "name": "泡狐龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 20,
+    "name": "大剑参宿七Ⅰ",
+    "description": "模仿千刃龙的角打造的大剑。伴随着眩目光辉的一击能斩破任何黑暗。",
+    "modelImageId": 20,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 25,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        100,
+        70,
+        60,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        100,
+        70,
+        60,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 200,
+        "name": "刃鳞研装",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 555,
+          "name": "千刃龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 550,
+          "name": "千刃龙的刻爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 553,
+          "name": "千刃龙的尖翼爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 551,
+          "name": "千刃龙的枪尾",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0077_00_0",
+        "name": "千刃龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 21,
+    "name": "叛断刀参宿七",
+    "description": "大剑参宿七的强化版。有着绝不会耗尽的锋利度，或许是因为反抗的意志永不磨灭。",
+    "modelImageId": 20,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 25,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        100,
+        50,
+        70,
+        10,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        100,
+        50,
+        70,
+        60,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 200,
+        "name": "刃鳞研装",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 552,
+          "name": "千刃龙的伐刀角",
+          "quantity": 3
+        },
+        {
+          "itemId": 549,
+          "name": "千刃龙的飞刃",
+          "quantity": 5
+        },
+        {
+          "itemId": 554,
+          "name": "千刃龙的反逆鳞",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0077_00_0",
+        "name": "千刃龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 82,
+    "name": "海龙大剑Ⅰ",
+    "description": "利用海龙的放电器官令刀身缠绕雷电的大剑，有着可以承受高输出雷电的设计。",
+    "modelImageId": 82,
+    "rarity": 7,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 50,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        50,
+        40,
+        110,
+        50,
+        30,
+        0
+      ],
+      "full": [
+        70,
+        50,
+        40,
+        110,
+        50,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 197,
+        "name": "耐性变换【雷】",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 729,
+          "name": "海龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 731,
+          "name": "海龙的上等皮",
+          "quantity": 5
+        },
+        {
+          "itemId": 735,
+          "name": "海龙的锐爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 734,
+          "name": "海龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0046_00_0",
+        "name": "海龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 83,
+    "name": "超海龙大剑",
+    "description": "海龙大剑的强化形态。它的剑刃仿若狞猛狂怒的实体化身，迸发出迅雷，将猎物的灵魂吞噬殆尽。",
+    "modelImageId": 82,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 55,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        40,
+        30,
+        90,
+        70,
+        60,
+        0
+      ],
+      "full": [
+        60,
+        40,
+        30,
+        90,
+        70,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 197,
+        "name": "耐性变换【雷】",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 733,
+          "name": "海龙的尖角",
+          "quantity": 3
+        },
+        {
+          "itemId": 732,
+          "name": "海龙的背电壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 736,
+          "name": "海龙的苍玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0046_00_0",
+        "name": "海龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 79,
+    "name": "暗影使者",
+    "description": "在某国被视为异端的骑士持有的双手剑。为贯彻自身信念，挥舞的锋刃染上黑暗。",
+    "modelImageId": 79,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 30,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 50,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        70,
+        70,
+        60,
+        50,
+        30,
+        0
+      ],
+      "full": [
+        70,
+        70,
+        70,
+        60,
+        50,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 216,
+        "name": "暗黑",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 737,
+          "name": "欧米茄数据1.0",
+          "quantity": 1
+        },
+        {
+          "itemId": 738,
+          "name": "欧米茄的螺丝",
+          "quantity": 7
+        },
+        {
+          "itemId": 740,
+          "name": "欧米茄的机械腿",
+          "quantity": 5
+        },
+        {
+          "itemId": 741,
+          "name": "欧米茄的透镜",
+          "quantity": 4
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 737,
+        "name": "欧米茄数据1.0"
+      },
+      "keyMonster": {
+        "em": "em0166_00_0",
+        "name": "游星欧米茄"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 84,
+    "name": "暗影使者·真",
+    "description": "克服自身阴影，觉醒更强大力量的暗影使者。与身负的罪业一道战斗不止。",
+    "modelImageId": 79,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 30,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 60,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        70,
+        60,
+        50,
+        40,
+        60,
+        0
+      ],
+      "full": [
+        70,
+        70,
+        60,
+        50,
+        40,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 216,
+        "name": "暗黑",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 737,
+          "name": "欧米茄数据1.0",
+          "quantity": 1
+        },
+        {
+          "itemId": 739,
+          "name": "欧米茄的弹簧",
+          "quantity": 6
+        },
+        {
+          "itemId": 743,
+          "name": "欧米茄的转轴",
+          "quantity": 4
+        },
+        {
+          "itemId": 744,
+          "name": "欧米茄的炽热核",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 737,
+        "name": "欧米茄数据1.0"
+      },
+      "keyMonster": {
+        "em": "em0166_00_0",
+        "name": "游星欧米茄"
+      }
+    },
+    "isFinal": true
+  },
+  {
+    "id": 87,
+    "name": "忘却之碑英勇大剑",
+    "description": "吞噬隐藏性能的异形之哀绝。于被遗忘时空的尽头显现的姿态，究竟是恸哭还是哀伤。",
+    "modelImageId": 87,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": -10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        20,
+        0
+      ],
+      "full": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true
+  },
+  {
+    "id": 88,
+    "name": "忘却之碑英勇大剑",
+    "description": "吞噬隐藏性能的异形之哀绝。于被遗忘时空的尽头显现的姿态，究竟是恸哭还是哀伤。",
+    "modelImageId": 87,
+    "rarity": 8,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        140,
+        40,
+        40,
+        50,
+        70,
+        10,
+        0
+      ],
+      "full": [
+        140,
+        40,
+        40,
+        50,
+        70,
+        60,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true
+  },
+  {
+    "id": 89,
+    "name": "忘却之碑英勇大剑",
+    "description": "吞噬隐藏性能的异形之哀绝。于被遗忘时空的尽头显现的姿态，究竟是恸哭还是哀伤。",
+    "modelImageId": 87,
+    "rarity": 8,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        20,
+        0
+      ],
+      "full": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true
+  },
+  {
+    "id": 90,
+    "name": "碎裂封镜之剑",
+    "description": "像是被某人击碎的镜之大剑。散落的碎片仿佛忆起往昔般彼此牵引，再度凝聚成刃。",
+    "modelImageId": 90,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        250,
+        0
+      ],
+      "full": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        300,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 224,
+        "name": "解放镜刃碎片",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 836,
+          "name": "名匠的设计图",
+          "quantity": 2
+        },
+        {
+          "itemId": 301,
+          "name": "炎尾龙的上等鳞",
+          "quantity": 12
+        },
+        {
+          "itemId": 727,
+          "name": "上等起泡滑液",
+          "quantity": 4
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 2
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 836,
+        "name": "名匠的设计图"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false
+  },
+  {
+    "id": 91,
+    "name": "碎裂封镜之剑【龙窝】",
+    "description": "经打磨的封镜之剑渴求的是昔日被夺走的眼眸。在魇迷的尽头，被深渊的眼窝吞噬的是己，还是龙？",
+    "modelImageId": 90,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        350,
+        0
+      ],
+      "full": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        350,
+        0
+      ],
+      "handicraftSegments": []
+    },
+    "skills": [
+      {
+        "id": 224,
+        "name": "解放镜刃碎片",
+        "level": 1
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 836,
+          "name": "名匠的设计图",
+          "quantity": 1
+        },
+        {
+          "itemId": 303,
+          "name": "炎尾龙的浓引火液",
+          "quantity": 8
+        },
+        {
+          "itemId": 728,
+          "name": "泡狐龙的水玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 836,
+        "name": "名匠的设计图"
+      },
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true
+  }
+]

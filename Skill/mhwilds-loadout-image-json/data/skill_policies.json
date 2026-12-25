@@ -1,0 +1,2683 @@
+{
+  "version": "0.4.0-test.9",
+  "status": "heuristic_unverified",
+  "researchedAt": "2026-12-24",
+  "referenceNotes": {
+    "sources": [
+      {
+        "url": "https://gamewith.jp/mhwilds/485337",
+        "title": "【モンハンワイルズ】最強装備・おすすめ装備まとめ",
+        "note": "2026-12 時点の最終アプデ後の全14武器の終盤装備例。套装/技能倾向据此归纳。"
+      },
+      {
+        "url": "https://gamewith.jp/mhwilds/484939",
+        "title": "チャージアックスの最強装備・おすすめ装備",
+        "note": "盾斧の属性/麻痺榴弾/生存ビルドのスキル例。"
+      },
+      {
+        "url": "https://game8.jp/mhwilds/714286",
+        "title": "MH Wilds Charge Blade Builds",
+        "note": "盾斧属性的套装技能与核心技能参考。"
+      }
+    ],
+    "caution": "网页只用于归纳各武器流派方向与常用套装；所有技能名、套装阈值、件数均由本地 mhdatalab 派生表校验。权重是启发式排序分，不是伤害计算，也不代表官方唯一毕业答案。"
+  },
+  "note": "这是可编辑的配装经验规则与套装偏好，不是游戏原始数据。技能名必须能在 data/skills.json 中匹配；匹配不到的条目会被搜索器标记为 POLICY_SKILL_UNRESOLVED / POLICY_SET_UNRESOLVED。requiredOrStronglyRecommended 支持字符串（按 maxLevel）或 {\"name\":\"技能\",\"level\":N} 指定等级；{elementSkill} 会按请求属性替换：普通属性替换为对应属性攻击强化并作为硬需求，异常状态不设硬门槛而由候选级动态偏好处理。setBonuses 的 weight 为束搜索排序分（已按技能每级 40/15 的尺度校准）：达到 pieces 件阈值后计入完整 weight，未达到时只有 0.12*weight*当前件数的进度分；同套装 2/4 件阈值分别计分。generic.setBonuses 是所有武器的兜底，weaponTypes.<type>.<branch>.setBonuses 会覆盖同名同件数规则。 太刀 test.8/9 权重校正：怨恨、逆袭排在连击前；珠子与束搜索评分按 preferred 顺序给权重。",
+  "generic": {
+    "preferred": [
+      "弱点特效",
+      "超会心",
+      "攻击",
+      "看破",
+      "挑战者",
+      "怨恨",
+      "连击"
+    ],
+    "survival": [
+      "防御",
+      "回避性能",
+      "精灵加护"
+    ],
+    "setBonuses": [
+      {
+        "name": "霸主之魂",
+        "pieces": 3,
+        "weight": 255,
+        "role": "core",
+        "reason": "通用兜底：3件生存+攻击。"
+      },
+      {
+        "name": "黑蚀龙之力",
+        "pieces": 2,
+        "weight": 210,
+        "role": "strong",
+        "reason": "通用兜底：2件会心。"
+      },
+      {
+        "name": "海龙的涡雷",
+        "pieces": 2,
+        "weight": 135,
+        "role": "strong",
+        "reason": ""
+      },
+      {
+        "name": "冻峰龙之反叛",
+        "pieces": 2,
+        "weight": 120,
+        "role": "strong",
+        "reason": ""
+      }
+    ],
+    "notes": [
+      "通用偏好只用于没有任何武器分支匹配时的兜底排序，不进入 requiredSkills。"
+    ]
+  },
+  "weaponTypes": {
+    "gs": {
+      "label": "大剑",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "集中",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "看破",
+          "拔刀术【技】",
+          "拔刀术【力】",
+          "挑战者",
+          "精神抖擞",
+          "无我之境",
+          "巧击",
+          "逆袭",
+          "无伤",
+          "匠",
+          "利刃"
+        ],
+        "survival": [
+          "防御",
+          "精灵加护",
+          "回避性能",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "core",
+            "reason": "终盘大剑常见3件骨架。"
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "core",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 375,
+            "role": "strong",
+            "reason": "4件黑蚀一体Ⅱ进一步增攻与会心。"
+          },
+          {
+            "name": "千刃龙的斗志",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": "延长巧击，配合拔刀/巧击流。"
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "锁刃龙之饥饿",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "以大剑蓄力与拔刀为核心的启发式；集中与弱点特效为硬偏好，拔刀术/巧击等为排序偏好。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "看破",
+          "集中",
+          "拔刀术【技】",
+          "会心击【属性】",
+          "挑战者",
+          "无我之境",
+          "巧击",
+          "逆袭",
+          "匠",
+          "利刃"
+        ],
+        "survival": [
+          "防御",
+          "精灵加护",
+          "回避性能",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 195,
+            "role": "strong",
+            "reason": "2件宣战呼应Ⅰ：怪物发怒时提升属性攻击。"
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 345,
+            "role": "strong",
+            "reason": "4件宣战呼应Ⅱ：效果提升并获得伤害防壁。"
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 225,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "optional",
+            "reason": "2件泡沫之舞Ⅰ，可配合因祸得福。"
+          },
+          {
+            "name": "千刃龙的斗志",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性大剑为次要流派；仍以蓄力/拔刀为主，属性攻击强化不是唯一决定项。"
+        ]
+      }
+    },
+    "ls": {
+      "label": "太刀",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "超会心",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "怨恨",
+          "逆袭",
+          "攻击",
+          "看破",
+          "挑战者",
+          "连击",
+          "精神抖擞",
+          "无我之境",
+          "巧击",
+          "匠",
+          "利刃",
+          "集中",
+          "纳刀术"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耳塞",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "千刃龙的斗志",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "太刀依赖见切/居合维持练气与会心；黑蚀2/4、海龙2与凶爪2用于堆会心和连击收益。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "怨恨",
+          "逆袭",
+          "攻击",
+          "看破",
+          "挑战者",
+          "连击",
+          "精神抖擞",
+          "无我之境",
+          "巧击",
+          "匠",
+          "利刃",
+          "属性吸收",
+          "因祸得福",
+          "纳刀术"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耳塞",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 195,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 360,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 240,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性太刀以属性攻击强化+属性会心为硬偏好；巨戟2/4与泡狐2提升属性循环。"
+        ]
+      }
+    },
+    "sns": {
+      "label": "片手剑",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "超会心",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "攻击",
+          "看破",
+          "连击",
+          "挑战者",
+          "精神抖擞",
+          "无我之境",
+          "巧击",
+          "逆袭",
+          "匠",
+          "利刃",
+          "纳刀术",
+          "攻击守势",
+          "格挡性能"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护"
+        ],
+        "setBonuses": [
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "千刃龙的斗志",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "片手剑攻防转换快，常以黑蚀2/4堆会心并配海龙2；物理与属性分流取决于武器与肉质。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "看破",
+          "连击",
+          "挑战者",
+          "精神抖擞",
+          "无我之境",
+          "巧击",
+          "逆袭",
+          "匠",
+          "利刃",
+          "因祸得福",
+          "属性吸收",
+          "纳刀术"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 195,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 375,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 240,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性片手剑以属性攻击强化、属性会心、弱点特效为核心。"
+        ]
+      }
+    },
+    "db": {
+      "label": "双刀",
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "连击",
+          "攻击",
+          "挑战者",
+          "怨恨",
+          "达人艺",
+          "匠",
+          "利刃",
+          "看破",
+          "集中",
+          "巧击",
+          "无我之境",
+          "因祸得福",
+          "属性吸收"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "耐震",
+          "精灵加护"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 240,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 375,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 375,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "煌雷龙之力",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "延续原双刀属性策略并补充套装偏好：霸主3+黑蚀2/4为基础，巨戟2/4或泡狐2提供属性循环。异常状态只在武器自带异常积蓄值时追加软偏好。"
+        ]
+      },
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "超会心",
+            "level": 3
+          },
+          {
+            "name": "攻击",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "连击",
+          "挑战者",
+          "怨恨",
+          "达人艺",
+          "匠",
+          "利刃",
+          "看破",
+          "集中",
+          "巧击",
+          "无我之境",
+          "逆袭"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "耐震",
+          "精灵加护"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "千刃龙的斗志",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "物理双刀不把属性强化设为必带项。"
+        ]
+      }
+    },
+    "hammer": {
+      "label": "大锤",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "集中",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "看破",
+          "挑战者",
+          "精神抖擞",
+          "击晕术",
+          "夺取耐力",
+          "无我之境",
+          "巧击",
+          "逆袭",
+          "匠",
+          "利刃"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 270,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 375,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "千刃龙的斗志",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "大锤以蓄力/晕眩为核心，集中与弱点特效为硬偏好。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "看破",
+          "集中",
+          "会心击【属性】",
+          "挑战者",
+          "精神抖擞",
+          "击晕术",
+          "无我之境",
+          "巧击",
+          "匠",
+          "利刃"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 195,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 345,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 270,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 225,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性大锤为次要流派。"
+        ]
+      }
+    },
+    "hh": {
+      "label": "狩猎笛",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "超会心",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "攻击",
+          "看破",
+          "挑战者",
+          "精神抖擞",
+          "吹笛名人",
+          "击晕术",
+          "无我之境",
+          "巧击",
+          "逆袭",
+          "匠",
+          "利刃",
+          "夺取耐力"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耳塞"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 270,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "锁刃龙之饥饿",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "千刃龙的斗志",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "狩猎笛兼顾旋律覆盖与输出；吹笛名人、击晕术放在偏好而非硬门槛。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "看破",
+          "连击",
+          "挑战者",
+          "精神抖擞",
+          "吹笛名人",
+          "击晕术",
+          "无我之境",
+          "巧击",
+          "匠",
+          "利刃"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耳塞"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 195,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 360,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 270,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 225,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性狩猎笛以属性强化+属性会心为硬偏好。"
+        ]
+      }
+    },
+    "lance": {
+      "label": "长枪",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "超会心",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "攻击",
+          "看破",
+          "攻击守势",
+          "格挡性能",
+          "格挡强化",
+          "连击",
+          "锁刃刺击",
+          "挑战者",
+          "逆袭",
+          "巧击",
+          "无我之境",
+          "匠",
+          "利刃",
+          "精神抖擞"
+        ],
+        "survival": [
+          "防御",
+          "精灵加护",
+          "回避性能",
+          "耳塞",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "锁刃龙之饥饿",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "雷颚龙之斗志",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 225,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 360,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "长枪常用霸主3+海龙2+锁刃龙2/无穷尽2/冻峰2的组合；攻击守势与格挡系为武器侧偏好。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "看破",
+          "攻击守势",
+          "格挡性能",
+          "连击",
+          "锁刃刺击",
+          "挑战者",
+          "逆袭",
+          "巧击",
+          "无我之境",
+          "匠",
+          "利刃"
+        ],
+        "survival": [
+          "防御",
+          "精灵加护",
+          "回避性能",
+          "耳塞",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 375,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 240,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "锁刃龙之饥饿",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性长枪常以巨戟2/4+黑蚀2为骨架，配合连击与因祸得福堆属性。"
+        ]
+      }
+    },
+    "gl": {
+      "label": "铳枪",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "炮术",
+            "level": 3
+          },
+          {
+            "name": "炮弹装填",
+            "level": 2
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "攻击",
+          "超会心",
+          "看破",
+          "攻击守势",
+          "格挡性能",
+          "格挡强化",
+          "集中",
+          "连击",
+          "挑战者",
+          "逆袭",
+          "匠",
+          "利刃"
+        ],
+        "survival": [
+          "防御",
+          "精灵加护",
+          "回避性能",
+          "耳塞"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 180,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 4,
+            "weight": 330,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 225,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "锁刃龙之饥饿",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "炮击型铳枪以炮术3+炮弹装填2为硬偏好，攻击与炮术并重；偏好里保留超会心/弱点特效给混搭打法。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "炮术",
+            "level": 3
+          },
+          {
+            "name": "炮弹装填",
+            "level": 2
+          }
+        ],
+        "preferred": [
+          "会心击【属性】",
+          "连击",
+          "超会心",
+          "弱点特效",
+          "攻击",
+          "攻击守势",
+          "格挡性能",
+          "格挡强化",
+          "集中",
+          "挑战者",
+          "匠",
+          "利刃"
+        ],
+        "survival": [
+          "防御",
+          "精灵加护",
+          "回避性能",
+          "耳塞"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 375,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性/连击铳枪常用巨戟2/4+凶爪2+霸主3；竜杭炮与连击是主要属性来源。"
+        ]
+      }
+    },
+    "sa": {
+      "label": "斩击斧",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "超会心",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "强化持续",
+          "高速变形",
+          "攻击",
+          "看破",
+          "挑战者",
+          "连击",
+          "匠",
+          "利刃",
+          "精神抖擞",
+          "无我之境",
+          "巧击",
+          "逆袭"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "千刃龙的斗志",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "斩击斧以强化持续与高速变形为流派核心（放在偏好，因多为武器技能）；黑蚀2/4+海龙2+冻峰2是常见输出骨架。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "强化持续",
+          "高速变形",
+          "超会心",
+          "攻击",
+          "看破",
+          "连击",
+          "挑战者",
+          "匠",
+          "利刃",
+          "因祸得福",
+          "属性吸收",
+          "无我之境",
+          "巧击"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 240,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性斩击斧以巨戟2/4+黑蚀2+泡狐2/海龙2堆属性；强属性瓶收益更高。"
+        ]
+      }
+    },
+    "cb": {
+      "label": "盾斧",
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "连击",
+          "超会心",
+          "攻击",
+          "看破",
+          "强化持续",
+          "高速变形",
+          "炮弹装填",
+          "集中",
+          "属性吸收",
+          "因祸得福",
+          "挑战者",
+          "炮术",
+          "格挡性能",
+          "格挡强化",
+          "攻击守势",
+          "匠",
+          "利刃",
+          "无我之境",
+          "巧击",
+          "逆袭"
+        ],
+        "survival": [
+          "防御",
+          "精灵加护",
+          "回避性能",
+          "耳塞"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": "2件宣战呼应Ⅰ：怪物发怒时提升属性攻击，适配盾斧超高出力循环。"
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": "4件宣战呼应Ⅱ：进一步提升并附加防壁。"
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 375,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 150,
+            "role": "optional",
+            "reason": "泡沫之舞Ⅰ配合因祸得福/转身衣装。"
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "白炽龙之脉动",
+            "pieces": 2,
+            "weight": 90,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性盾斧（强属性瓶）以属性攻击强化+属性会心+弱点特效为硬偏好；连击5、属性吸收、因祸得福、强化持续/高速变形/炮弹装填放在排序偏好。套装倾向巨戟2/4+霸主3+黑蚀2，与当前版本攻略的属性盾斧骨架一致；若武器是榴弹瓶，请改用 physical 分支的炮术/炮弹装填思路。"
+        ],
+        "weaponFilters": {
+          "phial": "element"
+        }
+      },
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "炮术",
+            "level": 3
+          },
+          {
+            "name": "炮弹装填",
+            "level": 2
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "强化持续",
+          "高速变形",
+          "集中",
+          "攻击守势",
+          "格挡性能",
+          "格挡强化",
+          "超会心",
+          "攻击",
+          "看破",
+          "连击",
+          "挑战者",
+          "匠",
+          "利刃",
+          "击晕术",
+          "逆袭",
+          "巧击",
+          "无我之境"
+        ],
+        "survival": [
+          "防御",
+          "精灵加护",
+          "回避性能",
+          "耳塞"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 375,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "冻峰龙之反叛",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "锁刃龙之饥饿",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "千刃龙的斗志",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "物理/榴弹瓶盾斧以炮术3+炮弹装填2+弱点特效3为硬偏好；超会心、强化持续、高速变形等为排序偏好。榴弹瓶的炮术收益高于会心，套装以霸主3+海龙2+黑蚀2/冻峰2为主。"
+        ],
+        "weaponFilters": {
+          "phial": "impact"
+        }
+      }
+    },
+    "ig": {
+      "label": "操虫棍",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "超会心",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "攻击",
+          "看破",
+          "连击",
+          "飞燕",
+          "挑战者",
+          "匠",
+          "利刃",
+          "无我之境",
+          "巧击",
+          "逆袭",
+          "精神抖擞",
+          "强化持续"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 195,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 360,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "千刃龙的斗志",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "操虫棍以超会心、攻击、飞燕与连击为核心；黑蚀2/4+霸主3是通用骨架，火力特化可混巨戟2。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "看破",
+          "连击",
+          "飞燕",
+          "挑战者",
+          "匠",
+          "利刃",
+          "无我之境",
+          "巧击",
+          "逆袭",
+          "属性吸收",
+          "因祸得福"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耐震"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 375,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性操虫棍以属性强化+属性会心+弱点特效为硬偏好。"
+        ]
+      }
+    },
+    "bow": {
+      "label": "弓",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "体术",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "耐力急速回复",
+          "攻击",
+          "看破",
+          "挑战者",
+          "连击",
+          "散弹·刚射强化",
+          "贯穿弹·龙之箭强化",
+          "弹道强化",
+          "强四射击",
+          "首发迅击"
+        ],
+        "survival": [
+          "回避性能",
+          "回避距离提升",
+          "耳塞",
+          "体力回复量提升"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "雷颚龙之斗志",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "煌雷龙之力",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "物理弓以体术/耐力管理与弱点特效为核心；弹种强化（散弹·刚射、贯通·龙之箭等）按武器弹种放在偏好。黑蚀4+霸主3+海龙2为泛用物理弓骨架。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "体术",
+          "耐力急速回复",
+          "攻击",
+          "看破",
+          "挑战者",
+          "连击",
+          "散弹·刚射强化",
+          "贯穿弹·龙之箭强化",
+          "弹道强化",
+          "强四射击",
+          "首发迅击",
+          "属性吸收",
+          "因祸得福"
+        ],
+        "survival": [
+          "回避性能",
+          "回避距离提升",
+          "耳塞",
+          "体力回复量提升"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "煌雷龙之力",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "雷颚龙之斗志",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 225,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "泡狐龙之力",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性弓常用巨戟4+霸主3+煌雷2；属性攻击强化与属性会心为硬偏好，体术放在排序偏好。"
+        ]
+      }
+    },
+    "lbg": {
+      "label": "轻弩",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "速射强化",
+            "level": 1
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "看破",
+          "连击",
+          "挑战者",
+          "通常弹·通常箭强化",
+          "贯穿弹·龙之箭强化",
+          "散弹·刚射强化",
+          "弹道强化",
+          "首发迅击",
+          "特殊射击强化",
+          "精神抖擞",
+          "无伤"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "回避距离提升",
+          "精灵加护"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 255,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "煌雷龙之力",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "雷颚龙之斗志",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "轻弩弹种差异大：通常/贯通/散弹/特殊射击强化均放在偏好，需按武器 ammo 与 rapid 字段人工确认。黑蚀4+霸主3是攻略常见骨架。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "速射强化",
+            "level": 1
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "弱点特效",
+          "看破",
+          "连击",
+          "属性吸收",
+          "因祸得福",
+          "挑战者",
+          "弹道强化",
+          "首发迅击",
+          "特殊射击强化",
+          "通常弹·通常箭强化",
+          "贯穿弹·龙之箭强化",
+          "散弹·刚射强化"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "回避距离提升",
+          "精灵加护"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "煌雷龙之力",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "白炽龙之脉动",
+            "pieces": 2,
+            "weight": 90,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "雷颚龙之斗志",
+            "pieces": 2,
+            "weight": 105,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性轻弩常见巨戟4+霸主3+煌雷2；速射强化与属性攻击强化/属性会心为硬偏好。"
+        ]
+      }
+    },
+    "hbg": {
+      "label": "重弩",
+      "physical": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "弱点特效",
+            "level": 3
+          },
+          {
+            "name": "超会心",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "攻击",
+          "看破",
+          "精神抖擞",
+          "连击",
+          "挑战者",
+          "散弹·刚射强化",
+          "贯穿弹·龙之箭强化",
+          "通常弹·通常箭强化",
+          "特殊射击强化",
+          "首发迅击",
+          "弹道强化",
+          "无伤",
+          "逆袭",
+          "格挡性能"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耳塞"
+        ],
+        "setBonuses": [
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "雷颚龙之斗志",
+            "pieces": 2,
+            "weight": 165,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "煌雷龙之力",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 150,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 225,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "凶爪龙之力",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "重弩散弹/贯通/通常流派不同，弹种强化放在偏好；无穷尽2（雷颚龙）与煌雷2提供耐力/会心支持，ヌシの魂3为通用骨架。"
+        ]
+      },
+      "elemental": {
+        "requiredOrStronglyRecommended": [
+          {
+            "name": "{elementSkill}",
+            "level": 3
+          },
+          {
+            "name": "会心击【属性】",
+            "level": 3
+          },
+          {
+            "name": "弱点特效",
+            "level": 3
+          }
+        ],
+        "preferred": [
+          "超会心",
+          "攻击",
+          "看破",
+          "连击",
+          "挑战者",
+          "属性吸收",
+          "因祸得福",
+          "弹道强化",
+          "首发迅击",
+          "特殊射击强化",
+          "通常弹·通常箭强化",
+          "贯穿弹·龙之箭强化",
+          "散弹·刚射强化",
+          "格挡性能"
+        ],
+        "survival": [
+          "防御",
+          "回避性能",
+          "精灵加护",
+          "耳塞"
+        ],
+        "setBonuses": [
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "巨戟龙的默示录",
+            "pieces": 4,
+            "weight": 390,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "霸主之魂",
+            "pieces": 3,
+            "weight": 285,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "白炽龙之脉动",
+            "pieces": 2,
+            "weight": 90,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "海龙的涡雷",
+            "pieces": 2,
+            "weight": 135,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "雷颚龙之斗志",
+            "pieces": 2,
+            "weight": 120,
+            "role": "strong",
+            "reason": ""
+          },
+          {
+            "name": "黑蚀龙之力",
+            "pieces": 2,
+            "weight": 210,
+            "role": "strong",
+            "reason": ""
+          }
+        ],
+        "notes": [
+          "属性重弩以巨戟2/4+霸主3为主；属性攻击强化、属性会心、弱点特效为硬偏好。"
+        ]
+      }
+    }
+  },
+  "elementAliases": {
+    "龙": "dragon",
+    "火": "fire",
+    "水": "water",
+    "冰": "ice",
+    "雷": "thunder",
+    "毒": "poison",
+    "麻痹": "paralysis",
+    "睡眠": "sleep",
+    "爆破": "blast"
+  }
+}

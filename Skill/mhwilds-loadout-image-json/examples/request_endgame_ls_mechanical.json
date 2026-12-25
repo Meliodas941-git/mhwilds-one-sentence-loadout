@@ -1,0 +1,15 @@
+{
+  "query": "太刀终盘毕业",
+  "weaponType": "太刀",
+  "stage": "endgame",
+  "requiredSkills": [
+    {"name": "弱点特效", "level": 3},
+    {"name": "超会心", "level": 3}
+  ],
+  "constraints": {
+    "maxCandidates": 3,
+    "maxWeapons": 3,
+    "maxCharms": 6,
+    "maxDecorationPlans": 4
+  }
+}

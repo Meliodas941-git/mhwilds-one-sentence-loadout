@@ -1,0 +1,4752 @@
+{
+  "version": "0.3.0",
+  "note": "护石来自 mhdatalab equipment/amulets.json（固定护石，187 条），含真实 id、技能与等级。固定护石无孔位字段；随机护石的技能池/孔位模板见 random_charm_rules.json，其 skillPoints 编码尚未完全解码，不能据此自动判定。equipment/charms.json 是饰品/挂件名称表（170 条），不是护石。",
+  "count": 187,
+  "dataQuality": {
+    "total": 187,
+    "withId": 187,
+    "withSkills": 183,
+    "fixedWithoutSlotsField": 187,
+    "warnings": [
+      {
+        "code": "CHARM_SLOTS_NOT_AVAILABLE",
+        "severity": "info",
+        "message": "固定护石在 mhdatalab 中没有孔位字段；若截图显示护石孔位，需以截图/实机或随机护石规则为准，不要臆造孔位。",
+        "requires_confirmation": false
+      },
+      {
+        "code": "RANDOM_CHARM_DECODE_UNVERIFIED",
+        "severity": "warning",
+        "message": "随机护石 skillPoints 的编码未完全确认；随机技能/孔位组合需游戏内或 REFramework dump 核实。",
+        "requires_confirmation": true
+      }
+    ]
+  },
+  "source": "mhdatalab",
+  "sourceUrl": "https://mhdatalab.com/wilds/set-builder",
+  "dataUrl": "https://mhdatalab.com/db/wilds/equipment/amulets.json?v=968bef1e",
+  "rawSnapshot": "data/raw/mhdatalab/equipment/amulets.json",
+  "fetchedAt": "2026-12-24T11:13:57Z",
+  "contentEncoding": "br",
+  "etag": null,
+  "lastModified": null,
+  "compressedBytes": null,
+  "decompressedBytes": 156812,
+  "sha256": "89c3ae2d5534962b1edac8da76f9a5a462492241ccf6f94d7343e10a4504b30c",
+  "verified": true,
+  "idPolicy": "数字 id、孔位、技能等级均来自 mhdatalab 原始快照；导入 WildsLoadouts 前仍建议用 REFramework dump 或实机核对游戏/模组版本。",
+  "charms": [
+    {
+      "name": "暴怒护石Ⅰ",
+      "id": 18,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "怨恨",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 2
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动怨恨技能的护身符。",
+      "upgradeTo": [
+        19
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "暴怒护石Ⅱ",
+      "id": 19,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "怨恨",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 2
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动怨恨技能的护身符。",
+      "upgradeTo": [
+        20
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "暴怒护石Ⅲ",
+      "id": 20,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "怨恨",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 2
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动怨恨技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "反攻护石Ⅰ",
+      "id": 147,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "巧击",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 3
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动巧击技能的护身符。",
+      "upgradeTo": [
+        148
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "反攻护石Ⅱ",
+      "id": 148,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "巧击",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 3
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动巧击技能的护身符。",
+      "upgradeTo": [
+        149
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "反攻护石Ⅲ",
+      "id": 149,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "巧击",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 3
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动巧击技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "无伤护石Ⅰ",
+      "id": 15,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "无伤",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 5
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动无伤技能的护身符。",
+      "upgradeTo": [
+        16
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "无伤护石Ⅱ",
+      "id": 16,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "无伤",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 5
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动无伤技能的护身符。",
+      "upgradeTo": [
+        17
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "无伤护石Ⅲ",
+      "id": 17,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "无伤",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 5
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动无伤技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "逆袭护石Ⅰ",
+      "id": 135,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "逆袭",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 6
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动逆袭技能的护身符。",
+      "upgradeTo": [
+        136
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "逆袭护石Ⅱ",
+      "id": 136,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "逆袭",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 6
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动逆袭技能的护身符。",
+      "upgradeTo": [
+        137
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "逆袭护石Ⅲ",
+      "id": 137,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "逆袭",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 6
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动逆袭技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "痛击护石Ⅰ",
+      "id": 21,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "弱点特效",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 9
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动弱点特效技能的护身符。",
+      "upgradeTo": [
+        22
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "痛击护石Ⅱ",
+      "id": 22,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "弱点特效",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 9
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动弱点特效技能的护身符。",
+      "upgradeTo": [
+        23
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "痛击护石Ⅲ",
+      "id": 23,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "弱点特效",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 9
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动弱点特效技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "浑身护石Ⅰ",
+      "id": 27,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "精神抖擞",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 11
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动精神抖擞技能的护身符。",
+      "upgradeTo": [
+        28
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "浑身护石Ⅱ",
+      "id": 28,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "精神抖擞",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 11
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动精神抖擞技能的护身符。",
+      "upgradeTo": [
+        29
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "浑身护石Ⅲ",
+      "id": 29,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "精神抖擞",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 11
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动精神抖擞技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "属变护石Ⅰ",
+      "id": 178,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "属性变换",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 25
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动属性变换技能的护身符。",
+      "upgradeTo": [
+        179
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "属变护石Ⅱ",
+      "id": 179,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "属性变换",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 25
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动属性变换技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "防御护石Ⅰ",
+      "id": 33,
+      "slug": null,
+      "rarity": 2,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "防御",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 46
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动防御技能的护身符。",
+      "upgradeTo": [
+        34
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "防御护石Ⅱ",
+      "id": 34,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "防御",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 46
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动防御技能的护身符。",
+      "upgradeTo": [
+        35
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "防御护石Ⅲ",
+      "id": 35,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "防御",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 46
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动防御技能的护身符。",
+      "upgradeTo": [
+        36
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "防御护石Ⅳ",
+      "id": 36,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 4,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "防御",
+          "level": 4,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 46
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动防御技能的护身符。",
+      "upgradeTo": [
+        37
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "防御护石Ⅴ",
+      "id": 37,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 5,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "防御",
+          "level": 5,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 46
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动防御技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "加护护石Ⅰ",
+      "id": 38,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "精灵加护",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 47
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动精灵加护技能的护身符。",
+      "upgradeTo": [
+        39
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "加护护石Ⅱ",
+      "id": 39,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "精灵加护",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 47
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动精灵加护技能的护身符。",
+      "upgradeTo": [
+        40
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "加护护石Ⅲ",
+      "id": 40,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "精灵加护",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 47
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动精灵加护技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐火护石Ⅰ",
+      "id": 65,
+      "slug": null,
+      "rarity": 2,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "火耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 48
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动火耐性技能的护身符。",
+      "upgradeTo": [
+        66
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐火护石Ⅱ",
+      "id": 66,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "火耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 48
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动火耐性技能的护身符。",
+      "upgradeTo": [
+        67
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐火护石Ⅲ",
+      "id": 67,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "火耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 48
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动火耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐水护石Ⅰ",
+      "id": 68,
+      "slug": null,
+      "rarity": 2,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "水耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 49
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动水耐性技能的护身符。",
+      "upgradeTo": [
+        69
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐水护石Ⅱ",
+      "id": 69,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "水耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 49
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动水耐性技能的护身符。",
+      "upgradeTo": [
+        70
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐水护石Ⅲ",
+      "id": 70,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "水耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 49
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动水耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐雷护石Ⅰ",
+      "id": 71,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "雷耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 50
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动雷耐性技能的护身符。",
+      "upgradeTo": [
+        72
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐雷护石Ⅱ",
+      "id": 72,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "雷耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 50
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动雷耐性技能的护身符。",
+      "upgradeTo": [
+        73
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐雷护石Ⅲ",
+      "id": 73,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "雷耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 50
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动雷耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐冰护石Ⅰ",
+      "id": 74,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "冰耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 51
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动冰耐性技能的护身符。",
+      "upgradeTo": [
+        75
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐冰护石Ⅱ",
+      "id": 75,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "冰耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 51
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动冰耐性技能的护身符。",
+      "upgradeTo": [
+        76
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐冰护石Ⅲ",
+      "id": 76,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "冰耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 51
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动冰耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐龙护石Ⅰ",
+      "id": 77,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "龙耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 52
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动龙耐性技能的护身符。",
+      "upgradeTo": [
+        78
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐龙护石Ⅱ",
+      "id": 78,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "龙耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 52
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动龙耐性技能的护身符。",
+      "upgradeTo": [
+        79
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐龙护石Ⅲ",
+      "id": 79,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "龙耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 52
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动龙耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐毒护石Ⅰ",
+      "id": 83,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "毒耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 53
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动毒耐性技能的护身符。",
+      "upgradeTo": [
+        84
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐毒护石Ⅱ",
+      "id": 84,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "毒耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 53
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动毒耐性技能的护身符。",
+      "upgradeTo": [
+        85
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐毒护石Ⅲ",
+      "id": 85,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "毒耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 53
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动毒耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐麻护石Ⅰ",
+      "id": 86,
+      "slug": null,
+      "rarity": 2,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "麻痹耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 54
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动麻痹耐性技能的护身符。",
+      "upgradeTo": [
+        87
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐麻护石Ⅱ",
+      "id": 87,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "麻痹耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 54
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动麻痹耐性技能的护身符。",
+      "upgradeTo": [
+        88
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐麻护石Ⅲ",
+      "id": 88,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "麻痹耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 54
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动麻痹耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐眠护石Ⅰ",
+      "id": 89,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "睡眠耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 55
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动睡眠耐性技能的护身符。",
+      "upgradeTo": [
+        90
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐眠护石Ⅱ",
+      "id": 90,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "睡眠耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 55
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动睡眠耐性技能的护身符。",
+      "upgradeTo": [
+        91
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐眠护石Ⅲ",
+      "id": 91,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "睡眠耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 55
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动睡眠耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐防护石Ⅰ",
+      "id": 156,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "防御力下降耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 56
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动防御力下降耐性技能的护身符。",
+      "upgradeTo": [
+        157
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐防护石Ⅱ",
+      "id": 157,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "防御力下降耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 56
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动防御力下降耐性技能的护身符。",
+      "upgradeTo": [
+        158
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐防护石Ⅲ",
+      "id": 158,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "防御力下降耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 56
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动防御力下降耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐属护石Ⅰ",
+      "id": 80,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "属性异常耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 57
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动属性异常耐性技能的护身符。",
+      "upgradeTo": [
+        81
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐属护石Ⅱ",
+      "id": 81,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "属性异常耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 57
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动属性异常耐性技能的护身符。",
+      "upgradeTo": [
+        82
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐属护石Ⅲ",
+      "id": 82,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "属性异常耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 57
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动属性异常耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐绝护石Ⅰ",
+      "id": 92,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "昏厥耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 58
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动昏厥耐性技能的护身符。",
+      "upgradeTo": [
+        93
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐绝护石Ⅱ",
+      "id": 93,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "昏厥耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 58
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动昏厥耐性技能的护身符。",
+      "upgradeTo": [
+        94
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐绝护石Ⅲ",
+      "id": 94,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "昏厥耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 58
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动昏厥耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐裂护石Ⅰ",
+      "id": 153,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "裂伤耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 59
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动裂伤耐性技能的护身符。",
+      "upgradeTo": [
+        154
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐裂护石Ⅱ",
+      "id": 154,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "裂伤耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 59
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动裂伤耐性技能的护身符。",
+      "upgradeTo": [
+        155
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐裂护石Ⅲ",
+      "id": 155,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "裂伤耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 59
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动裂伤耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐缚护石Ⅰ",
+      "id": 169,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "束缚耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 60
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动束缚耐性技能的护身符。",
+      "upgradeTo": [
+        170
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐缚护石Ⅱ",
+      "id": 170,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "束缚耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 60
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动束缚耐性技能的护身符。",
+      "upgradeTo": [
+        171
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐缚护石Ⅲ",
+      "id": 171,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "束缚耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 60
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动束缚耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐爆护石Ⅰ",
+      "id": 95,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "爆破异常耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 61
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动爆破异常耐性技能的护身符。",
+      "upgradeTo": [
+        96
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐爆护石Ⅱ",
+      "id": 96,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "爆破异常耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 61
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动爆破异常耐性技能的护身符。",
+      "upgradeTo": [
+        97
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐爆护石Ⅲ",
+      "id": 97,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "爆破异常耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 61
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动爆破异常耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "治愈护石Ⅰ",
+      "id": 41,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "体力回复量提升",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 64
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动体力回复量提升技能的护身符。",
+      "upgradeTo": [
+        42
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "治愈护石Ⅱ",
+      "id": 42,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "体力回复量提升",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 64
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动体力回复量提升技能的护身符。",
+      "upgradeTo": [
+        43
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "治愈护石Ⅲ",
+      "id": 43,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "体力回复量提升",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 64
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动体力回复量提升技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "早复护石Ⅰ",
+      "id": 44,
+      "slug": null,
+      "rarity": 2,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "回复速度",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 65
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动回复速度技能的护身符。",
+      "upgradeTo": [
+        45
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "早复护石Ⅱ",
+      "id": 45,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "回复速度",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 65
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动回复速度技能的护身符。",
+      "upgradeTo": [
+        46
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "早复护石Ⅲ",
+      "id": 46,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "回复速度",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 65
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动回复速度技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "环境护石Ⅰ",
+      "id": 160,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "环境利用知识",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 66
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动环境利用知识技能的护身符。",
+      "upgradeTo": [
+        161
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "环境护石Ⅱ",
+      "id": 161,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "环境利用知识",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 66
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动环境利用知识技能的护身符。",
+      "upgradeTo": [
+        162
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "环境护石Ⅲ",
+      "id": 162,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "环境利用知识",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 66
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动环境利用知识技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "体术护石Ⅰ",
+      "id": 4,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "体术",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 67
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动体术技能的护身符。",
+      "upgradeTo": [
+        5
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "体术护石Ⅱ",
+      "id": 5,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "体术",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 67
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动体术技能的护身符。",
+      "upgradeTo": [
+        6
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "体术护石Ⅲ",
+      "id": 6,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "体术",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 67
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动体术技能的护身符。",
+      "upgradeTo": [
+        7
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "体术护石Ⅳ",
+      "id": 7,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 4,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "体术",
+          "level": 4,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 67
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动体术技能的护身符。",
+      "upgradeTo": [
+        8
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "体术护石Ⅴ",
+      "id": 8,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 5,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "体术",
+          "level": 5,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 67
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动体术技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "早气护石Ⅰ",
+      "id": 30,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "耐力急速回复",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 68
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动耐力急速回复技能的护身符。",
+      "upgradeTo": [
+        31
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "早气护石Ⅱ",
+      "id": 31,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "耐力急速回复",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 68
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动耐力急速回复技能的护身符。",
+      "upgradeTo": [
+        32
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "早气护石Ⅲ",
+      "id": 32,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "耐力急速回复",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 68
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动耐力急速回复技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "强走护石Ⅰ",
+      "id": 1,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "跑者",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 69
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动跑者技能的护身符。",
+      "upgradeTo": [
+        2
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "强走护石Ⅱ",
+      "id": 2,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "跑者",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 69
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动跑者技能的护身符。",
+      "upgradeTo": [
+        3
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "强走护石Ⅲ",
+      "id": 3,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "跑者",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 69
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动跑者技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "断食护石Ⅰ",
+      "id": 132,
+      "slug": null,
+      "rarity": 2,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "饥饿耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 70
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动饥饿耐性技能的护身符。",
+      "upgradeTo": [
+        133
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "断食护石Ⅱ",
+      "id": 133,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "饥饿耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 70
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动饥饿耐性技能的护身符。",
+      "upgradeTo": [
+        134
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "断食护石Ⅲ",
+      "id": 134,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "饥饿耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 70
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动饥饿耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "挑战护石Ⅰ",
+      "id": 12,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "挑战者",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 71
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动挑战者技能的护身符。",
+      "upgradeTo": [
+        13
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "挑战护石Ⅱ",
+      "id": 13,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "挑战者",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 71
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动挑战者技能的护身符。",
+      "upgradeTo": [
+        14
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "挑战护石Ⅲ",
+      "id": 14,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "挑战者",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 71
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动挑战者技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "全开护石Ⅰ",
+      "id": 24,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "力量解放",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 72
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动力量解放技能的护身符。",
+      "upgradeTo": [
+        25
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "全开护石Ⅱ",
+      "id": 25,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "力量解放",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 72
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动力量解放技能的护身符。",
+      "upgradeTo": [
+        26
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "全开护石Ⅲ",
+      "id": 26,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "力量解放",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 72
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动力量解放技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "底力护石Ⅰ",
+      "id": 125,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "火场怪力",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 73
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动火场怪力技能的护身符。",
+      "upgradeTo": [
+        126
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "底力护石Ⅱ",
+      "id": 126,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "火场怪力",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 73
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动火场怪力技能的护身符。",
+      "upgradeTo": [
+        127
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "底力护石Ⅲ",
+      "id": 127,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "火场怪力",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 73
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动火场怪力技能的护身符。",
+      "upgradeTo": [
+        128
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "底力护石Ⅳ",
+      "id": 128,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 4,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "火场怪力",
+          "level": 4,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 73
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动火场怪力技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "攻势护石Ⅰ",
+      "id": 138,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "攻势",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 75
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动攻势技能的护身符。",
+      "upgradeTo": [
+        139
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "攻势护石Ⅱ",
+      "id": 139,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "攻势",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 75
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动攻势技能的护身符。",
+      "upgradeTo": [
+        140
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "攻势护石Ⅲ",
+      "id": 140,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "攻势",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 75
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动攻势技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "连击护石Ⅰ",
+      "id": 144,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "连击",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 74
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动连击技能的护身符。",
+      "upgradeTo": [
+        145
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "连击护石Ⅱ",
+      "id": 145,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "连击",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 74
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动连击技能的护身符。",
+      "upgradeTo": [
+        146
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "连击护石Ⅲ",
+      "id": 146,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "连击",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 74
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动连击技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "锁刃护石Ⅰ",
+      "id": 172,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "锁刃刺击",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 76
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动锁刃刺击技能的护身符。",
+      "upgradeTo": [
+        173
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "锁刃护石Ⅱ",
+      "id": 173,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "锁刃刺击",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 76
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动锁刃刺击技能的护身符。",
+      "upgradeTo": [
+        174
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "锁刃护石Ⅲ",
+      "id": 174,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "锁刃刺击",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 76
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动锁刃刺击技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "重击护石Ⅰ",
+      "id": 105,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "破坏王",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 85
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动破坏王技能的护身符。",
+      "upgradeTo": [
+        106
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "重击护石Ⅱ",
+      "id": 106,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "破坏王",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 85
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动破坏王技能的护身符。",
+      "upgradeTo": [
+        107
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "重击护石Ⅲ",
+      "id": 107,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "破坏王",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 85
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动破坏王技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "转福护石Ⅰ",
+      "id": 141,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "因祸得福",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 86
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动因祸得福技能的护身符。",
+      "upgradeTo": [
+        142
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "转福护石Ⅱ",
+      "id": 142,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "因祸得福",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 86
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动因祸得福技能的护身符。",
+      "upgradeTo": [
+        143
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "转福护石Ⅲ",
+      "id": 143,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "因祸得福",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 86
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动因祸得福技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "急袭护石Ⅰ",
+      "id": 150,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "急袭",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 87
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动急袭技能的护身符。",
+      "upgradeTo": [
+        151
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "急袭护石Ⅱ",
+      "id": 151,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "急袭",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 87
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动急袭技能的护身符。",
+      "upgradeTo": [
+        152
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "急袭护石Ⅲ",
+      "id": 152,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "急袭",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 87
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动急袭技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "抗狂护石Ⅰ",
+      "id": 180,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "无我之境",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 88
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动无我之境技能的护身符。",
+      "upgradeTo": [
+        181
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "抗狂护石Ⅱ",
+      "id": 181,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "无我之境",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 88
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动无我之境技能的护身符。",
+      "upgradeTo": [
+        182
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "抗狂护石Ⅲ",
+      "id": 182,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "无我之境",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 88
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动无我之境技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "属吸护石Ⅰ",
+      "id": 176,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "属性吸收",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 89
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动属性吸收技能的护身符。",
+      "upgradeTo": [
+        177
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "属吸护石Ⅱ",
+      "id": 177,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "属性吸收",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 89
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动属性吸收技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "回避护石Ⅰ",
+      "id": 58,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "回避性能",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 96
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动回避性能技能的护身符。",
+      "upgradeTo": [
+        59
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "回避护石Ⅱ",
+      "id": 59,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "回避性能",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 96
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动回避性能技能的护身符。",
+      "upgradeTo": [
+        60
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "回避护石Ⅲ",
+      "id": 60,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "回避性能",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 96
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动回避性能技能的护身符。",
+      "upgradeTo": [
+        61
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "回避护石Ⅳ",
+      "id": 61,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 4,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "回避性能",
+          "level": 4,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 96
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动回避性能技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "跳跃护石Ⅰ",
+      "id": 62,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "回避距离提升",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 97
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动回避距离提升技能的护身符。",
+      "upgradeTo": [
+        63
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "跳跃护石Ⅱ",
+      "id": 63,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "回避距离提升",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 97
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动回避距离提升技能的护身符。",
+      "upgradeTo": [
+        64
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "跳跃护石Ⅲ",
+      "id": 64,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "回避距离提升",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 97
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动回避距离提升技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耳塞护石Ⅰ",
+      "id": 50,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "耳塞",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 98
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动耳塞技能的护身符。",
+      "upgradeTo": [
+        51
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耳塞护石Ⅱ",
+      "id": 51,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "耳塞",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 98
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动耳塞技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "纳刀护石Ⅰ",
+      "id": 9,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "纳刀术",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 100
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动纳刀术技能的护身符。",
+      "upgradeTo": [
+        10
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "纳刀护石Ⅱ",
+      "id": 10,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "纳刀术",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 100
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动纳刀术技能的护身符。",
+      "upgradeTo": [
+        11
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "纳刀护石Ⅲ",
+      "id": 11,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "纳刀术",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 100
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动纳刀术技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "防风护石Ⅰ",
+      "id": 52,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "风压耐性",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 101
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动风压耐性技能的护身符。",
+      "upgradeTo": [
+        53
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "防风护石Ⅱ",
+      "id": 53,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "风压耐性",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 101
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动风压耐性技能的护身符。",
+      "upgradeTo": [
+        54
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "防风护石Ⅲ",
+      "id": 54,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "风压耐性",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 101
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动风压耐性技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐震护石Ⅰ",
+      "id": 55,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "耐震",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 102
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动耐震技能的护身符。",
+      "upgradeTo": [
+        56
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐震护石Ⅱ",
+      "id": 56,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "耐震",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 102
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动耐震技能的护身符。",
+      "upgradeTo": [
+        57
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐震护石Ⅲ",
+      "id": 57,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "耐震",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 102
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动耐震技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐冲护石Ⅰ",
+      "id": 129,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "减轻胆怯",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 103
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动减轻胆怯技能的护身符。",
+      "upgradeTo": [
+        130
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐冲护石Ⅱ",
+      "id": 130,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "减轻胆怯",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 103
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动减轻胆怯技能的护身符。",
+      "upgradeTo": [
+        131
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "耐冲护石Ⅲ",
+      "id": 131,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "减轻胆怯",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 103
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动减轻胆怯技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "威吓护石Ⅰ",
+      "id": 166,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "威吓",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 104
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动威吓技能的护身符。",
+      "upgradeTo": [
+        167
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "威吓护石Ⅱ",
+      "id": 167,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "威吓",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 104
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动威吓技能的护身符。",
+      "upgradeTo": [
+        168
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "威吓护石Ⅲ",
+      "id": 168,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "威吓",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 104
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动威吓技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "快吃护石Ⅰ",
+      "id": 47,
+      "slug": null,
+      "rarity": 2,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "快吃",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 105
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动快吃技能的护身符。",
+      "upgradeTo": [
+        48
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "快吃护石Ⅱ",
+      "id": 48,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "快吃",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 105
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动快吃技能的护身符。",
+      "upgradeTo": [
+        49
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "快吃护石Ⅲ",
+      "id": 49,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "快吃",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 105
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动快吃技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "友爱护石Ⅰ",
+      "id": 117,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "广域化",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 112
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动广域化技能的护身符。",
+      "upgradeTo": [
+        118
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "友爱护石Ⅱ",
+      "id": 118,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "广域化",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 112
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动广域化技能的护身符。",
+      "upgradeTo": [
+        119
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "友爱护石Ⅲ",
+      "id": 119,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "广域化",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 112
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动广域化技能的护身符。",
+      "upgradeTo": [
+        120
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "友爱护石Ⅳ",
+      "id": 120,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 4,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "广域化",
+          "level": 4,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 112
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动广域化技能的护身符。",
+      "upgradeTo": [
+        121
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "友爱护石Ⅴ",
+      "id": 121,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 5,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "广域化",
+          "level": 5,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 112
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动广域化技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "整备护石Ⅰ",
+      "id": 163,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "整备",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 113
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动整备技能的护身符。",
+      "upgradeTo": [
+        164
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "整备护石Ⅱ",
+      "id": 164,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "整备",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 113
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动整备技能的护身符。",
+      "upgradeTo": [
+        165
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "整备护石Ⅲ",
+      "id": 165,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "整备",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 113
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动整备技能的护身符。",
+      "upgradeTo": [
+        207
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "整备护石Ⅳ",
+      "id": 207,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 4,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "整备",
+          "level": 4,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 113
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动整备技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "爆师护石Ⅰ",
+      "id": 108,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "炸弹客",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 114
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动炸弹客技能的护身符。",
+      "upgradeTo": [
+        109
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "爆师护石Ⅱ",
+      "id": 109,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "炸弹客",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 114
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动炸弹客技能的护身符。",
+      "upgradeTo": [
+        110
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "爆师护石Ⅲ",
+      "id": 110,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "炸弹客",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 114
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动炸弹客技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "嗜菇护石Ⅰ",
+      "id": 111,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "最爱蘑菇",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 115
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动最爱蘑菇技能的护身符。",
+      "upgradeTo": [
+        112
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "嗜菇护石Ⅱ",
+      "id": 112,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "最爱蘑菇",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 115
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动最爱蘑菇技能的护身符。",
+      "upgradeTo": [
+        113
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "嗜菇护石Ⅲ",
+      "id": 113,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "最爱蘑菇",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 115
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动最爱蘑菇技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "持续护石Ⅰ",
+      "id": 114,
+      "slug": null,
+      "rarity": 3,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "道具使用强化",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 116
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动道具使用强化技能的护身符。",
+      "upgradeTo": [
+        115
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "持续护石Ⅱ",
+      "id": 115,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "道具使用强化",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 116
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动道具使用强化技能的护身符。",
+      "upgradeTo": [
+        116
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "持续护石Ⅲ",
+      "id": 116,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "道具使用强化",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 116
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动道具使用强化技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "小胃口护石Ⅰ",
+      "id": 122,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "满足感",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 117
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动满足感技能的护身符。",
+      "upgradeTo": [
+        123
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "小胃口护石Ⅱ",
+      "id": 123,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "满足感",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 117
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动满足感技能的护身符。",
+      "upgradeTo": [
+        124
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "小胃口护石Ⅲ",
+      "id": 124,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "满足感",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 117
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动满足感技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "植学护石Ⅰ",
+      "id": 98,
+      "slug": null,
+      "rarity": 2,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "植生学",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 121
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动植生学技能的护身符。",
+      "upgradeTo": [
+        99
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "植学护石Ⅱ",
+      "id": 99,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "植生学",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 121
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动植生学技能的护身符。",
+      "upgradeTo": [
+        100
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "植学护石Ⅲ",
+      "id": 100,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "植生学",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 121
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动植生学技能的护身符。",
+      "upgradeTo": [
+        101
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "植学护石Ⅳ",
+      "id": 101,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 4,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "植生学",
+          "level": 4,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 121
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动植生学技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "地学护石Ⅰ",
+      "id": 102,
+      "slug": null,
+      "rarity": 2,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "地质学",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 122
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动地质学技能的护身符。",
+      "upgradeTo": [
+        103
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "地学护石Ⅱ",
+      "id": 103,
+      "slug": null,
+      "rarity": 4,
+      "charmLevel": 2,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "地质学",
+          "level": 2,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 122
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动地质学技能的护身符。",
+      "upgradeTo": [
+        104
+      ],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "地学护石Ⅲ",
+      "id": 104,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 3,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "地质学",
+          "level": 3,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 122
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动地质学技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "希望护石",
+      "id": 200,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "钻研",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 93
+        },
+        {
+          "name": "体力回复量提升",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 64
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动钻研技能和体力回复量提升技能的护身符。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "饭团护石",
+      "id": 208,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 1,
+      "isRandom": false,
+      "skills": [
+        {
+          "name": "饭团",
+          "level": 1,
+          "levelSource": "mhdatalab_amulet_skill",
+          "skillId": 194
+        }
+      ],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "发动饭团技能的护身符。（斗技大会任务专用）",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "不明护石",
+      "id": 209,
+      "slug": null,
+      "rarity": 5,
+      "charmLevel": 1,
+      "isRandom": true,
+      "skills": [],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "甚至不知道何时制造出的护石。相传能够激发持有者潜藏的能力。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "史传护石",
+      "id": 210,
+      "slug": null,
+      "rarity": 6,
+      "charmLevel": 1,
+      "isRandom": true,
+      "skills": [],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "记载于古代文献一隅的稀有护石。在它的光芒深处，据说还有更多的历史沉睡其中。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "秘史护石",
+      "id": 211,
+      "slug": null,
+      "rarity": 7,
+      "charmLevel": 1,
+      "isRandom": true,
+      "skills": [],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "藏有尚未解明的历史真相的护石。相传持有者终将触碰到世界的深渊。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    },
+    {
+      "name": "盛世护石",
+      "id": 212,
+      "slug": null,
+      "rarity": 8,
+      "charmLevel": 1,
+      "isRandom": true,
+      "skills": [],
+      "slots": null,
+      "slotPolicy": "fixed_amulet_no_slots_field",
+      "randomSkills": null,
+      "description": "刻有曾经繁荣的文明之睿智的护石。相传持有者能够瞥见一部分传说。",
+      "upgradeTo": [],
+      "missingFields": [],
+      "source": "mhdatalab",
+      "verified": true
+    }
+  ]
+}

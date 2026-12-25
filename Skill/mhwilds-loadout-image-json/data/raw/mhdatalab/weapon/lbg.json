@@ -1,0 +1,8110 @@
+[
+  {
+    "id": 1,
+    "name": "希望轻弩Ⅰ",
+    "description": "为调查东部地区而特别制作的轻弩炮。使用速射机关连绵不断地发射弹药，就能令猎物无处可逃。",
+    "modelImageId": 1,
+    "rarity": 1,
+    "attack": 90,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [],
+    "craftRecipe": {
+      "materials": [],
+      "zenny": 200
+    },
+    "craftUnlockConditions": {},
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1822722432
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 2,
+    "name": "希望轻弩Ⅱ",
+    "description": "为调查东部地区而特别制作的轻弩炮。使用速射机关连绵不断地发射弹药，就能令猎物无处可逃。",
+    "modelImageId": 1,
+    "rarity": 1,
+    "attack": 100,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 53,
+          "name": "铁矿石",
+          "quantity": 2
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {},
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1822722432
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 3,
+    "name": "希望轻弩Ⅲ",
+    "description": "为调查东部地区而特别制作的轻弩炮。使用速射机关连绵不断地发射弹药，就能令猎物无处可逃。",
+    "modelImageId": 1,
+    "rarity": 3,
+    "attack": 130,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 55,
+          "name": "辉龙石",
+          "quantity": 3
+        },
+        {
+          "itemId": 54,
+          "name": "燕雀石",
+          "quantity": 2
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "002180",
+        "name": "赤诚所向",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1822722432
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 4,
+    "name": "希望轻弩Ⅳ",
+    "description": "为调查东部地区而特别制作的轻弩炮。使用速射机关连绵不断地发射弹药，就能令猎物无处可逃。",
+    "modelImageId": 1,
+    "rarity": 5,
+    "attack": 160,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 56,
+          "name": "灵鹤石",
+          "quantity": 4
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1822722432
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 5,
+    "name": "希望轻弩Ⅴ",
+    "description": "为调查东部地区而特别制作的轻弩炮。使用速射机关连绵不断地发射弹药，就能令猎物无处可逃。",
+    "modelImageId": 1,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 3
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 582,
+          "name": "白鸠石",
+          "quantity": 5
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "008055",
+        "name": "冻峰飓风",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1822722432
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 73,
+    "name": "期冀轻弩",
+    "description": "通过实地调查而改良的希望轻弩。希望之弹雨倾盆落于猎场，犹如久旱之甘霖。",
+    "modelImageId": 73,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 3
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1822722432
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 29,
+    "name": "护火龙炮Ⅰ",
+    "description": "以护火龙素材制作的轻弩炮。能带给持有者如熊熊烈火一般绝不屈服的斗志。",
+    "modelImageId": 29,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 400,
+          "name": "护火龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 402,
+          "name": "护火龙的翼膜",
+          "quantity": 2
+        },
+        {
+          "itemId": 593,
+          "name": "火炎袋",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 2,
+        "capacity": 3
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        647427072
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 30,
+    "name": "护火龙炮Ⅱ",
+    "description": "以护火龙素材制作的轻弩炮。能带给持有者如熊熊烈火一般绝不屈服的斗志。",
+    "modelImageId": 29,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 2
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 410,
+          "name": "护火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 408,
+          "name": "护火龙的翼",
+          "quantity": 5
+        },
+        {
+          "itemId": 706,
+          "name": "护火龙的逆鳞",
+          "quantity": 1
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 410,
+        "name": "护火龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 2,
+        "capacity": 3
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        647427072
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 31,
+    "name": "白凤护火龙炮",
+    "description": "强化后的护火龙炮。在皓白之力的涌流中，可以感受到高贵的王者之魂。",
+    "modelImageId": 31,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 2
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 407,
+          "name": "护火龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 705,
+          "name": "护火龙的红玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 455,
+          "name": "护龙的上等鳞",
+          "quantity": 6
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 2,
+        "capacity": 3
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        647427072
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 17,
+    "name": "辟裂弩Ⅰ",
+    "description": "主干部分使用了辟兽素材的轻弩炮。扳机极轻，快速射出的大量子弹能轻而易举地屠戮目标。",
+    "modelImageId": 17,
+    "rarity": 2,
+    "attack": 140,
+    "affinity": -5,
+    "defense": 20,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 34,
+          "name": "辟兽的毛",
+          "quantity": 3
+        },
+        {
+          "itemId": 35,
+          "name": "辟兽的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 36,
+          "name": "辟兽的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0150_00_0",
+        "name": "辟兽"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "water",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 18,
+    "name": "辟裂弩Ⅱ",
+    "description": "主干部分使用了辟兽素材的轻弩炮。扳机极轻，快速射出的大量子弹能轻而易举地屠戮目标。",
+    "modelImageId": 17,
+    "rarity": 4,
+    "attack": 180,
+    "affinity": -5,
+    "defense": 20,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 392,
+          "name": "护辟兽的爪",
+          "quantity": 1
+        },
+        {
+          "itemId": 33,
+          "name": "辟兽的皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "water",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 19,
+    "name": "辟裂弩Ⅲ",
+    "description": "主干部分使用了辟兽素材的轻弩炮。扳机极轻，快速射出的大量子弹能轻而易举地屠戮目标。",
+    "modelImageId": 17,
+    "rarity": 6,
+    "attack": 210,
+    "affinity": -5,
+    "defense": 20,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 321,
+          "name": "辟兽狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 319,
+          "name": "辟兽的锐爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 320,
+          "name": "辟兽的锐牙",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 321,
+        "name": "辟兽狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 3,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "water",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 74,
+    "name": "奥尔迈辟裂弩",
+    "description": "辟裂弩的进化形态。乱射的弹丸如同汹涌的兽群，毫不留情地撕裂可怜的猎物。",
+    "modelImageId": 74,
+    "rarity": 8,
+    "attack": 240,
+    "affinity": -5,
+    "defense": 20,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 318,
+          "name": "辟兽的上等皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 3,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "water",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 62,
+    "name": "护锁刃轻弩Ⅰ",
+    "description": "以护锁刃龙的素材制作的轻弩炮。据说每当握住它时，就会有未知的力量涌入体内，射出必中的弹丸。",
+    "modelImageId": 62,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": -10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 454,
+          "name": "护龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 664,
+          "name": "护龙的毛皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 607,
+          "name": "护龙的血",
+          "quantity": 1
+        },
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_50_0",
+        "name": "护锁刃龙"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "water",
+        "level": 2,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "freeze",
+        "level": 2,
+        "capacity": 5
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        647427072
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 63,
+    "name": "护锁刃轻弩Ⅱ",
+    "description": "以护锁刃龙的素材制作的轻弩炮。据说每当握住它时，就会有未知的力量涌入体内，射出必中的弹丸。",
+    "modelImageId": 62,
+    "rarity": 6,
+    "attack": 200,
+    "affinity": -10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 455,
+          "name": "护龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 665,
+          "name": "护龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 3
+        },
+        {
+          "itemId": 62,
+          "name": "古老龙骨",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "water",
+        "level": 2,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "freeze",
+        "level": 2,
+        "capacity": 5
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        647427072
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 64,
+    "name": "护锁刃轻弩·凯",
+    "description": "强化后的护锁刃轻弩。宣告末日的枪声响彻天界，化为救济世人的天使之歌。",
+    "modelImageId": 64,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": -10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 463,
+          "name": "无情锁刃甲",
+          "quantity": 4
+        },
+        {
+          "itemId": 456,
+          "name": "锁刃龙的尾巴",
+          "quantity": 2
+        },
+        {
+          "itemId": 465,
+          "name": "锁刃龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "water",
+        "level": 2,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "freeze",
+        "level": 2,
+        "capacity": 5
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        647427072
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 65,
+    "name": "锁刃突袭弩Ⅰ",
+    "description": "使用锁刃龙素材制作的轻弩炮。据说它曾为古代骑士所用，骑士以猎龙而名扬天下。",
+    "modelImageId": 65,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 466,
+          "name": "锁刃龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 459,
+          "name": "锁刃龙的上等鳞",
+          "quantity": 4
+        },
+        {
+          "itemId": 462,
+          "name": "锁刃龙的白毛",
+          "quantity": 2
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 3,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "sleep",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 5
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 5
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 4,
+        "baseCapacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        647427072
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 75,
+    "name": "锁刃轻弩·凯",
+    "description": "锁刃轻弩的强化版。从弓弩中准确射出的弹丸风暴，甚至能将巨龙打翻在地。",
+    "modelImageId": 75,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 460,
+          "name": "锁刃龙的坚铠壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 464,
+          "name": "锁刃龙的尖角",
+          "quantity": 3
+        },
+        {
+          "itemId": 465,
+          "name": "锁刃龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 3,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "sleep",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 5
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 5
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 4,
+        "baseCapacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        647427072
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 20,
+    "name": "护辟裂弩Ⅰ",
+    "description": "以护辟兽素材制作的轻弩炮。面对拦路之辈无需留情，将其撕裂并埋葬于大地！",
+    "modelImageId": 20,
+    "rarity": 4,
+    "attack": 190,
+    "affinity": -15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 390,
+          "name": "护辟兽的毛",
+          "quantity": 3
+        },
+        {
+          "itemId": 392,
+          "name": "护辟兽的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 393,
+          "name": "护辟兽的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "water",
+        "level": 1,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 21,
+    "name": "护辟裂弩Ⅱ",
+    "description": "以护辟兽素材制作的轻弩炮。面对拦路之辈无需留情，将其撕裂并埋葬于大地！",
+    "modelImageId": 20,
+    "rarity": 6,
+    "attack": 220,
+    "affinity": -15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 3
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 399,
+          "name": "护辟兽狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 397,
+          "name": "护辟兽的锐爪",
+          "quantity": 12
+        },
+        {
+          "itemId": 398,
+          "name": "护辟兽的锐牙",
+          "quantity": 8
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 2
+        }
+      ],
+      "zenny": 20000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 399,
+          "name": "护辟兽狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 397,
+          "name": "护辟兽的锐爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 398,
+          "name": "护辟兽的锐牙",
+          "quantity": 4
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 399,
+        "name": "护辟兽狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 399,
+        "name": "护辟兽狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 3,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "water",
+        "level": 1,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 22,
+    "name": "狂暴护辟裂弩",
+    "description": "强化后的护辟裂弩。手持此武器之人将成为狂暴的化身，被破坏的冲动所支配。",
+    "modelImageId": 22,
+    "rarity": 8,
+    "attack": 250,
+    "affinity": -15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 395,
+          "name": "护辟兽的刚毛",
+          "quantity": 6
+        },
+        {
+          "itemId": 665,
+          "name": "护龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 3,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "water",
+        "level": 1,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 23,
+    "name": "迅击炼弩Ⅰ",
+    "description": "供新手猎人使用、构造简单的轻弩炮。坚固的铁制弩身值得信赖。",
+    "modelImageId": 23,
+    "rarity": 2,
+    "attack": 120,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 54,
+          "name": "燕雀石",
+          "quantity": 1
+        },
+        {
+          "itemId": 57,
+          "name": "大地结晶",
+          "quantity": 2
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "001075",
+        "name": "前往森林",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "freeze",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        442996992,
+        -1538982784
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 24,
+    "name": "迅击炼弩Ⅱ",
+    "description": "供新手猎人使用、构造简单的轻弩炮。坚固的铁制弩身值得信赖。",
+    "modelImageId": 23,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 578,
+          "name": "光水晶",
+          "quantity": 1
+        },
+        {
+          "itemId": 583,
+          "name": "结冰金属",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004270",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "freeze",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        442996992,
+        -1538982784
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 25,
+    "name": "迅击炼弩Ⅲ",
+    "description": "供新手猎人使用、构造简单的轻弩炮。坚固的铁制弩身值得信赖。",
+    "modelImageId": 23,
+    "rarity": 6,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 582,
+          "name": "白鸠石",
+          "quantity": 4
+        },
+        {
+          "itemId": 698,
+          "name": "雪光金属",
+          "quantity": 3
+        },
+        {
+          "itemId": 655,
+          "name": "尖龙骨",
+          "quantity": 3
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "freeze",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        442996992,
+        -1538982784
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 26,
+    "name": "高能迅击炼弩",
+    "description": "使用优质矿石强化的迅击炼弩。射击结构经过改进，可谓脱胎换骨。",
+    "modelImageId": 26,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 579,
+          "name": "璀璨水晶",
+          "quantity": 1
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "freeze",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        442996992,
+        -1538982784
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 11,
+    "name": "煌雷弩Ⅰ",
+    "description": "带有煌雷龙雷电的轻弩炮。可以传导电能的特殊机关令它能够变形为更适合释放能量的形态。",
+    "modelImageId": 11,
+    "rarity": 3,
+    "attack": 140,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 139,
+          "name": "煌雷龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 142,
+          "name": "煌雷龙的雷晶爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 141,
+          "name": "煌雷龙的电角",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0156_00_0",
+        "name": "煌雷龙"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 3,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "paralysis",
+        "level": 2,
+        "capacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        647427072
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 12,
+    "name": "煌雷弩Ⅱ",
+    "description": "带有煌雷龙雷电的轻弩炮。可以传导电能的特殊机关令它能够变形为更适合释放能量的形态。",
+    "modelImageId": 11,
+    "rarity": 5,
+    "attack": 170,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 536,
+          "name": "雌火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 104,
+          "name": "雌火龙的翼膜",
+          "quantity": 3
+        },
+        {
+          "itemId": 579,
+          "name": "璀璨水晶",
+          "quantity": 1
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0001_00_0",
+        "name": "雌火龙"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 3,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "paralysis",
+        "level": 2,
+        "capacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        647427072
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 13,
+    "name": "煌雷弩Ⅲ",
+    "description": "带有煌雷龙雷电的轻弩炮。可以传导电能的特殊机关令它能够变形为更适合释放能量的形态。",
+    "modelImageId": 11,
+    "rarity": 7,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 2
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 352,
+          "name": "煌雷龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 350,
+          "name": "煌雷龙的苍雷晶爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 143,
+          "name": "煌雷龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 144,
+          "name": "煌雷龙的逆鳞",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 352,
+        "name": "煌雷龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 3,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "paralysis",
+        "level": 2,
+        "capacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        647427072
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 14,
+    "name": "煌雷霹雳弩",
+    "description": "强化后的煌雷弩。释放雷电，让炙烤苍穹的霹雳降临，终末的闪光撼动大地。",
+    "modelImageId": 14,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 2
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 348,
+          "name": "煌雷龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 349,
+          "name": "煌雷龙的雷电角",
+          "quantity": 4
+        },
+        {
+          "itemId": 351,
+          "name": "煌雷龙的雷玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 3,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "paralysis",
+        "level": 2,
+        "capacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        647427072
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 42,
+    "name": "猎枪Ⅰ",
+    "description": "用各种形状的骨组合而成的轻弩炮。稳定的性能与极轻的自重，即使新手猎人也很容易上手。",
+    "modelImageId": 42,
+    "rarity": 1,
+    "attack": 110,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 58,
+          "name": "谜之骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": {},
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true,
+        "rapidCapacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 43,
+    "name": "猎枪Ⅱ",
+    "description": "用各种形状的骨组合而成的轻弩炮。稳定的性能与极轻的自重，即使新手猎人也很容易上手。",
+    "modelImageId": 42,
+    "rarity": 2,
+    "attack": 130,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 59,
+          "name": "硬质骨头",
+          "quantity": 2
+        },
+        {
+          "itemId": 489,
+          "name": "怪物体液",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "001075",
+        "name": "前往森林",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true,
+        "rapidCapacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 44,
+    "name": "猎枪Ⅲ",
+    "description": "用各种形状的骨组合而成的轻弩炮。稳定的性能与极轻的自重，即使新手猎人也很容易上手。",
+    "modelImageId": 42,
+    "rarity": 4,
+    "attack": 170,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004270",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true,
+        "rapidCapacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 45,
+    "name": "猎枪Ⅳ",
+    "description": "用各种形状的骨组合而成的轻弩炮。稳定的性能与极轻的自重，即使新手猎人也很容易上手。",
+    "modelImageId": 42,
+    "rarity": 6,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 658,
+          "name": "坚固的巨骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 61,
+          "name": "粗兽骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true,
+        "rapidCapacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 46,
+    "name": "能量步枪",
+    "description": "精选骨素材打造的改良型猎枪。经过进一步打磨，其使用性能更为优越，可靠性更高。",
+    "modelImageId": 46,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 5
+        },
+        {
+          "itemId": 62,
+          "name": "古老龙骨",
+          "quantity": 1
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4,
+        "rapid": true,
+        "rapidCapacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 52,
+    "name": "赫炎甲轻弩Ⅰ",
+    "description": "蕴含赫猿兽之力的轻弩炮。每一发弹丸都在枪身炽热的灼烧中射出。",
+    "modelImageId": 52,
+    "rarity": 3,
+    "attack": 130,
+    "affinity": 10,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 83,
+        "name": "炮术",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 363,
+          "name": "赫猿兽的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 365,
+          "name": "赫猿兽的背甲",
+          "quantity": 2
+        },
+        {
+          "itemId": 367,
+          "name": "赫炎结晶",
+          "quantity": 1
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0159_00_0",
+        "name": "赫猿兽"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 3,
+        "capacity": 3,
+        "baseLevel": 2,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -997878784,
+        647427072
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 53,
+    "name": "赫炎甲轻弩Ⅱ",
+    "description": "蕴含赫猿兽之力的轻弩炮。每一发弹丸都在枪身炽热的灼烧中射出。",
+    "modelImageId": 52,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 83,
+        "name": "炮术",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 375,
+          "name": "赫猿兽狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 372,
+          "name": "赫猿兽的坚甲",
+          "quantity": 3
+        },
+        {
+          "itemId": 373,
+          "name": "大赫炎结晶",
+          "quantity": 2
+        },
+        {
+          "itemId": 368,
+          "name": "赫猿兽的骨髓",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 375,
+        "name": "赫猿兽狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 3,
+        "capacity": 3,
+        "baseLevel": 2,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -997878784,
+        647427072
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 54,
+    "name": "赫炎甲弩·因揭陀",
+    "description": "得授真名的赫炎甲弩。若是让不精通该素材特性的工匠来打造，很可能会导致热能失控，引起爆炸。",
+    "modelImageId": 54,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 83,
+        "name": "炮术",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 371,
+          "name": "赫猿兽的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 374,
+          "name": "赫猿兽的延髓",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 3,
+        "capacity": 3,
+        "baseLevel": 2,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -997878784,
+        647427072
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 55,
+    "name": "狱焰轻弩Ⅰ",
+    "description": "潜伏于幽冥，追求一击必杀的狱焰蛸轻弩炮。威胁正在悄无声息地靠近，而猎物却依然毫无知觉。",
+    "modelImageId": 55,
+    "rarity": 4,
+    "attack": 170,
+    "affinity": -15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 376,
+          "name": "狱焰蛸的皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 377,
+          "name": "狱焰蛸的棘",
+          "quantity": 2
+        },
+        {
+          "itemId": 380,
+          "name": "狱焰蛸的油膜",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0158_00_0",
+        "name": "狱焰蛸"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 3,
+        "capacity": 4,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 6,
+        "rapid": true
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        13150
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 56,
+    "name": "狱焰轻弩Ⅱ",
+    "description": "潜伏于幽冥，追求一击必杀的狱焰蛸轻弩炮。威胁正在悄无声息地靠近，而猎物却依然毫无知觉。",
+    "modelImageId": 55,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": -15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 389,
+          "name": "狱焰蛸狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 384,
+          "name": "狱焰蛸的上等棘",
+          "quantity": 5
+        },
+        {
+          "itemId": 387,
+          "name": "狱焰蛸的浓油膜",
+          "quantity": 4
+        },
+        {
+          "itemId": 381,
+          "name": "狱焰蛸的髓液",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 389,
+        "name": "狱焰蛸狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 3,
+        "capacity": 4,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 6,
+        "rapid": true
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        13150
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 57,
+    "name": "恶蛸狱焰轻弩",
+    "description": "狱焰轻弩的强化形态。自深渊射出的子弹将成为传播噩梦的恐怖使者。",
+    "modelImageId": 57,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": -15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 386,
+          "name": "狱焰蛸的暴触手",
+          "quantity": 6
+        },
+        {
+          "itemId": 385,
+          "name": "狱焰蛸的尖角",
+          "quantity": 4
+        },
+        {
+          "itemId": 388,
+          "name": "狱焰蛸的炎玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 3,
+        "capacity": 4,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 6,
+        "rapid": true
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        13150
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 34,
+    "name": "桃毛突击Ⅰ",
+    "description": "最大限度活用桃毛兽王素材的轻量突击枪。对用来吸收冲击的毛进行了阻燃加工。",
+    "modelImageId": 34,
+    "rarity": 2,
+    "attack": 120,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 39,
+        "name": "特殊射击强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 504,
+          "name": "桃毛兽王的毛",
+          "quantity": 3
+        },
+        {
+          "itemId": 505,
+          "name": "桃毛兽王的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 506,
+          "name": "桃毛兽王的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0021_00_0",
+        "name": "桃毛兽王"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 2,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -976679040,
+        -1967969536
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 35,
+    "name": "桃毛突击Ⅱ",
+    "description": "最大限度活用桃毛兽王素材的轻量突击枪。对用来吸收冲击的毛进行了阻燃加工。",
+    "modelImageId": 34,
+    "rarity": 5,
+    "attack": 170,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      },
+      {
+        "id": 39,
+        "name": "特殊射击强化",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 585,
+          "name": "桃毛兽王狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 510,
+          "name": "桃毛兽王的尖爪",
+          "quantity": 10
+        },
+        {
+          "itemId": 511,
+          "name": "桃毛兽王的锐牙",
+          "quantity": 8
+        },
+        {
+          "itemId": 572,
+          "name": "桃毛兽的刚毛",
+          "quantity": 4
+        }
+      ],
+      "zenny": 8000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 585,
+          "name": "桃毛兽王狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 510,
+          "name": "桃毛兽王的尖爪",
+          "quantity": 5
+        },
+        {
+          "itemId": 511,
+          "name": "桃毛兽王的锐牙",
+          "quantity": 4
+        },
+        {
+          "itemId": 572,
+          "name": "桃毛兽的刚毛",
+          "quantity": 2
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 2,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -976679040,
+        -1967969536
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 36,
+    "name": "桃毛争斗",
+    "description": "强化版的桃毛突击。由于素材经过特殊加工，在严酷的环境中也能维持最高性能。",
+    "modelImageId": 36,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      },
+      {
+        "id": 39,
+        "name": "特殊射击强化",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 512,
+          "name": "极彩色的刚毛",
+          "quantity": 2
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 2,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -976679040,
+        -1967969536
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 58,
+    "name": "风剪轻弩Ⅰ",
+    "description": "使用风铗龙素材制作的轻弩炮。弩身能够生风，为射出的子弹加持电光火石之速。",
+    "modelImageId": 58,
+    "rarity": 3,
+    "attack": 140,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 353,
+          "name": "风铗龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 356,
+          "name": "风铗龙的尾爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 599,
+          "name": "冰结袋",
+          "quantity": 1
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0161_00_0",
+        "name": "风铗龙"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "water",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1
+      },
+      {
+        "kind": "freeze",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 59,
+    "name": "风剪轻弩Ⅱ",
+    "description": "使用风铗龙素材制作的轻弩炮。弩身能够生风，为射出的子弹加持电光火石之速。",
+    "modelImageId": 58,
+    "rarity": 5,
+    "attack": 170,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 362,
+          "name": "风铗龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 361,
+          "name": "风铗龙的上等尾爪",
+          "quantity": 8
+        },
+        {
+          "itemId": 600,
+          "name": "冻结袋",
+          "quantity": 6
+        }
+      ],
+      "zenny": 10000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 362,
+          "name": "风铗龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 361,
+          "name": "风铗龙的上等尾爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 600,
+          "name": "冻结袋",
+          "quantity": 3
+        }
+      ],
+      "zenny": 5000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 362,
+        "name": "风铗龙狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 362,
+        "name": "风铗龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "water",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1
+      },
+      {
+        "kind": "freeze",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 60,
+    "name": "风剪轻弩Ⅲ",
+    "description": "使用风铗龙素材制作的轻弩炮。弩身能够生风，为射出的子弹加持电光火石之速。",
+    "modelImageId": 58,
+    "rarity": 7,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 425,
+          "name": "冻峰龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 359,
+          "name": "风铗龙的上等皮",
+          "quantity": 5
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 425,
+        "name": "冻峰龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "water",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1
+      },
+      {
+        "kind": "freeze",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 61,
+    "name": "击蚀风剪轻弩",
+    "description": "经过反复改良的风剪轻弩。射出的子弹即使在狂风之中也可以精准地贯穿目标。",
+    "modelImageId": 61,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 360,
+          "name": "风铗龙的上等飞膜",
+          "quantity": 6
+        },
+        {
+          "itemId": 424,
+          "name": "冻峰龙的冰玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "water",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1
+      },
+      {
+        "kind": "freeze",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 49,
+    "name": "异界铳火Ⅰ",
+    "description": "使用护凶爪龙素材制作的轻弩炮。是将屈服于渴望的野兽本能化为实体的武器。",
+    "modelImageId": 49,
+    "rarity": 4,
+    "attack": 140,
+    "affinity": 10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 426,
+          "name": "护凶爪龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 428,
+          "name": "护凶爪龙的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 429,
+          "name": "护凶爪龙的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0113_51_0",
+        "name": "护凶爪龙"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 5,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 7,
+        "baseCapacity": 6
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true,
+        "rapidCapacity": 4
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 50,
+    "name": "异界铳火Ⅱ",
+    "description": "使用护凶爪龙素材制作的轻弩炮。是将屈服于渴望的野兽本能化为实体的武器。",
+    "modelImageId": 49,
+    "rarity": 6,
+    "attack": 170,
+    "affinity": 10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 438,
+          "name": "护凶爪龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 435,
+          "name": "护凶爪龙的尖爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 431,
+          "name": "护凶爪龙的逆鳞",
+          "quantity": 1
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 438,
+        "name": "护凶爪龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 5,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 7,
+        "baseCapacity": 6
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true,
+        "rapidCapacity": 4
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 51,
+    "name": "遗灵",
+    "description": "强化后的异界铳火。饥渴的凶兽撕裂轮回，将此永不满足的器物残留在人间。",
+    "modelImageId": 51,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 436,
+          "name": "护凶爪龙的锐牙",
+          "quantity": 6
+        },
+        {
+          "itemId": 437,
+          "name": "护凶爪龙的宝玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 455,
+          "name": "护龙的上等鳞",
+          "quantity": 6
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 5,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 1,
+        "capacity": 7,
+        "baseCapacity": 6
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true,
+        "rapidCapacity": 4
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 6,
+    "name": "怪鸟之怒Ⅰ",
+    "description": "仿照怪鸟头部制作的轻弩炮。从炮口射出的是怪鸟的愤怒。",
+    "modelImageId": 6,
+    "rarity": 5,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 527,
+          "name": "怪鸟狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 526,
+          "name": "怪鸟的翼",
+          "quantity": 3
+        },
+        {
+          "itemId": 524,
+          "name": "怪鸟的耳",
+          "quantity": 2
+        },
+        {
+          "itemId": 522,
+          "name": "怪鸟的上等鳞",
+          "quantity": 5
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0008_00_0",
+        "name": "怪鸟"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        141947488
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 7,
+    "name": "怪鸟之怒Ⅱ",
+    "description": "仿照怪鸟头部制作的轻弩炮。从炮口射出的是怪鸟的愤怒。",
+    "modelImageId": 6,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 389,
+          "name": "狱焰蛸狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 525,
+          "name": "巨大的喙",
+          "quantity": 4
+        },
+        {
+          "itemId": 594,
+          "name": "爆炎袋",
+          "quantity": 4
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 389,
+        "name": "狱焰蛸狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        141947488
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 8,
+    "name": "怪鸟反击",
+    "description": "怪鸟之怒的强化型。即使面对飞龙也毫不畏惧。大怪鸟的反击才刚刚开始。",
+    "modelImageId": 8,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 523,
+          "name": "怪鸟的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 388,
+          "name": "狱焰蛸的炎玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        141947488
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 47,
+    "name": "护雷白弹Ⅰ",
+    "description": "使用护雷颚龙素材制作的轻弩炮。唯有能以理性抑制蛮勇之力者方可使用。",
+    "modelImageId": 47,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 584,
+          "name": "护雷颚龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 483,
+          "name": "护雷颚龙的锐牙",
+          "quantity": 5
+        },
+        {
+          "itemId": 485,
+          "name": "护雷颚龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 598,
+          "name": "电击袋",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0100_51_0",
+        "name": "护雷颚龙"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 3,
+        "rapid": true,
+        "rapidCapacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 48,
+    "name": "弹丸护雷弩",
+    "description": "护雷白弹的强化版。具备强大到足以扭曲常理的力量。如果沉溺于这份力量，也会自取灭亡。",
+    "modelImageId": 48,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 484,
+          "name": "护雷颚龙的上等鼻骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 482,
+          "name": "护雷颚龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 486,
+          "name": "护雷颚龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 3,
+        "rapid": true,
+        "rapidCapacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 39,
+    "name": "女武神之火Ⅰ",
+    "description": "雌火龙素材制成的美丽弩炮。飞舞降临猎场的女王轻弩，会以枪林弹雨夺走猎物的性命。",
+    "modelImageId": 39,
+    "rarity": 5,
+    "attack": 160,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 2
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 536,
+          "name": "雌火龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 104,
+          "name": "雌火龙的翼膜",
+          "quantity": 3
+        },
+        {
+          "itemId": 105,
+          "name": "雌火龙的上等棘",
+          "quantity": 2
+        },
+        {
+          "itemId": 102,
+          "name": "雌火龙的上等鳞",
+          "quantity": 5
+        }
+      ],
+      "zenny": 5000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0001_00_0",
+        "name": "雌火龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 3,
+        "capacity": 4,
+        "baseLevel": 2,
+        "baseCapacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "poison",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -976679040,
+        -1538982784
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 40,
+    "name": "女武神之火Ⅱ",
+    "description": "雌火龙素材制成的美丽弩炮。飞舞降临猎场的女王轻弩，会以枪林弹雨夺走猎物的性命。",
+    "modelImageId": 39,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 352,
+          "name": "煌雷龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 103,
+          "name": "雌火龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 411,
+          "name": "火龙的延髓",
+          "quantity": 1
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 352,
+        "name": "煌雷龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 3,
+        "capacity": 4,
+        "baseLevel": 2,
+        "baseCapacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "poison",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -976679040,
+        -1538982784
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 41,
+    "name": "女武神烈火",
+    "description": "女武神之火的强化型。违背女王之意者将被射穿，在剧烈的疼痛中走向死亡。",
+    "modelImageId": 41,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 102,
+          "name": "雌火龙的上等鳞",
+          "quantity": 5
+        },
+        {
+          "itemId": 106,
+          "name": "雌火龙的红玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 3,
+        "capacity": 4,
+        "baseLevel": 2,
+        "baseCapacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "poison",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -976679040,
+        -1538982784
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 32,
+    "name": "火龙炮Ⅰ",
+    "description": "使用火龙素材打造的轻弩炮。速射的火炎弹有如空中王者的火球，不断灼烧着猎物。",
+    "modelImageId": 32,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 561,
+          "name": "火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 557,
+          "name": "火龙的坚壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 558,
+          "name": "火龙的翼",
+          "quantity": 4
+        },
+        {
+          "itemId": 411,
+          "name": "火龙的延髓",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0002_00_0",
+        "name": "火龙"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "poison",
+        "level": 2,
+        "capacity": 3,
+        "rapid": true,
+        "rapidCapacity": 4
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 5,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -976679040,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 33,
+    "name": "凤仙火龙炮",
+    "description": "火龙炮的强化形态。目睹其力量的猎物会陷入恐惧，最后的抵抗亦会成为死前的挣扎。",
+    "modelImageId": 33,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 556,
+          "name": "火龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 559,
+          "name": "火龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 560,
+          "name": "火龙的红玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 5,
+        "baseLevel": 1,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 3
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "poison",
+        "level": 2,
+        "capacity": 3,
+        "rapid": true,
+        "rapidCapacity": 4
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 5,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -976679040,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 9,
+    "name": "光阴of洁白Ⅰ",
+    "description": "据说是封印了黑蚀龙痛哭的轻弩炮。仿造头部的枪口可猛烈发射怨恨的子弹。",
+    "modelImageId": 9,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 20,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 569,
+          "name": "黑蚀龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 565,
+          "name": "黑蚀龙的锐惨爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 566,
+          "name": "黑蚀龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 418,
+          "name": "狂龙结晶碎片",
+          "quantity": 5
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0071_00_0",
+        "name": "黑蚀龙"
+      }
+    },
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 3,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "freeze",
+        "level": 1,
+        "capacity": 6,
+        "baseCapacity": 5,
+        "rapid": true
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 3,
+        "baseCapacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        647427072
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 10,
+    "name": "光阴of疯狂",
+    "description": "光阴of洁白的进化版。怀揣恶意，发射注入了疯狂意念的魔弹，其身影犹如恶魔。",
+    "modelImageId": 10,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 20,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 567,
+          "name": "黑蚀龙的尖触角",
+          "quantity": 2
+        },
+        {
+          "itemId": 568,
+          "name": "黑蚀龙的暗玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 570,
+          "name": "狂龙结晶",
+          "quantity": 5
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 3,
+        "capacity": 3,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "freeze",
+        "level": 1,
+        "capacity": 6,
+        "baseCapacity": 5,
+        "rapid": true
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 3,
+        "baseCapacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        647427072
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 37,
+    "name": "雪狮之尾Ⅰ",
+    "description": "雪白轻弩，缠绕着雪狮子王的毛。以狂风暴雪般的枪林弹雨，将猎物一扫而空。",
+    "modelImageId": 37,
+    "rarity": 6,
+    "attack": 200,
+    "affinity": -10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 541,
+          "name": "雪狮子王狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 538,
+          "name": "雪狮子王的锐牙",
+          "quantity": 5
+        },
+        {
+          "itemId": 539,
+          "name": "雪狮子王的胡须",
+          "quantity": 4
+        },
+        {
+          "itemId": 577,
+          "name": "雪狮子的刚毛",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0022_00_0",
+        "name": "雪狮子王"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "sleep",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "freeze",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 38,
+    "name": "雪尾弹射",
+    "description": "经雪狮子王的优质素材强化后的雪狮之尾。宛如雪崩般的猛烈扫射将猎物吞噬殆尽。",
+    "modelImageId": 38,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": -10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 537,
+          "name": "雪狮子王的刚毛",
+          "quantity": 6
+        },
+        {
+          "itemId": 540,
+          "name": "雪狮子王的尾巴",
+          "quantity": 4
+        },
+        {
+          "itemId": 424,
+          "name": "冻峰龙的冰玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "sleep",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "freeze",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        2023334912,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 27,
+    "name": "泰坦榴弹弩Ⅰ",
+    "description": "使用铠龙的素材打造而成。可使用多种强力子弹的超级攻击型轻弩炮。",
+    "modelImageId": 27,
+    "rarity": 6,
+    "attack": 210,
+    "affinity": -15,
+    "defense": 30,
+    "element": [],
+    "slots": [
+      2,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 39,
+        "name": "特殊射击强化",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 547,
+          "name": "铠龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 546,
+          "name": "铠龙的翼",
+          "quantity": 5
+        },
+        {
+          "itemId": 543,
+          "name": "铠龙的头壳",
+          "quantity": 3
+        },
+        {
+          "itemId": 544,
+          "name": "铠龙的坚胸壳",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0005_00_0",
+        "name": "铠龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 3,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "sticky",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sleep",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 5
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 28,
+    "name": "泰坦战车弩",
+    "description": "泰坦榴弹弩的强化版。能够运用强力弹药，仅此一款武器便可媲美一座巨大火药库。",
+    "modelImageId": 28,
+    "rarity": 8,
+    "attack": 240,
+    "affinity": -15,
+    "defense": 30,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 39,
+        "name": "特殊射击强化",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 542,
+          "name": "铠龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 545,
+          "name": "铠龙的延髓",
+          "quantity": 1
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 3,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "sticky",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "poison",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sleep",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 5
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        1130582656,
+        -1893467392
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 66,
+    "name": "机械爆风弩Ⅰ",
+    "description": "由发现的武器碎片组成的古代轻弩炮。安装有某种未知构造，能够针对不同的目标调整为最适合的威力。",
+    "modelImageId": 66,
+    "rarity": 6,
+    "attack": 170,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2,
+      2
+    ],
+    "sharpness": null,
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 67,
+    "name": "机械爆风弩Ⅱ",
+    "description": "由发现的武器碎片组成的古代轻弩炮。安装有某种未知构造，能够针对不同的目标调整为最适合的威力。",
+    "modelImageId": 66,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2,
+      2
+    ],
+    "sharpness": null,
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 68,
+    "name": "英魂灭尽",
+    "description": "有着潜藏性能的太古轻弩炮。通过修复而获得推进力的弹丸，能将猎物魂魄俱灭。",
+    "modelImageId": 68,
+    "rarity": 8,
+    "attack": 190,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": null,
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 69,
+    "name": "白炽铳凯亚Ⅰ",
+    "description": "由白炽龙素材锻造，冠以清廉探索之名的轻弩。熠熠生辉的枪身无差别地击穿一切。",
+    "modelImageId": 69,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 187,
+        "name": "白炽奔流",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 710,
+          "name": "白炽龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 712,
+          "name": "白炽龙的多层壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 713,
+          "name": "白炽龙的栅状爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 715,
+          "name": "白炽龙的晶尾",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 710,
+        "name": "白炽龙狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 5,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        647427072
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 70,
+    "name": "炽光铳凯亚",
+    "description": "凯亚自天上传下意志——虔心探索的踯躅者啊，吾射出的凶弹自当阻止敌人的复活。",
+    "modelImageId": 70,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 187,
+        "name": "白炽奔流",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 714,
+          "name": "白炽龙的晶角",
+          "quantity": 3
+        },
+        {
+          "itemId": 719,
+          "name": "黑炽瘤块",
+          "quantity": 4
+        },
+        {
+          "itemId": 717,
+          "name": "白耀的造龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 710,
+        "name": "白炽龙狩猎证 S"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 5,
+        "rapid": true
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "flaming",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        647427072
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 76,
+    "name": "狐水铳【滴滴映此生】Ⅰ",
+    "description": "平定乱世之人遗留的雅致水枪。射出的水珠打在身上，猎物便如露水般散去。",
+    "modelImageId": 76,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 185,
+        "name": "浸水刃纹",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 720,
+          "name": "泡狐龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 722,
+          "name": "泡狐龙的上等紫毛",
+          "quantity": 5
+        },
+        {
+          "itemId": 723,
+          "name": "泡狐龙的尖爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 726,
+          "name": "泡狐龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0082_00_0",
+        "name": "泡狐龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 5,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sleep",
+        "level": 2,
+        "capacity": 3
+      },
+      {
+        "kind": "water",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 5,
+        "rapid": true
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1538982784,
+        141947488
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 77,
+    "name": "飞燕轻弩之水珠",
+    "description": "狐水铳【滴滴映此生】的强化型。不知露水将逝的无常苦短，雅致水枪依旧伫立蒙蒙细雨中。",
+    "modelImageId": 77,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 185,
+        "name": "浸水刃纹",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 724,
+          "name": "泡狐龙的上等锦鳍",
+          "quantity": 4
+        },
+        {
+          "itemId": 727,
+          "name": "上等起泡滑液",
+          "quantity": 4
+        },
+        {
+          "itemId": 728,
+          "name": "泡狐龙的水玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0082_00_0",
+        "name": "泡狐龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 5,
+        "rapid": true
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sleep",
+        "level": 2,
+        "capacity": 3
+      },
+      {
+        "kind": "water",
+        "level": 2,
+        "capacity": 6,
+        "baseCapacity": 5,
+        "rapid": true
+      },
+      {
+        "kind": "armor",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1538982784,
+        141947488
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 15,
+    "name": "轻弩尾宿八Ⅰ",
+    "description": "与千刃龙的尾巴有百般相似的轻弩。源源不断装填的弹丸划出耀目的轨迹，倾泻在压迫者们的头上。",
+    "modelImageId": 15,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 20,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 201,
+        "name": "刃鳞增装",
+        "level": 1
+      },
+      {
+        "id": 215,
+        "name": "回避装填",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 555,
+          "name": "千刃龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 550,
+          "name": "千刃龙的刻爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 553,
+          "name": "千刃龙的尖翼爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 551,
+          "name": "千刃龙的枪尾",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0077_00_0",
+        "name": "千刃龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 3,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "spread",
+        "level": 3,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 3,
+        "baseCapacity": 2
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 2,
+        "baseCapacity": 1,
+        "rapid": true
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        141947488
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 16,
+    "name": "叛弩尾宿八",
+    "description": "轻弩尾宿八的强化形态。将昂扬的信念注入子弹，为反抗的战役打上休止符。",
+    "modelImageId": 16,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 20,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 201,
+        "name": "刃鳞增装",
+        "level": 1
+      },
+      {
+        "id": 215,
+        "name": "回避装填",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 552,
+          "name": "千刃龙的伐刀角",
+          "quantity": 3
+        },
+        {
+          "itemId": 549,
+          "name": "千刃龙的飞刃",
+          "quantity": 5
+        },
+        {
+          "itemId": 554,
+          "name": "千刃龙的反逆鳞",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0077_00_0",
+        "name": "千刃龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 3,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "pierce",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "spread",
+        "level": 3,
+        "capacity": 3,
+        "baseCapacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "poison",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true
+      },
+      {
+        "kind": "flaming",
+        "level": 1,
+        "capacity": 3,
+        "baseCapacity": 2
+      },
+      {
+        "kind": "dragon",
+        "level": 1,
+        "capacity": 2,
+        "baseCapacity": 1,
+        "rapid": true
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -1774812672,
+        141947488
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 81,
+    "name": "雷炮雷霆交叉Ⅰ",
+    "description": "使用海龙素材打造的轻弩。从散发王之威严的枪身中释放出高输出的电击。",
+    "modelImageId": 81,
+    "rarity": 7,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 197,
+        "name": "耐性变换【雷】",
+        "level": 1
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 729,
+          "name": "海龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 731,
+          "name": "海龙的上等皮",
+          "quantity": 5
+        },
+        {
+          "itemId": 735,
+          "name": "海龙的锐爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 734,
+          "name": "海龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0046_00_0",
+        "name": "海龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true,
+        "rapidCapacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "freeze",
+        "level": 1,
+        "capacity": 6,
+        "baseCapacity": 5
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -475232384,
+        141947488
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 82,
+    "name": "雷迅炮雷霆交叉",
+    "description": "雷炮雷霆交叉在经过进一步强化后获得了迅雷之力。海中凶煞的恐怖在此显现。",
+    "modelImageId": 82,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": null,
+    "skills": [
+      {
+        "id": 197,
+        "name": "耐性变换【雷】",
+        "level": 1
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 733,
+          "name": "海龙的尖角",
+          "quantity": 3
+        },
+        {
+          "itemId": 732,
+          "name": "海龙的背电壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 736,
+          "name": "海龙的苍玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0046_00_0",
+        "name": "海龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 1,
+        "capacity": 6
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 4,
+        "rapid": true,
+        "rapidCapacity": 5
+      },
+      {
+        "kind": "spread",
+        "level": 1,
+        "capacity": 4
+      },
+      {
+        "kind": "sticky",
+        "level": 1,
+        "capacity": 2
+      },
+      {
+        "kind": "paralysis",
+        "level": 1,
+        "capacity": 5
+      },
+      {
+        "kind": "freeze",
+        "level": 1,
+        "capacity": 6,
+        "baseCapacity": 5
+      },
+      {
+        "kind": "thunder",
+        "level": 2,
+        "capacity": 5,
+        "baseCapacity": 4,
+        "rapid": true,
+        "rapidCapacity": 6
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        -475232384,
+        141947488
+      ]
+    },
+    "specialAmmo": "wyvernblast"
+  },
+  {
+    "id": 86,
+    "name": "荆冠受难英魂灭尽",
+    "description": "吞噬隐藏性能的异形之罪过。荆棘将缠绕悲悯之魂，渗透蔓延，最终化作膨胀的戒律。",
+    "modelImageId": 86,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": -10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": null,
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 87,
+    "name": "荆冠受难英魂灭尽",
+    "description": "吞噬隐藏性能的异形之罪过。荆棘将缠绕悲悯之魂，渗透蔓延，最终化作膨胀的戒律。",
+    "modelImageId": 86,
+    "rarity": 8,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": null,
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "slicing",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "recover",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  },
+  {
+    "id": 88,
+    "name": "荆冠受难英魂灭尽",
+    "description": "吞噬隐藏性能的异形之罪过。荆棘将缠绕悲悯之魂，渗透蔓延，最终化作膨胀的戒律。",
+    "modelImageId": 86,
+    "rarity": 8,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": null,
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "ammo": [
+      {
+        "kind": "normal",
+        "level": 2,
+        "capacity": 2
+      },
+      {
+        "kind": "pierce",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "spread",
+        "level": 2,
+        "capacity": 2,
+        "rapid": true,
+        "rapidCapacity": 3
+      },
+      {
+        "kind": "slicing",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "demon",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "exhaust",
+        "level": 1,
+        "capacity": 1
+      },
+      {
+        "kind": "tranq",
+        "level": 1,
+        "capacity": 4
+      }
+    ],
+    "bowgun": {
+      "modPatternIds": [
+        784442944,
+        -475232384
+      ]
+    },
+    "specialAmmo": "adhesive"
+  }
+]

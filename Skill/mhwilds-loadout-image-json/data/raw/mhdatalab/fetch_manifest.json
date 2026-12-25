@@ -1,0 +1,24 @@
+{
+  "source": "mhdatalab",
+  "setBuilder": "https://mhdatalab.com/wilds/set-builder",
+  "baseUrl": "https://mhdatalab.com/db/wilds",
+  "fetchedAt": "2026-12-24T09:51:42Z",
+  "requestHeaders": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/json,*/*",
+    "Accept-Encoding": "br",
+    "Accept-Language": "zh-CN,zh;q=0.9"
+  },
+  "files": {
+    "decorations/decorations.json": {
+      "status": "updated",
+      "url": "https://mhdatalab.com/db/wilds/decorations/decorations.json?v=48c1af2b",
+      "versionHash": "48c1af2b",
+      "contentEncoding": "br",
+      "etag": "\"48c1af2bffdeb51257daf26b83e42dd2\"",
+      "lastModified": "Wed, 23 Dec 2026 17:27:51 GMT",
+      "decompressedBytes": 138111,
+      "sha256": "08c0c8add80e68e1b284d529458e391ae3d8eff9291ea0d037b9c2652aac2f8c"
+    }
+  }
+}

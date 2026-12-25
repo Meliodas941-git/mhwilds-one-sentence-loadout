@@ -1,0 +1,547 @@
+{
+  "version": "0.1.0-test",
+  "status": "heuristic_unverified",
+  "researchedAt": "2026-12-24",
+  "note": "这是机械武器词条的目标模板，不是随机词条概率表，也不是已验证的伤害公式。Agent 联网研究后可把网页说法写入 research.webClaims；本地搜索只按用户确认的实例数值和这里的目标条件做匹配/排序。未提供具体武器实例时，只输出词条方向，不生成可导入武器。",
+  "common": {
+    "productionBonusTargets": {
+      "attackBoost": {
+        "preferredMin": 15,
+        "reason": "截图示例为基础攻击力增强+5×3；具体上限和叠加规则待实机/dump 验证。",
+        "required": false
+      },
+      "elementBoost": {
+        "preferredMin": 20,
+        "reason": "截图示例为属性增强+20；属性型武器优先。",
+        "required": false
+      },
+      "affinityBoost": {
+        "preferredMin": 5,
+        "reason": "若武器词条提供会心率，按截图原始数值记录；不与超会心技能混算。",
+        "required": false
+      }
+    },
+    "restorationBonusTargets": {
+      "attackBoostEx": {
+        "preferredMin": 50,
+        "reason": "截图示例出现基础攻击力强化 EX+50；多个同名 EX 能否叠加待验证。",
+        "required": false
+      },
+      "elementBoostEx": {
+        "preferredMin": 50,
+        "reason": "截图示例为属性强化 EX+50；只作为属性面板加成。",
+        "required": false
+      },
+      "affinityBoostEx": {
+        "preferredMin": 10,
+        "reason": "截图示例为会心率强化 EX+10；不自动折算为弱点特效/超会心。",
+        "required": false
+      },
+      "sharpnessOrReloadBoostEx": {
+        "preferredMin": 12,
+        "reason": "近战可能对应斩味/锋利度，远程可能对应装填；必须按武器类型解释。",
+        "required": false
+      }
+    },
+    "weaponSetContribution": {
+      "policy": "只有 weaponSetContribution.countingPolicy=verified 且有截图/dump 证据时，才把武器计入套装件数；否则输出 ARTian_WEAPON_SET_CONTRIBUTION_UNVERIFIED。",
+      "candidateSeries": [
+        "黑蚀龙之力",
+        "霸主之魂",
+        "巨戟龙的默示录"
+      ]
+    }
+  },
+  "weaponTypes": {
+    "gs": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "sharpnessOrReloadBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "物理大剑优先基础攻击、会心和斩味；不要把攻击强化 EX 当成技能点。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "attackBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "属性大剑优先属性增强/属性强化 EX 和属性激化类型；具体属性值与属性攻击强化技能的关系待验证。"
+        ]
+      }
+    },
+    "ls": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "sharpnessOrReloadBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "太刀物理方向关注攻击、会心、斩味/利刃。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "attackBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "属性太刀关注属性增强、属性激化和会心。"
+        ]
+      }
+    },
+    "db": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "affinityBoostEx",
+          "sharpnessOrReloadBoostEx"
+        ],
+        "notes": [
+          "双刀物理方向关注面板、会心和斩味。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "affinityBoostEx",
+          "attackBoostEx"
+        ],
+        "notes": [
+          "属性双刀优先属性增强/EX、属性激化；属性攻击强化仍由防具/珠子技能提供。"
+        ]
+      }
+    },
+    "sns": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "sharpnessOrReloadBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "片手物理方向兼顾攻击、会心、斩味和防御性能。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "attackBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "属性片手优先属性面板与属性激化。"
+        ]
+      }
+    },
+    "hammer": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "affinityBoostEx",
+          "sharpnessOrReloadBoostEx"
+        ],
+        "notes": [
+          "大锤物理方向以攻击、会心和斩味为主。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "attackBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "属性大锤关注属性增强/EX 与属性激化。"
+        ]
+      }
+    },
+    "hh": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "affinityBoostEx",
+          "sharpnessOrReloadBoostEx"
+        ],
+        "notes": [
+          "狩猎笛同时关注演奏体系；机械词条只按面板加成记录，不替代旋律技能。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "attackBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "属性笛关注属性面板和属性激化，旋律效果仍需单独核对。"
+        ]
+      }
+    },
+    "lance": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "sharpnessOrReloadBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "长枪物理方向关注攻击、会心、斩味和格挡/防御技能。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "attackBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "属性长枪关注属性增强/EX；防御技能仍由防具提供。"
+        ]
+      }
+    },
+    "gl": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "sharpnessOrReloadBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "铳枪物理/炮击方向需区分物理面板与炮击伤害；机械词条不能直接折算炮击强化。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "attackBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "属性铳枪关注属性面板；炮击类型、炮弹装填和炮击技能需单独核对。"
+        ]
+      }
+    },
+    "sa": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "sharpnessOrReloadBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "斩斧物理方向关注攻击、会心、斩味和瓶型。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "attackBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "属性斩斧关注属性增强/EX、属性激化和强属性瓶；瓶型过滤仍保留。"
+        ]
+      }
+    },
+    "cb": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "sharpnessOrReloadBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "物理盾斧关注攻击、会心、斩味、榴弹瓶与装填/炮弹相关技能。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "attackBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "属性盾斧优先火/水/冰/雷/龙属性类型、属性激化、属性增强和属性强化 EX；强属性瓶过滤仍保留。"
+        ]
+      }
+    },
+    "ig": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "sharpnessOrReloadBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "操虫棍关注攻击、会心、斩味和猎虫等级；机械词条不替代猎虫强化。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "attackBoostEx",
+          "affinityBoostEx"
+        ],
+        "notes": [
+          "属性操虫棍关注属性面板和属性激化。"
+        ]
+      }
+    },
+    "bow": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "affinityBoostEx",
+          "sharpnessOrReloadBoostEx"
+        ],
+        "notes": [
+          "弓关注攻击、会心、属性/瓶和装填；机械词条按数值记录。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "affinityBoostEx",
+          "attackBoostEx"
+        ],
+        "notes": [
+          "属性弓关注属性增强/EX、属性激化；属性瓶投递不等于内置属性值。"
+        ]
+      }
+    },
+    "lbg": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "affinityBoostEx",
+          "sharpnessOrReloadBoostEx"
+        ],
+        "notes": [
+          "轻弩关注攻击、会心、装填/射速/弹药；机械词条不能替代弹药强化。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "affinityBoostEx",
+          "attackBoostEx"
+        ],
+        "notes": [
+          "属性弹轻弩需同时核对弹药种类、容量、射速和属性面板；属性弹投递不等于武器自带属性。"
+        ]
+      }
+    },
+    "hbg": {
+      "physical": {
+        "performanceTypes": [],
+        "productionPriorities": [
+          "attackBoost",
+          "affinityBoost"
+        ],
+        "restorationPriorities": [
+          "attackBoostEx",
+          "affinityBoostEx",
+          "sharpnessOrReloadBoostEx"
+        ],
+        "notes": [
+          "重弩关注攻击、会心、装填、反动、弹药和武器类型。"
+        ]
+      },
+      "elemental": {
+        "performanceTypes": [
+          "element",
+          "elementActivation"
+        ],
+        "productionPriorities": [
+          "elementBoost",
+          "attackBoost"
+        ],
+        "restorationPriorities": [
+          "elementBoostEx",
+          "affinityBoostEx",
+          "attackBoostEx"
+        ],
+        "notes": [
+          "属性弹重弩需核对属性弹、容量、装填和后坐；机械属性数值不自动等于属性弹伤害。"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0-test",
+  "status": "schema_only_unverified",
+  "description": "巨戟变异/Artian 机械武器的用户确认实例覆盖表。mhdatalab 快照没有鉴定后的生产加成、复原加成、性能类型和武器套装贡献；只有截图、REFramework dump 或实机核对后才能把具体实例写入这里。",
+  "fieldGuide": {
+    "match": "优先用 weaponId；没有数字 ID 时用 weaponName + weaponTypeKey + rarity 匹配，匹配不唯一时不得自动合并。",
+    "productionBonuses": "机械生产加成是面板/性能数值，不是普通技能点。attackBoost、elementBoost、affinityBoost 等字段必须保留原始数值和单位。",
+    "restorationBonuses": "复原加成 EX 是独立强化数值；不要自动折算成攻击、属性攻击强化、超会心或装填技能，除非实机/dump 已确认换算关系。",
+    "performanceTypes": "例如 fire、elementActivation；这些是武器性能类型/流派过滤器，不代表武器基础属性值。",
+    "weaponSetContribution": "记录武器是否计入套装件数。countingPolicy=verified 时才允许参与套装计数；unverified 时只展示，不增加 bonusCounts。",
+    "source": "image、text、reframework_dump、web_suggested_local_unverified 或 inferred；截图识别仍需保留 confidence 和 evidence。"
+  },
+  "weapons": []
+}

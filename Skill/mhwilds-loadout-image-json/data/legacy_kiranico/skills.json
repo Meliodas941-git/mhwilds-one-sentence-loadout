@@ -1,0 +1,2915 @@
+{
+  "version": "0.2.0",
+  "note": "maxLevel 仅在截图/实机核实后填写；Kiranico 列表页不提供技能上限，未核实项保持 null。series 为系列技能，阈值需实机复核。",
+  "skills": {
+    "超会心": {
+      "aliases": [
+        "超会心",
+        "超会"
+      ],
+      "maxLevel": 4,
+      "category": "attack",
+      "description": "提升会心攻击的伤害。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "看破": {
+      "aliases": [
+        "看破",
+        "洞察"
+      ],
+      "maxLevel": 5,
+      "category": "attack",
+      "description": "提升会心率。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "龙属性攻击强化": {
+      "aliases": [
+        "龙属性攻击强化",
+        "龙属性强化",
+        "龙属强"
+      ],
+      "maxLevel": 3,
+      "category": "element",
+      "description": "强化龙属性之力。（武器属性值的强化存在上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "刚刃打磨": {
+      "aliases": [
+        "刚刃打磨",
+        "刚刃"
+      ],
+      "maxLevel": 3,
+      "category": "weapon",
+      "description": "打磨武器后，一定时间内锋利度不会降低。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "强化持续": {
+      "aliases": [
+        "强化持续",
+        "持续强化"
+      ],
+      "maxLevel": 3,
+      "category": "utility",
+      "description": "持有太刀、双剑、斩斧、盾斧、操虫棍时发动，延长其强化状态的持续时间。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "无伤": {
+      "aliases": [
+        "无伤"
+      ],
+      "maxLevel": 5,
+      "category": "attack",
+      "description": "体力全满时，提升攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "弱点特效": {
+      "aliases": [
+        "弱点特效",
+        "弱特"
+      ],
+      "maxLevel": 5,
+      "category": "attack",
+      "description": "攻击怪物时，若攻击对该部位颇为有效，会心率会提升。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "挑战者": {
+      "aliases": [
+        "挑战者",
+        "挑战"
+      ],
+      "maxLevel": 5,
+      "category": "attack",
+      "description": "战斗中的大型怪物发怒时，提升攻击力与会心率。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "体术": {
+      "aliases": [
+        "体术"
+      ],
+      "maxLevel": 3,
+      "category": "utility",
+      "description": "进行回避等消耗固定耐力的行动时，减少所需的耐力消耗量。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "道具使用强化": {
+      "aliases": [
+        "道具使用强化",
+        "道具强化"
+      ],
+      "maxLevel": 3,
+      "category": "utility",
+      "description": "延长部分道具的效果时间。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "巧击": {
+      "aliases": [
+        "巧击"
+      ],
+      "maxLevel": 3,
+      "category": "attack",
+      "description": "回避时，若时机正好与怪物的攻击重合，提升一定时间内的攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "连击": {
+      "aliases": [
+        "连击"
+      ],
+      "maxLevel": 3,
+      "category": "attack",
+      "description": "攻击连续命中时，攻击力和属性值会阶段性上升。（上升效果因武器种类而异）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "锁刃刺击": {
+      "aliases": [
+        "锁刃刺击",
+        "锁刃龙刺击"
+      ],
+      "maxLevel": 3,
+      "category": "monster_series",
+      "description": "更容易造成创伤。以攻击累积伤害后，会追加造成无属性伤害。（部分攻击除外）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "耳塞": {
+      "aliases": [
+        "耳塞",
+        "耳栓"
+      ],
+      "maxLevel": 5,
+      "category": "defense",
+      "description": "拥有对大型怪物咆哮的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "快吃": {
+      "aliases": [
+        "快吃"
+      ],
+      "maxLevel": 3,
+      "category": "utility",
+      "description": "加快食用肉及道具的速度。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "跑者": {
+      "aliases": [
+        "跑者"
+      ],
+      "maxLevel": 3,
+      "category": "utility",
+      "description": "进行冲刺等逐渐消耗耐力的行动时，减少所需的耐力消耗量。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "适应水域·油泥": {
+      "aliases": [
+        "适应水域·油泥",
+        "适应水域油泥",
+        "水域适应·油泥"
+      ],
+      "maxLevel": 1,
+      "category": "resistance",
+      "description": "获得对水域、油泥及水流造成的移动限制的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "缓冲": {
+      "aliases": [
+        "缓冲"
+      ],
+      "maxLevel": 3,
+      "category": "defense",
+      "description": "攻击命中同伴，或受到同伴的攻击时，均不会产生受击反应。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z"
+    },
+    "攻击": {
+      "aliases": [
+        "攻击"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高玩家的攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "攻击守势": {
+      "aliases": [
+        "攻击守势"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "抓准时机格挡成功时，会提升一定时间的攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "拔刀术【技】": {
+      "aliases": [
+        "拔刀术【技】"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "拔刀行动后，一定时间内提高会心率。（骑乘鹭鹰龙时不会发动）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "火属性攻击强化": {
+      "aliases": [
+        "火属性攻击强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化火属性之力。（武器属性值的强化存在上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "水属性攻击强化": {
+      "aliases": [
+        "水属性攻击强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化水属性之力。（武器属性值的强化存在上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "冰属性攻击强化": {
+      "aliases": [
+        "冰属性攻击强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化冰属性之力。（武器属性值的强化存在上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "雷属性攻击强化": {
+      "aliases": [
+        "雷属性攻击强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化雷属性之力。（武器属性值的强化存在上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "毒属性强化": {
+      "aliases": [
+        "毒属性强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化毒属性累积值。（武器属性值的强化存在上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "麻痹属性强化": {
+      "aliases": [
+        "麻痹属性强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化麻痹属性累积值。（武器属性值的强化存在上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "睡眠属性强化": {
+      "aliases": [
+        "睡眠属性强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化睡眠属性累积值。（武器属性值的强化存在上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "爆破属性强化": {
+      "aliases": [
+        "爆破属性强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化爆破属性累积值。（武器属性值的强化存在上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "会心击【属性】": {
+      "aliases": [
+        "会心击【属性】"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提升会心攻击时造成的属性伤害。（火、水、雷、冰、龙）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "会心击【特殊】": {
+      "aliases": [
+        "会心击【特殊】"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提升会心攻击时造成的状态异常值。（麻痹、毒、睡眠、爆破）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "蓄力大师": {
+      "aliases": [
+        "蓄力大师"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "蓄力攻击的属性值和状态异常累积值上升。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "匠": {
+      "aliases": [
+        "匠"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "延长武器的锋利度槽。（不会超过上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "利刃": {
+      "aliases": [
+        "利刃"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "抑制锋利度消耗。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "心眼": {
+      "aliases": [
+        "心眼"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "攻击不易被弹开，对坚硬部位的攻击威力上升。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "钝器能手": {
+      "aliases": [
+        "钝器能手"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "锋利度较差时，造成的伤害提升。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "达人艺": {
+      "aliases": [
+        "达人艺"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "抑制会心攻击时的锋利度消耗。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "通常弹·通常箭强化": {
+      "aliases": [
+        "通常弹·通常箭强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提升弩炮的通常弹与弓的通常射击、飞燕射击的攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "贯穿弹·龙之箭强化": {
+      "aliases": [
+        "贯穿弹·龙之箭强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提升弩炮的贯穿弹与弓的龙之箭、龙之千矢的攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "散弹·刚射强化": {
+      "aliases": [
+        "散弹·刚射强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提升弩炮的散弹与弓的刚射、迅雷闪击的攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "弹道强化": {
+      "aliases": [
+        "弹道强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "扩大弹药、箭矢可击出最大威力的范围。技能等级提升时威力也会上升。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "速射强化": {
+      "aliases": [
+        "速射强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化轻弩炮的速射威力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "首发迅击": {
+      "aliases": [
+        "首发迅击"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提升弩炮的装填速度，并在装填至全满后提升首发弹药的威力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "强四射击": {
+      "aliases": [
+        "强四射击"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "弩炮和弓装填瓶后，提升第4及第6发射击的攻击力，以及第4发及后续射击的会心率。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "特殊射击强化": {
+      "aliases": [
+        "特殊射击强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提升弩炮的特殊弹药与弓的龙之箭、龙之千矢、引导箭的威力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "毒瓶追加": {
+      "aliases": [
+        "毒瓶追加"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "装备弓时，可装填毒瓶。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "麻痹瓶追加": {
+      "aliases": [
+        "麻痹瓶追加"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "装备弓时，可装填麻痹瓶。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "睡眠瓶追加": {
+      "aliases": [
+        "睡眠瓶追加"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "装备弓时，可装填睡眠瓶。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "爆破瓶追加": {
+      "aliases": [
+        "爆破瓶追加"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "装备弓时，可装填爆破瓶。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "减气瓶追加": {
+      "aliases": [
+        "减气瓶追加"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "装备弓时，可装填减气瓶。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "集中": {
+      "aliases": [
+        "集中"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "加快蓄力攻击的蓄力速度，太刀、双剑、铳枪、斩斧、盾斧、弓、弩炮的槽更易积攒。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "拔刀术【力】": {
+      "aliases": [
+        "拔刀术【力】"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "追加／强化武器拔刀攻击引起昏厥的能力，攻击力也会小幅提升。（骑乘鹭鹰龙时不会发动）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "击晕术": {
+      "aliases": [
+        "击晕术"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "容易令怪物陷入昏厥状态。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "夺取耐力": {
+      "aliases": [
+        "夺取耐力"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高特定攻击使怪物疲劳的效果。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "炮术": {
+      "aliases": [
+        "炮术"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高铳枪的炮击、龙击炮、盾斧的瓶攻击、穿甲榴弹等伴随爆炸的攻击的威力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "高速变形": {
+      "aliases": [
+        "高速变形"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提升斩斧与盾斧变形动作的速度与威力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "吹笛名人": {
+      "aliases": [
+        "吹笛名人"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "延长狩猎笛旋律效果的时间。（技能效果会于切换武器后失效）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "蓄击强化": {
+      "aliases": [
+        "蓄击强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "大锤的蓄力攻击命中时，提升引发昏厥的能力，并增加伤害。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "飞燕": {
+      "aliases": [
+        "飞燕"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化跳跃攻击。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "毒伤害强化": {
+      "aliases": [
+        "毒伤害强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "延长使怪物陷入中毒状态的时间。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "格挡性能": {
+      "aliases": [
+        "格挡性能"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "格挡时不易后仰，并减少耐力消耗。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "格挡强化": {
+      "aliases": [
+        "格挡强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "减少格挡时所受伤害，并可以格挡原本无法格挡的攻击。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "炮弹装填": {
+      "aliases": [
+        "炮弹装填"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "对于铳枪和盾斧，加快弹药与瓶的装填速度，并提高装填数和充能数。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "砥石使用高速化": {
+      "aliases": [
+        "砥石使用高速化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "缩短砥石的使用时间。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "浸水刃纹": {
+      "aliases": [
+        "浸水刃纹"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "身体淋湿或在泡沫状态下时，一定时间内提高会心率。（满足对应条件后，效果可重复发动）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "白炽奔流": {
+      "aliases": [
+        "白炽奔流"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "攻击命中时，有一定概率额外造成伤害。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "耐性变换【雷】": {
+      "aliases": [
+        "耐性变换【雷】"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "按雷属性耐性值提升武器的属性攻击值，雷属性耐性值越高，上升幅度越大。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "刃鳞研装": {
+      "aliases": [
+        "刃鳞研装"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "拔刀后，若回避正好与怪物攻击的时机重合，能获得特殊的锋利度。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "刃鳞增装": {
+      "aliases": [
+        "刃鳞增装"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "拔刀后，若回避正好与怪物攻击的时机重合，能获得特殊装填的弹药／瓶。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "能量石": {
+      "aliases": [
+        "能量石"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "获得矿石后，一定时间内攻击力提升。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "烧烤玉米炮": {
+      "aliases": [
+        "烧烤玉米炮"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "铳枪的龙击槽红光闪烁时，提高炮击的威力和火属性攻击值。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "炎之大厨": {
+      "aliases": [
+        "炎之大厨"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "烤肉后回复武器锋利度，一定时间内提升攻击性能。（效果时间与内容会因烤肉结果而异）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "回避装填": {
+      "aliases": [
+        "回避装填"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "回避时会自动装填当前选择的弹药。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "暗黑": {
+      "aliases": [
+        "暗黑"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "使出第2阶段或以上的部分蓄力斩时，自身将受到伤害。另外在一定时间内提升攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "合成盾": {
+      "aliases": [
+        "合成盾"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "精准格挡成功时，一定时间内提升自身及范围内同伴的防御力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "协作程序": {
+      "aliases": [
+        "协作程序"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "使用飞天螺旋斩时，一定时间内提升自身及范围内同伴的会心率。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "喵喵棒": {
+      "aliases": [
+        "喵喵棒"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "会心攻击时，有较低概率获得各种道具",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "怨恨": {
+      "aliases": [
+        "怨恨"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "体力槽有红色部分时，提升攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "逆袭": {
+      "aliases": [
+        "逆袭"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "被击飞后，一定时间内攻击力提升。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "精神抖擞": {
+      "aliases": [
+        "精神抖擞"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "维持耐力槽全满状态一段时间后，会心率会提升。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "属性变换": {
+      "aliases": [
+        "属性变换"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "受到属性攻击后会发动，在一定时间内获得与龙属性相关的效果。（效果结束后，需要经过一定时间才能再次发动）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "防御": {
+      "aliases": [
+        "防御"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高玩家的防御力。等级提高后，也会影响耐性值。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "精灵加护": {
+      "aliases": [
+        "精灵加护"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "一定概率减少玩家受到的伤害。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "火耐性": {
+      "aliases": [
+        "火耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高玩家的火耐性。等级提高后，也会影响防御力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "水耐性": {
+      "aliases": [
+        "水耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高玩家的水耐性。等级提高后，也会影响防御力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "雷耐性": {
+      "aliases": [
+        "雷耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高玩家的雷耐性。等级提高后，也会影响防御力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "冰耐性": {
+      "aliases": [
+        "冰耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高玩家的冰耐性。等级提高后，也会影响防御力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "龙耐性": {
+      "aliases": [
+        "龙耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高玩家的龙耐性。等级提高后，也会影响防御力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "毒耐性": {
+      "aliases": [
+        "毒耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "减少中毒状态时受到的伤害。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "麻痹耐性": {
+      "aliases": [
+        "麻痹耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "缩短麻痹状态的时间。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "睡眠耐性": {
+      "aliases": [
+        "睡眠耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "缩短睡眠状态的时间。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "防御力下降耐性": {
+      "aliases": [
+        "防御力下降耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "拥有对防御力下降的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "属性异常耐性": {
+      "aliases": [
+        "属性异常耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "拥有对所有属性异常的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "昏厥耐性": {
+      "aliases": [
+        "昏厥耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "缩短昏厥状态的时间。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "裂伤耐性": {
+      "aliases": [
+        "裂伤耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "拥有对裂伤状态的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "束缚耐性": {
+      "aliases": [
+        "束缚耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "获得丝线束缚状态及冻结状态的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "爆破异常耐性": {
+      "aliases": [
+        "爆破异常耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "拥有对爆破异常的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "恶臭耐性": {
+      "aliases": [
+        "恶臭耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "拥有对恶臭状态的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "适应环境": {
+      "aliases": [
+        "适应环境"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "获得对炎热，寒冷及会造成伤害的地形的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "体力回复量提升": {
+      "aliases": [
+        "体力回复量提升"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高体力回复时的回复量。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "回复速度": {
+      "aliases": [
+        "回复速度"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提升受伤时体力槽红色部分的回复速度。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "环境利用知识": {
+      "aliases": [
+        "环境利用知识"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "使用可任意发动效果的环境物时，能够追加回复体力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "耐力急速回复": {
+      "aliases": [
+        "耐力急速回复"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "加快耐力的回复速度。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "饥饿耐性": {
+      "aliases": [
+        "饥饿耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "抑制耐力槽上限随时间减少。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "力量解放": {
+      "aliases": [
+        "力量解放"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "满足特定条件后，一定时间内提升会心率，减少耐力消耗量。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "火场怪力": {
+      "aliases": [
+        "火场怪力"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "体力在最大值的35%以下时，提高防御力与攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "攻势": {
+      "aliases": [
+        "攻势"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "对陷入毒、麻痹状态的大型怪物提升攻击力和会心率。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "指示随从": {
+      "aliases": [
+        "指示随从"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "强化随从的攻击力与防御力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "破坏王": {
+      "aliases": [
+        "破坏王"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "更容易破坏大型怪物的部位，并提升集中弱点攻击破坏伤口时的伤害。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "因祸得福": {
+      "aliases": [
+        "因祸得福"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "解除状态异常或属性异常后，一定时间内提升属性值和状态异常值。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "急袭": {
+      "aliases": [
+        "急袭"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "成功对大型怪物发动奇袭攻击时，提升一定时间内的攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "无我之境": {
+      "aliases": [
+        "无我之境"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "感染狂龙病毒时会容易克服，并提升克服状态时的会心率。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "属性吸收": {
+      "aliases": [
+        "属性吸收"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "受到属性攻击后会发动，在一定时间内获得与属性相关的效果。（效果结束后，需要经过一定时间才能再次发动）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "钻研": {
+      "aliases": [
+        "钻研"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "攻击力和防御力随任务时间推移而上升。（30分钟后达到增幅上限）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "回避性能": {
+      "aliases": [
+        "回避性能"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "延长回避时的无敌时间。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "回避距离提升": {
+      "aliases": [
+        "回避距离提升"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "延长回避时的移动距离。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "纳刀术": {
+      "aliases": [
+        "纳刀术"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "加快收起武器的速度。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "风压耐性": {
+      "aliases": [
+        "风压耐性"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "拥有对风压的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "耐震": {
+      "aliases": [
+        "耐震"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "拥有对地面震动的耐性。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "减轻胆怯": {
+      "aliases": [
+        "减轻胆怯"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "减轻受到小伤害时的硬直。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "威吓": {
+      "aliases": [
+        "威吓"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "即使被小型怪物发现，也不容易进入战斗状态。（对甲虫种等部分怪物无效）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "飞身跃入": {
+      "aliases": [
+        "飞身跃入"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "可以向着大型怪物进行飞扑回避。同时会延长飞跃距离。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "跳跃铁人": {
+      "aliases": [
+        "跳跃铁人"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "跳跃中即使遭受攻击，也不会后仰。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "攀岩者": {
+      "aliases": [
+        "攀岩者"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "攀爬藤蔓时，减少各类动作的耐力消耗。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "广域化": {
+      "aliases": [
+        "广域化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "某些道具的效果会影响到一定范围内的同伴。随着等级提升，效果的范围和强度也会增加。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "整备": {
+      "aliases": [
+        "整备"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "缩短特殊装备的冷却时间。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "炸弹客": {
+      "aliases": [
+        "炸弹客"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提高爆弹类道具的伤害。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "最爱蘑菇": {
+      "aliases": [
+        "最爱蘑菇"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "可以吃下平常无法食用的蘑菇，获得有益的效果。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "满足感": {
+      "aliases": [
+        "满足感"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "使用饮食类道具时，有一定概率不会消耗，可以再次使用。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "闪光强化": {
+      "aliases": [
+        "闪光强化"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "增强主动引发的闪光的效果。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "植生学": {
+      "aliases": [
+        "植生学"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "增加药草等消耗道具的取得数。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "地质学": {
+      "aliases": [
+        "地质学"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "增加从采集点获得的道具数量。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "昆虫标本达人": {
+      "aliases": [
+        "昆虫标本达人"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "以攻击讨伐昆虫型的小型怪物后，必定会留下可供剥取的尸体。（部分怪物除外）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "猎人生活": {
+      "aliases": [
+        "猎人生活"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "提升垂钓、烤肉和搬运的技术。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "饭团": {
+      "aliases": [
+        "饭团"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "豪鬼专用动作的攻击力和造成昏厥的威力提升。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "甲虫之直觉": {
+      "aliases": [
+        "甲虫之直觉"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→提升在原野采集蜂蜜时的取得数",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "甲虫之拟态": {
+      "aliases": [
+        "甲虫之拟态"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→加快蹲下移动的速度，更难被大型怪物发现",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "铺鳞之技法": {
+      "aliases": [
+        "铺鳞之技法"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→更容易骑乘怪物，且更容易在骑乘状态下成功",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "叠鳞之工艺": {
+      "aliases": [
+        "叠鳞之工艺"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→体力降低至40%或以下时，减少一定时间内的耐力消耗量",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "皮革制品之柔韧": {
+      "aliases": [
+        "皮革制品之柔韧"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→采集行动的速度加快，采集和剥取时即使遭受攻击，也不会后仰",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "皮革制品之顺滑": {
+      "aliases": [
+        "皮革制品之顺滑"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→利用地形滑行后，提升一定时间内的会心率",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "毛皮之昂扬": {
+      "aliases": [
+        "毛皮之昂扬"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→任务期间每次力尽倒下后，提升攻击力与防御力（最多2次）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "毛皮之诱惑": {
+      "aliases": [
+        "毛皮之诱惑"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→攻击命中时，能更加吸引怪物的注意",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "霸主之骄傲": {
+      "aliases": [
+        "霸主之骄傲"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→发动对一定范围内同伴生效的效果时（如旋律效果），将附加一定时间内攻击力上升的效果",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "霸主之愤慨": {
+      "aliases": [
+        "霸主之愤慨"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→陷入状态异常时提升攻击力",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "护龙之脉动": {
+      "aliases": [
+        "护龙之脉动"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→接近龙乳结晶时，提升红色槽及耐力的回复速度",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "护龙之守护": {
+      "aliases": [
+        "护龙之守护"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→位于龙都遗迹时，减轻受到的属性伤害及特殊伤害",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "前辈之指引": {
+      "aliases": [
+        "前辈之指引"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→提高活跃化采集点的发生率",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "霸主之魂": {
+      "aliases": [
+        "霸主之魂"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→减轻致命伤害一次，并于发动前提升攻击力、降低防御力；发动后提升防御力与耐性值",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "拳之极者": {
+      "aliases": [
+        "拳之极者"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→强化特殊动作的威力，可通过斗气迸放抵消，成功后一定时间内将获得进一步强化。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "祭典巡礼": {
+      "aliases": [
+        "祭典巡礼"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→任务期间素材剥取次数+1（任务途中无法发动）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "荣光盛赞": {
+      "aliases": [
+        "荣光盛赞"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "3→增加任务的目标报酬（任务途中无法发动）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "辟兽之力": {
+      "aliases": [
+        "辟兽之力"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→角力或抵消成功时，一定时间内基础攻击力+104→角力或抵消成功时，一定时间内基础攻击力+25",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "火龙之力": {
+      "aliases": [
+        "火龙之力"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→攻击命中时，有一定概率额外造成火属性伤害4→提升额外造成的火属性伤害",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "暗器蛸之力": {
+      "aliases": [
+        "暗器蛸之力"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→食用烤熟的肉等道具后，一定时间内基础攻击力+154→食用烤熟的肉等道具后，一定时间内基础攻击力+30",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "铠龙之守护": {
+      "aliases": [
+        "铠龙之守护"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→体力全满时，所受伤害减少20%4→体力全满时，所受伤害减少35%",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "雪狮子王之斗志": {
+      "aliases": [
+        "雪狮子王之斗志"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→使用肢体动作“咆哮”时，在一定时间内小幅提升周围成员的攻击力。随从与支援猎人所受的效果较大。4→使用肢体动作“咆哮”时，在一定时间内提升周围成员的攻击力。随从与支援猎人所受的效果较大。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "凶爪龙之力": {
+      "aliases": [
+        "凶爪龙之力"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→“连击”技能效果发动时，延长其有效时间，且基础攻击力+84→“连击”技能效果发动时，进一步延长其有效时间，且基础攻击力+18",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "雷颚龙之斗志": {
+      "aliases": [
+        "雷颚龙之斗志"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→获得额外耐力槽4→获得更长的额外耐力槽",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "波衣龙之守护": {
+      "aliases": [
+        "波衣龙之守护"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→使用特殊装备时，提升一定时间内的防御力4→使用特殊装备时，大幅提升一定时间内的防御力和耐性值",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "煌雷龙之力": {
+      "aliases": [
+        "煌雷龙之力"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→小幅延长“力量解放”技能的发动时间4→延长“力量解放”技能的发动时间",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "狱焰蛸之反叛": {
+      "aliases": [
+        "狱焰蛸之反叛"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→“怨恨”技能发动时，造成少量额外伤害4→“怨恨”技能发动时，造成额外伤害",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "冻峰龙之反叛": {
+      "aliases": [
+        "冻峰龙之反叛"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→从丝线束缚状态或冻结状态回复，从束缚攻击解放，或者在角力后，提升一定时间内的攻击力4→从丝线束缚状态或冻结状态回复，从束缚攻击解放，或者在角力后，大幅提升一定时间内的攻击力",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "黑蚀龙之力": {
+      "aliases": [
+        "黑蚀龙之力"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→狩猎大型怪物时会感染狂龙病毒4→狩猎大型怪物时会感染狂龙病毒，并提升攻击力；克服狂龙症后，攻击力进一步提升",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "锁刃龙之饥饿": {
+      "aliases": [
+        "锁刃龙之饥饿"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→攻击不断命中怪物时，小幅回复体力（回复量依武器种类而异）4→攻击不断命中怪物时，回复体力（回复量依武器种类而异）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "护锁刃龙之命脉": {
+      "aliases": [
+        "护锁刃龙之命脉"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→破坏大型怪物的伤口时，小幅回复体力4→破坏大型怪物的伤口时，回复体力",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "泡狐龙之力": {
+      "aliases": [
+        "泡狐龙之力"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→不会进入泡沫状态【大】。回避数次后将陷入泡沫状态【小】。4→发动与Ⅰ同样的效果。强化泡沫状态下的回避能力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "白炽龙之脉动": {
+      "aliases": [
+        "白炽龙之脉动"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→持续缓慢回复体力，直至体力槽上限（体力槽即使没有红色部分也会回复）4→持续回复体力，直至体力槽上限（体力槽即使没有红色部分也会回复）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "花舞祈祷": {
+      "aliases": [
+        "花舞祈祷"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→在花舞之仪期间，任务报酬中将追加特殊道具（任务途中无法发动）4→在花舞之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "海龙的涡雷": {
+      "aliases": [
+        "海龙的涡雷"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→以攻击累积伤害后，会额外造成雷属性伤害，在一定时间内提高会心率。（部分攻击除外）4→发动与Ⅰ同样的效果，额外造成的雷属性伤害会有所提高，并略微延长提高会心率的效果持续时间。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "千刃龙的斗志": {
+      "aliases": [
+        "千刃龙的斗志"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→延长“巧击”技能的效果时间。此外，发动期间如果再次满足条件，会略微延长效果时间。（仅限一次）4→发动与Ⅰ同样的效果，发动期间如果再次满足条件，还将提升攻击力。",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "踊火祈祷": {
+      "aliases": [
+        "踊火祈祷"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→在踊火之仪期间，任务报酬中将追加特殊道具（任务途中无法发动）4→在踊火之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "梦灯祈祷": {
+      "aliases": [
+        "梦灯祈祷"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→在梦灯之仪期间，任务报酬中将追加特殊道具（任务途中无法启用）4→在梦灯之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "祝谣祈祷": {
+      "aliases": [
+        "祝谣祈祷"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→在祝谣之仪期间，任务报酬中将追加特殊道具（任务途中无法发动）4→在祝谣之仪期间，任务报酬中将追加特殊道具，攻击力和防御力也会大幅提升",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "暗黑骑士之证": {
+      "aliases": [
+        "暗黑骑士之证"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→体力槽有红色部分时，提升属性攻击力；大剑的部分蓄力斩蓄力到第三阶段会获得强化4→可使用特殊动作“至黑之夜”",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "欧米茄共鸣": {
+      "aliases": [
+        "欧米茄共鸣"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→任务开始后，交替发动“共鸣：远”或“共鸣：近”，满足条件时提升攻击力或会心率4→提升共鸣Ⅰ的效果，以及武器技能“合成盾”或“协作程序”的效果",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "巨戟龙的默示录": {
+      "aliases": [
+        "巨戟龙的默示录"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": "2→战斗中的大型怪物发怒时，提升属性攻击值。4→等级Ⅰ的效果提升，并在一定时间内获得可抵挡伤害的防壁。（发动防壁后，需要经过一段冷却时间才能再次发动）",
+      "source": "kiranico_zh",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/skills",
+      "fetchedAt": "2026-12-24T09:21:42Z",
+      "verified": false
+    },
+    "最爱蘑菇技能的护身符。": {
+      "aliases": [
+        "最爱蘑菇技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "饭团技能的护身符。（斗技大会任务专用）": {
+      "aliases": [
+        "饭团技能的护身符。（斗技大会任务专用）"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "体力回复量提升技能的护身符。": {
+      "aliases": [
+        "体力回复量提升技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "快吃技能的护身符。": {
+      "aliases": [
+        "快吃技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "炸弹客技能的护身符。": {
+      "aliases": [
+        "炸弹客技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "冰耐性技能的护身符。": {
+      "aliases": [
+        "冰耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "龙耐性技能的护身符。": {
+      "aliases": [
+        "龙耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "饥饿耐性技能的护身符。": {
+      "aliases": [
+        "饥饿耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "攻势技能的护身符。": {
+      "aliases": [
+        "攻势技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "整备技能的护身符。": {
+      "aliases": [
+        "整备技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "回复速度技能的护身符。": {
+      "aliases": [
+        "回复速度技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "怨恨技能的护身符。": {
+      "aliases": [
+        "怨恨技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "耐力急速回复技能的护身符。": {
+      "aliases": [
+        "耐力急速回复技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "环境利用知识技能的护身符。": {
+      "aliases": [
+        "环境利用知识技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "耳塞技能的护身符。": {
+      "aliases": [
+        "耳塞技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "满足感技能的护身符。": {
+      "aliases": [
+        "满足感技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "耐震技能的护身符。": {
+      "aliases": [
+        "耐震技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "防御力下降耐性技能的护身符。": {
+      "aliases": [
+        "防御力下降耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "束缚耐性技能的护身符。": {
+      "aliases": [
+        "束缚耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "跑者技能的护身符。": {
+      "aliases": [
+        "跑者技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "风压耐性技能的护身符。": {
+      "aliases": [
+        "风压耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "属性异常耐性技能的护身符。": {
+      "aliases": [
+        "属性异常耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "防御技能的护身符。": {
+      "aliases": [
+        "防御技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "威吓技能的护身符。": {
+      "aliases": [
+        "威吓技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "挑战者技能的护身符。": {
+      "aliases": [
+        "挑战者技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "回避性能技能的护身符。": {
+      "aliases": [
+        "回避性能技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "广域化技能的护身符。": {
+      "aliases": [
+        "广域化技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "巧击技能的护身符。": {
+      "aliases": [
+        "巧击技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "连击技能的护身符。": {
+      "aliases": [
+        "连击技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "火场怪力技能的护身符。": {
+      "aliases": [
+        "火场怪力技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "力量解放技能的护身符。": {
+      "aliases": [
+        "力量解放技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "逆袭技能的护身符。": {
+      "aliases": [
+        "逆袭技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "雷耐性技能的护身符。": {
+      "aliases": [
+        "雷耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "精神抖擞技能的护身符。": {
+      "aliases": [
+        "精神抖擞技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "记载于古代文献一隅的稀有护石。在它的光芒深处，据说还有更多的历史沉睡其中。": {
+      "aliases": [
+        "记载于古代文献一隅的稀有护石。在它的光芒深处，据说还有更多的历史沉睡其中。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "无伤技能的护身符。": {
+      "aliases": [
+        "无伤技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "睡眠耐性技能的护身符。": {
+      "aliases": [
+        "睡眠耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "水耐性技能的护身符。": {
+      "aliases": [
+        "水耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "裂伤耐性技能的护身符。": {
+      "aliases": [
+        "裂伤耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "精灵加护技能的护身符。": {
+      "aliases": [
+        "精灵加护技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "体术技能的护身符。": {
+      "aliases": [
+        "体术技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "因祸得福技能的护身符。": {
+      "aliases": [
+        "因祸得福技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "属性吸收技能的护身符。": {
+      "aliases": [
+        "属性吸收技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "地质学技能的护身符。": {
+      "aliases": [
+        "地质学技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "纳刀术技能的护身符。": {
+      "aliases": [
+        "纳刀术技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "火耐性技能的护身符。": {
+      "aliases": [
+        "火耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "毒耐性技能的护身符。": {
+      "aliases": [
+        "毒耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "刻有曾经繁荣的文明之睿智的护石。相传持有者能够瞥见一部分传说。": {
+      "aliases": [
+        "刻有曾经繁荣的文明之睿智的护石。相传持有者能够瞥见一部分传说。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "爆破异常耐性技能的护身符。": {
+      "aliases": [
+        "爆破异常耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "破坏王技能的护身符。": {
+      "aliases": [
+        "破坏王技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "无我之境技能的护身符。": {
+      "aliases": [
+        "无我之境技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "弱点特效技能的护身符。": {
+      "aliases": [
+        "弱点特效技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "回避距离提升技能的护身符。": {
+      "aliases": [
+        "回避距离提升技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "昏厥耐性技能的护身符。": {
+      "aliases": [
+        "昏厥耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "麻痹耐性技能的护身符。": {
+      "aliases": [
+        "麻痹耐性技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "道具使用强化技能的护身符。": {
+      "aliases": [
+        "道具使用强化技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "藏有尚未解明的历史真相的护石。相传持有者终将触碰到世界的深渊。": {
+      "aliases": [
+        "藏有尚未解明的历史真相的护石。相传持有者终将触碰到世界的深渊。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "属性变换技能的护身符。": {
+      "aliases": [
+        "属性变换技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "锁刃刺击技能的护身符。": {
+      "aliases": [
+        "锁刃刺击技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "减轻胆怯技能的护身符。": {
+      "aliases": [
+        "减轻胆怯技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "急袭技能的护身符。": {
+      "aliases": [
+        "急袭技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "甚至不知道何时制造出的护石。相传能够激发持有者潜藏的能力。": {
+      "aliases": [
+        "甚至不知道何时制造出的护石。相传能够激发持有者潜藏的能力。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    },
+    "植生学技能的护身符。": {
+      "aliases": [
+        "植生学技能的护身符。"
+      ],
+      "maxLevel": null,
+      "category": null,
+      "description": null,
+      "source": "kiranico_charm_description",
+      "sourceUrl": "https://mhwilds.kiranico.com/zh/data/charms",
+      "fetchedAt": "2026-12-24T09:22:34Z",
+      "verified": false
+    }
+  },
+  "series": {
+    "巨戟龙的默示录": {
+      "aliases": [
+        "巨戟龙的默示录",
+        "巨戟龙默示录"
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "宣战呼应Ⅰ"
+        },
+        {
+          "pieces": 4,
+          "skill": "宣战呼应Ⅱ"
+        }
+      ]
+    },
+    "锁刃龙之饥饿": {
+      "aliases": [
+        "锁刃龙之饥饿",
+        "锁刃龙饥饿"
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "skill": "加速再生Ⅰ"
+        },
+        {
+          "pieces": 4,
+          "skill": "加速再生Ⅱ"
+        }
+      ]
+    }
+  }
+}

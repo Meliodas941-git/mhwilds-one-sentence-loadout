@@ -1,0 +1,7004 @@
+[
+  {
+    "id": 0,
+    "name": "攻击珠【1】",
+    "description": "发动攻击技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 4,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "name": "攻击珠Ⅱ【2】",
+    "description": "发动攻击技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 4,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "攻击珠Ⅲ【3】",
+    "description": "发动攻击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 4,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "name": "逆上珠【2】",
+    "description": "发动怨恨技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 3,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 2,
+        "name": "怨恨",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "name": "反攻珠【3】",
+    "description": "发动巧击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 5,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 3,
+        "name": "巧击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "守势珠【1】",
+    "description": "发动攻击守势技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "守势珠Ⅱ【2】",
+    "description": "发动攻击守势技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "守势珠Ⅲ【3】",
+    "description": "发动攻击守势技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 414,
+    "name": "守势·火炎珠【3】",
+    "description": "发动攻击守势技能和火属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 3
+      },
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 415,
+    "name": "守势·流水珠【3】",
+    "description": "发动攻击守势技能和水属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 3
+      },
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 416,
+    "name": "守势·雷光珠【3】",
+    "description": "发动攻击守势技能和雷属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 3
+      },
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 417,
+    "name": "守势·冰结珠【3】",
+    "description": "发动攻击守势技能和冰属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 3
+      },
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 418,
+    "name": "守势·破龙珠【3】",
+    "description": "发动攻击守势技能和龙属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 3
+      },
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 230,
+    "name": "守势·匠珠【3】",
+    "description": "发动攻击守势技能和匠技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 231,
+    "name": "守势·铁壁珠【3】",
+    "description": "发动攻击守势技能和格挡性能技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "name": "无伤珠【2】",
+    "description": "发动无伤技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 5,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 5,
+        "name": "无伤",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "name": "逆袭珠【2】",
+    "description": "发动逆袭技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 5,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 6,
+        "name": "逆袭",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "达人珠【1】",
+    "description": "发动看破技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "达人珠Ⅱ【2】",
+    "description": "发动看破技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "达人珠Ⅲ【3】",
+    "description": "发动看破技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "超心珠【1】",
+    "description": "发动超会心技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "超心珠Ⅱ【2】",
+    "description": "发动超会心技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "超心珠Ⅲ【3】",
+    "description": "发动超会心技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "name": "痛击珠【3】",
+    "description": "发动弱点特效技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 21,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 9,
+        "name": "弱点特效",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "name": "拔刀珠【1】",
+    "description": "发动拔刀术【技】技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "拔刀珠Ⅱ【2】",
+    "description": "发动拔刀术【技】技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "name": "拔刀珠Ⅲ【3】",
+    "description": "发动拔刀术【技】技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "name": "浑身珠【2】",
+    "description": "发动精神抖擞技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 5,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 11,
+        "name": "精神抖擞",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "火炎珠【1】",
+    "description": "发动火属性攻击强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "火炎珠Ⅱ【2】",
+    "description": "发动火属性攻击强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "火炎珠Ⅲ【3】",
+    "description": "发动火属性攻击强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 348,
+    "name": "火炎·守势珠【3】",
+    "description": "发动火属性攻击强化技能和攻击守势技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 352,
+    "name": "火炎·属会珠【3】",
+    "description": "发动火属性攻击强化技能和会心击【属性】技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 302,
+    "name": "火炎·匠珠【3】",
+    "description": "发动火属性攻击强化技能和匠技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 344,
+    "name": "火炎·利刃珠【3】",
+    "description": "发动火属性攻击强化技能和利刃技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 305,
+    "name": "火炎·射法珠【3】",
+    "description": "发动火属性攻击强化技能和弹道强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 351,
+    "name": "火炎·初弹珠【3】",
+    "description": "发动火属性攻击强化技能和首发迅击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 350,
+    "name": "火炎·积弹珠【3】",
+    "description": "发动火属性攻击强化技能和强四射击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 345,
+    "name": "火炎·集中珠【3】",
+    "description": "发动火属性攻击强化技能和集中技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 346,
+    "name": "火炎·昂扬珠【3】",
+    "description": "发动火属性攻击强化技能和强化持续技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 304,
+    "name": "火炎·击晕珠【3】",
+    "description": "发动火属性攻击强化技能和击晕术技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 349,
+    "name": "火炎·速变珠【3】",
+    "description": "发动火属性攻击强化技能和高速变形技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 303,
+    "name": "火炎·铁壁珠【3】",
+    "description": "发动火属性攻击强化技能和格挡性能技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 347,
+    "name": "火炎·强壁珠【3】",
+    "description": "发动火属性攻击强化技能和格挡强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 5,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "流水珠【1】",
+    "description": "发动水属性攻击强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "流水珠Ⅱ【2】",
+    "description": "发动水属性攻击强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "流水珠Ⅲ【3】",
+    "description": "发动水属性攻击强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 358,
+    "name": "流水·守势珠【3】",
+    "description": "发动水属性攻击强化技能和攻击守势技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 362,
+    "name": "流水·属会珠【3】",
+    "description": "发动水属性攻击强化技能和会心击【属性】技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 309,
+    "name": "流水·匠珠【3】",
+    "description": "发动水属性攻击强化技能和匠技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 354,
+    "name": "流水·利刃珠【3】",
+    "description": "发动水属性攻击强化技能和利刃技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 312,
+    "name": "流水·射法珠【3】",
+    "description": "发动水属性攻击强化技能和弹道强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 361,
+    "name": "流水·初弹珠【3】",
+    "description": "发动水属性攻击强化技能和首发迅击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 360,
+    "name": "流水·积弹珠【3】",
+    "description": "发动水属性攻击强化技能和强四射击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 355,
+    "name": "流水·集中珠【3】",
+    "description": "发动水属性攻击强化技能和集中技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 356,
+    "name": "流水·昂扬珠【3】",
+    "description": "发动水属性攻击强化技能和强化持续技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 311,
+    "name": "流水·击晕珠【3】",
+    "description": "发动水属性攻击强化技能和击晕术技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 359,
+    "name": "流水·速变珠【3】",
+    "description": "发动水属性攻击强化技能和高速变形技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 310,
+    "name": "流水·铁壁珠【3】",
+    "description": "发动水属性攻击强化技能和格挡性能技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 357,
+    "name": "流水·强壁珠【3】",
+    "description": "发动水属性攻击强化技能和格挡强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "雷光珠【1】",
+    "description": "发动雷属性攻击强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "雷光珠Ⅱ【2】",
+    "description": "发动雷属性攻击强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "雷光珠Ⅲ【3】",
+    "description": "发动雷属性攻击强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 368,
+    "name": "雷光·守势珠【3】",
+    "description": "发动雷属性攻击强化技能和攻击守势技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 372,
+    "name": "雷光·属会珠【3】",
+    "description": "发动雷属性攻击强化技能和会心击【属性】技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 316,
+    "name": "雷光·匠珠【3】",
+    "description": "发动雷属性攻击强化技能和匠技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 364,
+    "name": "雷光·利刃珠【3】",
+    "description": "发动雷属性攻击强化技能和利刃技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 319,
+    "name": "雷光·射法珠【3】",
+    "description": "发动雷属性攻击强化技能和弹道强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 371,
+    "name": "雷光·初弹珠【3】",
+    "description": "发动雷属性攻击强化技能和首发迅击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 370,
+    "name": "雷光·积弹珠【3】",
+    "description": "发动雷属性攻击强化技能和强四射击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 365,
+    "name": "雷光·集中珠【3】",
+    "description": "发动雷属性攻击强化技能和集中技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 366,
+    "name": "雷光·昂扬珠【3】",
+    "description": "发动雷属性攻击强化技能和强化持续技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 318,
+    "name": "雷光·击晕珠【3】",
+    "description": "发动雷属性攻击强化技能和击晕术技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 369,
+    "name": "雷光·速变珠【3】",
+    "description": "发动雷属性攻击强化技能和高速变形技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 317,
+    "name": "雷光·铁壁珠【3】",
+    "description": "发动雷属性攻击强化技能和格挡性能技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 367,
+    "name": "雷光·强壁珠【3】",
+    "description": "发动雷属性攻击强化技能和格挡强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "冰结珠【1】",
+    "description": "发动冰属性攻击强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "冰结珠Ⅱ【2】",
+    "description": "发动冰属性攻击强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "冰结珠Ⅲ【3】",
+    "description": "发动冰属性攻击强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 378,
+    "name": "冰结·守势珠【3】",
+    "description": "发动冰属性攻击强化技能和攻击守势技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 382,
+    "name": "冰结·属会珠【3】",
+    "description": "发动冰属性攻击强化技能和会心击【属性】技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 323,
+    "name": "冰结·匠珠【3】",
+    "description": "发动冰属性攻击强化技能和匠技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 374,
+    "name": "冰结·利刃珠【3】",
+    "description": "发动冰属性攻击强化技能和利刃技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 326,
+    "name": "冰结·射法珠【3】",
+    "description": "发动冰属性攻击强化技能和弹道强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 381,
+    "name": "冰结·初弹珠【3】",
+    "description": "发动冰属性攻击强化技能和首发迅击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 380,
+    "name": "冰结·积弹珠【3】",
+    "description": "发动冰属性攻击强化技能和强四射击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 375,
+    "name": "冰结·集中珠【3】",
+    "description": "发动冰属性攻击强化技能和集中技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 376,
+    "name": "冰结·昂扬珠【3】",
+    "description": "发动冰属性攻击强化技能和强化持续技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 325,
+    "name": "冰结·击晕珠【3】",
+    "description": "发动冰属性攻击强化技能和击晕术技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 379,
+    "name": "冰结·速变珠【3】",
+    "description": "发动冰属性攻击强化技能和高速变形技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 324,
+    "name": "冰结·铁壁珠【3】",
+    "description": "发动冰属性攻击强化技能和格挡性能技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 377,
+    "name": "冰结·强壁珠【3】",
+    "description": "发动冰属性攻击强化技能和格挡强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "破龙珠【1】",
+    "description": "发动龙属性攻击强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "破龙珠Ⅱ【2】",
+    "description": "发动龙属性攻击强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "破龙珠Ⅲ【3】",
+    "description": "发动龙属性攻击强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 388,
+    "name": "破龙·守势珠【3】",
+    "description": "发动龙属性攻击强化技能和攻击守势技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 4,
+        "name": "攻击守势",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 392,
+    "name": "破龙·属会珠【3】",
+    "description": "发动龙属性攻击强化技能和会心击【属性】技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 330,
+    "name": "破龙·匠珠【3】",
+    "description": "发动龙属性攻击强化技能和匠技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 384,
+    "name": "破龙·利刃珠【3】",
+    "description": "发动龙属性攻击强化技能和利刃技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 333,
+    "name": "破龙·射法珠【3】",
+    "description": "发动龙属性攻击强化技能和弹道强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 391,
+    "name": "破龙·初弹珠【3】",
+    "description": "发动龙属性攻击强化技能和首发迅击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 390,
+    "name": "破龙·积弹珠【3】",
+    "description": "发动龙属性攻击强化技能和强四射击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 385,
+    "name": "破龙·集中珠【3】",
+    "description": "发动龙属性攻击强化技能和集中技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 386,
+    "name": "破龙·昂扬珠【3】",
+    "description": "发动龙属性攻击强化技能和强化持续技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 332,
+    "name": "破龙·击晕珠【3】",
+    "description": "发动龙属性攻击强化技能和击晕术技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 389,
+    "name": "破龙·速变珠【3】",
+    "description": "发动龙属性攻击强化技能和高速变形技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 331,
+    "name": "破龙·铁壁珠【3】",
+    "description": "发动龙属性攻击强化技能和格挡性能技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 387,
+    "name": "破龙·强壁珠【3】",
+    "description": "发动龙属性攻击强化技能和格挡强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 3
+      },
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "毒珠【1】",
+    "description": "发动毒属性强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 18,
+        "name": "毒属性强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "毒珠Ⅱ【2】",
+    "description": "发动毒属性强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 18,
+        "name": "毒属性强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "毒珠Ⅲ【3】",
+    "description": "发动毒属性强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 18,
+        "name": "毒属性强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "麻痹珠【1】",
+    "description": "发动麻痹属性强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 19,
+        "name": "麻痹属性强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "麻痹珠Ⅱ【2】",
+    "description": "发动麻痹属性强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 19,
+        "name": "麻痹属性强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "麻痹珠Ⅲ【3】",
+    "description": "发动麻痹属性强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 19,
+        "name": "麻痹属性强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "睡眠珠【1】",
+    "description": "发动睡眠属性强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 20,
+        "name": "睡眠属性强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "睡眠珠Ⅱ【2】",
+    "description": "发动睡眠属性强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 20,
+        "name": "睡眠属性强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "睡眠珠Ⅲ【3】",
+    "description": "发动睡眠属性强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 20,
+        "name": "睡眠属性强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "爆破珠【1】",
+    "description": "发动爆破属性强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 6,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 21,
+        "name": "爆破属性强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "爆破珠Ⅱ【2】",
+    "description": "发动爆破属性强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 6,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 21,
+        "name": "爆破属性强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "爆破珠Ⅲ【3】",
+    "description": "发动爆破属性强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 6,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 21,
+        "name": "爆破属性强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "属会珠【1】",
+    "description": "发动会心击【属性】技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "属会珠Ⅱ【2】",
+    "description": "发动会心击【属性】技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "属会珠Ⅲ【3】",
+    "description": "发动会心击【属性】技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 434,
+    "name": "属会·火炎珠【3】",
+    "description": "发动会心击【属性】技能和火属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      },
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 435,
+    "name": "属会·流水珠【3】",
+    "description": "发动会心击【属性】技能和水属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      },
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 436,
+    "name": "属会·雷光珠【3】",
+    "description": "发动会心击【属性】技能和雷属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      },
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 437,
+    "name": "属会·冰结珠【3】",
+    "description": "发动会心击【属性】技能和冰属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      },
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 438,
+    "name": "属会·破龙珠【3】",
+    "description": "发动会心击【属性】技能和龙属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      },
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 279,
+    "name": "属会·匠珠【3】",
+    "description": "发动会心击【属性】技能和匠技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 282,
+    "name": "属会·射法珠【3】",
+    "description": "发动会心击【属性】技能和弹道强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 281,
+    "name": "属会·击晕珠【3】",
+    "description": "发动会心击【属性】技能和击晕术技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 280,
+    "name": "属会·铁壁珠【3】",
+    "description": "发动会心击【属性】技能和格挡性能技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 18,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "name": "特会珠【1】",
+    "description": "发动会心击【特殊】技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "name": "特会珠Ⅱ【2】",
+    "description": "发动会心击【特殊】技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "name": "特会珠Ⅲ【3】",
+    "description": "发动会心击【特殊】技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 286,
+    "name": "特会·匠珠【3】",
+    "description": "发动会心击【特殊】技能和匠技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 289,
+    "name": "特会·射法珠【3】",
+    "description": "发动会心击【特殊】技能和弹道强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 288,
+    "name": "特会·击晕珠【3】",
+    "description": "发动会心击【特殊】技能和击晕术技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 287,
+    "name": "特会·铁壁珠【3】",
+    "description": "发动会心击【特殊】技能和格挡性能技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "name": "蓄幅珠【1】",
+    "description": "发动蓄力大师技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "name": "蓄幅珠Ⅱ【2】",
+    "description": "发动蓄力大师技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "name": "蓄幅珠Ⅲ【3】",
+    "description": "发动蓄力大师技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 257,
+    "name": "蓄幅·匠珠【3】",
+    "description": "发动蓄力大师技能和匠技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 258,
+    "name": "蓄幅·击晕珠【3】",
+    "description": "发动蓄力大师技能和击晕术技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 24,
+        "name": "蓄力大师",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "匠珠【1】",
+    "description": "发动匠技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "匠珠Ⅱ【2】",
+    "description": "发动匠技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "匠珠Ⅲ【3】",
+    "description": "发动匠技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "利刃珠【1】",
+    "description": "发动利刃技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "利刃珠Ⅱ【2】",
+    "description": "发动利刃技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "利刃珠Ⅲ【3】",
+    "description": "发动利刃技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 394,
+    "name": "利刃·火炎珠【3】",
+    "description": "发动利刃技能和火属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 3
+      },
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 395,
+    "name": "利刃·流水珠【3】",
+    "description": "发动利刃技能和水属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 3
+      },
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 396,
+    "name": "利刃·雷光珠【3】",
+    "description": "发动利刃技能和雷属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 3
+      },
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 397,
+    "name": "利刃·冰结珠【3】",
+    "description": "发动利刃技能和冰属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 3
+      },
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 398,
+    "name": "利刃·破龙珠【3】",
+    "description": "发动利刃技能和龙属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 3
+      },
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "name": "利刃·匠珠【3】",
+    "description": "发动利刃技能和匠技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "name": "利刃·击晕珠【3】",
+    "description": "发动利刃技能和击晕术技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "name": "利刃·铁壁珠【3】",
+    "description": "发动利刃技能和格挡性能技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 15,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 27,
+        "name": "利刃",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "刚刃珠【1】",
+    "description": "发动刚刃打磨技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "刚刃珠Ⅱ【2】",
+    "description": "发动刚刃打磨技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "刚刃珠Ⅲ【3】",
+    "description": "发动刚刃打磨技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "心眼珠【1】",
+    "description": "发动心眼技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 29,
+        "name": "心眼",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "心眼珠Ⅱ【2】",
+    "description": "发动心眼技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 29,
+        "name": "心眼",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "心眼珠Ⅲ【3】",
+    "description": "发动心眼技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 3,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 29,
+        "name": "心眼",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "钝器珠【1】",
+    "description": "发动钝器能手技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 30,
+        "name": "钝器能手",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "钝器珠Ⅱ【2】",
+    "description": "发动钝器能手技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 30,
+        "name": "钝器能手",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "钝器珠Ⅲ【3】",
+    "description": "发动钝器能手技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 30,
+        "name": "钝器能手",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "达艺珠【3】",
+    "description": "发动达人艺技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 31,
+        "name": "达人艺",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "强弹珠【3】",
+    "description": "发动通常弹·通常箭强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 32,
+        "name": "通常弹·通常箭强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "贯穿珠【3】",
+    "description": "发动贯穿弹·龙之箭强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 33,
+        "name": "贯穿弹·龙之箭强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "散弹珠【3】",
+    "description": "发动散弹·刚射强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 13,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 34,
+        "name": "散弹·刚射强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "射法珠【1】",
+    "description": "发动弹道强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 4,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "射法珠Ⅱ【2】",
+    "description": "发动弹道强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 4,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "射法珠Ⅲ【3】",
+    "description": "发动弹道强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 4,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "速射珠【3】",
+    "description": "发动速射强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 36,
+        "name": "速射强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "name": "初弹珠【1】",
+    "description": "发动首发迅击技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "name": "初弹珠Ⅱ【2】",
+    "description": "发动首发迅击技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 196,
+    "name": "初弹珠Ⅲ【3】",
+    "description": "发动首发迅击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 429,
+    "name": "初弹·火炎珠【3】",
+    "description": "发动首发迅击技能和火属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      },
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 430,
+    "name": "初弹·流水珠【3】",
+    "description": "发动首发迅击技能和水属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      },
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 431,
+    "name": "初弹·雷光珠【3】",
+    "description": "发动首发迅击技能和雷属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      },
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 432,
+    "name": "初弹·冰结珠【3】",
+    "description": "发动首发迅击技能和冰属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      },
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 433,
+    "name": "初弹·破龙珠【3】",
+    "description": "发动首发迅击技能和龙属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      },
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 267,
+    "name": "初弹·射法珠【3】",
+    "description": "发动首发迅击技能和弹道强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 266,
+    "name": "初弹·铁壁珠【3】",
+    "description": "发动首发迅击技能和格挡性能技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 37,
+        "name": "首发迅击",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 191,
+    "name": "积弹珠【1】",
+    "description": "发动强四射击技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "name": "积弹珠Ⅱ【2】",
+    "description": "发动强四射击技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "name": "积弹珠Ⅲ【3】",
+    "description": "发动强四射击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 424,
+    "name": "积弹·火炎珠【3】",
+    "description": "发动强四射击技能和火属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      },
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 425,
+    "name": "积弹·流水珠【3】",
+    "description": "发动强四射击技能和水属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      },
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 426,
+    "name": "积弹·雷光珠【3】",
+    "description": "发动强四射击技能和雷属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      },
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 427,
+    "name": "积弹·冰结珠【3】",
+    "description": "发动强四射击技能和冰属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      },
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 428,
+    "name": "积弹·破龙珠【3】",
+    "description": "发动强四射击技能和龙属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      },
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 263,
+    "name": "积弹·射法珠【3】",
+    "description": "发动强四射击技能和弹道强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 262,
+    "name": "积弹·铁壁珠【3】",
+    "description": "发动强四射击技能和格挡性能技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 38,
+        "name": "强四射击",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "特射珠【1】",
+    "description": "发动特殊射击强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 39,
+        "name": "特殊射击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "name": "特射珠Ⅱ【2】",
+    "description": "发动特殊射击强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 39,
+        "name": "特殊射击强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "name": "毒瓶珠【2】",
+    "description": "发动毒瓶追加技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 40,
+        "name": "毒瓶追加",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "name": "痹瓶珠【3】",
+    "description": "发动麻痹瓶追加技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 41,
+        "name": "麻痹瓶追加",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "name": "眠瓶珠【3】",
+    "description": "发动睡眠瓶追加技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 42,
+        "name": "睡眠瓶追加",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "name": "爆瓶珠【2】",
+    "description": "发动爆破瓶追加技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 6,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 43,
+        "name": "爆破瓶追加",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 343,
+    "name": "疲瓶珠【2】",
+    "description": "发动减气瓶追加技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 9,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 44,
+        "name": "减气瓶追加",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "name": "防御珠【1】",
+    "description": "发动防御技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 8,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 46,
+        "name": "防御",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "name": "加护珠【1】",
+    "description": "发动精灵加护技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 17,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 47,
+        "name": "精灵加护",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "name": "耐火珠【1】",
+    "description": "发动火耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 5,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 48,
+        "name": "火耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "name": "耐水珠【1】",
+    "description": "发动水耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 17,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 49,
+        "name": "水耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "name": "耐雷珠【1】",
+    "description": "发动雷耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 10,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 50,
+        "name": "雷耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "name": "耐冰珠【1】",
+    "description": "发动冰耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 51,
+        "name": "冰耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "name": "耐龙珠【1】",
+    "description": "发动龙耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 3,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 52,
+        "name": "龙耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "name": "耐毒珠【1】",
+    "description": "发动毒耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 20,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 53,
+        "name": "毒耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "name": "耐麻珠【1】",
+    "description": "发动麻痹耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 10,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 54,
+        "name": "麻痹耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "name": "耐眠珠【1】",
+    "description": "发动睡眠耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 16,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 55,
+        "name": "睡眠耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "name": "耐防珠【1】",
+    "description": "发动防御力下降耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 9,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 56,
+        "name": "防御力下降耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "name": "耐绝珠【1】",
+    "description": "发动昏厥耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 10,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 58,
+        "name": "昏厥耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "name": "耐裂珠【1】",
+    "description": "发动裂伤耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 9,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 59,
+        "name": "裂伤耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "name": "耐缚珠【1】",
+    "description": "发动束缚耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 60,
+        "name": "束缚耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "name": "耐爆珠【1】",
+    "description": "发动爆破异常耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 6,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 61,
+        "name": "爆破异常耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "name": "耐臭珠【1】",
+    "description": "发动恶臭耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 8,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 62,
+        "name": "恶臭耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "name": "适应珠【1】",
+    "description": "发动适应环境技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 2,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 63,
+        "name": "适应环境",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "name": "治愈珠【1】",
+    "description": "发动体力回复量提升技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 14,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 64,
+        "name": "体力回复量提升",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "name": "早复珠【1】",
+    "description": "发动回复速度技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 14,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 65,
+        "name": "回复速度",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "name": "环境珠【1】",
+    "description": "发动环境利用知识技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 66,
+        "name": "环境利用知识",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "体术珠【1】",
+    "description": "发动体术技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 8,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 67,
+        "name": "体术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "name": "早气珠【2】",
+    "description": "发动耐力急速回复技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 9,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 68,
+        "name": "耐力急速回复",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "强走珠【1】",
+    "description": "发动跑者技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 8,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 69,
+        "name": "跑者",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "name": "无食珠【1】",
+    "description": "发动饥饿耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 8,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 70,
+        "name": "饥饿耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "name": "挑战珠【3】",
+    "description": "发动挑战者技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 5,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 71,
+        "name": "挑战者",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "name": "全开珠【3】",
+    "description": "发动力量解放技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 5,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 72,
+        "name": "力量解放",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "name": "底力珠【2】",
+    "description": "发动火场怪力技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 5,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 73,
+        "name": "火场怪力",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "name": "连击珠【3】",
+    "description": "发动连击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 5,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 74,
+        "name": "连击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "name": "攻势珠【3】",
+    "description": "发动攻势技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 5,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 75,
+        "name": "攻势",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "name": "刺击珠【3】",
+    "description": "发动锁刃刺击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 76,
+        "name": "锁刃刺击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "集中珠【1】",
+    "description": "发动集中技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "集中珠Ⅱ【2】",
+    "description": "发动集中技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "集中珠Ⅲ【3】",
+    "description": "发动集中技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 399,
+    "name": "集中·火炎珠【3】",
+    "description": "发动集中技能和火属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      },
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 400,
+    "name": "集中·流水珠【3】",
+    "description": "发动集中技能和水属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      },
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 402,
+    "name": "集中·冰结珠【3】",
+    "description": "发动集中技能和冰属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      },
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 401,
+    "name": "集中·雷光珠【3】",
+    "description": "发动集中技能和雷属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      },
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 403,
+    "name": "集中·破龙珠【3】",
+    "description": "发动集中技能和龙属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      },
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "name": "集中·匠珠【3】",
+    "description": "发动集中技能和匠技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "name": "集中·射法珠【3】",
+    "description": "发动集中技能和弹道强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "name": "集中·击晕珠【3】",
+    "description": "发动集中技能和击晕术技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 8,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 78,
+        "name": "集中",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "昂扬珠【1】",
+    "description": "发动强化持续技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "昂扬珠Ⅱ【2】",
+    "description": "发动强化持续技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "昂扬珠Ⅲ【3】",
+    "description": "发动强化持续技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 404,
+    "name": "昂扬·火炎珠【3】",
+    "description": "发动强化持续技能和火属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      },
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 405,
+    "name": "昂扬·流水珠【3】",
+    "description": "发动强化持续技能和水属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      },
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 406,
+    "name": "昂扬·雷光珠【3】",
+    "description": "发动强化持续技能和雷属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      },
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 407,
+    "name": "昂扬·冰结珠【3】",
+    "description": "发动强化持续技能和冰属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      },
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 408,
+    "name": "昂扬·破龙珠【3】",
+    "description": "发动强化持续技能和龙属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      },
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "name": "昂扬·匠珠【3】",
+    "description": "发动强化持续技能和匠技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 11,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 79,
+        "name": "强化持续",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "name": "拔打珠【1】",
+    "description": "发动拔刀术【力】技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "拔打珠Ⅱ【2】",
+    "description": "发动拔刀术【力】技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "name": "拔打珠Ⅲ【3】",
+    "description": "发动拔刀术【力】技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 296,
+    "name": "拔打·匠珠【3】",
+    "description": "发动拔刀术【力】技能和匠技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 298,
+    "name": "拔打·击晕珠【3】",
+    "description": "发动拔刀术【力】技能和击晕术技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 297,
+    "name": "拔打·铁壁珠【3】",
+    "description": "发动拔刀术【力】技能和格挡性能技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 80,
+        "name": "拔刀术【力】",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "击晕珠【1】",
+    "description": "发动击晕术技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "name": "击晕珠Ⅱ【2】",
+    "description": "发动击晕术技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "name": "击晕珠Ⅲ【3】",
+    "description": "发动击晕术技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "name": "夺气珠【1】",
+    "description": "发动夺取耐力技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "name": "夺气珠Ⅱ【2】",
+    "description": "发动夺取耐力技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "name": "夺气珠Ⅲ【3】",
+    "description": "发动夺取耐力技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "name": "炮术珠【1】",
+    "description": "发动炮术技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 83,
+        "name": "炮术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "name": "炮术珠Ⅱ【2】",
+    "description": "发动炮术技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 83,
+        "name": "炮术",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "炮术珠Ⅲ【3】",
+    "description": "发动炮术技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 83,
+        "name": "炮术",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "name": "速变珠【1】",
+    "description": "发动高速变形技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "name": "速变珠Ⅱ【2】",
+    "description": "发动高速变形技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "name": "速变珠Ⅲ【3】",
+    "description": "发动高速变形技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 419,
+    "name": "速变·火炎珠【3】",
+    "description": "发动高速变形技能和火属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 3
+      },
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 420,
+    "name": "速变·流水珠【3】",
+    "description": "发动高速变形技能和水属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 3
+      },
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 421,
+    "name": "速变·雷光珠【3】",
+    "description": "发动高速变形技能和雷属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 3
+      },
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 422,
+    "name": "速变·冰结珠【3】",
+    "description": "发动高速变形技能和冰属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 3
+      },
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 423,
+    "name": "速变·破龙珠【3】",
+    "description": "发动高速变形技能和龙属性攻击强化技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 3
+      },
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 251,
+    "name": "速变·匠珠【3】",
+    "description": "发动高速变形技能和匠技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 253,
+    "name": "速变·击晕珠【3】",
+    "description": "发动高速变形技能和击晕术技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 3
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 252,
+    "name": "速变·铁壁珠【3】",
+    "description": "发动高速变形技能和格挡性能技能的装饰品。",
+    "rarity": 7,
+    "size": 3,
+    "price": 350,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 84,
+        "name": "高速变形",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "name": "重击珠【2】",
+    "description": "发动破坏王技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 2,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 85,
+        "name": "破坏王",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "name": "转福珠【2】",
+    "description": "发动因祸得福技能的装饰品。",
+    "rarity": 7,
+    "size": 2,
+    "price": 350,
+    "iconColor": 20,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 86,
+        "name": "因祸得福",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "name": "急袭珠【2】",
+    "description": "发动急袭技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 20,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 87,
+        "name": "急袭",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "name": "抗狂珠【1】",
+    "description": "发动无我之境技能的装饰品。",
+    "rarity": 5,
+    "size": 1,
+    "price": 250,
+    "iconColor": 20,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 88,
+        "name": "无我之境",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "name": "鼓笛珠【2】",
+    "description": "发动吹笛名人技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 233,
+    "name": "鼓笛·攻击珠【3】",
+    "description": "发动吹笛名人技能和攻击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      },
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 234,
+    "name": "鼓笛·达人珠【3】",
+    "description": "发动吹笛名人技能和看破技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 237,
+    "name": "鼓笛·拔刀珠【3】",
+    "description": "发动吹笛名人技能和拔刀术【技】技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      },
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 235,
+    "name": "鼓笛·匠珠【3】",
+    "description": "发动吹笛名人技能和匠技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 236,
+    "name": "鼓笛·击晕珠【3】",
+    "description": "发动吹笛名人技能和击晕术技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 1,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "name": "蓄击珠【2】",
+    "description": "发动蓄击强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 91,
+        "name": "蓄击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 272,
+    "name": "蓄击·攻击珠【3】",
+    "description": "发动蓄击强化技能和攻击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 91,
+        "name": "蓄击强化",
+        "level": 1
+      },
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 273,
+    "name": "蓄击·达人珠【3】",
+    "description": "发动蓄击强化技能和看破技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 91,
+        "name": "蓄击强化",
+        "level": 1
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 276,
+    "name": "蓄击·拔刀珠【3】",
+    "description": "发动蓄击强化技能和拔刀术【技】技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 91,
+        "name": "蓄击强化",
+        "level": 1
+      },
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 274,
+    "name": "蓄击·匠珠【3】",
+    "description": "发动蓄击强化技能和匠技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 91,
+        "name": "蓄击强化",
+        "level": 1
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 275,
+    "name": "蓄击·击晕珠【3】",
+    "description": "发动蓄击强化技能和击晕术技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 91,
+        "name": "蓄击强化",
+        "level": 1
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "name": "飞燕珠【2】",
+    "description": "发动飞燕技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 268,
+    "name": "飞燕·攻击珠【3】",
+    "description": "发动飞燕技能和攻击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      },
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 269,
+    "name": "飞燕·达人珠【3】",
+    "description": "发动飞燕技能和看破技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 271,
+    "name": "飞燕·拔刀珠【3】",
+    "description": "发动飞燕技能和拔刀术【技】技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      },
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 270,
+    "name": "飞燕·匠珠【3】",
+    "description": "发动飞燕技能和匠技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 17,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 92,
+        "name": "飞燕",
+        "level": 1
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "name": "钻研珠【1】",
+    "description": "发动钻研技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 20,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 93,
+        "name": "钻研",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 335,
+    "name": "强毒珠【2】",
+    "description": "发动毒伤害强化技能的装饰品。",
+    "rarity": 5,
+    "size": 2,
+    "price": 250,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 336,
+    "name": "强毒·攻击珠【3】",
+    "description": "发动毒伤害强化技能和攻击技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      },
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 337,
+    "name": "强毒·达人珠【3】",
+    "description": "发动毒伤害强化技能和看破技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 342,
+    "name": "强毒·拔刀珠【3】",
+    "description": "发动毒伤害强化技能和拔刀术【技】技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      },
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 338,
+    "name": "强毒·匠珠【3】",
+    "description": "发动毒伤害强化技能和匠技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 341,
+    "name": "强毒·射法珠【3】",
+    "description": "发动毒伤害强化技能和弹道强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      },
+      {
+        "id": 35,
+        "name": "弹道强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 340,
+    "name": "强毒·击晕珠【3】",
+    "description": "发动毒伤害强化技能和击晕术技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 339,
+    "name": "强毒·铁壁珠【3】",
+    "description": "发动毒伤害强化技能和格挡性能技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 20,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "铁壁珠【1】",
+    "description": "发动格挡性能技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "name": "铁壁珠Ⅱ【2】",
+    "description": "发动格挡性能技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "铁壁珠Ⅲ【3】",
+    "description": "发动格挡性能技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "name": "回避珠【2】",
+    "description": "发动回避性能技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 16,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 96,
+        "name": "回避性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "name": "跳跃珠【2】",
+    "description": "发动回避距离提升技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 16,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 97,
+        "name": "回避距离提升",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "name": "防音珠【2】",
+    "description": "发动耳塞技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 1,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 98,
+        "name": "耳塞",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "强壁珠【1】",
+    "description": "发动格挡强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "强壁珠Ⅱ【2】",
+    "description": "发动格挡强化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "强壁珠Ⅲ【3】",
+    "description": "发动格挡强化技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": 409,
+    "name": "强壁·火炎珠【3】",
+    "description": "发动格挡强化技能和火属性攻击强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 3
+      },
+      {
+        "id": 13,
+        "name": "火属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 410,
+    "name": "强壁·流水珠【3】",
+    "description": "发动格挡强化技能和水属性攻击强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 3
+      },
+      {
+        "id": 14,
+        "name": "水属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 411,
+    "name": "强壁·雷光珠【3】",
+    "description": "发动格挡强化技能和雷属性攻击强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 3
+      },
+      {
+        "id": 16,
+        "name": "雷属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 412,
+    "name": "强壁·冰结珠【3】",
+    "description": "发动格挡强化技能和冰属性攻击强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 3
+      },
+      {
+        "id": 15,
+        "name": "冰属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 413,
+    "name": "强壁·破龙珠【3】",
+    "description": "发动格挡强化技能和龙属性攻击强化技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 3
+      },
+      {
+        "id": 17,
+        "name": "龙属性攻击强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 225,
+    "name": "强壁·匠珠【3】",
+    "description": "发动格挡强化技能和匠技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 3
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 226,
+    "name": "强壁·铁壁珠【3】",
+    "description": "发动格挡强化技能和格挡性能技能的装饰品。",
+    "rarity": 6,
+    "size": 3,
+    "price": 300,
+    "iconColor": 16,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 99,
+        "name": "格挡强化",
+        "level": 3
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "name": "速纳珠【1】",
+    "description": "发动纳刀术技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 8,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 100,
+        "name": "纳刀术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "name": "防风珠【1】",
+    "description": "发动风压耐性技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 101,
+        "name": "风压耐性",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "name": "耐震珠【1】",
+    "description": "发动耐震技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 2,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 102,
+        "name": "耐震",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "name": "耐冲珠【1】",
+    "description": "发动减轻胆怯技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 2,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 103,
+        "name": "减轻胆怯",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "name": "威吓珠【1】",
+    "description": "发动威吓技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 104,
+        "name": "威吓",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "name": "快吃珠【1】",
+    "description": "发动快吃技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 8,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 105,
+        "name": "快吃",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "name": "增弹珠【1】",
+    "description": "发动炮弹装填技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 106,
+        "name": "炮弹装填",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "增弹珠Ⅱ【2】",
+    "description": "发动炮弹装填技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 106,
+        "name": "炮弹装填",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 238,
+    "name": "增弹·攻击珠【3】",
+    "description": "发动炮弹装填技能和攻击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 106,
+        "name": "炮弹装填",
+        "level": 2
+      },
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 239,
+    "name": "增弹·达人珠【3】",
+    "description": "发动炮弹装填技能和看破技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 106,
+        "name": "炮弹装填",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 242,
+    "name": "增弹·拔刀珠【3】",
+    "description": "发动炮弹装填技能和拔刀术【技】技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 106,
+        "name": "炮弹装填",
+        "level": 2
+      },
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 240,
+    "name": "增弹·匠珠【3】",
+    "description": "发动炮弹装填技能和匠技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 106,
+        "name": "炮弹装填",
+        "level": 2
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 241,
+    "name": "增弹·铁壁珠【3】",
+    "description": "发动炮弹装填技能和格挡性能技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 2,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 106,
+        "name": "炮弹装填",
+        "level": 2
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "name": "沼渡珠【1】",
+    "description": "发动适应水域·油泥技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 2,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 107,
+        "name": "适应水域·油泥",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "name": "缓冲珠【1】",
+    "description": "发动缓冲技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 2,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 108,
+        "name": "缓冲",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "name": "飞跃珠【1】",
+    "description": "发动飞身跃入技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 16,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 109,
+        "name": "飞身跃入",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "name": "强跳珠【1】",
+    "description": "发动跳跃铁人技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 18,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 110,
+        "name": "跳跃铁人",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "name": "登壁珠【1】",
+    "description": "发动攀岩者技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 9,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 111,
+        "name": "攀岩者",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "name": "友爱珠【1】",
+    "description": "发动广域化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 1,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 112,
+        "name": "广域化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "name": "整备珠【2】",
+    "description": "发动整备技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 9,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 113,
+        "name": "整备",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "name": "爆师珠【1】",
+    "description": "发动炸弹客技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 6,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 114,
+        "name": "炸弹客",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "name": "嗜菇珠【2】",
+    "description": "发动最爱蘑菇技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 20,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 115,
+        "name": "最爱蘑菇",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "name": "持续珠【1】",
+    "description": "发动道具使用强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 9,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 116,
+        "name": "道具使用强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "name": "节食珠【1】",
+    "description": "发动满足感技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 9,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 117,
+        "name": "满足感",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "name": "打磨珠【1】",
+    "description": "发动砥石使用高速化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "name": "打磨珠Ⅱ【2】",
+    "description": "发动砥石使用高速化技能的装饰品。",
+    "rarity": 4,
+    "size": 2,
+    "price": 200,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": 243,
+    "name": "打磨·攻击珠【3】",
+    "description": "发动砥石使用高速化技能和攻击技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 244,
+    "name": "打磨·达人珠【3】",
+    "description": "发动砥石使用高速化技能和看破技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 248,
+    "name": "打磨·拔刀珠【3】",
+    "description": "发动砥石使用高速化技能和拔刀术【技】技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 245,
+    "name": "打磨·匠珠【3】",
+    "description": "发动砥石使用高速化技能和匠技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 26,
+        "name": "匠",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 247,
+    "name": "打磨·击晕珠【3】",
+    "description": "发动砥石使用高速化技能和击晕术技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 246,
+    "name": "打磨·铁壁珠【3】",
+    "description": "发动砥石使用高速化技能和格挡性能技能的装饰品。",
+    "rarity": 5,
+    "size": 3,
+    "price": 250,
+    "iconColor": 10,
+    "allowedOn": "weapon",
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 95,
+        "name": "格挡性能",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "name": "闪光珠【1】",
+    "description": "发动闪光强化技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 10,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 120,
+        "name": "闪光强化",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "name": "植学珠【1】",
+    "description": "发动植生学技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 12,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 121,
+        "name": "植生学",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "name": "地学珠【1】",
+    "description": "发动地质学技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 9,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 122,
+        "name": "地质学",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "name": "标本珠【1】",
+    "description": "发动昆虫标本达人技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 13,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 123,
+        "name": "昆虫标本达人",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "name": "猎手珠【1】",
+    "description": "发动猎人生活技能的装饰品。",
+    "rarity": 3,
+    "size": 1,
+    "price": 150,
+    "iconColor": 9,
+    "allowedOn": "armor",
+    "skills": [
+      {
+        "id": 124,
+        "name": "猎人生活",
+        "level": 1
+      }
+    ]
+  }
+]

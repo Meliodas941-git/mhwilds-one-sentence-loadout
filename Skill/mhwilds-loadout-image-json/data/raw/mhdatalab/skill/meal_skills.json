@@ -1,0 +1,8297 @@
+[
+  {
+    "id": 4,
+    "name": "餐点防御术【小】",
+    "description": "低概率减少玩家受到的伤害。",
+    "iconId": 6,
+    "parameters": {
+      "activationThreshold": 12.5,
+      "receivedDamageRate": 0.7
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "本技能判定时，游戏从 0 到 99 中随机抽一个整数。抽到的数字小于 12.5 时，触发减伤。单次判定的触发率为 13%。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "减伤发动时，本次所受伤害乘以 0.7。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "mealSkill",
+            "id": 5,
+            "name": "餐点防御术【大】",
+            "iconId": 6
+          },
+          {
+            "kind": "text",
+            "text": "或"
+          },
+          {
+            "kind": "skill",
+            "id": 47,
+            "name": "精灵加护"
+          },
+          {
+            "kind": "text",
+            "text": "已经减轻本次伤害时，跳过【小】的判定。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "additional",
+          "id": 213,
+          "name": "库纳法奶酪"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.1
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09803922
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.08
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09803922
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09803922
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 5,
+    "name": "餐点防御术【大】",
+    "description": "高概率减少玩家受到的伤害。",
+    "iconId": 6,
+    "parameters": {
+      "activationThreshold": 25,
+      "receivedDamageRate": 0.7
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "本技能判定时，游戏从 0 到 99 中随机抽一个整数。抽到的数字小于 25 时，触发减伤。单次判定的触发率为 25%。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "减伤发动时，本次所受伤害乘以 0.7。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "同时获得大小两档时，先判定【大】。与"
+          },
+          {
+            "kind": "skill",
+            "id": 47,
+            "name": "精灵加护"
+          },
+          {
+            "kind": "text",
+            "text": "都判定成功时，本次伤害乘以两者中较低的倍率。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "additional",
+          "id": 214,
+          "name": "浓郁库纳法奶酪"
+        },
+        {
+          "kind": "village",
+          "id": 2,
+          "name": "风音村库纳法",
+          "mapIcon": "camp-settlement"
+        },
+        {
+          "kind": "lobby",
+          "id": 1,
+          "name": "软软糯糯的库纳法餐点"
+        },
+        {
+          "kind": "lobby",
+          "id": 5,
+          "name": "花舞卷寿司大餐"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.05
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 6,
+    "name": "餐点体术【小】",
+    "description": "进行回避等消耗固定耐力的行动时，减少所需的耐力消耗量。",
+    "iconId": 8,
+    "parameters": {
+      "addedSkillLevel": 2
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "skill",
+            "id": 67,
+            "name": "体术"
+          },
+          {
+            "kind": "text",
+            "text": "提高 2 级。只靠餐点提供体术等级时，回避等动作的固定耐力消耗减少 20%。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "游戏先把餐点提供的等级加到装备"
+          },
+          {
+            "kind": "skill",
+            "id": 67,
+            "name": "体术"
+          },
+          {
+            "kind": "text",
+            "text": "上，最高算到 Lv5，再按相应等级的倍率计算固定耐力消耗。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "大小两档同时获得时，采用"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 7,
+            "name": "餐点体术【大】",
+            "iconId": 8
+          },
+          {
+            "kind": "text",
+            "text": "的等级加成。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "additional",
+          "id": 215,
+          "name": "垂涎蘑菇"
+        }
+      ],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          }
+        ],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.1
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.1
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.08
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 7,
+    "name": "餐点体术【大】",
+    "description": "进行回避等消耗固定耐力的行动时，大幅减少所需的耐力消耗量。",
+    "iconId": 8,
+    "parameters": {
+      "addedSkillLevel": 3
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "skill",
+            "id": 67,
+            "name": "体术"
+          },
+          {
+            "kind": "text",
+            "text": "提高 3 级。只靠餐点提供体术等级时，回避等动作的固定耐力消耗减少 30%。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "游戏先把餐点提供的等级加到装备"
+          },
+          {
+            "kind": "skill",
+            "id": 67,
+            "name": "体术"
+          },
+          {
+            "kind": "text",
+            "text": "上，最高算到 Lv5，再按相应等级的倍率计算固定耐力消耗。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "大小两档同时获得时，采用【大】的等级加成。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "additional",
+          "id": 216,
+          "name": "盛宴蘑菇"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.05
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 8,
+    "name": "餐点回避术【小】",
+    "description": "小幅延长回避时的无敌时间。",
+    "iconId": 10,
+    "parameters": {
+      "addedSkillLevel": 2
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "skill",
+            "id": 96,
+            "name": "回避性能"
+          },
+          {
+            "kind": "text",
+            "text": "提高 2 级。只靠餐点提供回避性能等级时，普通回避的无敌时间为 17/60 秒，垫步为 14/60 秒。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "餐点提供的等级与装备"
+          },
+          {
+            "kind": "skill",
+            "id": 96,
+            "name": "回避性能"
+          },
+          {
+            "kind": "text",
+            "text": "相加，最高算到 Lv5。每次开始回避时，游戏按相加后的等级和所用动作决定无敌时间。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "大小两档同时获得时，采用"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 9,
+            "name": "餐点回避术【大】",
+            "iconId": 10
+          },
+          {
+            "kind": "text",
+            "text": "的等级加成。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "additional",
+          "id": 217,
+          "name": "泥虾"
+        }
+      ],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          }
+        ],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.1
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.1
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.08
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 9,
+    "name": "餐点回避术【大】",
+    "description": "延长回避时的无敌时间。",
+    "iconId": 10,
+    "parameters": {
+      "addedSkillLevel": 3
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "skill",
+            "id": 96,
+            "name": "回避性能"
+          },
+          {
+            "kind": "text",
+            "text": "提高 3 级。只靠餐点提供回避性能等级时，普通回避的无敌时间为 19/60 秒，垫步为 16/60 秒。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "餐点提供的等级与装备"
+          },
+          {
+            "kind": "skill",
+            "id": 96,
+            "name": "回避性能"
+          },
+          {
+            "kind": "text",
+            "text": "相加，最高算到 Lv5。每次开始回避时，游戏按相加后的等级和所用动作决定无敌时间。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "大小两档同时获得时，采用【大】的等级加成。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "additional",
+          "id": 218,
+          "name": "大泥虾"
+        },
+        {
+          "kind": "village",
+          "id": 6,
+          "name": "火窑村阿孜兹",
+          "mapIcon": "camp-azuz"
+        },
+        {
+          "kind": "lobby",
+          "id": 2,
+          "name": "热气腾腾的阿孜兹餐点"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.05
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 10,
+    "name": "餐点毅力【小】",
+    "description": "体力残量在一定值以上时，即便受到超过该值的伤害，也不会力尽倒下。（任务中限1次）",
+    "iconId": 10,
+    "parameters": {
+      "healthThreshold": 64,
+      "survivalUses": 1,
+      "survivingHealth": 1
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "受到致命伤害前，当前体力至少有 64 点时，可以保住性命，体力降至 1 点。餐效生效时，任务外的致命伤害也可触发。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "大小两档共用 1 次发动机会。实际力尽后清除共用的发动记录，仍启用的档位可以再次发动。重新用餐会更换持有的技能，共用记录会保留到重置时。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "开始或结束任务以及重新载入场景时，共用记录重置，并恢复当前餐点持有的毅力。大小两档同时持有时，重置优先恢复"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 11,
+            "name": "餐点毅力【大】",
+            "iconId": 10
+          },
+          {
+            "kind": "text",
+            "text": "的发动资格。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "随从的回复蜜虫救援成功触发时，优先进入救援流程，保留本餐的毅力发动机会。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "两档同时可发动时，优先使用"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 11,
+            "name": "餐点毅力【大】",
+            "iconId": 10
+          },
+          {
+            "kind": "text",
+            "text": "。"
+          },
+          {
+            "kind": "skill",
+            "id": 188,
+            "name": "霸主之魂"
+          },
+          {
+            "kind": "text",
+            "text": "的「毅力【果断】」可发动时，优先于【小】。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "additional",
+          "id": 221,
+          "name": "西尔德大蒜"
+        }
+      ],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          }
+        ],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.1
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 11,
+    "name": "餐点毅力【大】",
+    "description": "体力残量在一定值以上时，即便受到超过该值的伤害，也不会力尽倒下，并同时回复体力。（任务中限1次）",
+    "iconId": 10,
+    "parameters": {
+      "healedHealth": 40,
+      "healthThreshold": 64,
+      "survivalUses": 1
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "受到致命伤害前，当前体力至少有 64 点时，可以保住性命。餐效生效时，任务外的致命伤害也可触发。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "撑过致命伤害后立即回复体力，实际回复量为 40 点乘以当时的体力回复量倍率。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "大小两档共用 1 次发动机会。实际力尽后清除共用的发动记录，仍启用的档位可以再次发动。重新用餐会更换持有的技能，共用记录会保留到重置时。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "开始或结束任务以及重新载入场景时，共用记录重置，并恢复当前餐点持有的毅力。大小两档同时持有时，重置优先恢复【大】档的发动资格。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "随从的回复蜜虫救援成功触发时，优先进入救援流程，保留本餐的毅力发动机会。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "【大】可发动时，优先于"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 10,
+            "name": "餐点毅力【小】",
+            "iconId": 10
+          },
+          {
+            "kind": "text",
+            "text": "及"
+          },
+          {
+            "kind": "skill",
+            "id": 188,
+            "name": "霸主之魂"
+          },
+          {
+            "kind": "text",
+            "text": "的「毅力【果断】」。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "装备的"
+          },
+          {
+            "kind": "skill",
+            "id": 64,
+            "name": "体力回复量提升"
+          },
+          {
+            "kind": "text",
+            "text": "和"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 15,
+            "name": "餐点医疗术",
+            "iconId": 7
+          },
+          {
+            "kind": "text",
+            "text": "同时生效时，先合计两者提供的等级，再按所得等级取体力回复量倍率。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "additional",
+          "id": 222,
+          "name": "特级西尔德大蒜"
+        },
+        {
+          "kind": "village",
+          "id": 10,
+          "name": "守护者村西尔德",
+          "mapIcon": "camp-sild"
+        },
+        {
+          "kind": "lobby",
+          "id": 3,
+          "name": "鲜度绝伦的西尔德餐点"
+        },
+        {
+          "kind": "lobby",
+          "id": 7,
+          "name": "踊火烤肉拼盘"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  },
+  {
+    "id": 12,
+    "name": "餐点无常术【小】",
+    "description": "暂时提升攻击力。效果会以随机的间隔反复发生。",
+    "iconId": 1,
+    "parameters": {
+      "attackAdd": 7,
+      "duration": 10,
+      "intervals": [
+        {
+          "seconds": 180,
+          "weight": 34,
+          "probability": 0.35
+        },
+        {
+          "seconds": 240,
+          "weight": 33,
+          "probability": 0.33
+        },
+        {
+          "seconds": 300,
+          "weight": 33,
+          "probability": 0.32
+        }
+      ]
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "每轮先随机抽取等待时间，各档为 180 秒（35%）、240 秒（33%）、300 秒（32%）。等待结束后，基础攻击力增加 7 点，持续 10 秒。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "攻击力加成消失时，才抽取下一轮的等待时间并开始计时。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "大小两档共用等待和加攻的计时，同时获得时采用"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 13,
+            "name": "餐点无常术【大】",
+            "iconId": 1
+          },
+          {
+            "kind": "text",
+            "text": "的攻击力加成。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "additional",
+          "id": 219,
+          "name": "绵绵蛋"
+        }
+      ],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.1
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.1
+          }
+        ],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.1
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.1
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.08
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.07843137
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 13,
+    "name": "餐点无常术【大】",
+    "description": "暂时大幅提升攻击力。效果会以随机的间隔反复发生。",
+    "iconId": 1,
+    "parameters": {
+      "attackAdd": 15,
+      "duration": 10,
+      "intervals": [
+        {
+          "seconds": 180,
+          "weight": 34,
+          "probability": 0.35
+        },
+        {
+          "seconds": 240,
+          "weight": 33,
+          "probability": 0.33
+        },
+        {
+          "seconds": 300,
+          "weight": 33,
+          "probability": 0.32
+        }
+      ]
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "每轮先随机抽取等待时间，各档为 180 秒（35%）、240 秒（33%）、300 秒（32%）。等待结束后，基础攻击力增加 15 点，持续 10 秒。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "攻击力加成消失时，才抽取下一轮的等待时间并开始计时。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "大小两档共用等待和加攻的计时，同时获得时采用【大】的攻击力加成。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "additional",
+          "id": 220,
+          "name": "柔柔绵绵蛋"
+        },
+        {
+          "kind": "village",
+          "id": 8,
+          "name": "交汇之峰酥加",
+          "mapIcon": "camp-suja"
+        },
+        {
+          "kind": "lobby",
+          "id": 4,
+          "name": "色彩缤纷的酥加餐点"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.05
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 14,
+    "name": "餐点免疫术",
+    "description": "减轻各种状态异常的影响。",
+    "iconId": 6,
+    "parameters": {
+      "addedSkillLevel": 1
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "中毒、麻痹、睡眠、昏厥、爆破异常、裂伤、防御力下降、属性异常和恶臭所对应的耐性技能各提高 1 级。丝线束缚与冻结照常按"
+          },
+          {
+            "kind": "skill",
+            "id": 60,
+            "name": "束缚耐性"
+          },
+          {
+            "kind": "text",
+            "text": "结算。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "感染狂龙病毒后，积累克服点数时，按提高 1 级后的"
+          },
+          {
+            "kind": "skill",
+            "id": 88,
+            "name": "无我之境"
+          },
+          {
+            "kind": "text",
+            "text": "计算。克服后的会心率加成按装备提供的无我之境等级结算。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "餐点等级加到装备上的对应技能，最高算到各技能的等级上限。每种异常按对应耐性技能相加后的等级计算效果。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "seasoning",
+          "id": 223,
+          "name": "狂野香草"
+        },
+        {
+          "kind": "lobby",
+          "id": 11,
+          "name": "祝谣之仪餐点"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  },
+  {
+    "id": 15,
+    "name": "餐点医疗术",
+    "description": "提高回复体力时的回复量。",
+    "iconId": 7,
+    "parameters": {
+      "addedSkillLevel": 1
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "skill",
+            "id": 64,
+            "name": "体力回复量提升"
+          },
+          {
+            "kind": "text",
+            "text": "提高 1 级。装备技能为 Lv0、Lv1、Lv2、Lv3 时，餐点生效后的回复量分别为基础回复量的 1.10、1.20、1.30、1.30 倍。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "餐点提供的等级与装备技能相加，最高按 Lv3 的回复效果计算。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "seasoning",
+          "id": 224,
+          "name": "东部蜂蜜"
+        },
+        {
+          "kind": "lobby",
+          "id": 8,
+          "name": "梦灯的下午茶餐架"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  },
+  {
+    "id": 16,
+    "name": "餐点热灼术",
+    "description": "不受炎热或寒冷影响。身处炎热或寒冷区域时防御力上升。",
+    "iconId": 6,
+    "parameters": {
+      "defenseAdd": 5,
+      "hotEffectPointRate": 1.05
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "身处炎热或寒冷区域时，同时获得耐寒状态和抗暑状态，免受冷热环境的影响。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "身处炎热或寒冷的区域时，防御力增加 5 点。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "热灼术生效期间，处于狂龙病毒感染阶段时，符合条件的攻击、回避和冲刺产生的基础克服点数按 1.05 倍计算。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "冷热状态与防御加成按所在区域判定。狂龙克服直接检查餐点技能，在常温区域也适用。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "热灼术与"
+          },
+          {
+            "kind": "item",
+            "id": 167,
+            "name": "热饮"
+          },
+          {
+            "kind": "text",
+            "text": "共用热效果判定，两者同时生效时只应用一次热效果倍率。"
+          },
+          {
+            "kind": "skill",
+            "id": 88,
+            "name": "无我之境"
+          },
+          {
+            "kind": "text",
+            "text": "的克服点数加成在该倍率上加算。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "seasoning",
+          "id": 225,
+          "name": "怪物辣椒"
+        },
+        {
+          "kind": "lobby",
+          "id": 9,
+          "name": "天然豚骨汤拉面（创业以来）"
+        },
+        {
+          "kind": "lobby",
+          "id": 10,
+          "name": "100%不使用豚骨的拉面"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  },
+  {
+    "id": 17,
+    "name": "餐点水心术",
+    "description": "身体淋湿时攻击力上升。",
+    "iconId": 1,
+    "parameters": {
+      "attackAdd": 3,
+      "wetExtensionTime": 40
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "身体淋湿、身上留有浸水形成的水线、潜水，或处于"
+          },
+          {
+            "kind": "statusEffect",
+            "id": "bubbleblight",
+            "name": "泡沫状态【小】／泡沫状态【大】"
+          },
+          {
+            "kind": "text",
+            "text": "时，基础攻击力增加 3 点。未骑乘时，接触水、泥水或油也能触发。水属性异常本身不会触发加攻。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "满足任一触发条件期间，身上有水线时，加攻照常生效，续时归零。身上没有水线时，续时持续刷新为 40 秒。所有触发条件都消失后，才开始扣减已存下的续时。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "离水后，残留的水线仍能维持加攻。水线消退时，如果其余触发条件都已消失，加成随即结束。如果身体仍然淋湿或泡沫仍在，续时就会刷新为 40 秒。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "单靠淋雨造成的淋湿触发时，没有水线便可在淋湿状态消失后继续加攻 40 秒。单靠泡沫触发时，续时从泡沫解除时开始倒计时。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "倒计时期间再次满足触发条件时，续时按当时是否有水线重新设定。餐效到期时，加攻随即结束。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "发动"
+          },
+          {
+            "kind": "skill",
+            "id": 183,
+            "name": "泡狐龙之力"
+          },
+          {
+            "kind": "text",
+            "text": "的泡沫之舞Ⅰ或泡沫之舞Ⅱ后，通过回避产生的小泡沫也能触发餐点加攻，续时照常按水线判定。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "同时满足"
+          },
+          {
+            "kind": "skill",
+            "id": 185,
+            "name": "浸水刃纹"
+          },
+          {
+            "kind": "text",
+            "text": "的发动条件时，可以同时获得餐点的基础攻击力加成与装备技能的会心率加成。两者的淋湿分支共用 40 秒的续时上限，分别记录剩余时间。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "seasoning",
+          "id": 226,
+          "name": "宝石乌鱼子"
+        },
+        {
+          "kind": "lobby",
+          "id": 7,
+          "name": "踊火烤肉拼盘"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  },
+  {
+    "id": 18,
+    "name": "餐点特殊攻击术",
+    "description": "增强状态异常攻击。",
+    "iconId": 3,
+    "parameters": {
+      "statusBuildupAdd": 3,
+      "captureBuildupRate": 1.05,
+      "captureBuildupAdd": 1
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "计算毒、麻痹、睡眠或爆破累积时，异常累积的加法项增加 3 个内部单位。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "计算带有对应异常属性的武器状态面板时也会应用餐点加值。面板按内部值的 10 倍显示，完整计入餐点加值时提高 30 点。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "符合条件的捕获用投射物命中后，先把这次命中的捕获累积乘以 1.05，再加 1 点。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "狩猎笛的异常响周波使用招式配置的固定累积，也进入餐点加值计算。命中时按该招式适用的倍率和上限结算最终累积。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "轻弩和重弩的麻痹弹按每颗有效命中的弹丸结算。先对固定积蓄应用射击模式和弹等级倍率，再加 3 点，随后检查异常累积上限。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "未计入其他技能或命中修正时，重弩普通射击和轻弩普通射击、普通变射、速射及速射变射的非收尾弹，Lv1 单颗由 40 增至 43，Lv2 由 80 增至 83。轻弩速射变射的收尾弹若发射麻痹弹，基础积蓄额外乘 1.10，Lv1 由 44 增至 47，Lv2 由 88 增至 91。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "seasoning",
+          "id": 227,
+          "name": "野生植物籽油"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  },
+  {
+    "id": 19,
+    "name": "餐点采集术",
+    "description": "提升在骨冢及矿脉的取得数，以及药草等消耗道具的取得数。",
+    "iconId": 12,
+    "parameters": {
+      "activationThreshold": 30,
+      "extraGatheredItems": 1
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "在适用的采集点，每次采集有 30% 的概率多获得 1 个道具。游戏从 0 到 99 中随机抽一个整数，抽到的数字小于 30 时追加。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "适用于"
+          },
+          {
+            "kind": "skill",
+            "id": 121,
+            "name": "植生学"
+          },
+          {
+            "kind": "text",
+            "text": "覆盖的植物、种子与果实、虫、蘑菇，以及"
+          },
+          {
+            "kind": "skill",
+            "id": 122,
+            "name": "地质学"
+          },
+          {
+            "kind": "text",
+            "text": "覆盖的骸骨、特产、矿石。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "抽中时，直接给本次取得的道具数量加 1。例如原本取得 3 个时，结算为 4 个。蜂蜜、投射器弹药和怪物剥取各自结算，均不触发采集术。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "seasoning",
+          "id": 228,
+          "name": "桃毛兽王松露"
+        },
+        {
+          "kind": "lobby",
+          "id": 5,
+          "name": "花舞卷寿司大餐"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  },
+  {
+    "id": 20,
+    "name": "餐点生命保险",
+    "description": "即使任务成员中有人力尽倒下，最初的1次也将不计数。",
+    "iconId": 10,
+    "parameters": {
+      "ignoredFaints": 1
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "任务出发后，有成员力尽时，全队每个任务可抵消 1 次任务力尽计数。保护对触发当下的力尽生效，已有的力尽次数照常保留。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "多人任务先检查力尽者本人，再按任务成员槽位顺序检查其余成员。第一位符合条件的成员提供这次保护。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "发动后，只有提供保护的成员会消耗本餐的生命保险，本任务的抵消名额同时用尽。重新用餐可获得新的生命保险，队伍须到下一场任务才有新的抵消名额。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "village",
+          "id": 2,
+          "name": "风音村库纳法",
+          "mapIcon": "camp-settlement"
+        },
+        {
+          "kind": "village",
+          "id": 6,
+          "name": "火窑村阿孜兹",
+          "mapIcon": "camp-azuz"
+        },
+        {
+          "kind": "village",
+          "id": 8,
+          "name": "交汇之峰酥加",
+          "mapIcon": "camp-suja"
+        },
+        {
+          "kind": "village",
+          "id": 10,
+          "name": "守护者村西尔德",
+          "mapIcon": "camp-sild"
+        },
+        {
+          "kind": "lobby",
+          "id": 1,
+          "name": "软软糯糯的库纳法餐点"
+        },
+        {
+          "kind": "lobby",
+          "id": 2,
+          "name": "热气腾腾的阿孜兹餐点"
+        },
+        {
+          "kind": "lobby",
+          "id": 3,
+          "name": "鲜度绝伦的西尔德餐点"
+        },
+        {
+          "kind": "lobby",
+          "id": 4,
+          "name": "色彩缤纷的酥加餐点"
+        },
+        {
+          "kind": "lobby",
+          "id": 8,
+          "name": "梦灯的下午茶餐架"
+        },
+        {
+          "kind": "lobby",
+          "id": 11,
+          "name": "祝谣之仪餐点"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  },
+  {
+    "id": 21,
+    "name": "餐点幸运术",
+    "description": "完成任务获得的报酬变多。",
+    "iconId": 12,
+    "parameters": {
+      "extraTargetRewards": 2
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "结算目标报酬时，每只符合条件的目标怪物各额外提供 2 次素材抽取。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "多目标任务分别处理每只目标怪物，追加素材从各自的目标报酬池中抽取。调查任务的额外报酬和任务本身的特殊报酬仍按各自报酬表结算。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "装备 3 件带有"
+          },
+          {
+            "kind": "skill",
+            "id": 210,
+            "name": "荣光盛赞"
+          },
+          {
+            "kind": "text",
+            "text": "的防具可发动「幸运」。装备幸运与餐点幸运术各自追加 2 格，两者都生效时，每只符合条件的目标怪物合计追加 4 格。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "激运票使适用的普通目标报酬和普通任务报酬按数量表的最高档追加抽取。目标报酬结算完这一批后，再追加"
+          },
+          {
+            "kind": "skill",
+            "id": 210,
+            "name": "荣光盛赞"
+          },
+          {
+            "kind": "text",
+            "text": "提供的「幸运」和餐点幸运术各自的报酬。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "当期祭典祈祷使用专属报酬表和抽取次数，结算时独立追加，可与两项幸运及激运票同时生效。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "village",
+          "id": 2,
+          "name": "风音村库纳法",
+          "mapIcon": "camp-settlement"
+        },
+        {
+          "kind": "lobby",
+          "id": 1,
+          "name": "软软糯糯的库纳法餐点"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.09636452
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.09125267
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.15866935
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 22,
+    "name": "餐点解体术",
+    "description": "剥取次数增加1～2次。",
+    "iconId": 12,
+    "parameters": {
+      "activationThreshold": 50,
+      "fixedExtraCarves": 1
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "剥取怪物尸体或可剥取的切断部位时，固定增加 1 次剥取。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "游戏从 0 到 99 中随机抽一个整数，抽到的数字小于 50 时，再增加 1 次剥取。触发率为 50%。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "一般部位破坏报酬独立结算。欧米茄碎片作为投射器弹药拾取，不受解体术影响。"
+          }
+        ],
+        [
+          {
+            "kind": "monster",
+            "id": "em0009_00_0",
+            "name": "毒怪鸟"
+          },
+          {
+            "kind": "text",
+            "text": "装死剥取的基础次数为 3。确定次数时若只有餐点解体术提供次数加成，装死剥取的报酬列表会增加到 4 或 5 份。真正死亡后，尸体按普通剥取规则结算。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "增加的报酬仍须逐次剥取。毒怪鸟退出装死动作后，猎人无法开始新的装死剥取。已开始的剥取若未被打断，且目标交互在成功帧仍有效，仍可从装死报酬列表领取素材。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "剥取动作播放到成功关键帧时，发放本次素材。首次剥取在第 213 帧发放，约为动作开始后 3.55 秒。普通连续剥取在第 125 帧发放，约为该次动作开始后 2.08 秒。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "持续按住剥取键且目标仍可交互时，首次剥取在第 228 帧检查能否接续，普通连续剥取在第 140 帧再次检查。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "单独发动解体术时，多剥取 1 次或 2 次的概率各为 50%。同时发动"
+          },
+          {
+            "kind": "skill",
+            "id": 202,
+            "name": "祭典巡礼"
+          },
+          {
+            "kind": "text",
+            "text": "提供的「剥取名人」时，装备技能再增加 1 次，合计多剥取 2 次或 3 次。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "village",
+          "id": 6,
+          "name": "火窑村阿孜兹",
+          "mapIcon": "camp-azuz"
+        },
+        {
+          "kind": "lobby",
+          "id": 2,
+          "name": "热气腾腾的阿孜兹餐点"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.09636452
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.09125267
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.15866935
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 23,
+    "name": "餐点捕获好手",
+    "description": "捕获成功获得的报酬变多。",
+    "iconId": 12,
+    "parameters": {
+      "extraCaptureRewards": 1
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "捕获成功后，发放符合条件的捕获报酬时增加 1 份。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "village",
+          "id": 10,
+          "name": "守护者村西尔德",
+          "mapIcon": "camp-sild"
+        },
+        {
+          "kind": "lobby",
+          "id": 3,
+          "name": "鲜度绝伦的西尔德餐点"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.09636452
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.09125267
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.15866935
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 24,
+    "name": "餐点破坏好手",
+    "description": "破坏伤口的报酬有时会变多。",
+    "iconId": 12,
+    "parameters": {
+      "activationThreshold": 40
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "伤口破坏后，游戏从 0 到 99 中随机抽一个整数。抽到的数字小于 40 时，这处伤口的报酬从抽取 1 次增至 2 次。触发率为 40%。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "伤口破坏并发放报酬时，只为这处伤口抽选一次。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "village",
+          "id": 8,
+          "name": "交汇之峰酥加",
+          "mapIcon": "camp-suja"
+        },
+        {
+          "kind": "lobby",
+          "id": 4,
+          "name": "色彩缤纷的酥加餐点"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": [
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.09636452
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.09125267
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.15866935
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.09630373
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 25,
+    "name": "餐点骑乘好手",
+    "description": "更容易骑乘怪物。",
+    "iconId": 10,
+    "parameters": {
+      "mountBuildupRate": 1.25,
+      "mountBuildupRateLimit": 1.4
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "攻击命中并产生骑乘累积时，已有的骑乘累积倍率乘以 1.25，结果最高为 1.4 倍。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "装备 3 件带有"
+          },
+          {
+            "kind": "skill",
+            "id": 158,
+            "name": "铺鳞之技法"
+          },
+          {
+            "kind": "text",
+            "text": "的防具可发动「骑乘名人」，骑乘累积倍率为 1.20。两项效果同时生效时，先算 1.20 × 1.25，再按 1.40 倍的上限结算。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 26,
+    "name": "餐点起身术",
+    "description": "延长从倒地后爬起时的无敌时间。",
+    "iconId": 10,
+    "parameters": {
+      "duration": 0.5
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "从倒地状态以符合条件的动作起身时，获得 0.5 秒无敌时间。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "计时从倒地动作原有的无敌阶段结束时开始。有效条件包括倒地动作的无敌轨道开启，且当前动作允许使用该轨道。例如，共用的击飞落地倒地动作适用，站立时的轻受击动作无法触发。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "lobby",
+          "id": 5,
+          "name": "花舞卷寿司大餐"
+        }
+      ],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.08076923
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.08076923
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.08076923
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.08076923
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.08076923
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 27,
+    "name": "餐点解体铁人",
+    "description": "在剥取中即使遭受攻击也不会后仰。",
+    "iconId": 10,
+    "parameters": {},
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "剥取时获得霸体，抵抗后仰、坐倒和普通击飞等受击反应。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "剥取大型怪物本体或小型怪物时生效。大型怪物的抓取仍按该攻击的专用规则处理。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "剥取时触发睡眠，猎人会切换到困倦动作，打断当前剥取。素材尚未发放时，本次剥取失败。已发放的素材照常保留。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 28,
+    "name": "餐点逃走术",
+    "description": "减少逃离大型怪物时的耐力消耗量。",
+    "iconId": 8,
+    "parameters": {
+      "staminaCostRate": 0.5
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "冲刺逃离大型怪物时，耐力消耗乘以 0.5。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "乘以餐点倍率后，游戏还会检查通用的耐力消耗倍率下限。算出的倍率低于下限时，按下限结算。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 29,
+    "name": "餐点坚定不移术",
+    "description": "不会坐倒在地。",
+    "iconId": 10,
+    "parameters": {},
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "将适用的坐倒反应减轻为轻微后仰。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "在地面受到原本会造成坐倒的攻击时，单独使用餐点或同时拥有 Lv1 "
+          },
+          {
+            "kind": "skill",
+            "id": 103,
+            "name": "减轻胆怯"
+          },
+          {
+            "kind": "text",
+            "text": "，都会出现轻微后仰。原本就会造成轻微后仰的攻击，仍可由减轻胆怯 Lv1 及以上免除受击反应。"
+          }
+        ],
+        [
+          {
+            "kind": "skill",
+            "id": 103,
+            "name": "减轻胆怯"
+          },
+          {
+            "kind": "text",
+            "text": " Lv2 自带坐倒转轻微后仰的效果，与餐点共用一次转换。减轻胆怯 Lv3 会先免除坐倒反应，因此也不会出现转换后的后仰。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "狩猎笛的「后仰无效」旋律生效时，霸体会消除坚定不移术转换出的轻微后仰。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "lobby",
+          "id": 7,
+          "name": "踊火烤肉拼盘"
+        }
+      ],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.05
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.04901961
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.04901961
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.04901961
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 30,
+    "name": "餐点随从指导术",
+    "description": "随从的成长速度变快。",
+    "iconId": 10,
+    "parameters": {
+      "buddyExperienceRate": 1.5
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "符合条件的讨伐、捕获和击退大型怪物共用同一套随从经验计算。结算时，随从获得的经验乘以 1.5。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 31,
+    "name": "餐点蛮干术",
+    "description": "攻击被弹开后，攻击力在短时间内提升。",
+    "iconId": 1,
+    "parameters": {
+      "attackRate": 1.05,
+      "duration": 5
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "弹刀后，攻击力变为原来的 1.05 倍，持续 5 秒。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "从弹刀时开始计时，到时解除加成。加成还在时再次弹刀，沿用原来的结束时间。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 34,
+    "name": "餐点长靴术",
+    "description": "使地形造成的伤害及状态异常无效。",
+    "iconId": 6,
+    "parameters": {
+      "receivedDamageRate": 0.5
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "免除荆棘机关、荆棘地面、火焰机关留下的地面燃烧、普通灼热地面和发热草的持续伤害。也能防护毒机关的接触效果、"
+          },
+          {
+            "kind": "monster",
+            "id": "em0009_00_0",
+            "name": "毒怪鸟"
+          },
+          {
+            "kind": "text",
+            "text": "毒液地面的接触中毒和"
+          },
+          {
+            "kind": "monster",
+            "id": "em0164_50_0",
+            "name": "白炽龙"
+          },
+          {
+            "kind": "text",
+            "text": "留下的灼热地面。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "踩在中温或高温熔岩上时，每次持续伤害乘以 0.5，伤害间隔照常。"
+          }
+        ],
+        [
+          {
+            "kind": "map",
+            "id": 102
+          },
+          {
+            "kind": "text",
+            "text": "的毒蔓草属于毒机关，"
+          },
+          {
+            "kind": "map",
+            "id": 103
+          },
+          {
+            "kind": "text",
+            "text": "「喷出的油泥」留下的燃烧区属于火焰机关的地面燃烧，两者的地面效果均可免除。"
+          }
+        ],
+        [
+          {
+            "kind": "map",
+            "id": 101
+          },
+          {
+            "kind": "text",
+            "text": "的「不稳定的苍雷晶高台」和「不稳定的苍雷晶底座」崩塌后会露出尖刺，长靴术可免除尖刺的持续伤害。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "注意！以下情形长靴术不生效：炎热区域本身的掉血、熔岩喷出口和堵塞的熔岩堆的喷发直击、"
+          },
+          {
+            "kind": "monster",
+            "id": "em0164_50_0",
+            "name": "白炽龙"
+          },
+          {
+            "kind": "text",
+            "text": "的吐息本体、"
+          },
+          {
+            "kind": "monster",
+            "id": "em0155_00_0",
+            "name": "沼喷龙"
+          },
+          {
+            "kind": "text",
+            "text": "和"
+          },
+          {
+            "kind": "monster",
+            "id": "em0078_00_0",
+            "name": "巨戟龙"
+          },
+          {
+            "kind": "text",
+            "text": "的地雷爆炸直击，以及"
+          },
+          {
+            "kind": "monster",
+            "id": "em0159_00_0",
+            "name": "赫猿兽"
+          },
+          {
+            "kind": "text",
+            "text": "高温状态、历战王"
+          },
+          {
+            "kind": "monster",
+            "id": "em0158_00_0",
+            "name": "狱焰蛸"
+          },
+          {
+            "kind": "text",
+            "text": "的近身高温、"
+          },
+          {
+            "kind": "monster",
+            "id": "em0078_00_0",
+            "name": "巨戟龙"
+          },
+          {
+            "kind": "text",
+            "text": "的深渊熔岩和"
+          },
+          {
+            "kind": "monster",
+            "id": "em0166_00_0",
+            "name": "游星欧米茄"
+          },
+          {
+            "kind": "text",
+            "text": "芥末爆弹地火造成的持续伤害。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 35,
+    "name": "餐点火场怪力",
+    "description": "残留微薄的体力时，攻击力大幅提升。",
+    "iconId": 9,
+    "parameters": {
+      "healthThreshold": 10,
+      "attackRate": 1.35
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "当前体力为 10 点或更低时，攻击力变为原来的 1.35 倍。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "装备的"
+          },
+          {
+            "kind": "skill",
+            "id": 73,
+            "name": "火场怪力"
+          },
+          {
+            "kind": "text",
+            "text": "也满足发动条件时，采用两者中较高的攻击力倍率。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 36,
+    "name": "餐点休息术",
+    "description": "执行肢体动作“坐下”一定时间后，可使攻击力暂时提升。",
+    "iconId": 1,
+    "parameters": {
+      "sitTime": 5,
+      "attackAdd": 15,
+      "duration": 30
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "使用肢体动作「坐下」并保持 5 秒后，基础攻击力增加 15 点。离开坐姿后开始消耗 30 秒的持续时间。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "加攻期间再次坐满 5 秒，剩余时间恢复至 30 秒，起身后开始扣减。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "休息术与"
+          },
+          {
+            "kind": "item",
+            "id": 126,
+            "name": "怪力种子"
+          },
+          {
+            "kind": "text",
+            "text": "、"
+          },
+          {
+            "kind": "item",
+            "id": 169,
+            "name": "怪力药丸"
+          },
+          {
+            "kind": "text",
+            "text": "、"
+          },
+          {
+            "kind": "item",
+            "id": 413,
+            "name": "鬼人弹"
+          },
+          {
+            "kind": "text",
+            "text": "的加攻同属种子组。这组还包括"
+          },
+          {
+            "kind": "skill",
+            "id": 171,
+            "name": "暗器蛸之力"
+          },
+          {
+            "kind": "text",
+            "text": "提供的蛮勇的餐桌，以及"
+          },
+          {
+            "kind": "monster",
+            "id": "em0082_00_0",
+            "name": "泡狐龙"
+          },
+          {
+            "kind": "text",
+            "text": "红色泡泡的加攻。同时生效时，只计入其中最大的加值。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "休息术的持续时间由餐点独立计算，不受"
+          },
+          {
+            "kind": "skill",
+            "id": 116,
+            "name": "道具使用强化"
+          },
+          {
+            "kind": "text",
+            "text": "影响。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "lobby",
+          "id": 8,
+          "name": "梦灯的下午茶餐架"
+        }
+      ],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 37,
+    "name": "餐点财运术",
+    "description": "任务完成时的报酬金额变多。",
+    "iconId": 12,
+    "parameters": {
+      "moneyBonusTiers": [
+        {
+          "weight": 50,
+          "rate": 1.5
+        },
+        {
+          "weight": 30,
+          "rate": 1.75
+        },
+        {
+          "weight": 20,
+          "rate": 2
+        }
+      ]
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "结算财运术时，任务报酬金乘以随机抽中的倍率。各档倍率及抽中概率为 1.5 倍（50%）、1.75 倍（30%）、2 倍（20%）。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "成功完成使用了激运票的任务时，报酬金优先按激运票的 2 倍倍率结算。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "lobby",
+          "id": 11,
+          "name": "祝谣之仪餐点"
+        }
+      ],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 38,
+    "name": "餐点垂钓好手",
+    "description": "更容易钓到鱼。",
+    "iconId": 10,
+    "parameters": {
+      "fishingInputWindowAdd": 0.5,
+      "rodDurabilityLossRate": 0.8,
+      "fishStaminaDepletionRate": 1.2
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "钓鱼时，能成功完成操作的时间延长 0.5 秒。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "与大鱼较劲时，鱼竿的耐久损耗乘以 0.8。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "与大鱼较劲时，每次削减大鱼耐力的量乘以 1.2。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "餐点技能和装备技能"
+          },
+          {
+            "kind": "skill",
+            "id": 124,
+            "name": "猎人生活"
+          },
+          {
+            "kind": "text",
+            "text": "都能让浮漂记录同一个生效状态。钓鱼时，游戏根据这个状态决定是否延长操作时间，以及是否应用搏鱼时的两项倍率。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 39,
+    "name": "餐点指挥术",
+    "description": "强化随从的攻击力与防御力。",
+    "iconId": 9,
+    "parameters": {
+      "addedSkillLevel": 1
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "skill",
+            "id": 77,
+            "name": "指示随从"
+          },
+          {
+            "kind": "text",
+            "text": "提高 1 级。只靠餐点提供该技能等级时，随从的攻击力和防御力均为原来的 1.05 倍。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "餐点提供的等级与装备技能相加，攻击力和防御力分别按该等级的倍率计算，最高按 Lv5。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [],
+      "random": {
+        "cooking": [
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 213,
+              "name": "库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 214,
+              "name": "浓郁库纳法奶酪"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 215,
+              "name": "垂涎蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 216,
+              "name": "盛宴蘑菇"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 217,
+              "name": "泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 218,
+              "name": "大泥虾"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 219,
+              "name": "绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 220,
+              "name": "柔柔绵绵蛋"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              1
+            ],
+            "probability": 0.07692308
+          },
+          {
+            "additional": {
+              "id": 221,
+              "name": "西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "none",
+            "poolIds": [
+              2
+            ],
+            "probability": 0.05
+          },
+          {
+            "additional": {
+              "id": 222,
+              "name": "特级西尔德大蒜"
+            },
+            "seasoning": "any",
+            "poolIds": [
+              2,
+              1
+            ],
+            "probability": 0.12660256
+          }
+        ],
+        "menus": [
+          {
+            "kind": "village",
+            "id": 2,
+            "name": "风音村库纳法",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-settlement"
+          },
+          {
+            "kind": "village",
+            "id": 6,
+            "name": "火窑村阿孜兹",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-azuz"
+          },
+          {
+            "kind": "village",
+            "id": 8,
+            "name": "交汇之峰酥加",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-suja"
+          },
+          {
+            "kind": "village",
+            "id": 10,
+            "name": "守护者村西尔德",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615,
+            "mapIcon": "camp-sild"
+          },
+          {
+            "kind": "lobby",
+            "id": 1,
+            "name": "软软糯糯的库纳法餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 2,
+            "name": "热气腾腾的阿孜兹餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 3,
+            "name": "鲜度绝伦的西尔德餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 4,
+            "name": "色彩缤纷的酥加餐点",
+            "poolIds": [
+              1,
+              1
+            ],
+            "probability": 0.15384615
+          },
+          {
+            "kind": "lobby",
+            "id": 5,
+            "name": "花舞卷寿司大餐",
+            "poolIds": [
+              2,
+              4
+            ],
+            "probability": 0.10586745
+          },
+          {
+            "kind": "lobby",
+            "id": 7,
+            "name": "踊火烤肉拼盘",
+            "poolIds": [
+              5,
+              4
+            ],
+            "probability": 0.10291578
+          },
+          {
+            "kind": "lobby",
+            "id": 8,
+            "name": "梦灯的下午茶餐架",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 11,
+            "name": "祝谣之仪餐点",
+            "poolIds": [
+              8,
+              9
+            ],
+            "probability": 0.07044355
+          },
+          {
+            "kind": "lobby",
+            "id": 9,
+            "name": "天然豚骨汤拉面（创业以来）",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          },
+          {
+            "kind": "lobby",
+            "id": 10,
+            "name": "100%不使用豚骨的拉面",
+            "poolIds": [
+              7,
+              6
+            ],
+            "probability": 0.10490916
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 41,
+    "name": "餐点加面术",
+    "description": "任务期间最初两次使用的食品和饮品道具可各追加使用一次。",
+    "iconId": 11,
+    "parameters": {
+      "freeItemUses": 2
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "每个任务最初 2 次成功使用符合条件的食品或饮品时，保留本次使用的道具。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "每成功保留一件道具，剩余可发动次数减一。任务开始时重置次数。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "符合条件的道具包括回复药、冷饮和热饮、种子、可食用的蘑菇及部分补给品。粉尘、消散剂、除臭球和用于磨刀的鱼鳞不在此列。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "加面术成功保留道具时，本次跳过"
+          },
+          {
+            "kind": "skill",
+            "id": 117,
+            "name": "满足感"
+          },
+          {
+            "kind": "text",
+            "text": "的抽选。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "lobby",
+          "id": 9,
+          "name": "天然豚骨汤拉面（创业以来）"
+        },
+        {
+          "kind": "lobby",
+          "id": 10,
+          "name": "100%不使用豚骨的拉面"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  },
+  {
+    "id": 42,
+    "name": "餐点赤红秘制术【击】",
+    "description": "使用饮食道具后，一定时间内更容易破坏部位，并提升集中弱点攻击破坏伤口时的伤害。",
+    "iconId": 1,
+    "parameters": {
+      "duration": 30,
+      "addedSkillLevel": 2
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "成功使用符合条件的食品或饮品后，"
+          },
+          {
+            "kind": "skill",
+            "id": 85,
+            "name": "破坏王"
+          },
+          {
+            "kind": "text",
+            "text": "提高 2 级，持续 30 秒。只靠餐点提供破坏王等级时，部位破坏累积乘以 1.20，集中弱点攻击破坏伤口时符合条件的伤害也乘以 1.20。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "成功使用道具时开始计时。效果还在时再次使用道具，沿用原来的结束时间。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "适用道具与"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 41,
+            "name": "餐点加面术",
+            "iconId": 11
+          },
+          {
+            "kind": "text",
+            "text": "相同，包括回复药、冷饮和热饮、种子、可食用的蘑菇及部分补给品。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "餐点提供的等级与装备技能相加，最高算到 Lv3。效果持续期间，部位破坏累积和对应的伤口伤害都按相加后的等级计算。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "lobby",
+          "id": 9,
+          "name": "天然豚骨汤拉面（创业以来）"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  },
+  {
+    "id": 43,
+    "name": "餐点赤红秘制术【耐】",
+    "description": "使用饮食类道具后，一定时间内加快耐力的回复速度。",
+    "iconId": 8,
+    "parameters": {
+      "duration": 60,
+      "addedSkillLevel": 2
+    },
+    "interpretation": {
+      "mechanism": [
+        [
+          {
+            "kind": "text",
+            "text": "成功使用符合条件的食品或饮品后，"
+          },
+          {
+            "kind": "skill",
+            "id": 68,
+            "name": "耐力急速回复"
+          },
+          {
+            "kind": "text",
+            "text": "提高 2 级，持续 60 秒。只靠餐点提供该技能等级时，耐力回复速度为原来的 1.30 倍。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "成功使用道具时开始计时。效果还在时再次使用道具，沿用原来的结束时间。"
+          }
+        ],
+        [
+          {
+            "kind": "text",
+            "text": "适用道具与"
+          },
+          {
+            "kind": "mealSkill",
+            "id": 41,
+            "name": "餐点加面术",
+            "iconId": 11
+          },
+          {
+            "kind": "text",
+            "text": "相同，包括回复药、冷饮和热饮、种子、可食用的蘑菇及部分补给品。"
+          }
+        ]
+      ],
+      "interactions": [
+        [
+          {
+            "kind": "text",
+            "text": "餐点提供的等级与装备技能相加，最高算到 Lv3。效果持续期间，耐力回复速度按相加后的等级计算。"
+          }
+        ]
+      ]
+    },
+    "sources": {
+      "fixed": [
+        {
+          "kind": "lobby",
+          "id": 10,
+          "name": "100%不使用豚骨的拉面"
+        }
+      ],
+      "random": {
+        "cooking": [],
+        "menus": []
+      }
+    }
+  }
+]

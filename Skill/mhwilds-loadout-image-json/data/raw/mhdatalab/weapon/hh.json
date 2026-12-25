@@ -1,0 +1,6981 @@
+[
+  {
+    "id": 1,
+    "name": "希望号角Ⅰ",
+    "description": "为调查东部地区而特别制作的狩猎笛。能通过演奏获得各种各样的效果，是一件独一无二的武器。",
+    "modelImageId": 1,
+    "rarity": 1,
+    "attack": 90,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        50,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        50,
+        90,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftRecipe": {
+      "materials": [],
+      "zenny": 200
+    },
+    "craftUnlockConditions": {},
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "melodyId": 4,
+    "echoWaveId": 1,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 2,
+    "name": "希望号角Ⅱ",
+    "description": "为调查东部地区而特别制作的狩猎笛。能通过演奏获得各种各样的效果，是一件独一无二的武器。",
+    "modelImageId": 1,
+    "rarity": 1,
+    "attack": 100,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        40,
+        50,
+        60,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        50,
+        60,
+        100,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 53,
+          "name": "铁矿石",
+          "quantity": 2
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {},
+    "isFinal": false,
+    "melodyId": 4,
+    "echoWaveId": 1,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 3,
+    "name": "希望号角Ⅲ",
+    "description": "为调查东部地区而特别制作的狩猎笛。能通过演奏获得各种各样的效果，是一件独一无二的武器。",
+    "modelImageId": 1,
+    "rarity": 3,
+    "attack": 130,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        70,
+        70,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        70,
+        120,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 55,
+          "name": "辉龙石",
+          "quantity": 3
+        },
+        {
+          "itemId": 54,
+          "name": "燕雀石",
+          "quantity": 2
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "002180",
+        "name": "赤诚所向",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 4,
+    "echoWaveId": 1,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 4,
+    "name": "希望号角Ⅳ",
+    "description": "为调查东部地区而特别制作的狩猎笛。能通过演奏获得各种各样的效果，是一件独一无二的武器。",
+    "modelImageId": 1,
+    "rarity": 5,
+    "attack": 160,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        80,
+        70,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        80,
+        70,
+        90,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 56,
+          "name": "灵鹤石",
+          "quantity": 4
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 5,
+    "echoWaveId": 1,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 5,
+    "name": "希望号角Ⅴ",
+    "description": "为调查东部地区而特别制作的狩猎笛。能通过演奏获得各种各样的效果，是一件独一无二的武器。",
+    "modelImageId": 1,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        70,
+        80,
+        50,
+        40,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        70,
+        80,
+        50,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 582,
+          "name": "白鸠石",
+          "quantity": 5
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "008055",
+        "name": "冻峰飓风",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 5,
+    "echoWaveId": 1,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 73,
+    "name": "期冀号角",
+    "description": "通过实地调查而改良的希望号角。据说闻其音色者皆生勇气与希望。",
+    "modelImageId": 1,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        70,
+        60,
+        40,
+        70,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        70,
+        60,
+        40,
+        120,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 7,
+        "name": "看破",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 5,
+    "echoWaveId": 1,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 36,
+    "name": "白炎翅笛Ⅰ",
+    "description": "以护火龙素材制作的狩猎笛。能带给持有者如熊熊烈火一般绝不屈服的斗志。",
+    "modelImageId": 36,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 21,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        100,
+        70,
+        30,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        100,
+        70,
+        80,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 31,
+        "name": "达人艺",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 400,
+          "name": "护火龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 402,
+          "name": "护火龙的翼膜",
+          "quantity": 2
+        },
+        {
+          "itemId": 593,
+          "name": "火炎袋",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 0,
+    "echoWaveId": 1,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 37,
+    "name": "白炎翅笛Ⅱ",
+    "description": "以护火龙素材制作的狩猎笛。能带给持有者如熊熊烈火一般绝不屈服的斗志。",
+    "modelImageId": 36,
+    "rarity": 6,
+    "attack": 170,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 26,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        120,
+        50,
+        50,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        120,
+        50,
+        50,
+        50,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 31,
+        "name": "达人艺",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 410,
+          "name": "护火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 408,
+          "name": "护火龙的翼",
+          "quantity": 5
+        },
+        {
+          "itemId": 706,
+          "name": "护火龙的逆鳞",
+          "quantity": 1
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 410,
+        "name": "护火龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 1,
+    "echoWaveId": 1,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 38,
+    "name": "鼓舞白炎翅笛",
+    "description": "强化后的白炎翅笛。在皓白之力的涌流中，可以感受到高贵的王者之魂。",
+    "modelImageId": 36,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        150,
+        50,
+        40,
+        40,
+        20,
+        0
+      ],
+      "full": [
+        50,
+        150,
+        50,
+        40,
+        40,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 31,
+        "name": "达人艺",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 407,
+          "name": "护火龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 705,
+          "name": "护火龙的红玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 455,
+          "name": "护龙的上等鳞",
+          "quantity": 6
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 1,
+    "echoWaveId": 1,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 11,
+    "name": "金属风笛Ⅰ",
+    "description": "以金属为基础的巨笛。优美轻快的音色给予聆听的人勇气。",
+    "modelImageId": 11,
+    "rarity": 2,
+    "attack": 120,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        40,
+        40,
+        90,
+        30,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        40,
+        90,
+        80,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 1
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 54,
+          "name": "燕雀石",
+          "quantity": 1
+        },
+        {
+          "itemId": 57,
+          "name": "大地结晶",
+          "quantity": 2
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "001075",
+        "name": "前往森林",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 2,
+    "echoWaveId": 2,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 12,
+    "name": "金属风笛Ⅱ",
+    "description": "以金属为基础的巨笛。优美轻快的音色给予聆听的人勇气。",
+    "modelImageId": 11,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        60,
+        90,
+        60,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        60,
+        90,
+        110,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 578,
+          "name": "光水晶",
+          "quantity": 1
+        },
+        {
+          "itemId": 583,
+          "name": "结冰金属",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004270",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 2,
+    "echoWaveId": 2,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 13,
+    "name": "金属风笛Ⅲ",
+    "description": "以金属为基础的巨笛。优美轻快的音色给予聆听的人勇气。",
+    "modelImageId": 11,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        70,
+        90,
+        60,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        70,
+        90,
+        60,
+        90,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 582,
+          "name": "白鸠石",
+          "quantity": 4
+        },
+        {
+          "itemId": 698,
+          "name": "雪光金属",
+          "quantity": 3
+        },
+        {
+          "itemId": 655,
+          "name": "尖龙骨",
+          "quantity": 3
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 3,
+    "echoWaveId": 2,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 14,
+    "name": "巨大风笛",
+    "description": "使用稀有矿石从而提升了威力的狩猎笛。演奏的音色更加浑厚，能使猎人之魂熊熊燃烧。",
+    "modelImageId": 11,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        60,
+        90,
+        70,
+        50,
+        40,
+        0
+      ],
+      "full": [
+        40,
+        60,
+        90,
+        70,
+        50,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 579,
+          "name": "璀璨水晶",
+          "quantity": 1
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 3,
+    "echoWaveId": 2,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 39,
+    "name": "冻峰金属风琴Ⅰ",
+    "description": "冷峻庄严的冻峰龙狩猎笛。规律排列的素材催生寒气，奏响庄严的音色。",
+    "modelImageId": 39,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 47,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        40,
+        50,
+        100,
+        110,
+        10,
+        0
+      ],
+      "full": [
+        40,
+        40,
+        50,
+        100,
+        110,
+        60,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 425,
+          "name": "冻峰龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 422,
+          "name": "冻峰龙的尖爪",
+          "quantity": 5
+        },
+        {
+          "itemId": 421,
+          "name": "冻峰龙的冻凝壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 707,
+          "name": "冻峰龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "008055",
+        "name": "冻峰飓风",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 21,
+    "echoWaveId": 6,
+    "echoBubbleId": 6
+  },
+  {
+    "id": 40,
+    "name": "断崖金属风琴",
+    "description": "精心锻造后的强化版冻峰金属风琴。音色中承载了能冻结大气的寒气，使永久的寒冬之声响彻山岭。",
+    "modelImageId": 39,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "ice",
+        "value": 50,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        40,
+        40,
+        80,
+        120,
+        30,
+        0
+      ],
+      "full": [
+        40,
+        40,
+        40,
+        80,
+        120,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 423,
+          "name": "冻峰龙的层角",
+          "quantity": 4
+        },
+        {
+          "itemId": 420,
+          "name": "冻峰龙的坚壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 424,
+          "name": "冻峰龙的冰玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 21,
+    "echoWaveId": 6,
+    "echoBubbleId": 6
+  },
+  {
+    "id": 30,
+    "name": "赫炎笛Ⅰ",
+    "description": "蕴含赫猿兽之力的狩猎笛。炽热的旋律响彻云霄，令闻者纷纷斗志勃发。",
+    "modelImageId": 30,
+    "rarity": 3,
+    "attack": 130,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "blast",
+        "value": 14,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        70,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        70,
+        100,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 363,
+          "name": "赫猿兽的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 365,
+          "name": "赫猿兽的背甲",
+          "quantity": 2
+        },
+        {
+          "itemId": 367,
+          "name": "赫炎结晶",
+          "quantity": 1
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0159_00_0",
+        "name": "赫猿兽"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 2,
+    "echoWaveId": 11,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 31,
+    "name": "赫炎笛Ⅱ",
+    "description": "蕴含赫猿兽之力的狩猎笛。炽热的旋律响彻云霄，令闻者纷纷斗志勃发。",
+    "modelImageId": 30,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "blast",
+        "value": 19,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        90,
+        40,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        90,
+        40,
+        90,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 3
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 375,
+          "name": "赫猿兽狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 372,
+          "name": "赫猿兽的坚甲",
+          "quantity": 6
+        },
+        {
+          "itemId": 373,
+          "name": "大赫炎结晶",
+          "quantity": 4
+        },
+        {
+          "itemId": 368,
+          "name": "赫猿兽的骨髓",
+          "quantity": 2
+        }
+      ],
+      "zenny": 20000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 375,
+          "name": "赫猿兽狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 372,
+          "name": "赫猿兽的坚甲",
+          "quantity": 3
+        },
+        {
+          "itemId": 373,
+          "name": "大赫炎结晶",
+          "quantity": 2
+        },
+        {
+          "itemId": 368,
+          "name": "赫猿兽的骨髓",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 375,
+        "name": "赫猿兽狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 375,
+        "name": "赫猿兽狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 3,
+    "echoWaveId": 11,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 32,
+    "name": "赫炎笛·戍博迦",
+    "description": "得授真名的赫炎笛。鸣奏的旋律能令千万人振奋而起，而演奏者则不需一字一句。",
+    "modelImageId": 30,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "blast",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        50,
+        90,
+        40,
+        40,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        50,
+        90,
+        40,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 371,
+          "name": "赫猿兽的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 374,
+          "name": "赫猿兽的延髓",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 3,
+    "echoWaveId": 11,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 41,
+    "name": "虚无之弦Ⅰ",
+    "description": "使用暗器蛸素材制作的狩猎笛。它是能奏响美丽音色的弦乐器，但绝不仅是单纯的乐器。",
+    "modelImageId": 41,
+    "rarity": 4,
+    "attack": 160,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 16,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        20,
+        110,
+        60,
+        60,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        20,
+        110,
+        60,
+        110,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 440,
+          "name": "暗器蛸的皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 443,
+          "name": "暗器蛸的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 444,
+          "name": "暗器蛸的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0163_00_0",
+        "name": "暗器蛸"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 12,
+    "echoWaveId": 1,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 42,
+    "name": "虚无之弦Ⅱ",
+    "description": "使用暗器蛸素材制作的狩猎笛。它是能奏响美丽音色的弦乐器，但绝不仅是单纯的乐器。",
+    "modelImageId": 41,
+    "rarity": 6,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 21,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        20,
+        110,
+        70,
+        60,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        20,
+        110,
+        70,
+        60,
+        90,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 298,
+          "name": "暗器蛸狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 450,
+          "name": "暗器蛸的尖爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 451,
+          "name": "暗器蛸的锐牙",
+          "quantity": 4
+        },
+        {
+          "itemId": 445,
+          "name": "暗器蛸的髓液",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 298,
+        "name": "暗器蛸狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 13,
+    "echoWaveId": 1,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 43,
+    "name": "荆轲之暗琴",
+    "description": "隐秘了真实面貌的强化版虚无之弦。据说它在弹奏美妙的琴曲后，会瞬间吞噬入迷的听众……",
+    "modelImageId": 41,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        20,
+        110,
+        50,
+        50,
+        60,
+        60,
+        0
+      ],
+      "full": [
+        20,
+        110,
+        50,
+        50,
+        60,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 448,
+          "name": "黄金硬角质",
+          "quantity": 6
+        },
+        {
+          "itemId": 449,
+          "name": "暗器蛸的上等触手",
+          "quantity": 4
+        },
+        {
+          "itemId": 452,
+          "name": "暗器蛸的暗玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 13,
+    "echoWaveId": 1,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 18,
+    "name": "沙海笛Ⅰ",
+    "description": "使用沙海龙素材制作的狩猎笛。钟型部分旋转时会与内部的爪摩擦，从而发出声音。",
+    "modelImageId": 18,
+    "rarity": 2,
+    "attack": 110,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 16,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        30,
+        90,
+        30,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        30,
+        90,
+        80,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 81,
+          "name": "沙海龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 82,
+          "name": "沙海龙的头壳",
+          "quantity": 1
+        },
+        {
+          "itemId": 595,
+          "name": "水袋",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0151_00_0",
+        "name": "沙海龙"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 20,
+    "echoWaveId": 4,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 19,
+    "name": "沙海笛Ⅱ",
+    "description": "使用沙海龙素材制作的狩猎笛。钟型部分旋转时会与内部的爪摩擦，从而发出声音。",
+    "modelImageId": 18,
+    "rarity": 4,
+    "attack": 150,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 20,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        30,
+        100,
+        60,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        60,
+        30,
+        100,
+        110,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 392,
+          "name": "护辟兽的爪",
+          "quantity": 1
+        },
+        {
+          "itemId": 80,
+          "name": "沙海龙的甲壳",
+          "quantity": 2
+        },
+        {
+          "itemId": 83,
+          "name": "沙海龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 20,
+    "echoWaveId": 4,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 20,
+    "name": "沙海笛Ⅲ",
+    "description": "使用沙海龙素材制作的狩猎笛。钟型部分旋转时会与内部的爪摩擦，从而发出声音。",
+    "modelImageId": 18,
+    "rarity": 5,
+    "attack": 160,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 23,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        30,
+        110,
+        90,
+        20,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        30,
+        110,
+        90,
+        70,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 315,
+          "name": "沙海龙狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 314,
+          "name": "沙海龙的尖头壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 596,
+          "name": "大水袋",
+          "quantity": 4
+        },
+        {
+          "itemId": 704,
+          "name": "沙海龙的黑珍珠",
+          "quantity": 2
+        }
+      ],
+      "zenny": 10000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 315,
+          "name": "沙海龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 314,
+          "name": "沙海龙的尖头壳",
+          "quantity": 2
+        },
+        {
+          "itemId": 596,
+          "name": "大水袋",
+          "quantity": 2
+        },
+        {
+          "itemId": 704,
+          "name": "沙海龙的黑珍珠",
+          "quantity": 1
+        }
+      ],
+      "zenny": 5000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 315,
+        "name": "沙海龙狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 315,
+        "name": "沙海龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 21,
+    "echoWaveId": 4,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 21,
+    "name": "沙海笛Ⅳ",
+    "description": "使用沙海龙素材制作的狩猎笛。钟型部分旋转时会与内部的爪摩擦，从而发出声音。",
+    "modelImageId": 18,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 27,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        30,
+        110,
+        90,
+        70,
+        10,
+        0
+      ],
+      "full": [
+        40,
+        30,
+        110,
+        90,
+        70,
+        60,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 335,
+          "name": "波衣龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 313,
+          "name": "沙海龙的坚壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 335,
+        "name": "波衣龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 21,
+    "echoWaveId": 4,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 22,
+    "name": "奏鸣沙海笛",
+    "description": "强化版的沙海笛，能演奏出强劲有力的音色。无垠沙海中回响起其音色时，沙中的生物都会惊慌失措。",
+    "modelImageId": 22,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        30,
+        100,
+        90,
+        70,
+        20,
+        0
+      ],
+      "full": [
+        40,
+        30,
+        100,
+        90,
+        70,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 312,
+          "name": "沙海龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 334,
+          "name": "波衣龙的水玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 21,
+    "echoWaveId": 4,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 26,
+    "name": "煌雷鼓Ⅰ",
+    "description": "带有煌雷龙雷电的狩猎笛。惊雷之声昭示着君主已然驾临，令闻者无不因恐惧而战栗不已。",
+    "modelImageId": 26,
+    "rarity": 3,
+    "attack": 140,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 18,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        10,
+        10,
+        160,
+        70,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        10,
+        10,
+        160,
+        120,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 139,
+          "name": "煌雷龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 142,
+          "name": "煌雷龙的雷晶爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 141,
+          "name": "煌雷龙的电角",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0156_00_0",
+        "name": "煌雷龙"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 4,
+    "echoWaveId": 5,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 27,
+    "name": "煌雷鼓Ⅱ",
+    "description": "带有煌雷龙雷电的狩猎笛。惊雷之声昭示着君主已然驾临，令闻者无不因恐惧而战栗不已。",
+    "modelImageId": 26,
+    "rarity": 5,
+    "attack": 170,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 23,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        10,
+        10,
+        140,
+        100,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        10,
+        10,
+        140,
+        100,
+        90,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 536,
+          "name": "雌火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 104,
+          "name": "雌火龙的翼膜",
+          "quantity": 3
+        },
+        {
+          "itemId": 579,
+          "name": "璀璨水晶",
+          "quantity": 1
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0001_00_0",
+        "name": "雌火龙"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 5,
+    "echoWaveId": 5,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 28,
+    "name": "煌雷鼓Ⅲ",
+    "description": "带有煌雷龙雷电的狩猎笛。惊雷之声昭示着君主已然驾临，令闻者无不因恐惧而战栗不已。",
+    "modelImageId": 26,
+    "rarity": 7,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 27,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        10,
+        10,
+        130,
+        80,
+        80,
+        40,
+        0
+      ],
+      "full": [
+        10,
+        10,
+        130,
+        80,
+        80,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 352,
+          "name": "煌雷龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 350,
+          "name": "煌雷龙的苍雷晶爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 143,
+          "name": "煌雷龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 144,
+          "name": "煌雷龙的逆鳞",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 352,
+        "name": "煌雷龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 5,
+    "echoWaveId": 5,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 29,
+    "name": "煌雷霹雳鼓",
+    "description": "强化版煌雷鼓。雷鸣响彻天地，宣示着王者撼动世界的力量与威光。",
+    "modelImageId": 26,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        10,
+        10,
+        120,
+        70,
+        70,
+        70,
+        0
+      ],
+      "full": [
+        10,
+        10,
+        120,
+        70,
+        70,
+        120,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 348,
+          "name": "煌雷龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 349,
+          "name": "煌雷龙的雷电角",
+          "quantity": 4
+        },
+        {
+          "itemId": 351,
+          "name": "煌雷龙的雷玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 5,
+    "echoWaveId": 5,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 65,
+    "name": "音速号角Ⅰ",
+    "description": "巨蜂的狩猎笛。似乎依稀能听见那些被变成昆虫的女王们，发出令人悲伤的歌声。",
+    "modelImageId": 65,
+    "rarity": 1,
+    "attack": 90,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 15,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        90,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        100,
+        40,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 573,
+          "name": "巨蜂的甲壳",
+          "quantity": 3
+        },
+        {
+          "itemId": 603,
+          "name": "刺花蜘蛛的粘液",
+          "quantity": 2
+        },
+        {
+          "itemId": 94,
+          "name": "血盗虫的甲壳",
+          "quantity": 2
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0154_00_0",
+        "name": "刺花蜘蛛"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 10,
+    "echoWaveId": 9,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 66,
+    "name": "音速号角Ⅱ",
+    "description": "巨蜂的狩猎笛。似乎依稀能听见那些被变成昆虫的女王们，发出令人悲伤的歌声。",
+    "modelImageId": 65,
+    "rarity": 3,
+    "attack": 120,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 21,
+        "hidden": false
+      }
+    ],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        90,
+        90,
+        20,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        90,
+        90,
+        70,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      },
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 515,
+          "name": "影蜘蛛的爪",
+          "quantity": 1
+        },
+        {
+          "itemId": 575,
+          "name": "巨蜂的翅膀",
+          "quantity": 3
+        },
+        {
+          "itemId": 498,
+          "name": "血眠虫的甲壳",
+          "quantity": 2
+        },
+        {
+          "itemId": 489,
+          "name": "怪物体液",
+          "quantity": 2
+        }
+      ],
+      "zenny": 1500
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0070_00_0",
+        "name": "影蜘蛛"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 10,
+    "echoWaveId": 9,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 67,
+    "name": "音速号角Ⅲ",
+    "description": "巨蜂的狩猎笛。似乎依稀能听见那些被变成昆虫的女王们，发出令人悲伤的歌声。",
+    "modelImageId": 65,
+    "rarity": 5,
+    "attack": 150,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 31,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        80,
+        90,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        80,
+        140,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      },
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 310,
+          "name": "刺花蜘蛛狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 574,
+          "name": "巨蜂的坚壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 488,
+          "name": "血盗虫的坚壳",
+          "quantity": 4
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 11,
+    "echoWaveId": 9,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 68,
+    "name": "音速号角Ⅳ",
+    "description": "巨蜂的狩猎笛。似乎依稀能听见那些被变成昆虫的女王们，发出令人悲伤的歌声。",
+    "modelImageId": 65,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 37,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        90,
+        90,
+        50,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        90,
+        90,
+        80,
+        20,
+        0
+      ],
+      "handicraftSegments": [
+        30,
+        20
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      },
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 3
+        },
+        {
+          "itemId": 604,
+          "name": "刺花蜘蛛的浓粘液",
+          "quantity": 5
+        },
+        {
+          "itemId": 499,
+          "name": "血眠虫的坚壳",
+          "quantity": 4
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 656,
+        "name": "坚龙骨"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 11,
+    "echoWaveId": 9,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 69,
+    "name": "皇家琉璃铃",
+    "description": "此笛封印着某位女王偷听到的神曲。据说女王们因此受罚，被变成昆虫。",
+    "modelImageId": 69,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "paralysis",
+        "value": 40,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        80,
+        80,
+        90,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        80,
+        80,
+        90,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 2
+      },
+      {
+        "id": 28,
+        "name": "刚刃打磨",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 576,
+          "name": "巨蜂的薄羽",
+          "quantity": 5
+        },
+        {
+          "itemId": 490,
+          "name": "怪物浓液",
+          "quantity": 4
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 11,
+    "echoWaveId": 9,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 6,
+    "name": "骨号角Ⅰ",
+    "description": "针对新手猎人设计的骨素材狩猎笛。因其性能稳定，有很多支持者。",
+    "modelImageId": 6,
+    "rarity": 1,
+    "attack": 110,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        90,
+        60,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        90,
+        100,
+        10,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        40,
+        10
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 58,
+          "name": "谜之骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 500
+    },
+    "craftUnlockConditions": {},
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "melodyId": 0,
+    "echoWaveId": 1,
+    "echoBubbleId": 5
+  },
+  {
+    "id": 7,
+    "name": "骨号角Ⅱ",
+    "description": "针对新手猎人设计的骨素材狩猎笛。因其性能稳定，有很多支持者。",
+    "modelImageId": 6,
+    "rarity": 2,
+    "attack": 130,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        60,
+        90,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        60,
+        110,
+        30,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 59,
+          "name": "硬质骨头",
+          "quantity": 2
+        },
+        {
+          "itemId": 489,
+          "name": "怪物体液",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "001075",
+        "name": "前往森林",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 0,
+    "echoWaveId": 1,
+    "echoBubbleId": 5
+  },
+  {
+    "id": 8,
+    "name": "骨号角Ⅲ",
+    "description": "针对新手猎人设计的骨素材狩猎笛。因其性能稳定，有很多支持者。",
+    "modelImageId": 6,
+    "rarity": 4,
+    "attack": 170,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        100,
+        20,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        100,
+        70,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004270",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 0,
+    "echoWaveId": 1,
+    "echoBubbleId": 5
+  },
+  {
+    "id": 9,
+    "name": "骨号角Ⅳ",
+    "description": "针对新手猎人设计的骨素材狩猎笛。因其性能稳定，有很多支持者。",
+    "modelImageId": 6,
+    "rarity": 6,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        80,
+        90,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        80,
+        140,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 658,
+          "name": "坚固的巨骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 61,
+          "name": "粗兽骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 1,
+    "echoWaveId": 1,
+    "echoBubbleId": 5
+  },
+  {
+    "id": 10,
+    "name": "硬骨号角",
+    "description": "骨号角的强化版。提高骨制笛特有破坏力的同时，也更便于使用。",
+    "modelImageId": 6,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        70,
+        70,
+        90,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        70,
+        70,
+        140,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 1,
+        "name": "攻击",
+        "level": 1
+      },
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 656,
+          "name": "坚龙骨",
+          "quantity": 5
+        },
+        {
+          "itemId": 62,
+          "name": "古老龙骨",
+          "quantity": 1
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 1,
+    "echoWaveId": 1,
+    "echoBubbleId": 5
+  },
+  {
+    "id": 23,
+    "name": "辟轰笛Ⅰ",
+    "description": "能发出低沉巨响的辟兽鼓笛。旋律彰显其残虐的本性，释放威压震慑周遭。",
+    "modelImageId": 23,
+    "rarity": 2,
+    "attack": 140,
+    "affinity": -5,
+    "defense": 20,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        40,
+        90,
+        70,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        90,
+        90,
+        30,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 34,
+          "name": "辟兽的毛",
+          "quantity": 3
+        },
+        {
+          "itemId": 35,
+          "name": "辟兽的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 36,
+          "name": "辟兽的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0150_00_0",
+        "name": "辟兽"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 8,
+    "echoWaveId": 1,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 24,
+    "name": "辟轰笛Ⅱ",
+    "description": "能发出低沉巨响的辟兽鼓笛。旋律彰显其残虐的本性，释放威压震慑周遭。",
+    "modelImageId": 23,
+    "rarity": 4,
+    "attack": 180,
+    "affinity": -5,
+    "defense": 20,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        90,
+        90,
+        20,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        90,
+        90,
+        70,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 1
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 392,
+          "name": "护辟兽的爪",
+          "quantity": 1
+        },
+        {
+          "itemId": 33,
+          "name": "辟兽的皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 8,
+    "echoWaveId": 1,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 25,
+    "name": "辟轰笛Ⅲ",
+    "description": "能发出低沉巨响的辟兽鼓笛。旋律彰显其残虐的本性，释放威压震慑周遭。",
+    "modelImageId": 23,
+    "rarity": 6,
+    "attack": 210,
+    "affinity": -5,
+    "defense": 20,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        90,
+        90,
+        50,
+        10,
+        0,
+        0
+      ],
+      "full": [
+        60,
+        90,
+        90,
+        50,
+        60,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 321,
+          "name": "辟兽狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 319,
+          "name": "辟兽的锐爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 320,
+          "name": "辟兽的锐牙",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 321,
+        "name": "辟兽狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 9,
+    "echoWaveId": 1,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 74,
+    "name": "熊之母神辟轰笛",
+    "description": "辟轰笛的强化版。其演奏声已然是咆哮。只一声便可令闻者惊惧交加，缩成一团。",
+    "modelImageId": 74,
+    "rarity": 8,
+    "attack": 240,
+    "affinity": -5,
+    "defense": 20,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        100,
+        120,
+        50,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        100,
+        120,
+        50,
+        30,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 318,
+          "name": "辟兽的上等皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 9,
+    "echoWaveId": 1,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 44,
+    "name": "护锁刃笛Ⅰ",
+    "description": "以护锁刃龙素材制作的狩猎笛。据说听闻此笛之声就会获得解放感与坚定不移的意志。",
+    "modelImageId": 44,
+    "rarity": 4,
+    "attack": 170,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 16,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      1,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        40,
+        90,
+        20,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        40,
+        90,
+        70,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 454,
+          "name": "护龙的鳞",
+          "quantity": 3
+        },
+        {
+          "itemId": 664,
+          "name": "护龙的毛皮",
+          "quantity": 3
+        },
+        {
+          "itemId": 607,
+          "name": "护龙的血",
+          "quantity": 1
+        },
+        {
+          "itemId": 588,
+          "name": "粗壮护骨",
+          "quantity": 2
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_50_0",
+        "name": "护锁刃龙"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 0,
+    "echoWaveId": 2,
+    "echoBubbleId": 6
+  },
+  {
+    "id": 45,
+    "name": "护锁刃笛Ⅱ",
+    "description": "以护锁刃龙素材制作的狩猎笛。据说听闻此笛之声就会获得解放感与坚定不移的意志。",
+    "modelImageId": 44,
+    "rarity": 6,
+    "attack": 200,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 21,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        70,
+        90,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        70,
+        90,
+        50,
+        40,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 455,
+          "name": "护龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 665,
+          "name": "护龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 3
+        },
+        {
+          "itemId": 62,
+          "name": "古老龙骨",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "007035",
+        "name": "沉眠之龙与蔷薇之刺",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 1,
+    "echoWaveId": 2,
+    "echoBubbleId": 6
+  },
+  {
+    "id": 46,
+    "name": "护锁刃笛·加拉哈德",
+    "description": "强化版的护锁刃笛。宣告末日之音在深渊回响，化作被囚禁灵魂的挽歌。",
+    "modelImageId": 44,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": -10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        80,
+        50,
+        80,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        80,
+        50,
+        80,
+        50,
+        40,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 463,
+          "name": "无情锁刃甲",
+          "quantity": 4
+        },
+        {
+          "itemId": 456,
+          "name": "锁刃龙的尾巴",
+          "quantity": 2
+        },
+        {
+          "itemId": 465,
+          "name": "锁刃龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 1,
+    "echoWaveId": 2,
+    "echoBubbleId": 6
+  },
+  {
+    "id": 64,
+    "name": "锁刃笛Ⅰ",
+    "description": "使用锁刃龙素材制作的狩猎笛。乃古时某位骑士在遍历无数试炼之后，蒙上天赐予的笛子。",
+    "modelImageId": 64,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 37,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        50,
+        80,
+        100,
+        20,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        50,
+        80,
+        100,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 466,
+          "name": "锁刃龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 459,
+          "name": "锁刃龙的上等鳞",
+          "quantity": 4
+        },
+        {
+          "itemId": 462,
+          "name": "锁刃龙的白毛",
+          "quantity": 2
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 7,
+    "echoWaveId": 7,
+    "echoBubbleId": 5
+  },
+  {
+    "id": 75,
+    "name": "锁刃笛·加拉哈德",
+    "description": "锁刃笛的强化版。一生只为他人奋战不息的骑士，死后被人们奉为圣人，成为了传说。",
+    "modelImageId": 64,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 40,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        50,
+        70,
+        90,
+        40,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        50,
+        70,
+        90,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 460,
+          "name": "锁刃龙的坚铠壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 464,
+          "name": "锁刃龙的尖角",
+          "quantity": 3
+        },
+        {
+          "itemId": 465,
+          "name": "锁刃龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 7,
+    "echoWaveId": 7,
+    "echoBubbleId": 5
+  },
+  {
+    "id": 33,
+    "name": "护辟轰笛Ⅰ",
+    "description": "以护辟兽素材制作的狩猎笛。面对拦路之辈无需留情，以轰鸣将其埋葬于大地！",
+    "modelImageId": 33,
+    "rarity": 4,
+    "attack": 180,
+    "affinity": -15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        70,
+        120,
+        20,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        70,
+        120,
+        70,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 390,
+          "name": "护辟兽的毛",
+          "quantity": 3
+        },
+        {
+          "itemId": 392,
+          "name": "护辟兽的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 393,
+          "name": "护辟兽的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 2600
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "004310",
+        "name": "永恒的守护者",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 15,
+    "echoWaveId": 1,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 34,
+    "name": "护辟轰笛Ⅱ",
+    "description": "以护辟兽素材制作的狩猎笛。面对拦路之辈无需留情，以轰鸣将其埋葬于大地！",
+    "modelImageId": 33,
+    "rarity": 6,
+    "attack": 220,
+    "affinity": -15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        90,
+        110,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        60,
+        90,
+        110,
+        90,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 399,
+          "name": "护辟兽狩猎证 S",
+          "quantity": 4
+        },
+        {
+          "itemId": 397,
+          "name": "护辟兽的锐爪",
+          "quantity": 12
+        },
+        {
+          "itemId": 398,
+          "name": "护辟兽的锐牙",
+          "quantity": 8
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 2
+        }
+      ],
+      "zenny": 20000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 399,
+          "name": "护辟兽狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 397,
+          "name": "护辟兽的锐爪",
+          "quantity": 6
+        },
+        {
+          "itemId": 398,
+          "name": "护辟兽的锐牙",
+          "quantity": 4
+        },
+        {
+          "itemId": 608,
+          "name": "护龙的净血",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 399,
+        "name": "护辟兽狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 399,
+        "name": "护辟兽狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 16,
+    "echoWaveId": 1,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 35,
+    "name": "狂暴护辟轰笛",
+    "description": "强化后的护辟轰笛。手持此武器之人将化为狂暴的化身，被破坏的冲动所支配。",
+    "modelImageId": 33,
+    "rarity": 8,
+    "attack": 250,
+    "affinity": -15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        80,
+        100,
+        70,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        60,
+        80,
+        100,
+        70,
+        50,
+        40,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 395,
+          "name": "护辟兽的刚毛",
+          "quantity": 6
+        },
+        {
+          "itemId": 665,
+          "name": "护龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 16,
+    "echoWaveId": 1,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 15,
+    "name": "邦哥战鼓Ⅰ",
+    "description": "桃毛兽王的鼓笛能吹奏出欢快节奏。热闹的音色不禁让人有种身处在酒吧的错觉。",
+    "modelImageId": 15,
+    "rarity": 2,
+    "attack": 110,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [],
+    "sharpness": {
+      "base": [
+        50,
+        80,
+        50,
+        20,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        80,
+        50,
+        70,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 504,
+          "name": "桃毛兽王的毛",
+          "quantity": 3
+        },
+        {
+          "itemId": 505,
+          "name": "桃毛兽王的爪",
+          "quantity": 2
+        },
+        {
+          "itemId": 506,
+          "name": "桃毛兽王的牙",
+          "quantity": 1
+        }
+      ],
+      "zenny": 800
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0021_00_0",
+        "name": "桃毛兽王"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 12,
+    "echoWaveId": 1,
+    "echoBubbleId": 4
+  },
+  {
+    "id": 16,
+    "name": "邦哥战鼓Ⅱ",
+    "description": "桃毛兽王的鼓笛能吹奏出欢快节奏。热闹的音色不禁让人有种身处在酒吧的错觉。",
+    "modelImageId": 15,
+    "rarity": 5,
+    "attack": 160,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      1,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        100,
+        60,
+        60,
+        10,
+        0,
+        0
+      ],
+      "full": [
+        70,
+        100,
+        60,
+        60,
+        60,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 585,
+          "name": "桃毛兽王狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 510,
+          "name": "桃毛兽王的尖爪",
+          "quantity": 10
+        },
+        {
+          "itemId": 511,
+          "name": "桃毛兽王的锐牙",
+          "quantity": 8
+        },
+        {
+          "itemId": 572,
+          "name": "桃毛兽的刚毛",
+          "quantity": 4
+        }
+      ],
+      "zenny": 8000
+    },
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 585,
+          "name": "桃毛兽王狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 510,
+          "name": "桃毛兽王的尖爪",
+          "quantity": 5
+        },
+        {
+          "itemId": 511,
+          "name": "桃毛兽王的锐牙",
+          "quantity": 4
+        },
+        {
+          "itemId": 572,
+          "name": "桃毛兽的刚毛",
+          "quantity": 2
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "upgradeUnlockConditions": {
+      "mission": {
+        "id": "006015",
+        "name": "新生态系统",
+        "category": "main"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 13,
+    "echoWaveId": 1,
+    "echoBubbleId": 4
+  },
+  {
+    "id": 17,
+    "name": "康加战鼓",
+    "description": "邦哥战鼓的强化形态。欢快节奏永不停歇，瞬间终止对手的心跳。",
+    "modelImageId": 15,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        90,
+        60,
+        60,
+        50,
+        30,
+        0
+      ],
+      "full": [
+        60,
+        90,
+        60,
+        60,
+        50,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 118,
+        "name": "砥石使用高速化",
+        "level": 1
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 512,
+          "name": "极彩色的刚毛",
+          "quantity": 2
+        },
+        {
+          "itemId": 37,
+          "name": "兽玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 13,
+    "echoWaveId": 1,
+    "echoBubbleId": 4
+  },
+  {
+    "id": 47,
+    "name": "怪鸟之歌Ⅰ",
+    "description": "怪鸟的狩猎笛，以怪异的歌声震彻原野。见识隐藏在怪鸟体内的力量吧。",
+    "modelImageId": 47,
+    "rarity": 5,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 41,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        100,
+        60,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        100,
+        60,
+        60,
+        30,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 527,
+          "name": "怪鸟狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 526,
+          "name": "怪鸟的翼",
+          "quantity": 3
+        },
+        {
+          "itemId": 524,
+          "name": "怪鸟的耳",
+          "quantity": 2
+        },
+        {
+          "itemId": 522,
+          "name": "怪鸟的上等鳞",
+          "quantity": 5
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0008_00_0",
+        "name": "怪鸟"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "melodyId": 18,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 48,
+    "name": "怪鸟之歌Ⅱ",
+    "description": "怪鸟的狩猎笛，以怪异的歌声震彻原野。见识隐藏在怪鸟体内的力量吧。",
+    "modelImageId": 47,
+    "rarity": 7,
+    "attack": 220,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 47,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        120,
+        40,
+        70,
+        20,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        120,
+        40,
+        70,
+        40,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 389,
+          "name": "狱焰蛸狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 525,
+          "name": "巨大的喙",
+          "quantity": 4
+        },
+        {
+          "itemId": 594,
+          "name": "爆炎袋",
+          "quantity": 4
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 389,
+        "name": "狱焰蛸狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 18,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 49,
+    "name": "怪鸟天籁",
+    "description": "于山野间散布奇声怪火，众所注目的怪鸟之歌强化型，在此呈现。",
+    "modelImageId": 47,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 50,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        110,
+        120,
+        30,
+        60,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        110,
+        120,
+        30,
+        60,
+        30,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 82,
+        "name": "夺取耐力",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 523,
+          "name": "怪鸟的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 388,
+          "name": "狱焰蛸的炎玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 18,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 56,
+    "name": "护雷白号Ⅰ",
+    "description": "使用护雷颚龙素材制作的狩猎笛。唯有能以理性抑制蛮勇之力者方可使用。",
+    "modelImageId": 56,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 34,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        100,
+        120,
+        40,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        100,
+        120,
+        50,
+        40,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        10,
+        40
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 584,
+          "name": "护雷颚龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 483,
+          "name": "护雷颚龙的锐牙",
+          "quantity": 5
+        },
+        {
+          "itemId": 485,
+          "name": "护雷颚龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 598,
+          "name": "电击袋",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0100_51_0",
+        "name": "护雷颚龙"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 18,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 57,
+    "name": "呼号护雷笛",
+    "description": "护雷白号的强化版，具备强大到足以扭曲常理的力量。如果沉溺于这份力量，将会自取灭亡。",
+    "modelImageId": 56,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 40,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        90,
+        120,
+        60,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        40,
+        90,
+        120,
+        60,
+        40,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 484,
+          "name": "护雷颚龙的上等鼻骨",
+          "quantity": 4
+        },
+        {
+          "itemId": 482,
+          "name": "护雷颚龙的上等毛皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 486,
+          "name": "护雷颚龙的宝玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 18,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 50,
+    "name": "毒笛狂想曲Ⅰ",
+    "description": "敲响大喙威吓猎物的毒怪鸟狩猎笛。笛上的眼睛将见证猎物的死期。",
+    "modelImageId": 50,
+    "rarity": 5,
+    "attack": 180,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 31,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        90,
+        50,
+        110,
+        50,
+        0,
+        0,
+        0
+      ],
+      "full": [
+        90,
+        50,
+        110,
+        100,
+        0,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 2
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 533,
+          "name": "毒怪鸟狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 530,
+          "name": "毒怪鸟的翼",
+          "quantity": 3
+        },
+        {
+          "itemId": 531,
+          "name": "毒怪鸟的头",
+          "quantity": 2
+        },
+        {
+          "itemId": 529,
+          "name": "橡胶质的上等皮",
+          "quantity": 5
+        }
+      ],
+      "zenny": 4000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0009_00_0",
+        "name": "毒怪鸟"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "melodyId": 19,
+    "echoWaveId": 8,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 51,
+    "name": "毒笛狂想曲Ⅱ",
+    "description": "敲响大喙威吓猎物的毒怪鸟狩猎笛。笛上的眼睛将见证猎物的死期。",
+    "modelImageId": 50,
+    "rarity": 6,
+    "attack": 200,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 34,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        90,
+        50,
+        80,
+        60,
+        20,
+        0,
+        0
+      ],
+      "full": [
+        90,
+        50,
+        80,
+        60,
+        70,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 547,
+          "name": "铠龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 532,
+          "name": "毒怪鸟的尾巴",
+          "quantity": 4
+        },
+        {
+          "itemId": 602,
+          "name": "猛毒袋",
+          "quantity": 4
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0005_00_0",
+        "name": "铠龙"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 19,
+    "echoWaveId": 8,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 52,
+    "name": "毒笛狂想曲【狂奏】",
+    "description": "强化版的毒笛狂想曲，它将演奏中毒者的终焉，空洞的眸眼会引诱猎物坠入死亡的深渊。",
+    "modelImageId": 50,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 40,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        90,
+        50,
+        110,
+        60,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        90,
+        50,
+        110,
+        60,
+        90,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 10,
+        "name": "拔刀术【技】",
+        "level": 3
+      },
+      {
+        "id": 90,
+        "name": "吹笛名人",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 529,
+          "name": "橡胶质的上等皮",
+          "quantity": 6
+        },
+        {
+          "itemId": 534,
+          "name": "鸟龙玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 579,
+          "name": "璀璨水晶",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 19,
+    "echoWaveId": 8,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 53,
+    "name": "女武神战铃Ⅰ",
+    "description": "雌火龙素材制造的狩猎笛。既是笛子也是铃铛，工房的匠心之作。",
+    "modelImageId": 53,
+    "rarity": 5,
+    "attack": 150,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 19,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        40,
+        110,
+        30,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        40,
+        110,
+        80,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 2
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 536,
+          "name": "雌火龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 104,
+          "name": "雌火龙的翼膜",
+          "quantity": 3
+        },
+        {
+          "itemId": 105,
+          "name": "雌火龙的上等棘",
+          "quantity": 2
+        },
+        {
+          "itemId": 102,
+          "name": "雌火龙的上等鳞",
+          "quantity": 5
+        }
+      ],
+      "zenny": 5000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0001_00_0",
+        "name": "雌火龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "melodyId": 6,
+    "echoWaveId": 1,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 54,
+    "name": "女武神战铃Ⅱ",
+    "description": "雌火龙素材制造的狩猎笛。既是笛子也是铃铛，工房的匠心之作。",
+    "modelImageId": 53,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 22,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        80,
+        40,
+        120,
+        40,
+        30,
+        0
+      ],
+      "full": [
+        40,
+        80,
+        40,
+        120,
+        40,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 352,
+          "name": "煌雷龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 103,
+          "name": "雌火龙的坚壳",
+          "quantity": 6
+        },
+        {
+          "itemId": 411,
+          "name": "火龙的延髓",
+          "quantity": 1
+        },
+        {
+          "itemId": 92,
+          "name": "龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 352,
+        "name": "煌雷龙狩猎证 S"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 6,
+    "echoWaveId": 1,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 55,
+    "name": "女王之笛",
+    "description": "强化形态的女武神战铃。女王优美的歌声，让人感受到生命的萌芽。",
+    "modelImageId": 53,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "poison",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        40,
+        80,
+        30,
+        120,
+        30,
+        50,
+        0
+      ],
+      "full": [
+        40,
+        80,
+        30,
+        120,
+        30,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 23,
+        "name": "会心击【特殊】",
+        "level": 3
+      },
+      {
+        "id": 94,
+        "name": "毒伤害强化",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 659,
+          "name": "历战狩猎之证Ⅰ",
+          "quantity": 5
+        },
+        {
+          "itemId": 102,
+          "name": "雌火龙的上等鳞",
+          "quantity": 5
+        },
+        {
+          "itemId": 106,
+          "name": "雌火龙的红玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 6,
+    "echoWaveId": 1,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 60,
+    "name": "烈焰展翼Ⅰ",
+    "description": "以火龙骨为基础，加上翼膜与甲壳制造出的狩猎笛。通过翼膜的振动来奏响乐曲。",
+    "modelImageId": 60,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 34,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        70,
+        50,
+        40,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        100,
+        70,
+        50,
+        40,
+        90,
+        0,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 561,
+          "name": "火龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 557,
+          "name": "火龙的坚壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 558,
+          "name": "火龙的翼",
+          "quantity": 4
+        },
+        {
+          "itemId": 411,
+          "name": "火龙的延髓",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0002_00_0",
+        "name": "火龙"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 14,
+    "echoWaveId": 3,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 61,
+    "name": "火龙笛壮志",
+    "description": "王才堪为胜者，唯胜者可称王。烈焰展翼经过锤炼的音色将唤来胜利，化作登向王座的指引。",
+    "modelImageId": 60,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 10,
+    "defense": 0,
+    "element": [
+      {
+        "type": "fire",
+        "value": 40,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        70,
+        50,
+        40,
+        60,
+        30,
+        0
+      ],
+      "full": [
+        100,
+        70,
+        50,
+        40,
+        60,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 8,
+        "name": "超会心",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 660,
+          "name": "历战狩猎之证Ⅱ",
+          "quantity": 5
+        },
+        {
+          "itemId": 556,
+          "name": "火龙的上等鳞",
+          "quantity": 6
+        },
+        {
+          "itemId": 559,
+          "name": "火龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 560,
+          "name": "火龙的红玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 14,
+    "echoWaveId": 3,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 62,
+    "name": "音色of哭号Ⅰ",
+    "description": "由黑蚀龙素材打造的魔笛。据说一旦响起，毁灭之音便会将周围都化为焦土。",
+    "modelImageId": 62,
+    "rarity": 7,
+    "attack": 170,
+    "affinity": 20,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 27,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        80,
+        70,
+        50,
+        30,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        80,
+        70,
+        50,
+        80,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 569,
+          "name": "黑蚀龙狩猎证 S",
+          "quantity": 3
+        },
+        {
+          "itemId": 565,
+          "name": "黑蚀龙的锐惨爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 566,
+          "name": "黑蚀龙的尾巴",
+          "quantity": 1
+        },
+        {
+          "itemId": 418,
+          "name": "狂龙结晶碎片",
+          "quantity": 5
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0071_00_0",
+        "name": "黑蚀龙"
+      }
+    },
+    "isFinal": false,
+    "melodyId": 22,
+    "echoWaveId": 1,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 63,
+    "name": "音色of悲痛",
+    "description": "强化型的音色of哭号奏响的是毁灭之音。那音色会将世界化作一片虚无，既无绝望也无希望。",
+    "modelImageId": 62,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": 20,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        50,
+        80,
+        60,
+        50,
+        60,
+        0
+      ],
+      "full": [
+        50,
+        50,
+        80,
+        60,
+        50,
+        110,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 567,
+          "name": "黑蚀龙的尖触角",
+          "quantity": 2
+        },
+        {
+          "itemId": 568,
+          "name": "黑蚀龙的暗玉",
+          "quantity": 1
+        },
+        {
+          "itemId": 570,
+          "name": "狂龙结晶",
+          "quantity": 5
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0160_00_0",
+        "name": "锁刃龙"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 22,
+    "echoWaveId": 1,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 70,
+    "name": "机械之音Ⅰ",
+    "description": "由发现的武器碎片组成的古代音响机器。用于增幅演奏音量的复杂机构非常引人注目。",
+    "modelImageId": 70,
+    "rarity": 6,
+    "attack": 170,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        40,
+        60,
+        80,
+        40,
+        0,
+        0
+      ],
+      "full": [
+        80,
+        40,
+        60,
+        80,
+        60,
+        30,
+        0
+      ],
+      "handicraftSegments": [
+        20,
+        30
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true
+  },
+  {
+    "id": 71,
+    "name": "机械之音Ⅱ",
+    "description": "由发现的武器碎片组成的古代音响机器。用于增幅演奏音量的复杂机构非常引人注目。",
+    "modelImageId": 70,
+    "rarity": 7,
+    "attack": 180,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      2,
+      2,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        20,
+        0
+      ],
+      "full": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true
+  },
+  {
+    "id": 72,
+    "name": "太古音响",
+    "description": "有着潜藏性能的太古音响机器。每一次修复都使其愈发宏亮，宛如在吟唱远古文明的终结。",
+    "modelImageId": 70,
+    "rarity": 8,
+    "attack": 190,
+    "affinity": 5,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        20,
+        0
+      ],
+      "full": [
+        80,
+        40,
+        60,
+        80,
+        70,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true
+  },
+  {
+    "id": 76,
+    "name": "白炽笛加百列Ⅰ",
+    "description": "由白炽龙素材锻造，冠以崇高审判之名的狩猎笛。复活之音响彻天际。",
+    "modelImageId": 76,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 20,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        40,
+        100,
+        40,
+        50,
+        20,
+        0
+      ],
+      "full": [
+        100,
+        40,
+        100,
+        40,
+        50,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 187,
+        "name": "白炽奔流",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 710,
+          "name": "白炽龙狩猎证 S",
+          "quantity": 1
+        },
+        {
+          "itemId": 712,
+          "name": "白炽龙的多层壳",
+          "quantity": 5
+        },
+        {
+          "itemId": 713,
+          "name": "白炽龙的栅状爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 715,
+          "name": "白炽龙的晶尾",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyItem": {
+        "itemId": 710,
+        "name": "白炽龙狩猎证 S"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "melodyId": 14,
+    "echoWaveId": 1,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 77,
+    "name": "炽光笛加百列",
+    "description": "加百列自天上传下意志——渴求审判的追随者啊，便叫这自鸣的旋律宣告此世的终焉。",
+    "modelImageId": 76,
+    "rarity": 8,
+    "attack": 220,
+    "affinity": 5,
+    "defense": 0,
+    "element": [
+      {
+        "type": "dragon",
+        "value": 25,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        100,
+        40,
+        100,
+        40,
+        30,
+        40,
+        0
+      ],
+      "full": [
+        100,
+        40,
+        100,
+        40,
+        30,
+        90,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 187,
+        "name": "白炽奔流",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 714,
+          "name": "白炽龙的晶角",
+          "quantity": 3
+        },
+        {
+          "itemId": 719,
+          "name": "黑炽瘤块",
+          "quantity": 4
+        },
+        {
+          "itemId": 717,
+          "name": "白耀的造龙玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyItem": {
+        "itemId": 710,
+        "name": "白炽龙狩猎证 S"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 14,
+    "echoWaveId": 1,
+    "echoBubbleId": 2
+  },
+  {
+    "id": 79,
+    "name": "狐铃【无言亦无声】Ⅰ",
+    "description": "知名军师遗留的风雅铃铛。银铃之音静静响起，黄泉之门随即敞开。",
+    "modelImageId": 79,
+    "rarity": 6,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 30,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        60,
+        40,
+        40,
+        70,
+        10,
+        0
+      ],
+      "full": [
+        80,
+        60,
+        40,
+        40,
+        70,
+        60,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 185,
+        "name": "浸水刃纹",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 720,
+          "name": "泡狐龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 722,
+          "name": "泡狐龙的上等紫毛",
+          "quantity": 5
+        },
+        {
+          "itemId": 723,
+          "name": "泡狐龙的尖爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 726,
+          "name": "泡狐龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 10000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0082_00_0",
+        "name": "泡狐龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "melodyId": 22,
+    "echoWaveId": 4,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 80,
+    "name": "雷鸣音铃之乙鸣",
+    "description": "狐铃【无言亦无声】强化型。从远处传来的优雅铃声，净化御灵，引至天涯。",
+    "modelImageId": 79,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 15,
+    "defense": 0,
+    "element": [
+      {
+        "type": "water",
+        "value": 35,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        80,
+        60,
+        40,
+        40,
+        80,
+        50,
+        0
+      ],
+      "full": [
+        80,
+        60,
+        40,
+        40,
+        80,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 22,
+        "name": "会心击【属性】",
+        "level": 1
+      },
+      {
+        "id": 185,
+        "name": "浸水刃纹",
+        "level": 3
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 724,
+          "name": "泡狐龙的上等锦鳍",
+          "quantity": 4
+        },
+        {
+          "itemId": 727,
+          "name": "上等起泡滑液",
+          "quantity": 4
+        },
+        {
+          "itemId": 728,
+          "name": "泡狐龙的水玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0082_00_0",
+        "name": "泡狐龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 22,
+    "echoWaveId": 4,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 58,
+    "name": "狩猎笛参宿七Ⅰ",
+    "description": "使用千刃龙的利爪制成的狩猎笛。此笛奏出的音色会化为金色利刃，使对手发狂。",
+    "modelImageId": 58,
+    "rarity": 7,
+    "attack": 190,
+    "affinity": 25,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        100,
+        60,
+        70,
+        0,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        100,
+        60,
+        70,
+        50,
+        0
+      ],
+      "handicraftSegments": [
+        0,
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 200,
+        "name": "刃鳞研装",
+        "level": 1
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 555,
+          "name": "千刃龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 550,
+          "name": "千刃龙的刻爪",
+          "quantity": 4
+        },
+        {
+          "itemId": 553,
+          "name": "千刃龙的尖翼爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 551,
+          "name": "千刃龙的枪尾",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0077_00_0",
+        "name": "千刃龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "melodyId": 9,
+    "echoWaveId": 2,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 59,
+    "name": "叛笛参宿七",
+    "description": "吾等革命的意志永垂不朽。狩猎笛参宿七完成强化之时，便是革命的开始。",
+    "modelImageId": 58,
+    "rarity": 8,
+    "attack": 210,
+    "affinity": 25,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        50,
+        70,
+        100,
+        50,
+        60,
+        20,
+        0
+      ],
+      "full": [
+        50,
+        70,
+        100,
+        50,
+        60,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 200,
+        "name": "刃鳞研装",
+        "level": 1
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 552,
+          "name": "千刃龙的伐刀角",
+          "quantity": 3
+        },
+        {
+          "itemId": 549,
+          "name": "千刃龙的飞刃",
+          "quantity": 5
+        },
+        {
+          "itemId": 554,
+          "name": "千刃龙的反逆鳞",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0077_00_0",
+        "name": "千刃龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 9,
+    "echoWaveId": 2,
+    "echoBubbleId": 1
+  },
+  {
+    "id": 83,
+    "name": "海龙角笛Ⅰ",
+    "description": "模仿海龙身躯制成的狩猎笛。响彻四海的雷霆轰鸣和闪电，在大海上掀起风暴。",
+    "modelImageId": 83,
+    "rarity": 7,
+    "attack": 210,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 40,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2
+    ],
+    "sharpness": {
+      "base": [
+        70,
+        50,
+        40,
+        100,
+        40,
+        50,
+        0
+      ],
+      "full": [
+        70,
+        50,
+        40,
+        100,
+        40,
+        100,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 197,
+        "name": "耐性变换【雷】",
+        "level": 1
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      }
+    ],
+    "craftRecipe": {
+      "materials": [
+        {
+          "itemId": 729,
+          "name": "海龙狩猎证 S",
+          "quantity": 2
+        },
+        {
+          "itemId": 731,
+          "name": "海龙的上等皮",
+          "quantity": 5
+        },
+        {
+          "itemId": 735,
+          "name": "海龙的锐爪",
+          "quantity": 3
+        },
+        {
+          "itemId": 734,
+          "name": "海龙的尾巴",
+          "quantity": 1
+        }
+      ],
+      "zenny": 14000
+    },
+    "craftUnlockConditions": {
+      "keyMonster": {
+        "em": "em0046_00_0",
+        "name": "海龙"
+      }
+    },
+    "upgradeUnlockConditions": null,
+    "isFinal": false,
+    "melodyId": 21,
+    "echoWaveId": 5,
+    "echoBubbleId": 5
+  },
+  {
+    "id": 84,
+    "name": "雷笛雷电角",
+    "description": "经过精心强化的海龙角笛，化为了狂暴的海中凶煞的化身。狂野的巨雷响彻寰宇。",
+    "modelImageId": 83,
+    "rarity": 8,
+    "attack": 230,
+    "affinity": 0,
+    "defense": 0,
+    "element": [
+      {
+        "type": "thunder",
+        "value": 45,
+        "hidden": false
+      }
+    ],
+    "slots": [
+      3,
+      2,
+      1
+    ],
+    "sharpness": {
+      "base": [
+        60,
+        40,
+        30,
+        80,
+        60,
+        80,
+        0
+      ],
+      "full": [
+        60,
+        40,
+        30,
+        80,
+        60,
+        130,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [
+      {
+        "id": 197,
+        "name": "耐性变换【雷】",
+        "level": 1
+      },
+      {
+        "id": 81,
+        "name": "击晕术",
+        "level": 2
+      }
+    ],
+    "upgradeRecipe": {
+      "materials": [
+        {
+          "itemId": 661,
+          "name": "历战狩猎之证Ⅲ",
+          "quantity": 5
+        },
+        {
+          "itemId": 733,
+          "name": "海龙的尖角",
+          "quantity": 3
+        },
+        {
+          "itemId": 732,
+          "name": "海龙的背电壳",
+          "quantity": 4
+        },
+        {
+          "itemId": 736,
+          "name": "海龙的苍玉",
+          "quantity": 1
+        }
+      ],
+      "zenny": 20000
+    },
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": {
+      "keyMonster": {
+        "em": "em0046_00_0",
+        "name": "海龙"
+      },
+      "mission": {
+        "id": "011125",
+        "name": "行之所往",
+        "category": "main"
+      }
+    },
+    "isFinal": true,
+    "melodyId": 21,
+    "echoWaveId": 5,
+    "echoBubbleId": 5
+  },
+  {
+    "id": 86,
+    "name": "暗黑舞姬音响",
+    "description": "吞噬隐藏性能的异形之旋律。诉说悲惨结局的终曲未曾来临，笼中之歌永无休止。",
+    "modelImageId": 86,
+    "rarity": 8,
+    "attack": 200,
+    "affinity": -10,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        20,
+        0
+      ],
+      "full": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "echoBubbleId": 6
+  },
+  {
+    "id": 87,
+    "name": "暗黑舞姬音响",
+    "description": "吞噬隐藏性能的异形之旋律。诉说悲惨结局的终曲未曾来临，笼中之歌永无休止。",
+    "modelImageId": 86,
+    "rarity": 8,
+    "attack": 180,
+    "affinity": 15,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        140,
+        40,
+        40,
+        50,
+        70,
+        10,
+        0
+      ],
+      "full": [
+        140,
+        40,
+        40,
+        50,
+        70,
+        60,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "echoBubbleId": 3
+  },
+  {
+    "id": 88,
+    "name": "暗黑舞姬音响",
+    "description": "吞噬隐藏性能的异形之旋律。诉说悲惨结局的终曲未曾来临，笼中之歌永无休止。",
+    "modelImageId": 86,
+    "rarity": 8,
+    "attack": 190,
+    "affinity": 0,
+    "defense": 0,
+    "element": [],
+    "slots": [
+      3,
+      3,
+      3
+    ],
+    "sharpness": {
+      "base": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        20,
+        0
+      ],
+      "full": [
+        140,
+        40,
+        40,
+        80,
+        30,
+        70,
+        0
+      ],
+      "handicraftSegments": [
+        50
+      ]
+    },
+    "skills": [],
+    "craftUnlockConditions": null,
+    "upgradeUnlockConditions": null,
+    "isFinal": true,
+    "echoBubbleId": 5
+  }
+]

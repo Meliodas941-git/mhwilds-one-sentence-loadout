@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- 主题预挂载 -->
+  <script>
+    (function () {
+      var isDark = true;
+      try {
+        var saved = localStorage.getItem('theme-storage');
+        if (saved) isDark = JSON.parse(saved).state.isDarkMode !== false;
+      } catch (e) { /* localStorage 不可用时保持默认暗色 */ }
+
+      var games = ["world","rise","wilds","mh4g"];
+      var seg = location.pathname.split('/')[1];
+
+      var root = document.documentElement;
+      root.classList.add(isDark ? 'dark' : 'light-theme');
+      root.dataset.game = games.indexOf(seg) !== -1 ? seg : "world";
+    })();
+  </script>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-07T4WK2WB5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-07T4WK2WB5');
+  </script>
+
+  <title>猎人工坊 | 怪物猎人数据库</title>
+
+  <link rel="icon" href="/logo.ico" type="image/x-icon">
+
+  <meta name="theme-color" content="#1a1a1a">
+  <meta name="description" content="《怪物猎人》世界·冰原、崛起·曙光、荒野的数据资料站：怪物弱点与生态、武器防具技能、任务与地图数据，附伤害计算器与配装器。">
+
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="猎人工坊">
+
+  <meta property="og:title" content="猎人工坊 | 怪物猎人数据库">
+  <meta property="og:description" content="怪物弱点与生态、武器防具技能、任务与地图数据，附伤害计算器与配装器。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="猎人工坊">
+  <meta property="og:locale" content="zh_CN">
+  <script type="module" crossorigin src="/assets/index-Dk4TJ5xl.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/react-BQ7o4F5D.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BLdHbfdN.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunk-6KYCQHYJ-uXJPrzO6.js">
+  <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-BdpirUaM.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-BJBjebuK.css">
+</head>
+
+<body>
+  <div id="root"></div>
+
+</body>
+
+</html>

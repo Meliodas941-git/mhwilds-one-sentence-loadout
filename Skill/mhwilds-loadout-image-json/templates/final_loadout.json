@@ -1,0 +1,88 @@
+{
+  "format": "wilds-mod-loadout-1",
+  "version": 4,
+  "meta": {
+    "input_level": "L3",
+    "confidence": "high",
+    "ready_to_import": true,
+    "user_confirmed_inference": true,
+    "confirmation_note": "所有推测字段已由用户确认；仍保留 inferred 来源标记。",
+    "confirmed_fields": [],
+    "inferred_fields": [],
+    "missing_fields": [],
+    "warnings": []
+  },
+  "weapon": {
+    "name": null,
+    "id": null,
+    "rarity": null,
+    "slots": [],
+    "decos": [],
+    "source": "image"
+  },
+  "armor": [
+    {
+      "part": "head",
+      "name": null,
+      "id": null,
+      "rarity": null,
+      "upgrade": "max",
+      "slots": [],
+      "decos": [],
+      "source": "image"
+    },
+    {
+      "part": "body",
+      "name": null,
+      "id": null,
+      "rarity": null,
+      "upgrade": "max",
+      "slots": [],
+      "decos": [],
+      "source": "image"
+    },
+    {
+      "part": "arms",
+      "name": null,
+      "id": null,
+      "rarity": null,
+      "upgrade": "max",
+      "slots": [],
+      "decos": [],
+      "source": "image"
+    },
+    {
+      "part": "waist",
+      "name": null,
+      "id": null,
+      "rarity": null,
+      "upgrade": "max",
+      "slots": [],
+      "decos": [],
+      "source": "image"
+    },
+    {
+      "part": "legs",
+      "name": null,
+      "id": null,
+      "rarity": null,
+      "upgrade": "max",
+      "slots": [],
+      "decos": [],
+      "source": "image"
+    }
+  ],
+  "charm": {
+    "name": null,
+    "id": null,
+    "random": null,
+    "custom": false,
+    "charmRank": null,
+    "charmTypeId": null,
+    "skillNames": [],
+    "skills": [],
+    "slotLevels": [],
+    "decos": [],
+    "source": "image"
+  }
+}
