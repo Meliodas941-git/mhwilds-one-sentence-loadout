@@ -1,12 +1,12 @@
 # 联网研究与本地验证边界（测试版）
 
-## 1. Agent 可以先联网，但不能把网页直接当成可导入方案
+## 1. Agent 默认先联网速搜候选，但不能把网页直接当成可导入方案
 
-当用户提出“某属性武器终盘配装”“某武器怎么配”等目标驱动需求时，Agent 可以：
+当用户提出“某属性武器终盘配装”“某武器怎么配”“来两套某武器配装”等需求时：
 
-1. 先检索当前版本的配装思路、武器候选、技能优先级和常见珠子。
-2. 把来源 URL、页面标题、原始说法和技能/武器名称整理到请求的 `research.sources` 与 `research.webClaims`。
-3. 运行 `scripts/build_loadout_search.py`，用本地 mhdatalab 数据核对：
+1. **默认先网页速搜候选（快）**：用 Agent 搜索工具并行发起 2–4 个 query（中文 + 英文/日文），最多 2 轮、只读摘要；凑够用户要求套数（默认 3、最多 5，要 2 套给 2 套）立即停止，直接输出方案名、来源（平台/标题/日期/链接）、武器/属性、套装/护石方向与网页可见核心技能；缺失标“网页未列/待本地补全”，禁止编造。此阶段不运行本地搜索/构建脚本、不导出 JSON。
+2. **用户选定或指定/修改技能后才本地补全**：把选定方向/修改要求、来源 URL、页面标题、原始说法和技能/武器名称整理到请求的 `research.sources` 与 `research.webClaims`。
+3. 运行 `scripts/build_loadout_search.py`（或 `build_loadout_options.py --propose-only`），用本地 mhdatalab 数据核对并补全：
    - 武器类型、属性、稀有度、`isFinal`、面板、孔位、武器技能；
    - 防具名称、部位、技能等级、孔位、防御；
    - 固定护石技能；
@@ -105,11 +105,14 @@ Agent 联网研究巨戟变异/Artian 机械武器时，不要只把“属性增
 - `怪物猎人荒野 双刀 属性会心 龙属性攻击强化`
 - 具体武器名 + `配装` / `build`
 
-检索结果只用于发现候选和技能优先级；最终候选必须由本地搜索器计算，并由用户确认。
+检索结果在默认流程中可直接作为“网页速览候选”输出：用户选定或指定/修改技能后，完整候选必须由本地搜索器补全计算并校验；用户选定某套即视为确认，直接校验并导出到 Mod 读取目录 `reframework\data\WildsLoadouts`，不再二次确认。
 
-## 6. 最新配装 3–5 套多选与确认闸门（test.17）
+## 6. 默认网页速搜候选 + 本地补全、选定即导出（v5.1.0 行为修订，不改版本号）
 
-- 用户说“找最新配装 / 最近热门配装 / 给我 3 套或 5 套选”时，Agent 先检索近期分享：默认最近 30 天；不足 3 套不同流派时放宽到 90 天并注明。必须记录真实 `source.url`、`published`（未知写 `"unknown"`，不得编造）与检索日期 `researchedAt`。
-- 整理成 3–5 套核心装备/技能思路不同的方案，写入 bundle 的 `options`，每套的 `request` 走正常本地搜索流程。分享只作为方向参考：珠子、护石、机械词条必须由本地快照搜索/校验补齐，不得声称逐件复刻或把 `inferred` 模板说成实机鉴定。
-- 用 `scripts/build_loadout_options.py --propose-only` 一次并行生成候选（`options.json` / `options_summary.md` / review JSON）；逐套向用户列出完整生效技能（按技能上限封顶），等待用户调整或明确确认。单套请求也使用 `--min-options 1 --propose-only`。
-- 用户明确选择第 N 套并确认后，才用 `--pack-dir <pack> --select N --confirmed --confirmation-note "<确认内容>" --output <path>` 从 review 导出并复验；未带 `--confirmed` 不得交付最终 JSON。若仍不足要求数量的有效/不重复方案，调整 request 重跑，不展示无效方案。
+- **默认网页速搜候选**：用户只给武器/套数或说“最新/近期/热门配装”时，Agent 并行速搜最近 30 天分享（不足目标套数可放宽 90 天并注明），最多 2 轮只读摘要，凑够即停。直接输出网页速览候选：真实来源（平台/标题/URL/日期，未知写“未知/未提供”，不得编造）、武器/属性、套装/护石与可见核心技能，缺失标“待本地补全”。此阶段不跑本地脚本、不导出 JSON，也不得声称逐件复刻或已通过本地校验。
+  - 候选说明结尾固定口径（中英按提问语言）：
+    - 中文：你选第1套或第2套，或者直接说“第1套加/去掉某技能”“改成其他属性”，我再走本地快照补全生成完整技能表并校验，直接导出 JSON 到 Mod 读取目录 `reframework\data\WildsLoadouts`。
+    - English: Pick option 1 or 2, or say “remove X from option 1” / “change the element”; I’ll complete it with the local snapshot, validate it, and export the JSON directly to the mod read directory `reframework\data\WildsLoadouts`.
+- **用户选定网页候选 = 确认，直接补全并导出**：用户说“要第 N 套/按这套/第一套/option N”后，整理成单套（或多套）bundle，每套带真实 `source` 与 request，用 `scripts/build_loadout_options.py --propose-only`（单套 `--min-options 1`，多套按用户要求套数设置 `--min-options`）完成本地补全与 review，随即用 `--pack-dir <pack> --select N --confirmed --output <Mod读取目录>/<文件名>.json` 从 review 导出并复验（`--confirmed` 表示用户选择即确认，由 Agent 自动传入），不再二次追问确认。分享只作为方向参考：珠子、护石、机械词条由本地快照搜索/校验补齐，`inferred` 模板不得说成实机鉴定。
+- **用户指定/修改技能需求**：直接给技能/属性/护石要求或要求修改某套候选时，用 `build_loadout_options.py --propose-only` 生成并逐套列出完整生效技能与警告，等待用户选择；用户回复“第 N 套/就这套/确认”后，按上一条直接导出并校验到 Mod 读取目录，不再二次确认。
+- **目标目录**：Mod 读取目录 `reframework\data\WildsLoadouts`。当前环境可直接访问用户目录时直接写入；若处于隔离环境，先完成导出校验，再同步/告知最终文件与目标路径。脚本仍保留 `--confirmed` 防误导出闸门，但 Agent 在用户选定/确认后自动传入。若不足要求数量的有效/不重复方案，调整 request 重跑，不展示无效方案。

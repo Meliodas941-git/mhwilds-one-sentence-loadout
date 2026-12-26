@@ -14,6 +14,8 @@
 
 感谢 B站 UP主「微笑の星灵」和猎人工坊 mhdatalab 提供的数据与配装器。完整的数据来源、条款与再分发说明见第 3 节。
 
+`data/display_names_en.json` 的英文显示名称对齐自 **MH Wilds API（https://wilds.mhdb.io，mhdb-wilds-data）** 的英文/简体中文装备与技能数据；该表仅用于界面显示名的英文本地化，不用于数值、规则或校验；机械词条英文使用游戏/社区通用术语。游戏内名称与素材权利归 CAPCOM 所有。
+
 ## 1. 代码原创性
 
 本 Skill 的全部 Python 脚本、JSON 结构、模板与文档均为独立编写，**没有复制或反编译 WildsLoadouts、REFramework 或任何第三方模组的源代码**，也没有把第三方模组的 Lua 文件、`reframework/` 目录或游戏资源打包进本压缩包。

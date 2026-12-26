@@ -49,6 +49,12 @@ from loadout_defaults import (  # noqa: E402
     subweapon_warning,
     with_transcended_slots,
 )
+from display_i18n import (  # noqa: E402
+    english_skill_aliases,
+    is_english,
+    normalize_lang,
+    translate_obj,
+)
 
 DATA_DIR = SCRIPT_DIR.parent / "data"
 PARTS = ["head", "body", "arms", "waist", "legs"]
@@ -173,8 +179,11 @@ def parse_artian_focus(value: Any) -> str | None:
     key = _style_key(value)
     return {
         "attack": "attack", "攻击": "attack", "攻击激化": "attack", "攻击激化类型": "attack",
+        "attackfocus": "attack",
         "affinity": "affinity", "会心": "affinity", "会心激化": "affinity", "会心激化类型": "affinity",
+        "affinityfocus": "affinity",
         "attribute": "attribute", "属性": "attribute", "属性激化": "attribute", "属性激化类型": "attribute",
+        "elementfocus": "attribute", "attributefocus": "attribute",
     }.get(key)
 
 
@@ -381,26 +390,38 @@ def resolve_artian_branch_plan(
     }
 
 WEAPON_TYPE_ALIASES = {
-    "大剑": "gs", "gs": "gs", "greatsword": "gs",
-    "太刀": "ls", "ls": "ls", "longsword": "ls",
+    "大剑": "gs", "gs": "gs", "greatsword": "gs", "great sword": "gs",
+    "太刀": "ls", "ls": "ls", "longsword": "ls", "long sword": "ls",
     "双刀": "db", "双剑": "db", "db": "db", "dual": "db", "dualblades": "db", "dual blades": "db",
     "片手剑": "sns", "片手": "sns", "sns": "sns", "swordandshield": "sns",
+    "sword&shield": "sns", "swordshield": "sns",
     "大锤": "hammer", "锤": "hammer", "hammer": "hammer",
-    "狩猎笛": "hh", "笛子": "hh", "hh": "hh", "huntinghorn": "hh",
+    "狩猎笛": "hh", "笛子": "hh", "hh": "hh", "huntinghorn": "hh", "hunting horn": "hh",
     "长枪": "lance", "lance": "lance",
     "铳枪": "gl", "gl": "gl", "gunlance": "gl",
-    "斩击斧": "sa", "斩斧": "sa", "sa": "sa", "switchaxe": "sa",
-    "盾斧": "cb", "充能斧": "cb", "cb": "cb", "chargeblade": "cb",
-    "操虫棍": "ig", "虫棍": "ig", "ig": "ig", "insectglaive": "ig",
+    "斩击斧": "sa", "斩斧": "sa", "sa": "sa", "switchaxe": "sa", "switch axe": "sa",
+    "盾斧": "cb", "充能斧": "cb", "cb": "cb", "chargeblade": "cb", "charge blade": "cb",
+    "操虫棍": "ig", "虫棍": "ig", "ig": "ig", "insectglaive": "ig", "insect glaive": "ig",
     "弓": "bow", "bow": "bow",
-    "轻弩": "lbg", "lbg": "lbg", "lightbowgun": "lbg",
-    "重弩": "hbg", "hbg": "hbg", "heavybowgun": "hbg",
+    "轻弩": "lbg", "lbg": "lbg", "lightbowgun": "lbg", "light bowgun": "lbg",
+    "重弩": "hbg", "hbg": "hbg", "heavybowgun": "hbg", "heavy bowgun": "hbg",
 }
 WEAPON_LABELS = {
     "gs": "大剑", "ls": "太刀", "db": "双刀", "sns": "片手剑",
     "hammer": "大锤", "hh": "狩猎笛", "lance": "长枪", "gl": "铳枪",
     "sa": "斩击斧", "cb": "盾斧", "ig": "操虫棍", "bow": "弓",
     "lbg": "轻弩", "hbg": "重弩",
+}
+WEAPON_LABELS_EN = {
+    "gs": "Great Sword", "ls": "Long Sword", "db": "Dual Blades", "sns": "Sword & Shield",
+    "hammer": "Hammer", "hh": "Hunting Horn", "lance": "Lance", "gl": "Gunlance",
+    "sa": "Switch Axe", "cb": "Charge Blade", "ig": "Insect Glaive", "bow": "Bow",
+    "lbg": "Light Bowgun", "hbg": "Heavy Bowgun",
+}
+ELEMENT_LABELS_EN = {
+    "fire": "Fire", "water": "Water", "ice": "Ice", "thunder": "Thunder",
+    "dragon": "Dragon", "poison": "Poison", "paralysis": "Paralysis",
+    "sleep": "Sleep", "blast": "Blast",
 }
 
 
@@ -428,11 +449,22 @@ def make_loadout_name(candidate: dict[str, Any], request: dict[str, Any]) -> str
         cleaned = strip_leading_ordinal(explicit)
         if cleaned:
             return cleaned
+    english = is_english(request.get("_displayLanguage") or request.get("language"))
     weapon_type = resolve_weapon_type(request.get("weaponTypeKey") or request.get("weaponType"), {})
-    weapon_label = WEAPON_LABELS.get(weapon_type, "")
     element = request.get("element")
     if isinstance(element, str):
         element = ELEMENT_ALIASES.get(deco_norm(element), element.lower())
+    if english:
+        weapon_label = WEAPON_LABELS_EN.get(weapon_type, "")
+        element_label = f"{ELEMENT_LABELS_EN[element]} " if element in ELEMENT_LABELS_EN else ""
+        stage_label = "Endgame Build" if str(request.get("stage") or "endgame").lower() == "endgame" else "Build"
+        if weapon_label:
+            return f"{element_label}{weapon_label} {stage_label}".strip()
+        weapon_name = str((candidate.get("weapon") or {}).get("name") or "").strip()
+        if weapon_name:
+            return f"{weapon_name} {stage_label}"
+        return "MHWilds Build"
+    weapon_label = WEAPON_LABELS.get(weapon_type, "")
     element_cn = ELEMENT_CHINESE.get(element, "")
     element_label = f"{element_cn}属性" if element_cn else ""
     stage_label = "终盘毕业" if str(request.get("stage") or "endgame").lower() == "endgame" else "配装"
@@ -448,12 +480,19 @@ def load_json(name: str) -> Any:
     return json.loads((DATA_DIR / name).read_text(encoding="utf-8"))
 
 
+@lru_cache(maxsize=8192)
+def _norm_name_text(text: str) -> str:
+    text = text.strip().replace("　", "")
+    text = re.sub(r"\s+", "", text)
+    return text.replace("・", "·").replace("•", "·").replace("【", "[").replace("】", "]")
+
+
 def norm_name(value: Any) -> str:
     if value is None:
         return ""
-    text = str(value).strip().replace("　", "")
-    text = re.sub(r"\s+", "", text)
-    return text.replace("・", "·").replace("•", "·").replace("【", "[").replace("】", "]")
+    if isinstance(value, str):
+        return _norm_name_text(value)
+    return _norm_name_text(str(value))
 
 
 def build_skill_alias(skills: dict[str, dict[str, Any]]) -> dict[str, str]:
@@ -468,6 +507,10 @@ def build_skill_alias(skills: dict[str, dict[str, Any]]) -> dict[str, str]:
         native_id = entry.get("nativeId")
         if isinstance(native_id, int):
             alias[f"#nativeid:{native_id}"] = canonical
+    # English display names are accepted as input aliases too (display layer
+    # never changes the canonical Chinese keys used for search).
+    for en_norm, canonical in english_skill_aliases().items():
+        alias.setdefault(en_norm, canonical)
     return alias
 
 
@@ -504,14 +547,18 @@ def parse_skill_ref(ref: Any, skill_alias: dict[str, str]) -> tuple[str | None, 
 def resolve_weapon_type(value: Any, weapon_types: dict[str, Any]) -> str | None:
     if not value:
         return None
-    key = norm_name(value)
+    raw_key = norm_name(value)
+    key = raw_key.lower()
     if key in weapon_types:
         return key
     for weapon_key, meta in weapon_types.items():
         meta_name = meta.get("name") if isinstance(meta, dict) else meta
-        if norm_name(meta_name) == key:
+        if norm_name(meta_name).lower() == key:
             return weapon_key
-    return WEAPON_TYPE_ALIASES.get(key)
+    for alias_key, weapon_key in WEAPON_TYPE_ALIASES.items():
+        if norm_name(alias_key).lower() == key:
+            return weapon_key
+    return None
 
 
 def weapon_element_entries(weapon: dict[str, Any]) -> list[dict[str, Any]]:
@@ -1880,7 +1927,9 @@ def beam_search(
         initial["score"] += level * (_weight(name) if name in required or name in preferred or name in skill_weights else 0.1)
 
     # 预计算每个部位的候选技能/套装计数，避免在束搜索内层循环重复解析 JSON 字段。
-    profiles_by_part: dict[str, list[tuple[dict[str, Any], tuple[tuple[str, int, int | None, float], ...], list[int], Any, int]]] = {}
+    # 进一步缓存每件装备的固定技能分与套装增量表；内层只评估转移分数，
+    # 不提前为落选的候选复制 skills/series/bonusCounts 字典。
+    base_profiles: dict[str, list[tuple[Any, ...]]] = {}
     for part_name in PARTS:
         profiles = []
         for piece in part_candidates.get(part_name, []):
@@ -1891,14 +1940,23 @@ def beam_search(
             for canonical, level in armor_skill_map(piece, skill_alias).items():
                 weight = _weight(canonical)
                 skill_meta.append((canonical, level, max_levels.get(canonical), weight))
+            skill_meta_tuple = tuple(skill_meta)
+            # capped_ok 通过后每件装备的 effective gain 恒等于 level，因此技能分与当前 state 无关。
+            flat_piece_score = sum(level * weight for _name, level, _cap, weight in skill_meta_tuple)
+            req_adds = (
+                {name: level for name, level, _cap, _w in skill_meta_tuple if name in prune_required}
+                if prune_required else {}
+            )
             profiles.append((
                 piece,
-                tuple(skill_meta),
-                piece_bonus_ids(piece),
+                skill_meta_tuple,
+                tuple(piece_bonus_ids(piece)),
                 series_key,
                 int(piece.get("defenseMax") or 0),
+                flat_piece_score,
+                req_adds,
             ))
-        profiles_by_part[part_name] = profiles
+        base_profiles[part_name] = profiles
 
     # 剩余部位可提供的技能上限只与“部位 + 候选池”有关，与当前 state 无关；
     # 提前按阶段算一次（旧实现每个 state×piece 都遍历剩余候选，12 万级重复计算）。
@@ -1911,7 +1969,7 @@ def beam_search(
             )
         )
 
-    # 套装计分按新增 bonus id 增量计算，避免每次转移重复扫完整 set_rules。
+    # 套装计分按新增 bonus id 增量计算；按 bonus id 预生成 count -> delta 表。
     rules_by_bonus: dict[int, list[dict[str, Any]]] = defaultdict(list)
     for rule in set_rules:
         rules_by_bonus[rule["skillId"]].append(rule)
@@ -1922,91 +1980,172 @@ def beam_search(
             return weight
         return weight * 0.12 * count
 
-    def _set_delta(bonus_ids: list[int], counts: dict[int, int]) -> float:
-        if not bonus_ids or not set_rules:
-            return 0.0
-        delta = 0.0
-        for bonus_id in bonus_ids:
-            before = int(counts.get(bonus_id, 0))
-            after = before + 1
+    delta_tables: dict[int, tuple[float, ...]] = {}
+    for bonus_id in rules_by_bonus:
+        table = []
+        for before in range(12):
+            delta = 0.0
             for rule in rules_by_bonus.get(bonus_id, ()):
-                delta += _rule_score(rule, after) - _rule_score(rule, before)
-        return delta * set_bonus_weight
+                delta += _rule_score(rule, before + 1) - _rule_score(rule, before)
+            table.append(delta * set_bonus_weight)
+        delta_tables[bonus_id] = tuple(table)
 
     states = [initial]
     for part_index, part in enumerate(PARTS):
         future = future_by_stage[part_index]
         future_get = future.get
-        next_states: list[dict[str, Any]] = []
+        stage_profiles = []
+        for base_profile in base_profiles.get(part, []):
+            (
+                piece,
+                skill_meta,
+                bonus_ids,
+                series_key,
+                piece_defense,
+                flat_piece_score,
+                req_adds,
+            ) = base_profile
+            risk_specs = tuple(
+                (canonical, level, cap, future_get(canonical, 0))
+                for canonical, level, cap, _w in skill_meta
+                if cap is not None
+            )
+            delta_specs = tuple(
+                (bonus_id, delta_tables[bonus_id])
+                for bonus_id in bonus_ids
+                if bonus_id in delta_tables
+            )
+            stage_profiles.append((
+                piece,
+                skill_meta,
+                bonus_ids,
+                series_key,
+                piece_defense,
+                flat_piece_score,
+                req_adds,
+                risk_specs,
+                delta_specs,
+            ))
+
+        # 每个 state 的“现有技能在剩余部位潜在溢出”基线只算一次，
+        # 每个候选只按该装备实际改动的 2–4 个技能做增量修正。
+        base_overflow_risks: list[int] = []
         for state in states:
+            state_skills = state["skills"]
+            risk = 0
+            for skill_name, skill_level in state_skills.items():
+                cap = max_levels.get(skill_name)
+                if cap is not None:
+                    overflow = skill_level + future_get(skill_name, 0) - cap
+                    if overflow > 0:
+                        risk += overflow
+            base_overflow_risks.append(risk)
+
+        candidates: list[tuple[float, int, int, float]] = []
+        append_candidate = candidates.append
+        for state_idx, state in enumerate(states):
             current_skills = state["skills"]
-            current_series = state["series"]
+            skills_get = current_skills.get
             current_bonus = state.get("bonusCounts") or {}
+            bonus_get = current_bonus.get
             state_score = state["score"]
-            state_defense = state["defense"]
-            state_pieces = state["pieces"]
-            for piece, skill_meta, bonus_ids, series_key, piece_defense in profiles_by_part.get(part, []):
+            risk_base = base_overflow_risks[state_idx]
+            for piece_idx, profile in enumerate(stage_profiles):
+                (
+                    _piece,
+                    skill_meta,
+                    _bonus_ids,
+                    _series_key,
+                    _piece_defense,
+                    flat_piece_score,
+                    req_adds,
+                    risk_specs,
+                    delta_specs,
+                ) = profile
+
                 capped_ok = True
                 for canonical, level, cap, _weight in skill_meta:
-                    if cap is not None and current_skills.get(canonical, 0) + level > cap:
+                    if cap is not None and skills_get(canonical, 0) + level > cap:
                         capped_ok = False
                         break
                 if not capped_ok:
                     continue
 
-                new_skills = dict(current_skills)
-                for canonical, level, _cap, _weight in skill_meta:
-                    new_skills[canonical] = new_skills.get(canonical, 0) + level
+                if prune_required:
+                    impossible = False
+                    for req_name, target in prune_required.items():
+                        add = req_adds.get(req_name, 0)
+                        if skills_get(req_name, 0) + add + future_get(req_name, 0) < target:
+                            impossible = True
+                            break
+                    if impossible:
+                        continue
 
-                impossible = False
-                for req_name, target in prune_required.items():
-                    if new_skills.get(req_name, 0) + future_get(req_name, 0) < target:
-                        impossible = True
-                        break
-                if impossible:
-                    continue
+                overflow_risk = risk_base
+                for canonical, level, cap, future_level in risk_specs:
+                    before = skills_get(canonical, 0)
+                    old_over = before + future_level - cap
+                    new_over = old_over + level
+                    if new_over > 0:
+                        overflow_risk += new_over - (old_over if old_over > 0 else 0)
 
-                overflow_risk = 0
-                for skill_name, skill_level in new_skills.items():
-                    cap = max_levels.get(skill_name)
-                    if cap is not None:
-                        overflow = skill_level + future_get(skill_name, 0) - cap
-                        if overflow > 0:
-                            overflow_risk += overflow
+                set_delta = 0.0
+                for bonus_id, delta_table in delta_specs:
+                    before = bonus_get(bonus_id, 0)
+                    if before < len(delta_table):
+                        set_delta += delta_table[before]
+                    else:
+                        for rule in rules_by_bonus.get(bonus_id, ()):
+                            set_delta += (
+                                _rule_score(rule, before + 1) - _rule_score(rule, before)
+                            ) * set_bonus_weight
 
-                if series_key is not None:
-                    new_series = dict(current_series)
-                    new_series[series_key] = new_series.get(series_key, 0) + 1
-                else:
-                    new_series = current_series
+                score = state_score + flat_piece_score + set_delta - overflow_risk * 1000
+                append_candidate((score, state_idx, piece_idx, set_delta))
 
-                if bonus_ids:
-                    new_bonus_counts = dict(current_bonus)
-                    for bonus_id in bonus_ids:
-                        new_bonus_counts[bonus_id] = new_bonus_counts.get(bonus_id, 0) + 1
-                else:
-                    new_bonus_counts = current_bonus
-                set_delta = _set_delta(bonus_ids, current_bonus)
-
-                piece_score = 0.0
-                for skill_name, level, cap, weight in skill_meta:
-                    before = current_skills.get(skill_name, 0)
-                    after = before + level
-                    effective = min(after, cap) if cap is not None else after
-                    gained = effective - before
-                    if gained > 0:
-                        piece_score += gained * weight
-
-                next_states.append({
-                    "pieces": {**state_pieces, part: piece.get("id")},
-                    "skills": new_skills,
-                    "series": new_series,
-                    "bonusCounts": new_bonus_counts,
-                    "defense": state_defense + piece_defense,
-                    "setScore": state.get("setScore", 0.0) + set_delta,
-                    "score": state_score + piece_score + set_delta - overflow_risk * 1000,
-                })
-        states = heapq.nlargest(beam_width, next_states, key=lambda s: s["score"])
+        # 先按轻量元组选出 top beam，再只为入选状态物化字典。
+        top = heapq.nlargest(beam_width, candidates, key=lambda item: item[0])
+        next_states: list[dict[str, Any]] = []
+        for score, state_idx, piece_idx, set_delta in top:
+            current = states[state_idx]
+            (
+                piece,
+                skill_meta,
+                bonus_ids,
+                series_key,
+                piece_defense,
+                _flat_piece_score,
+                _req_adds,
+                _risk_specs,
+                _delta_specs,
+            ) = stage_profiles[piece_idx]
+            current_skills = current["skills"]
+            new_skills = dict(current_skills)
+            for canonical, level, _cap, _weight in skill_meta:
+                new_skills[canonical] = new_skills.get(canonical, 0) + level
+            current_series = current["series"]
+            if series_key is not None:
+                new_series = dict(current_series)
+                new_series[series_key] = new_series.get(series_key, 0) + 1
+            else:
+                new_series = current_series
+            current_bonus = current.get("bonusCounts") or {}
+            if bonus_ids:
+                new_bonus_counts = dict(current_bonus)
+                for bonus_id in bonus_ids:
+                    new_bonus_counts[bonus_id] = new_bonus_counts.get(bonus_id, 0) + 1
+            else:
+                new_bonus_counts = current_bonus
+            next_states.append({
+                "pieces": {**current["pieces"], part: piece.get("id")},
+                "skills": new_skills,
+                "series": new_series,
+                "bonusCounts": new_bonus_counts,
+                "defense": current["defense"] + piece_defense,
+                "setScore": current.get("setScore", 0.0) + set_delta,
+                "score": score,
+            })
+        states = next_states
 
     final: list[dict[str, Any]] = []
     for state in states:
@@ -2875,12 +3014,18 @@ def build_skill_breakdown(
     series_skills: dict[str, int],
     skill_alias: dict[str, str],
     max_levels: dict[str, int],
+    armor_skills: dict[str, int] | None = None,
+    charm_skills: dict[str, int] | None = None,
+    weapon_skills: dict[str, int] | None = None,
 ) -> dict[str, Any]:
-    armor_skills: dict[str, int] = {}
-    for piece in armor_parts:
-        add_skill_map(armor_skills, armor_skill_map(piece, skill_alias))
-    charm_skills = charm_skill_map(charm, skill_alias)
-    weapon_skills = weapon_skill_map(weapon, skill_alias)
+    if armor_skills is None:
+        armor_skills = {}
+        for piece in armor_parts:
+            add_skill_map(armor_skills, armor_skill_map(piece, skill_alias))
+    if charm_skills is None:
+        charm_skills = charm_skill_map(charm, skill_alias)
+    if weapon_skills is None:
+        weapon_skills = weapon_skill_map(weapon, skill_alias)
 
     raw: dict[str, int] = {}
     for source in (armor_skills, charm_skills, weapon_skills, series_skills):
@@ -2992,6 +3137,89 @@ def decoration_options_for_gap(
     return result
 
 
+def build_bonus_name_lookup(
+    series_by_id: dict[Any, dict[str, Any]],
+    series_skill_by_id: dict[Any, dict[str, Any]],
+) -> dict[str, int]:
+    """一次性把机械武器 groupSkill/seriesSkill 名称映射到 bonus skillId。"""
+    lookup: dict[str, int] = {}
+    for entry in series_skill_by_id.values():
+        if not isinstance(entry, dict) or entry.get("id") is None or not entry.get("name"):
+            continue
+        key = norm_name(entry.get("name"))
+        if key not in lookup:
+            lookup[key] = int(entry["id"])
+    for series in series_by_id.values():
+        for bonus in (series.get("setBonus"), series.get("groupBonus")):
+            if not isinstance(bonus, dict) or bonus.get("skillId") is None or not bonus.get("skillName"):
+                continue
+            key = norm_name(bonus.get("skillName"))
+            if key not in lookup:
+                lookup[key] = int(bonus["skillId"])
+    return lookup
+
+
+def build_series_activation_cache(
+    bonus_registry: dict[int, dict[str, Any]],
+    series_skill_by_id: dict[Any, dict[str, Any]],
+):
+    """按 (bonusSkillId, count) 缓存套装技能结果，避免每个防具状态重算阈值行。"""
+    cache: dict[tuple[int, int], tuple[tuple[tuple[str, int], ...], tuple[str, ...]]] = {}
+
+    def evaluate(bonus_counts: dict[int, int]) -> tuple[dict[str, int], list[str]]:
+        activated: dict[str, int] = {}
+        warnings: list[str] = []
+        for gid, raw_count in (bonus_counts or {}).items():
+            count = int(raw_count)
+            if not bonus_registry.get(gid):
+                warnings.append(f"SERIES_METADATA_MISSING: bonusSkillId={gid}")
+                continue
+            key = (int(gid), count)
+            cached = cache.get(key)
+            if cached is None:
+                skills, _validation, row_warnings = build_series_context(
+                    {"bonusCounts": {gid: count}},
+                    bonus_registry,
+                    series_skill_by_id,
+                    armor_parts=[],
+                )
+                cached = (tuple(skills.items()), tuple(row_warnings))
+                cache[key] = cached
+            for skill_name, level in cached[0]:
+                activated[skill_name] = activated.get(skill_name, 0) + int(level)
+            warnings.extend(cached[1])
+        return activated, warnings
+
+    return evaluate
+
+
+def slot_level_total(
+    weapon: dict[str, Any] | None,
+    armor_parts: list[dict[str, Any] | None] | None,
+    charm: dict[str, Any] | None,
+) -> int:
+    """只计算孔位等级总和，供排序用；完整 slotLayout 仅在选择后水合。"""
+    total = 0
+    for level in (weapon or {}).get("slots") or []:
+        if isinstance(level, int):
+            total += level
+    for piece in armor_parts or []:
+        if not piece:
+            continue
+        for level in piece.get("slots") or []:
+            if isinstance(level, int):
+                total += level
+    if charm and isinstance(charm.get("slots"), list):
+        for raw in charm.get("slots") or []:
+            if isinstance(raw, dict):
+                level = raw.get("level") if isinstance(raw.get("level"), int) else raw.get("slotLevel")
+            else:
+                level = raw
+            if isinstance(level, int):
+                total += level
+    return total
+
+
 def prepare_state(
     item: dict[str, Any],
     armor_lookup: dict[int, dict[str, Any]],
@@ -3000,25 +3228,47 @@ def prepare_state(
     skill_alias: dict[str, str],
     weapon: dict[str, Any] | None = None,
     bonus_registry: dict[int, dict[str, Any]] | None = None,
+    bonus_id_by_name: dict[str, int] | None = None,
+    artian_contribs: list[dict[str, Any]] | None = None,
+    series_activation_cache=None,
+    build_validation: bool = True,
 ) -> dict[str, Any]:
     state = item["state"]
-    armor_parts = []
-    for part in PARTS:
-        piece_id = state["pieces"].get(part)
-        armor_parts.append(armor_lookup.get(piece_id) if piece_id is not None else None)
-    armor_skills: dict[str, int] = {}
-    for piece in armor_parts:
-        add_skill_map(armor_skills, armor_skill_map(piece, skill_alias))
+    armor_parts = item.get("armorParts")
+    if armor_parts is None:
+        armor_parts = []
+        for part in PARTS:
+            piece_id = state["pieces"].get(part)
+            armor_parts.append(armor_lookup.get(piece_id) if piece_id is not None else None)
+        item["armorParts"] = armor_parts
+
+    armor_skills = item.get("armorSkills")
+    if armor_skills is None:
+        armor_skills = {}
+        for piece in armor_parts:
+            add_skill_map(armor_skills, armor_skill_map(piece, skill_alias))
+        item["armorSkills"] = armor_skills
+
+    charm_skills = item.get("charmSkills")
+    if charm_skills is None:
+        charm_skills = charm_skill_map(item.get("charm"), skill_alias)
+        item["charmSkills"] = charm_skills
 
     # 从零按实际防具件 + 当前武器贡献重算，避免把束搜索的初始机械计数重复累加；
     # 也让同一 armor_pool 评估常规武器时不会误带机械武器的套装件数。
-    bonus_counts: dict[int, int] = {}
-    for piece in armor_parts:
-        if not piece:
-            continue
-        for bonus_id in piece_bonus_ids(piece):
-            bonus_counts[bonus_id] = bonus_counts.get(bonus_id, 0) + 1
-    artian_contribs = artian_set_contributions(weapon or {})
+    base_bonus_counts = item.get("_baseBonusCounts")
+    if base_bonus_counts is None:
+        base_bonus_counts = {}
+        for piece in armor_parts:
+            if not piece:
+                continue
+            for bonus_id in piece_bonus_ids(piece):
+                base_bonus_counts[bonus_id] = base_bonus_counts.get(bonus_id, 0) + 1
+        item["_baseBonusCounts"] = base_bonus_counts
+    bonus_counts = dict(base_bonus_counts)
+
+    if artian_contribs is None:
+        artian_contribs = artian_set_contributions(weapon or {}) if weapon else []
     artian_warnings: list[str] = []
     for contrib in artian_contribs:
         if contrib.get("countingPolicy") not in ("verified", "verified_template"):
@@ -3026,40 +3276,55 @@ def prepare_state(
                 f"ARTIAN_WEAPON_SET_CONTRIBUTION_UNVERIFIED: 机械武器发动技能/套装贡献“{contrib.get('name')}”未计入套装件数；本次只展示，不增加 bonusCounts。"
             )
             continue
-        entry = next(
-            (e for e in series_skill_by_id.values()
-             if isinstance(e, dict) and norm_name(e.get("name")) == norm_name(contrib.get("name"))),
-            None,
-        )
-        if entry is None:
-            # skills.json 的 series 映射可能以套装名为键、值只含 id/thresholds；
-            # armor.json 的 setBonus/groupBonus 是名称到 skillId 的权威派生来源。
+        cname = contrib.get("name")
+        entry_id = None
+        if bonus_id_by_name is not None:
+            entry_id = bonus_id_by_name.get(norm_name(cname))
+        else:
             entry = next(
-                (
-                    {"id": bonus.get("skillId"), "name": bonus.get("skillName")}
-                    for series in series_by_id.values()
-                    for bonus in (series.get("setBonus"), series.get("groupBonus"))
-                    if isinstance(bonus, dict)
-                    and norm_name(bonus.get("skillName")) == norm_name(contrib.get("name"))
-                    and bonus.get("skillId") is not None
-                ),
+                (e for e in series_skill_by_id.values()
+                 if isinstance(e, dict) and norm_name(e.get("name")) == norm_name(cname)),
                 None,
             )
-        if not entry or entry.get("id") is None:
-            artian_warnings.append(f"ARTIAN_SET_SERIES_UNRESOLVED: 机械武器套装“{contrib.get('name')}”无法在本地套装表匹配，未计入件数。")
+            if entry is not None:
+                entry_id = entry.get("id")
+            if entry_id is None:
+                entry = next(
+                    (
+                        {"id": bonus.get("skillId"), "name": bonus.get("skillName")}
+                        for series in series_by_id.values()
+                        for bonus in (series.get("setBonus"), series.get("groupBonus"))
+                        if isinstance(bonus, dict)
+                        and norm_name(bonus.get("skillName")) == norm_name(cname)
+                        and bonus.get("skillId") is not None
+                    ),
+                    None,
+                )
+                if entry is not None:
+                    entry_id = entry.get("id")
+        if entry_id is None:
+            artian_warnings.append(f"ARTIAN_SET_SERIES_UNRESOLVED: 机械武器套装“{cname}”无法在本地套装表匹配，未计入件数。")
             continue
-        bonus_counts[entry["id"]] = bonus_counts.get(entry["id"], 0) + int(contrib.get("pieces") or 1)
+        bonus_counts[int(entry_id)] = bonus_counts.get(int(entry_id), 0) + int(contrib.get("pieces") or 1)
 
-    series_state = dict(state)
-    series_state["bonusCounts"] = bonus_counts
-    series_skills, series_validation, series_warnings = build_series_context(
-        series_state,
-        bonus_registry if bonus_registry is not None else build_bonus_registry(series_by_id),
-        series_skill_by_id,
-        armor_parts,
-    )
+    if series_activation_cache is not None and not build_validation:
+        series_skills, series_warnings = series_activation_cache(bonus_counts)
+        series_validation: dict[str, Any] = {}
+    else:
+        series_state = dict(state)
+        series_state["bonusCounts"] = bonus_counts
+        series_skills, series_validation, series_warnings = build_series_context(
+            series_state,
+            bonus_registry if bonus_registry is not None else build_bonus_registry(series_by_id),
+            series_skill_by_id,
+            armor_parts,
+        )
     item["armorParts"] = armor_parts
     item["armorSkills"] = armor_skills
+    item["charmSkills"] = charm_skills
+    item["armorDefense"] = item.get("armorDefense")
+    if item["armorDefense"] is None:
+        item["armorDefense"] = sum(int(p.get("defenseMax") or 0) for p in armor_parts if p)
     item["bonusCounts"] = bonus_counts
     item["seriesSkills"] = series_skills
     item["seriesValidation"] = series_validation
@@ -3130,6 +3395,29 @@ def build_activated_bonuses_summary(
     return summary
 
 
+def build_weapon_context(
+    weapon: dict[str, Any],
+    element: str | None,
+    required: dict[str, int],
+    preferred: dict[str, int],
+    max_levels: dict[str, int],
+    skill_alias: dict[str, str],
+) -> dict[str, Any]:
+    """同一把武器跨全部防具状态不变的字段只算一次。"""
+    return {
+        "skillMap": weapon_skill_map(weapon, skill_alias),
+        "weaponScore": weapon_score(weapon),
+        "artian": artian_bonus_map(weapon),
+        "artianScoreBreakdown": artian_score(weapon)[1],
+        "artianSetContributions": artian_set_contributions(weapon),
+        "preferredTargets": dynamic_preferred_targets(weapon, required, preferred, max_levels),
+        "elementSkill": (
+            element_skill_name(element, has_innate_value=has_innate_element(weapon, element))
+            if element else None
+        ),
+    }
+
+
 def evaluate_weapon_state(
     weapon: dict[str, Any],
     item: dict[str, Any],
@@ -3143,21 +3431,28 @@ def evaluate_weapon_state(
     skill_weights: dict[str, float] | None = None,
     set_rules: list[dict[str, Any]] | None = None,
     set_bonus_weight: float = 1.0,
+    weapon_context: dict[str, Any] | None = None,
 ) -> dict[str, Any] | None:
     armor_parts = item["armorParts"]
     if any(piece is None for piece in armor_parts):
         return None
 
+    ctx = weapon_context or {}
     breakdown = build_skill_breakdown(
-        weapon, armor_parts, charm, item["seriesSkills"], skill_alias, max_levels
+        weapon, armor_parts, charm, item["seriesSkills"], skill_alias, max_levels,
+        armor_skills=item.get("armorSkills"),
+        charm_skills=item.get("charmSkills"),
+        weapon_skills=ctx.get("skillMap"),
     )
     skills = breakdown["capped"]
     required_gaps = gap_map(skills, required)
-    preferred_targets = dynamic_preferred_targets(weapon, required, preferred, max_levels)
+    preferred_targets = ctx.get("preferredTargets")
+    if preferred_targets is None:
+        preferred_targets = dynamic_preferred_targets(weapon, required, preferred, max_levels)
     preferred_gaps = gap_map(skills, preferred_targets)
-    slot_layout = build_slot_layout(weapon, armor_parts, charm)
-    available_slots = [x["level"] for x in slot_layout]
-    defense = sum(int(p.get("defenseMax") or 0) for p in armor_parts)
+    defense = item.get("armorDefense")
+    if defense is None:
+        defense = sum(int(p.get("defenseMax") or 0) for p in armor_parts)
     actual_set_score = set_policy_score(
         item.get("bonusCounts") or {},
         set_rules or [],
@@ -3170,38 +3465,27 @@ def evaluate_weapon_state(
     ), 4)
     over_cap_entries = breakdown.get("overCap") or []
     over_cap_penalty = overcap_penalty_from_entries(over_cap_entries)
-    weapon_score_value = weapon_score(weapon)
+    weapon_score_value = ctx["weaponScore"] if "weaponScore" in ctx else weapon_score(weapon)
     composite_score = round(
         actual_set_score + weighted_skill_score + weapon_score_value - over_cap_penalty,
         4,
     )
 
-    decoration_options = []
-    for name, level in required_gaps.items():
-        decoration_options.append({
-            "skill": name,
-            "requiredLevel": level,
-            "beads": decoration_options_for_gap(name, level, decoration_by_skill),
-        })
-
-    element_skill = (
-        element_skill_name(element, has_innate_value=has_innate_element(weapon, element))
-        if element else None
-    )
     return {
         "weapon": weapon,
         "state": item["state"],
         "charm": charm,
         "armorParts": armor_parts,
-        "seriesValidation": item["seriesValidation"],
+        "seriesValidation": item.get("seriesValidation") or {},
         "seriesWarnings": item["seriesWarnings"],
         "skillContributions": breakdown,
         "skills": skills,
         "requiredGaps": required_gaps,
         "preferredGaps": preferred_gaps,
         "preferredTargets": preferred_targets,
-        "slotLayout": slot_layout,
-        "availableSlots": available_slots,
+        "slotLayout": [],
+        "availableSlots": [],
+        "availableSlotTotal": slot_level_total(weapon, armor_parts, charm),
         "defenseMax": defense,
         "armorSearchScore": item.get("score", 0.0),
         "setScore": round(actual_set_score, 4),
@@ -3210,15 +3494,63 @@ def evaluate_weapon_state(
         "overCapPenalty": over_cap_penalty,
         "weaponScore": weapon_score_value,
         "compositeScore": composite_score,
-        "artian": artian_bonus_map(weapon),
-        "artianScoreBreakdown": artian_score(weapon)[1],
-        "artianSetContributions": artian_set_contributions(weapon),
+        "artian": ctx["artian"] if "artian" in ctx else artian_bonus_map(weapon),
+        "artianScoreBreakdown": (
+            ctx["artianScoreBreakdown"] if "artianScoreBreakdown" in ctx else artian_score(weapon)[1]
+        ),
+        "artianSetContributions": (
+            ctx["artianSetContributions"] if "artianSetContributions" in ctx else artian_set_contributions(weapon)
+        ),
         "artianVariantId": weapon.get("variantId"),
         "artianAttachedSkillSelection": weapon.get("attachedSkillSelection") or {},
         "bonusCounts": item.get("bonusCounts") or {},
-        "elementSkill": element_skill,
-        "decorationOptions": decoration_options,
+        "elementSkill": (
+            ctx["elementSkill"] if "elementSkill" in ctx
+            else (
+                element_skill_name(element, has_innate_value=has_innate_element(weapon, element))
+                if element else None
+            )
+        ),
+        "decorationOptions": [],
     }
+
+
+def hydrate_compact_for_materialize(
+    compact: dict[str, Any],
+    decoration_by_skill: dict[str, list[dict[str, Any]]],
+    bonus_registry: dict[int, dict[str, Any]],
+    series_skill_by_id: dict[Any, dict[str, Any]],
+    required: dict[str, int],
+    preferred: dict[str, int],
+    max_levels: dict[str, int],
+) -> None:
+    """只对最终入选候选补齐读取完整校验/孔位/珠子枚举信息。"""
+    weapon = compact["weapon"]
+    armor_parts = compact.get("armorParts") or []
+    charm = compact.get("charm")
+    if not compact.get("slotLayout"):
+        slot_layout = build_slot_layout(weapon, armor_parts, charm)
+        compact["slotLayout"] = slot_layout
+        compact["availableSlots"] = [x["level"] for x in slot_layout]
+        compact["availableSlotTotal"] = sum(compact["availableSlots"])
+    if not compact.get("seriesValidation"):
+        _skills, validation, _warnings = build_series_context(
+            {"bonusCounts": compact.get("bonusCounts") or {}},
+            bonus_registry,
+            series_skill_by_id,
+            armor_parts,
+        )
+        compact["seriesValidation"] = validation
+    if not compact.get("preferredTargets"):
+        compact["preferredTargets"] = dynamic_preferred_targets(weapon, required, preferred, max_levels)
+    compact["decorationOptions"] = [
+        {
+            "skill": name,
+            "requiredLevel": level,
+            "beads": decoration_options_for_gap(name, level, decoration_by_skill),
+        }
+        for name, level in (compact.get("requiredGaps") or {}).items()
+    ]
 
 
 def compact_sort_key(c: dict[str, Any]) -> tuple[Any, ...]:
@@ -3231,7 +3563,7 @@ def compact_sort_key(c: dict[str, Any]) -> tuple[Any, ...]:
         -float(c.get("setScore", 0.0)),
         -float(c.get("skillScore", 0.0)),
         -c["defenseMax"],
-        -sum(c["availableSlots"]),
+        -int(c.get("availableSlotTotal", sum(c.get("availableSlots") or []))),
     )
 
 
@@ -3835,8 +4167,13 @@ def build_review_payload(candidate: dict[str, Any], request: dict[str, Any]) -> 
             "confidence": "database_template_with_inferred_rolls" if is_mechanical else "database_candidate_template",
             "ready_to_import": True,
             "user_confirmed_inference": True,
-            "confirmation_note": "按用户请求由内置数据表/巨戟机械理想模板直接生成；无需 REFramework dump。"
-                                 "珠子、固定护石孔位与机械词条属于模板候选，导入前请备份存档并在空槽预览。",
+            "confirmation_note": (
+                "Generated directly from the bundled snapshot / Gogma Artian ideal template; no REFramework dump required. "
+                "Decorations, fixed-charm slots and Artian rolls are template candidates — back up your save and preview in an empty slot before importing."
+                if is_english(request.get("_displayLanguage")) else
+                "按用户请求由内置数据表/巨戟机械理想模板直接生成；无需 REFramework dump。"
+                "珠子、固定护石孔位与机械词条属于模板候选，导入前请备份存档并在空槽预览。"
+            ),
             "inferred_fields": inferred_fields,
             "missing_fields": [],
             "optional_unverified_fields": optional_unverified_fields,
@@ -4399,6 +4736,7 @@ def build_armor_pool_for_config(
     series_by_id: dict[Any, dict[str, Any]],
     series_skill_by_id: dict[Any, dict[str, Any]],
     bonus_registry: dict[int, dict[str, Any]],
+    series_activation_cache=None,
 ) -> list[dict[str, Any]]:
     """用某一分支的护石/权重/套装规则生成独立 armor_pool。"""
     part_candidates = build_part_candidates(
@@ -4418,6 +4756,7 @@ def build_armor_pool_for_config(
                 "score": state.get("score", 0.0),
             })
     armor_pool.sort(key=lambda x: x["score"], reverse=True)
+    charm_keys: dict[int, tuple[Any, ...]] = {}
     seen_states: set[tuple[Any, ...]] = set()
     deduped: list[dict[str, Any]] = []
     for item in armor_pool:
@@ -4425,12 +4764,18 @@ def build_armor_pool_for_config(
         charm_obj = item.get("charm")
         charm_key = None
         if charm_obj:
-            charm_key = (
-                charm_obj.get("id"),
-                tuple(sorted(charm_skill_map(charm_obj, skill_alias).items())),
-                tuple((s.get("slotType"), s.get("level")) for s in (charm_obj.get("slots") or []) if isinstance(s, dict)),
-            )
-        key = (tuple(sorted(state["pieces"].items())), charm_key)
+            charm_cache_key = id(charm_obj)
+            charm_key = charm_keys.get(charm_cache_key)
+            if charm_key is None:
+                charm_key = (
+                    charm_obj.get("id"),
+                    tuple(sorted(charm_skill_map(charm_obj, skill_alias).items())),
+                    tuple((s.get("slotType"), s.get("level")) for s in (charm_obj.get("slots") or []) if isinstance(s, dict)),
+                )
+                charm_keys[charm_cache_key] = charm_key
+        state_pieces = state["pieces"]
+        pieces_key = tuple(state_pieces.get(part) for part in PARTS)
+        key = (pieces_key, charm_key)
         if key in seen_states:
             continue
         seen_states.add(key)
@@ -4441,6 +4786,8 @@ def build_armor_pool_for_config(
         prepare_state(
             item, armor_lookup, series_by_id, series_skill_by_id, skill_alias,
             bonus_registry=bonus_registry,
+            series_activation_cache=series_activation_cache,
+            build_validation=series_activation_cache is None,
         )
     return deduped
 
@@ -4451,9 +4798,16 @@ def main() -> int:
     parser.add_argument("--output", help="output JSON path; default prints to stdout")
     parser.add_argument("--max-candidates", type=int, default=None)
     parser.add_argument("--export-review-dir", help="write per-candidate review JSON files")
+    parser.add_argument("--review-limit", type=int, default=0, help="only write the first N review files (0 = all)")
+    parser.add_argument("--lang", choices=["zh", "en"], default=None,
+                        help="display language for search/review output (default: request.language or zh)")
     args = parser.parse_args()
 
     request = json.loads(Path(args.request).read_text(encoding="utf-8"))
+    display_lang = normalize_lang(
+        args.lang if args.lang is not None else (request.get("language") or request.get("displayLanguage") or "zh")
+    )
+    request["_displayLanguage"] = display_lang
     warnings: list[str] = []
 
     weapons_doc = load_json("weapons.json")
@@ -4471,6 +4825,8 @@ def main() -> int:
         entry.get("id"): entry for entry in series_skills.values() if entry.get("id") is not None
     }
     bonus_registry = build_bonus_registry(series_by_id)
+    bonus_id_by_name = build_bonus_name_lookup(series_by_id, series_skill_by_id)
+    series_activation_cache = build_series_activation_cache(bonus_registry, series_skill_by_id)
     max_levels = {name: int(entry.get("maxLevel") or 0) for name, entry in skills.items()}
     skill_alias = build_skill_alias(skills)
 
@@ -5175,6 +5531,7 @@ def main() -> int:
         series_by_id,
         series_skill_by_id,
         bonus_registry,
+        series_activation_cache=series_activation_cache,
     )
     if _timing: print(f"[timing] beam+dedupe {len(armor_pool)} states: {time.perf_counter()-_t0:.2f}s", file=sys.stderr)
     _t1 = time.perf_counter()
@@ -5186,12 +5543,16 @@ def main() -> int:
     conventional_weapons = [w for w in selected_weapons if not artian_set_contributions(w)]
     artian_weapons = [w for w in selected_weapons if artian_set_contributions(w)]
     for weapon in conventional_weapons:
+        weapon_ctx = build_weapon_context(
+            weapon, element, required, preferred, max_levels, skill_alias,
+        )
         for item in armor_pool:
             compact = evaluate_weapon_state(
                 weapon, item, item["charm"], required, preferred, max_levels,
                 element, decoration_by_skill, skill_alias,
                 skill_weights=skill_weights, set_rules=set_rules,
                 set_bonus_weight=set_bonus_weight,
+                weapon_context=weapon_ctx,
             )
             if compact:
                 compact_by_weapon[weapon.get("id")].append(compact)
@@ -5230,6 +5591,7 @@ def main() -> int:
                     series_by_id,
                     series_skill_by_id,
                     bonus_registry,
+                    series_activation_cache=series_activation_cache,
                 )
                 if _timing:
                     print(
@@ -5244,10 +5606,18 @@ def main() -> int:
                 file=sys.stderr,
             )
         for weapon in weapons_in_branch:
+            weapon_ctx = build_weapon_context(
+                weapon, element, config["required"], config["preferred"], max_levels, skill_alias,
+            )
+            artian_contribs = weapon_ctx["artianSetContributions"]
             for item in pool:
                 prepared_item = prepare_state(
                     item, armor_lookup, series_by_id, series_skill_by_id, skill_alias, weapon,
                     bonus_registry=bonus_registry,
+                    bonus_id_by_name=bonus_id_by_name,
+                    artian_contribs=artian_contribs,
+                    series_activation_cache=series_activation_cache,
+                    build_validation=False,
                 )
                 compact = evaluate_weapon_state(
                     weapon, prepared_item, prepared_item["charm"], config["required"],
@@ -5255,6 +5625,7 @@ def main() -> int:
                     element, decoration_by_skill, skill_alias,
                     skill_weights=config["skill_weights"], set_rules=config["set_rules"],
                     set_bonus_weight=set_bonus_weight,
+                    weapon_context=weapon_ctx,
                 )
                 if compact:
                     compact["_branchName"] = weapon_branch
@@ -5343,6 +5714,10 @@ def main() -> int:
     for index, compact in enumerate(selected_compact, 1):
         compact_branch = compact.get("_branchName") or branch_name
         config = branch_configs.get(compact_branch) or base_config
+        hydrate_compact_for_materialize(
+            compact, decoration_by_skill, bonus_registry, series_skill_by_id,
+            config["required"], config["preferred"], max_levels,
+        )
         candidate = materialize_candidate(
             compact, index, config["required"], config["preferred"], max_levels, decorations,
             slot_options_cache, enumerate_decorations, max_decoration_plans,
@@ -5682,6 +6057,8 @@ def main() -> int:
             "isFinal": weapon_node.get("isFinal"),
         })
 
+    if display_lang == "en":
+        result = translate_obj(result, "en")
     text = json.dumps(result, ensure_ascii=False, indent=2)
     if args.output:
         output_path = Path(args.output)
@@ -5694,14 +6071,18 @@ def main() -> int:
     if args.export_review_dir:
         review_dir = Path(args.export_review_dir)
         review_dir.mkdir(parents=True, exist_ok=True)
-        for candidate in candidates:
+        review_candidates = candidates[: args.review_limit] if args.review_limit and args.review_limit > 0 else candidates
+        for candidate in review_candidates:
             weapon_id = candidate.get("weapon", {}).get("id")
             path = review_dir / f"review_{candidate['rank']:02d}_{weapon_id}.json"
+            review_payload = build_review_payload(candidate, request)
+            if display_lang == "en":
+                review_payload = translate_obj(review_payload, "en")
             path.write_text(
-                json.dumps(build_review_payload(candidate, request), ensure_ascii=False, indent=2) + "\n",
+                json.dumps(review_payload, ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8",
             )
-        print(f"wrote {len(candidates)} review files to {review_dir}")
+        print(f"wrote {len(review_candidates)} review files to {review_dir}")
     return 0
 
 

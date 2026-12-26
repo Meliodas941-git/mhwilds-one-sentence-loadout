@@ -23,6 +23,7 @@ from pathlib import Path
 
 from loadout_defaults import weapons_conflict
 from native_ids import SCHEMA as NATIVE_ID_SCHEMA, load_indexes as load_native_indexes, norm as native_norm
+from display_i18n import canonicalize_obj
 
 REQUIRED_TOP_LEVEL = {"format", "version", "meta"}
 VALID_SOURCES = {
@@ -1189,6 +1190,9 @@ def validate_native_ids(payload: dict, errors: list[dict]) -> None:
                     add_error(errors, "DECO_ASSIGNMENT_ID_MISMATCH", f"decoration_assignments[{i}].assignments[{j}] 的 id/nativeId 不一致。")
 
 def validate_payload(payload: dict, db: dict | None = None, load_db: bool = True) -> tuple[list[dict], list[dict]]:
+    # Validation always runs against canonical zh-CN keys.  English display
+    # payloads are mapped back on a copy; native IDs and structure stay intact.
+    payload = canonicalize_obj(payload)
     errors: list[dict] = []
     warnings: list[dict] = []
     inferred_paths: list[str] = []

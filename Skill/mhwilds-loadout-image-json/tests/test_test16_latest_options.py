@@ -237,6 +237,34 @@ class LatestOptionsTests(unittest.TestCase):
             self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
             self.assertTrue(exported.exists())
 
+    def test_summary_selection_copy_is_bilingual_and_targets_mod_directory(self):
+        base_option = {
+            "index": 1,
+            "name": "测试方案",
+            "source": {"platform": "示例平台"},
+            "skillText": "连击5",
+            "awaitingConfirmation": True,
+        }
+        zh_pack = {
+            "language": "zh",
+            "confirmationRequired": True,
+            "options": [base_option],
+        }
+        zh_text = options_mod.render_summary_markdown(zh_pack)
+        self.assertIn(r"reframework\data\WildsLoadouts", zh_text)
+        self.assertIn("不再二次确认", zh_text)
+        self.assertNotIn("确认后回复", zh_text)
+
+        en_pack = {
+            "language": "en",
+            "confirmationRequired": True,
+            "options": [{**base_option, "name": "Test Build", "skillText": "Burst Lv. 5"}],
+        }
+        en_text = options_mod.render_summary_markdown(en_pack)
+        self.assertIn(r"reframework\data\WildsLoadouts", en_text)
+        self.assertIn("without asking for a second confirmation", en_text)
+        self.assertIn("mod read directory", en_text)
+
     def test_duplicate_core_gear_is_removed_and_pack_not_ok(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

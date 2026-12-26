@@ -18,12 +18,21 @@ confirms inferred fields and has no blocking missing fields or error warnings.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
 from pathlib import Path
 from typing import Any
 from native_ids import enrich_loadout
+from display_i18n import (
+    canonicalize_obj,
+    detect_obj_language,
+    is_english,
+    normalize_lang,
+    translate_obj,
+    weapon_en,
+)
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 PARTS = ["head", "body", "arms", "waist", "legs"]
@@ -51,11 +60,21 @@ def strip_leading_ordinal(value: object) -> str:
     return cleaned.strip() or text
 
 
-def resolve_loadout_name(review: dict) -> str:
+def resolve_loadout_name(review: dict, lang: str = "zh") -> str:
     raw = review.get("name") or review.get("loadoutName") or review.get("title")
     if raw:
-        return strip_leading_ordinal(raw) or "MHWilds配装"
-    weapon_name = str((review.get("weapon") or {}).get("name") or "").strip()
+        return strip_leading_ordinal(raw) or ("MHWilds Build" if is_english(lang) else "MHWilds配装")
+    weapon = review.get("weapon") or {}
+    weapon_name = str(weapon.get("name") or "").strip()
+    if is_english(lang):
+        en_name = weapon_en(
+            weapon_name,
+            weapon_type_key=weapon.get("weaponTypeKey"),
+            weapon_type_id=weapon.get("weaponTypeId"),
+            weapon_id=weapon.get("id"),
+            native_raw_id=weapon.get("nativeRawId"),
+        )
+        return f"{en_name} Build" if en_name else "MHWilds Build"
     if weapon_name:
         return f"{weapon_name}配装"
     return "MHWilds配装"
@@ -270,12 +289,19 @@ def build_charm(review_charm: dict[str, Any]) -> dict[str, Any]:
 
 
 def main() -> int:
-    if len(sys.argv) != 3:
-        print(__doc__)
-        return 2
-    input_path = Path(sys.argv[1])
-    output_path = Path(sys.argv[2])
-    review = json.loads(input_path.read_text(encoding="utf-8"))
+    parser = argparse.ArgumentParser(description="Build a WildsLoadoutsManager loadout JSON from a review file.")
+    parser.add_argument("input", help="review JSON path")
+    parser.add_argument("output", help="output loadout JSON path")
+    parser.add_argument("--lang", choices=["auto", "zh", "en"], default="auto",
+                        help="display language for names in the exported JSON (default: auto-detect from review)")
+    args = parser.parse_args()
+    input_path = Path(args.input)
+    output_path = Path(args.output)
+    raw_review = json.loads(input_path.read_text(encoding="utf-8"))
+    display_lang = (
+        detect_obj_language(raw_review) if args.lang == "auto" else normalize_lang(args.lang)
+    )
+    review = canonicalize_obj(raw_review)
 
     mechanical_doc = load_json("artian_mechanical_bases.json", {}) or {}
     type_ids = {k: int(v) for k, v in (mechanical_doc.get("weaponTypeIds") or {}).items()}
@@ -397,7 +423,7 @@ def main() -> int:
     output: dict[str, Any] = {
         "format": "wilds-mod-loadout-1",
         "version": 4,
-        "name": resolve_loadout_name(review),
+        "name": resolve_loadout_name(review, display_lang),
         "meta": {
             "input_level": meta.get("input_level", "L0"),
             "confidence": meta.get("confidence", "unknown"),
@@ -433,6 +459,8 @@ def main() -> int:
         output["searchContext"] = review["searchContext"]
 
     enrich_loadout(output)
+    if is_english(display_lang):
+        output = translate_obj(output, "en")
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"wrote {output_path}; ready_to_import={ready}")

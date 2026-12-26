@@ -14,10 +14,13 @@
 
 ## 简介
 
-- **先确认、后导出（v5.0.0）**：无论“生成太刀配装”“来个双刀配装”还是“给我 3–5 套”，都先展示候选技能、装备/护石方向和来源；用户可调整，明确确认或指定第 N 套后才导出 JSON。多套请求可一次预生成候选以便秒选，单套请求也使用同一确认闸门。
+- **默认先网上速搜候选（v5.1.0 行为修订，不改版本号）**：用户只说武器类型/套数（如“来两套盾斧配装”）或说“最新/近期/热门配装”时，Agent 先用搜索工具并行速搜最近 30 天分享，直接输出网页速览候选（方案名、来源、武器/属性、套装/技能方向）；网页阶段不跑本地脚本、不导出 JSON，只读摘要、最多 2 轮，凑够候选立即停。候选项结尾中英统一为“选第 N 套/按这套，或说明要改的技能 → 本地快照补全、校验并直接导出 JSON 到 Mod 读取目录 `reframework\data\WildsLoadouts`”。
+- **选定即导出（v5.1.0 体验修订）**：用户从网页候选或本地候选中选定第 N 套（“要第1套/按这套/option 1”）即视为确认；Agent 直接本地补全、校验并导出到 Mod 读取目录 `reframework\data\WildsLoadouts`，不再二次询问确认。用户提出具体技能/修改要求的首次本地补全会先展示完整候选，收到选择后直接导出。
+- **首次先候选（v5.0.0 保留）**：无论“生成太刀配装”“来个双刀配装”还是“给我 3–5 套”，第一次回复都不直接交付最终 JSON；只给武器/套数时默认先网页速搜输出候选（见上条），用户选定或指定/修改技能后才本地补全。
 - **原生 ID、多语言无关（v5.1.0）**：导出 JSON 自动带 `nativeIdSchema: "mhwilds-native-id-1"`。Mod 按游戏原生枚举 ID 绑定武器（`weaponTypeId+nativeId`）、防具（`nativeSeriesId+nativePartId`）、固定护石（`nativeTypeId+nativeLevel`）、随机护石（`skillRefs`）、珠子（`decoIds`）和机械词条（`performanceType/elementKey/artianSkillType/groupSkillId/seriesSkillId/productionIds/reinforcementIds`）；中文、英文或其他语言客户端都不再用本地化名称做匹配键。旧 v5.0.0 名称型 JSON 保留兼容回退。搜索请求也支持 `weaponTypeId` 与 `requiredSkills` 的 `{nativeId, level}`/裸整数 ID。
+- **英文提问全英文显示（v5.1.0）**：英文请求（bundle/request 写 `"language": "en"` 或命令加 `--lang en`）的候选汇总、review 和导出 JSON 中，武器/防具/护石/珠子/技能/套装技能/机械词条显示名全部英文；请求里可直接用 `Long Sword`、`Dual Blades`、`Weakness Exploit`、`Critical Boost` 等英文名。中文请求默认中文，内部仍用中文规范键与原生 ID 搜索/校验/写入；`validate_loadout.py` 同时接受中英文显示名。英文候选说明同样写明选定后直接校验并导出到 `reframework\data\WildsLoadouts`。
 - **终盘默认机械毕业**：说“太刀终盘毕业 / 龙属性双刀终盘 / 带弱特3超心3的毕业装”，默认优先生成**巨戟机械武器理想模板**（14 类真实基底名 + `weaponTypeId` + 3×3 孔位 + mod v4.7 `artian` 字段），常规固定武器作为对照。
-- **确认后导出 JSON**：本地只读搜索 → 候选 review/技能摘要 → 用户确认 → 导出 `wilds-mod-loadout-1` → 校验通过后交付；**不要求、不触发 REFramework dump**。默认 `searchMode="fast"`，终盘机械搜索为秒级（单分支默认 4 个变体约 4–5 秒；双分支最多 8 个变体）；`searchMode="thorough"` 可恢复完整候选宽度。
+- **选择后直接导出 JSON**：本地只读搜索 → 候选 review/技能摘要 → 用户选定/确认 → 导出 `wilds-mod-loadout-1` 到 Mod 读取目录 `reframework\data\WildsLoadouts` → 校验通过后交付；**不要求、不触发 REFramework dump**。默认 `searchMode="fast"`，终盘机械搜索为秒级（单分支默认 4 个变体约 4–5 秒；双分支最多 8 个变体）；`searchMode="thorough"` 可恢复完整候选宽度。
 - **可指定技能**：`requiredSkills` 硬需求、`preferredSkills` 偏好、`forbiddenSkills` 排除；也可显式指定机械词条、护石路线与套装权重。未指定时自动套用 14 类武器启发式策略。
 - **权重不是官方唯一答案，可自行改进**：`data/skill_policies.json` 与 `data/playstyle_jewel_priority.json` 中的技能顺序、权重、套装偏好和冲突/绑定规则都是可编辑启发式。使用者或 Agent 可按自己的打法、怪物和舒适度直接改权重表，再跑 `tests/` 回归；单次请求优先用请求字段覆盖，长期规则再改数据表。
 - **技能相性与太刀基础（test.15）**：`skillRules` 声明「巧击 ↔ 怨恨」互斥（默认保留怨恨并排除巧击），「怨恨 → 逆袭」作为绑定偏好；太刀物理/属性策略把**纳刀术 3**设为必出；双刀、操虫棍、弓把**体术/跑者**放在低优先级舒适偏好，输出技能满足后优先用于舒适余孔；这些武器不再用纳刀术作舒适填充。
@@ -39,8 +42,9 @@
 - 数据来源：**B站 UP主「微笑の星灵」** 维护的猎人工坊 **mhdatalab**。
   - mhdatalab 配装器：https://mhdatalab.com/wilds/set-builder
   - 数据基址：https://mhdatalab.com/db/wilds/
+- **英文显示名**：`data/display_names_en.json` 对齐自 **MH Wilds API（https://wilds.mhdb.io，mhdb-wilds-data）** 的中英文装备/技能名；仅用于显示，不改变数值快照、规则或校验；机械词条英文采用游戏/社区通用术语。
 - **配装校验不依赖某个网页，也不联网**：由 Skill 内自带的本地脚本 `scripts/validate_loadout.py` 对照随 Skill 打包在 `data/` 里的本地快照数据做离线校验。
-- 生成、导出与校验流程均不自动联网；只有用户主动运行 `scripts/fetch_mhdatalab_data.py` 刷新快照时才会联网。
+- Skill 的本地脚本不自动联网：默认网页候选由 Agent 的搜索工具完成（只读公开摘要）；本地搜索、导出与校验脚本不联网，只有用户主动运行 `scripts/fetch_mhdatalab_data.py` 刷新快照时才会联网。
 - 感谢 B站 UP主「微笑の星灵」和猎人工坊 mhdatalab；完整声明、条款与再分发说明见 `NOTICE.md`。
 
 ## 安装（通用 Agent Skill）
@@ -63,14 +67,14 @@
 python scripts/build_loadout_search.py examples/request_endgame_ls_mechanical.json \
   --output out/search.json --export-review-dir out/review
 
-# 2. 向用户展示技能/装备方向；用户明确确认后，从 rank 1 review 导出
+# 2. 向用户展示技能/装备方向；用户选定候选或明确确认后，从 rank 1 review 导出到 Mod 读取目录
 python scripts/build_loadout_json.py out/review/review_01_91.json out/01_太刀终盘毕业.json
 
 # 3. 校验（ok=true 且 errors=[] 才交付）
 python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 ```
 
-多套候选请优先使用 `build_loadout_options.py --propose-only`；未确认时不要执行最终导出。
+默认先由 Agent 网页速搜输出候选；用户选定某套即视为确认，直接本地补全、校验并导出到 Mod 读取目录 `reframework\data\WildsLoadouts`；用户指定/修改技能时才先用 `build_loadout_options.py --propose-only` 做本地补全（单套加 `--min-options 1`），展示完整候选，收到用户选择后再直接导出。候选阶段未选定/确认时不要执行最终导出。
 
 请求示例：
 
@@ -94,13 +98,17 @@ python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 
 默认快速档无需配置；想更全的备选可写 `{"searchMode": "thorough"}`（恢复 `maxCharms=24 / beamWidth=1200 / maxArmorStates=3000 / maxCandidates=12`），或进一步调小单项：`{"beamWidth": 150, "topPiecesPerPart": 8, "maxArmorStates": 200, "maxCharms": 3, "maxDecorationPlans": 1}`。
 
-### 最新配装 3–5 套多选与确认闸门（v5.0.0）
+### 默认网页速搜候选 + 本地补全、选定即导出（v5.1.0 行为修订，不改版本号）
 
-1. Agent 先用搜索工具找近期配装分享，整理成 3–5 套核心装备/技能思路不同的 bundle（每套可带 `source.platform/title/url/published` 与标准 `request`）。单套请求写 1 个 option，并在构建时加 `--min-options 1`：
+0. **默认先网页速搜候选（快）**：用户只给武器/套数或说“最新/近期/热门配装”时，Agent 并行发起 2–4 个搜索 query（中文 + 英文/日文），最多 2 轮、只读摘要，凑够目标套数（用户要 2 套给 2 套，未指定默认 3 套，最多 5 套）立即停；直接输出方案名、来源（平台/标题/日期/链接）、武器/属性、套装/护石与核心技能方向，缺失标“网页未列/待本地补全”。此阶段**不运行本地脚本、不导出 JSON**，不得编造日期、技能或珠子。未搜到可靠分享时说明情况，用户同意后再本地生成并标 `source: 本地生成`。
+   - 候选说明结尾用固定口径（中英按提问语言）：
+     - 中文：**你选第1套或第2套，或者直接说“第1套加/去掉某技能”“改成其他属性”，我再走本地快照补全生成完整技能表并校验，直接导出 JSON 到 Mod 读取目录 `reframework\data\WildsLoadouts`。**
+     - English: **Pick option 1 or 2, or say “remove X from option 1” / “change the element”; I’ll complete it with the local snapshot, validate it, and export the JSON directly to the mod read directory `reframework\data\WildsLoadouts`.**（选项数量按实际候选调整）
+1. **用户选定网页候选 = 确认，直接补全并导出；指定/修改技能才先本地展示**：把选定方向或修改后的技能要求整理成 bundle（每套可带 `source.platform/title/url/published` 与标准 `request`；参考网页来源原样保留，`note` 写“参考近期分享思路，本地快照补全/校验”）。单套请求写 1 个 option，并在构建时加 `--min-options 1`：
 
 ```json
 {
-  "query": "双刀最新配装",
+  "query": "双刀两套近期配装",
   "researchedAt": "2026-12-26",
   "searchWindowDays": 30,
   "options": [
@@ -111,12 +119,11 @@ python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 }
 ```
 
-2. 一次并行生成候选，但不导出最终 JSON：
+2. 本地补全阶段一次并行生成候选，但不导出最终 JSON（默认按方案数并行，最多 5 个 worker，一般无需手动 `--jobs`；多套按用户要求 2–5 套设置 `--min-options`）：
 
 ```bash
 python scripts/build_loadout_options.py latest_bundle.json \
   --output-dir out/latest_pack \
-  --jobs 3 \
   --propose-only
 ```
 
@@ -125,24 +132,23 @@ python scripts/build_loadout_options.py latest_bundle.json \
 ```bash
 python scripts/build_loadout_options.py single_bundle.json \
   --output-dir out/single_pack \
-  --jobs 1 \
   --min-options 1 \
   --propose-only
 ```
 
-产物：`out/latest_pack/options.json`（机读汇总，含 `confirmationRequired`、`status=proposed`、`awaitingConfirmation`）、`options_summary.md`（每套编号 + 完整生效技能列表）、`review/...json`。候选阶段不会生成最终导入 JSON。`ok: true` 且达到要求套数才可展示；重复核心装备会报 `DUPLICATE_OPTION_REMOVED`，不足套数需调整 request 重跑。
+产物：`out/latest_pack/options.json`（机读汇总，含 `confirmationRequired`、`status=proposed`、`awaitingConfirmation`）、`options_summary.md`（每套编号 + 完整生效技能列表 + “选定即直接导出”说明）、`review/...json`。候选阶段不会生成最终导入 JSON。`ok: true` 且达到要求套数才可展示；重复核心装备会报 `DUPLICATE_OPTION_REMOVED`，不足套数需调整 request 重跑。若是用户已选定网页候选后生成，随即进入下一步直接导出；若是用户刚提出技能修改后的首次本地补全，则先展示完整候选，等用户选第 N 套/确认后再导出。
 
-3. 用户明确确认“第 2 套 / 就这套 / 生成 JSON”后，才从 review 导出并复验：
+3. 用户选定/确认第 N 套后，直接导出并复验到 Mod 读取目录（`--confirmed` 表示“用户选择即确认”，由 Agent 自动传入，不再追问第二次确认）：
 
 ```bash
 python scripts/build_loadout_options.py --pack-dir out/latest_pack \
   --select 2 \
   --confirmed \
-  --confirmation-note "用户已确认第2套技能与装备方向" \
-  --output out/02_龙属性双刀.json
+  --confirmation-note "用户选择第2套，直接导出" \
+  --output "<游戏/Mod根目录>/reframework/data/WildsLoadouts/02_龙属性双刀.json"
 ```
 
-未带 `--confirmed` 时，脚本会拒绝导出。确认后会回写 `options.json` 的 `confirmed/status/json/sha256`，并从 review 生成最终 JSON；不会重新运行搜索。技能列表已按 `maxLevel` 封顶为实际生效等级；护石、机械附加技能与复原词条仍是模板候选，导入前请自行备份存档并在空槽预览。
+未带 `--confirmed` 时脚本仍会拒绝直接导出，用于保护候选阶段；用户选择后 Agent 自动带该参数。导出后会回写 `options.json` 的 `confirmed/status/json/sha256`，并从 review 生成最终 JSON；不会重新运行搜索。技能列表已按 `maxLevel` 封顶为实际生效等级；护石、机械附加技能与复原词条仍是模板候选，导入前请自行备份存档并在空槽预览。
 
 ### 常用开关
 
@@ -245,13 +251,13 @@ python scripts/build_loadout_options.py --pack-dir out/latest_pack \
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-当前 139 项测试（含原生 ID 映射/导出填充/校验、`weaponTypeId` 与 `requiredSkills` 原生 ID 搜索、英文界面 Lua mock 回归，以及 14 类武器默认机械基底名称/ID、review→mod 导出→校验、`artian` 字段与对齐 `decos` 校验、复原词条 EX/分类数量上限与游戏内等级白名单、R8 技能池/槽位校验、余孔打法补珠、`set_bonus_weight` 与生产护石兜底、动态附加技能/玩法分支/剪枝/溢出罚分/双分支独立搜索端到端、限界突破孔位派生、默认副武器与主副同名冲突替换、不同属性同类型副武器及属性武器珠、防具珠剔除、`subWeapon` 导出与校验、巧击/怨恨互斥、怨恨绑定逆袭、太刀纳刀术 3 基线必出、双刀/操虫棍/弓体术与跑者舒适偏好、权重与技能自定义说明、最新配装 3–5 套多选 bundle 校验、完整技能列表封顶、重复核心装备去重、`--select N` 预生成 JSON 秒级导出与非法套数拦截，以及 v5.0.0 单套/多套确认闸门、`--propose-only` 不交付 JSON、未确认拒绝导出、确认后回写状态与 SHA256）。
+当前 146 项测试（含中英双语“选定即导出到 Mod 读取目录”候选说明、英文显示层名称覆盖/中英往返/英文技能与武器别名/英文导出+校验，以及原生 ID 映射/导出填充/校验、`weaponTypeId` 与 `requiredSkills` 原生 ID 搜索、英文界面 Lua mock 回归，以及 14 类武器默认机械基底名称/ID、review→mod 导出→校验、`artian` 字段与对齐 `decos` 校验、复原词条 EX/分类数量上限与游戏内等级白名单、R8 技能池/槽位校验、余孔打法补珠、`set_bonus_weight` 与生产护石兜底、动态附加技能/玩法分支/剪枝/溢出罚分/双分支独立搜索端到端、限界突破孔位派生、默认副武器与主副同名冲突替换、不同属性同类型副武器及属性武器珠、防具珠剔除、`subWeapon` 导出与校验、巧击/怨恨互斥、怨恨绑定逆袭、太刀纳刀术 3 基线必出、双刀/操虫棍/弓体术与跑者舒适偏好、权重与技能自定义说明、最新配装 3–5 套多选 bundle 校验、完整技能列表封顶、重复核心装备去重、`--select N` 预生成 JSON 秒级导出与非法套数拦截，以及 v5.0.0 单套/多套确认闸门、`--propose-only` 不交付 JSON、未确认拒绝导出、确认后回写状态与 SHA256）。
 
 ## 打包内容
 
-- `SKILL.md`：Agent 执行规范（默认机械、无 dump 流程、先确认后导出、最新配装多选、字段结构、14 类基底表）。
-- `scripts/`：`build_loadout_search.py`、`build_loadout_options.py`、`build_loadout_json.py`、`validate_loadout.py`、`enumerate_decorations.py`、`normalize_names.py`、`import_reframework_dump.py`、数据抓取/派生脚本等。
-- `data/`：mhdatalab（B站 UP主「微笑の星灵」/ 猎人工坊）2026-12-24 派生本地快照 + `artian_mechanical_bases.json`（test.10 复原候选池/评分权重）/ `artian_attached_skills.json`（test.10 武器×物理属性附加技能候选池 + branchSelection）/ `artian_build_templates.json` / `skill_policies.json` / `playstyle_jewel_priority.json` / `random_charm_rules.json` 等。
+- `SKILL.md`：Agent 执行规范（默认机械、无 dump 流程、先网页候选/选定即导出、最新配装多选、字段结构、14 类基底表）。
+- `scripts/`：`build_loadout_search.py`、`build_loadout_options.py`、`build_loadout_json.py`、`validate_loadout.py`、`display_i18n.py`、`enumerate_decorations.py`、`normalize_names.py`、`import_reframework_dump.py`、数据抓取/派生脚本等。
+- `data/`：mhdatalab（B站 UP主「微笑の星灵」/ 猎人工坊）2026-12-24 派生本地快照 + `display_names_en.json`（英文显示名映射）+ `artian_mechanical_bases.json`（test.10 复原候选池/评分权重）/ `artian_attached_skills.json`（test.10 武器×物理属性附加技能候选池 + branchSelection）/ `artian_build_templates.json` / `skill_policies.json` / `playstyle_jewel_priority.json` / `random_charm_rules.json` 等。
 - `examples/`：请求与导出示例（旧示例仅供参考，以 5.0.0 脚本输出与确认闸门为准）。
 - `tests/`：回归测试。
 - `templates/`、`references/`：截图识别模板与联网研究/数据政策。

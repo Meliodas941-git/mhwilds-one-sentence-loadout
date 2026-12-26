@@ -38,10 +38,10 @@
   *You can also edit `data/skill_policies.json` and `data/playstyle_jewel_priority.json` directly, then rerun `tests/` and offline validation.*
 - 技能相性规则：巧击与怨恨互斥（默认保留怨恨）、怨恨绑定逆袭；太刀基线必出纳刀术 3；双刀 / 操虫棍 / 弓在输出技能满足后优先用余孔补体术 / 跑者。<br>
   *Skill compatibility rules: Adrenaline Rush and Resentment are mutually exclusive (Resentment is kept by default), Resentment prefers Counterstrike, Long Sword always includes Quick Sheath 3, and Dual Blades / Insect Glaive / Bow prioritize Constitution and Marathon Runner in remaining slots after core damage skills are satisfied.*
-- **先确认、后导出**：单套、多套、最新配装检索和截图还原都先展示技能、装备/护石方向、来源与警告；用户明确确认或指定套号后才导出 JSON。多套可预生成候选，但选号前不交付最终文件。<br>
-  *Confirm before export: single builds, multi-build selection, recent-build research, and screenshot restoration all show skills, gear/charm direction, sources, and warnings first. JSON is exported only after explicit confirmation or a selected option number. Multiple candidates may be pre-generated, but final files are not delivered before selection.*
-- **最新配装多选**：可联网整理近期分享，一次给出 3–5 套不同流派；每套记录来源、日期、链接和核心说法，确认后从已生成 review 导出，不重复搜索。<br>
-  *Recent-build selection: the Skill can research recent shares and present 3–5 distinct playstyles with source, date, link, and core idea. After confirmation, it exports from the prepared review without repeating the search.*
+- **默认网页速搜候选，选定即直接导出**：用户只给武器/套数时，Agent 先并行速搜近期分享并输出网页速览候选（2–5 套，未指定默认 3 套）；用户选定第 N 套即视为确认，直接本地快照补全、校验并导出 JSON 到 Mod 读取目录 `reframework\data\WildsLoadouts`，不再二次确认。用户指定/修改技能时先本地补全并展示完整候选，收到选择后直接导出。<br>
+  *Web-first candidates, direct export on selection: for weapon/count-only requests, the Agent quickly researches recent shares and presents 2–5 web candidates (3 by default). Selecting option N counts as confirmation: the Skill completes it with local snapshots, validates it, and exports the JSON directly to the mod read directory `reframework\data\WildsLoadouts` without asking for a second confirmation. Explicit skill edits are completed locally and shown in full first, then exported directly after the user selects an option.*
+- **英文提问全英文显示（v5.1.0）**：英文请求的候选、review 与导出 JSON 中，武器/防具/护石/珠子/技能/机械词条显示名全部英文；内部仍使用原生 ID 与中文规范键搜索/校验，中文请求保持中文显示。<br>
+  *English display for English requests (v5.1.0): candidates, review files, and exported JSON use English display names for weapons, armor, charms, decorations, skills, and Artian rolls, while internal search and validation still use native IDs and canonical keys. Chinese requests remain in Chinese.*
 
 ## 快速使用
 **Quick Start**

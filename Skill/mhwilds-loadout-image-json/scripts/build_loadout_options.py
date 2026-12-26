@@ -41,6 +41,8 @@ import time
 from pathlib import Path
 from typing import Any
 
+from display_i18n import is_english, load_skills_meta_en, normalize_lang
+
 SCRIPT_DIR = Path(__file__).resolve().parent
 SKILL_ROOT = SCRIPT_DIR.parent
 DATA_DIR = SKILL_ROOT / "data"
@@ -147,7 +149,11 @@ def load_skills_meta() -> dict[str, Any]:
     return read_json(DATA_DIR / "skills.json").get("skills", {})
 
 
-def summarize_skills(skill_totals: dict[str, Any], skills_meta: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, int], str]:
+def summarize_skills(
+    skill_totals: dict[str, Any],
+    skills_meta: dict[str, Any],
+    lang: str = "zh",
+) -> tuple[list[dict[str, Any]], dict[str, int], str]:
     rows: list[dict[str, Any]] = []
     effective: dict[str, int] = {}
     for name, raw_value in (skill_totals or {}).items():
@@ -169,7 +175,10 @@ def summarize_skills(skill_totals: dict[str, Any], skills_meta: dict[str, Any]) 
             "rawLevel": raw_level,
         })
     rows.sort(key=lambda row: (-row["level"], row["name"]))
-    text = "、".join(f"{row['name']}{row['level']}" for row in rows)
+    if is_english(lang):
+        text = ", ".join(f"{row['name']} Lv. {row['level']}" for row in rows)
+    else:
+        text = "、".join(f"{row['name']}{row['level']}" for row in rows)
     return rows, effective, text
 
 
@@ -218,6 +227,7 @@ def build_one_option(
     researched_at: str,
     skills_meta: dict[str, Any],
     propose_only: bool = False,
+    lang: str = "zh",
 ) -> dict[str, Any]:
     started = time.perf_counter()
     name = clean_display_name(option.get("name") or f"方案{index}")
@@ -254,6 +264,8 @@ def build_one_option(
             str(pack_dir / req_rel),
             "--output", str(pack_dir / search_rel),
             "--export-review-dir", str(pack_dir / review_rel),
+            "--review-limit", "1",
+            "--lang", lang,
         ])
     except subprocess.TimeoutExpired:
         result["errors"].append("SEARCH_TIMEOUT: 配装搜索超时")
@@ -276,7 +288,7 @@ def build_one_option(
         artian = weapon.get("artian") or {}
         charm = review.get("charm") or {}
         analysis = review.get("analysis") or {}
-        skills, effective, skill_text = summarize_skills(analysis.get("skillTotals") or {}, skills_meta)
+        skills, effective, skill_text = summarize_skills(analysis.get("skillTotals") or {}, skills_meta, lang)
         review_warnings = warning_codes((review.get("meta") or {}).get("warnings"))
         result.update({
             "valid": True,
@@ -306,7 +318,7 @@ def build_one_option(
         })
         return result
 
-    proc = run_python(EXPORT_SCRIPT, [str(review_path), str(pack_dir / final_rel)])
+    proc = run_python(EXPORT_SCRIPT, [str(review_path), str(pack_dir / final_rel), "--lang", lang])
     if proc.returncode != 0 or not (pack_dir / final_rel).exists():
         detail = (proc.stderr or proc.stdout or "").strip()[-800:]
         result["errors"].append(f"EXPORT_FAILED: {detail or '导出脚本失败'}")
@@ -331,7 +343,7 @@ def build_one_option(
     artian = weapon.get("artian") or {}
     charm = doc.get("charm") or {}
     analysis = doc.get("analysis") or {}
-    skills, effective, skill_text = summarize_skills(analysis.get("skillTotals") or {}, skills_meta)
+    skills, effective, skill_text = summarize_skills(analysis.get("skillTotals") or {}, skills_meta, lang)
 
     result.update({
         "valid": True,
@@ -366,6 +378,44 @@ def build_one_option(
 
 
 def render_summary_markdown(pack: dict[str, Any]) -> str:
+    english = is_english(pack.get("language"))
+    if english:
+        lines = [f"# Latest Loadout Options ({len(pack.get('options') or [])} builds)", ""]
+        if pack.get("query"):
+            lines.append(f"- Request: {pack['query']}")
+        if pack.get("researchedAt"):
+            lines.append(f"- Researched: {pack['researchedAt']}")
+        if pack.get("searchWindowDays"):
+            lines.append(f"- Search window: last {pack['searchWindowDays']} days")
+        lines.append("")
+        for option in pack.get("options") or []:
+            lines.append(f"## {option['index']}. {option['name']}")
+            source = option.get("source") or {}
+            source_bits = [str(source.get(k)) for k in ("platform", "title", "published", "url") if source.get(k)]
+            if source_bits:
+                lines.append(f"- Source: {' | '.join(source_bits)}")
+            if option.get("note"):
+                lines.append(f"- Note: {option['note']}")
+            weapon = option.get("weapon") or {}
+            if weapon.get("name"):
+                artian = weapon.get("artian") or {}
+                extra = f" ({artian['performance']})" if artian.get("performance") else ""
+                lines.append(f"- Weapon: {weapon['name']}{extra}")
+            if option.get("armor"):
+                lines.append(f"- Armor: {' / '.join(str(x) for x in option['armor'])}")
+            if option.get("charm", {}).get("name"):
+                lines.append(f"- Charm: {option['charm']['name']}")
+            lines.append(f"- Skills: {option.get('skillText') or '(none)'}")
+            if option.get("awaitingConfirmation"):
+                lines.append("- Status: local candidate; after you choose this option, I will validate it and export the JSON directly to the mod read directory `reframework\\data\\WildsLoadouts`.")
+            lines.append("")
+        if pack.get("confirmationRequired"):
+            lines.append("Choose a build, or ask to adjust its skills, weapon, charm, element, or playstyle.")
+            lines.append("Reply with the option number (for example, \"option 1\"); I will validate it and export the JSON directly to the mod read directory `reframework\\data\\WildsLoadouts` without asking for a second confirmation.")
+        else:
+            lines.append("Reply with the option number to export its loadout JSON.")
+        return "\n".join(lines) + "\n"
+
     lines = [f"# 最新配装可选方案（{len(pack.get('options') or [])} 套）", ""]
     if pack.get("query"):
         lines.append(f"- 需求：{pack['query']}")
@@ -395,11 +445,11 @@ def render_summary_markdown(pack: dict[str, Any]) -> str:
             lines.append(f"- 护石：{option['charm']['name']}")
         lines.append(f"- 技能：{option.get('skillText') or '（无）'}")
         if option.get("awaitingConfirmation"):
-            lines.append("- 状态：待确认；确认前不会导出最终 JSON。")
+            lines.append("- 状态：本地候选；你选择第N套后，我会直接校验并导出 JSON 到 Mod 读取目录 `reframework\\data\\WildsLoadouts`，不再二次确认。")
         lines.append("")
     if pack.get("confirmationRequired"):
-        lines.append("请先确认方案，或直接要求调整技能、武器、护石、属性/流派。")
-        lines.append("确认后回复「导出第N套」或「就这套，生成 JSON」，我再导出并校验。")
+        lines.append("请选择方案，也可直接要求调整技能、武器、护石、属性/流派。")
+        lines.append("回复「第N套」后，我会直接校验并导出 JSON 到 Mod 读取目录 `reframework\\data\\WildsLoadouts`，不再二次确认。")
     else:
         lines.append("回复「第N套」即可导出对应配装 JSON。")
     return "\n".join(lines) + "\n"
@@ -411,6 +461,7 @@ def build_pack(
     jobs: int | None,
     min_options: int = MIN_OPTIONS,
     propose_only: bool = False,
+    lang: str | None = None,
 ) -> dict[str, Any]:
     bundle = read_json(bundle_path)
     if not isinstance(bundle, dict):
@@ -424,10 +475,13 @@ def build_pack(
         raise OptionsError(f"一次只能生成 {min_options}–{MAX_OPTIONS} 套方案，当前为 {len(options)} 套")
 
     researched_at = str(bundle.get("researchedAt") or dt.date.today().isoformat())
-    skills_meta = load_skills_meta()
+    display_lang = normalize_lang(
+        lang if lang is not None else (bundle.get("language") or bundle.get("displayLanguage") or "zh")
+    )
+    skills_meta = load_skills_meta_en() if is_english(display_lang) else load_skills_meta()
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    worker_count = jobs if jobs and jobs > 0 else min(len(options), max(1, min(4, os.cpu_count() or 1)))
+    worker_count = jobs if jobs and jobs > 0 else min(len(options), max(1, os.cpu_count() or 1))
     started = time.perf_counter()
     results: list[dict[str, Any] | None] = [None] * len(options)
     with concurrent.futures.ThreadPoolExecutor(max_workers=worker_count) as executor:
@@ -440,6 +494,7 @@ def build_pack(
                 researched_at,
                 skills_meta,
                 propose_only,
+                display_lang,
             ): idx
             for idx, option in enumerate(options, 1)
         }
@@ -513,6 +568,7 @@ def build_pack(
         "createdAt": dt.datetime.now().astimezone().isoformat(timespec="seconds"),
         "optionCount": valid_count,
         "requestedCount": len(options),
+        "language": display_lang,
         "buildMs": round((time.perf_counter() - started) * 1000, 1),
         "warnings": warnings,
         "options": unique,
@@ -565,7 +621,10 @@ def select_option(
         confirmed_dir.mkdir(parents=True, exist_ok=True)
         final_rel = Path("confirmed") / f"option_{selected:02d}.json"
         final_path = pack_dir / final_rel
-        proc = run_python(EXPORT_SCRIPT, [str(review_path), str(final_path)])
+        proc = run_python(EXPORT_SCRIPT, [
+            str(review_path), str(final_path),
+            "--lang", normalize_lang(pack.get("language") or "zh"),
+        ])
         if proc.returncode != 0 or not final_path.exists():
             raise OptionsError(f"第 {selected} 套导出失败：{proc.stderr[-800:]}")
         option["json"] = final_rel.as_posix()
@@ -576,7 +635,10 @@ def select_option(
     if confirmed:
         option["confirmed"] = True
         option["confirmedAt"] = dt.datetime.now().astimezone().isoformat(timespec="seconds")
-        option["confirmationNote"] = confirmation_note or "用户已确认技能/装备方向"
+        option["confirmationNote"] = confirmation_note or (
+            "User confirmed the skills/equipment direction"
+            if is_english(pack.get("language")) else "用户已确认技能/装备方向"
+        )
         pack["options"][selected - 1] = option
         write_json(options_path, pack)
 
@@ -614,7 +676,11 @@ def select_option(
         "warnings": option.get("warnings") or [],
         "confirmed": bool(option.get("confirmed")),
         "elapsedMs": round((time.perf_counter() - started) * 1000, 1),
-        "note": "已在用户确认后导出并校验 JSON；未重新搜索。导入前请自行备份存档并在空槽预览。",
+        "note": (
+            "Exported and validated directly after the user selected this option; no re-search was run. Back up your save and preview in an empty slot before importing."
+            if is_english(pack.get("language")) else
+            "已按用户选择直接导出并校验 JSON；未重新搜索。导入前请自行备份存档并在空槽预览。"
+        ),
     }
 
 
@@ -622,7 +688,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Build 3-5 latest loadout options; export a chosen option instantly.")
     parser.add_argument("bundle", nargs="?", help="bundle JSON with 3-5 option requests (build mode)")
     parser.add_argument("--output-dir", default="out/latest_pack", help="pack directory for build mode")
-    parser.add_argument("--jobs", type=int, default=None, help="parallel search workers (default: up to 4)")
+    parser.add_argument("--jobs", type=int, default=None, help="parallel search workers (default: one per option, up to 5)")
     parser.add_argument("--min-options", type=int, default=MIN_OPTIONS, help="minimum accepted options (1 for a single requested build)")
     parser.add_argument("--propose-only", action="store_true", help="only create review candidates and skill summaries; do not export final JSON")
     parser.add_argument("--pack-dir", help="existing pack directory for --select")
@@ -630,6 +696,8 @@ def main() -> int:
     parser.add_argument("--confirmed", action="store_true", help="confirm the selected candidate before exporting")
     parser.add_argument("--confirmation-note", default="", help="optional user confirmation note")
     parser.add_argument("--output", help="output JSON path for --select")
+    parser.add_argument("--lang", choices=["zh", "en"], default=None,
+                        help="display language for candidate summaries and exported names (default: bundle.language or zh)")
     args = parser.parse_args()
 
     try:
@@ -654,6 +722,7 @@ def main() -> int:
             args.jobs,
             min_options=args.min_options,
             propose_only=args.propose_only,
+            lang=args.lang,
         )
         summary = {
             "ok": pack["ok"],
