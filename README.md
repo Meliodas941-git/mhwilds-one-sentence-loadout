@@ -66,6 +66,18 @@
 - 把 `mhwilds-loadout-image-json` 文件夹整个放进 Agent 的技能目录（或导入发布 ZIP），不需要放进游戏目录。<br>
   *Place the whole `mhwilds-loadout-image-json` folder into your Agent's skills directory (or import the release ZIP). It does not belong in the game directory.*
 
+## 免责声明
+**Disclaimer**
+
+- 本工具及其生成的装备、技能、珠子与护石数据均限制在游戏正常合法范围内，不提供非法数值或超出游戏规则的装备。<br>
+  *This tool and the equipment, skill, decoration, and charm data it generates stay within the game's normal legal limits; no illegal stats or gear outside the game's rules are provided.*
+- **非法装备无法通过 Wilds Loadouts Manager 的写入前校验，会被拒绝写入存档**。<br>
+  ***Illegal equipment fails Wilds Loadouts Manager's pre-write validation and cannot be written to the save.***
+- 但写入合法装备仍属于**修改存档行为**，可能违反游戏服务条款并存在**封号风险**；“数据合法”不等于官方允许修改存档。<br>
+  *However, writing legal equipment is still **save modification** and may violate the game's terms of service with a **risk of account suspension**. Legal data does not mean save modification is permitted by the developer.*
+- 写入前请**自行备份存档**，优先使用空槽位并在游戏内预览确认；因使用本工具造成的存档损坏、账号处罚或其他损失由使用者自行承担。若不同意，请不要使用本工具或导入生成的 JSON。<br>
+  *Back up your save yourself before writing, use an empty slot first, and confirm the in-game preview. You assume all risks for save corruption, account penalties, or other loss caused by using this tool. If you do not agree, do not use the tool or import generated JSON.*
+
 ## 数据来源与声明
 **Data Source & Disclaimer**
 

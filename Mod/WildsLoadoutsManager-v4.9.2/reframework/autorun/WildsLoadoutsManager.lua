@@ -3047,6 +3047,8 @@ local function BuildPlanPreview(data, slotLabel)
         return result
     end
     add(T("【写入预览 · 只读，不修改存档】", "[Write Preview - Read-only, save will not be modified]"), "header")
+    add(T("【免责声明】写入前请自行备份存档；非法装备无法通过本工具校验、会被拒绝写入；数据在游戏合法范围内，但修改存档仍可能违反游戏条款并存在封号风险。",
+        "[Disclaimer] Back up your save before writing. Illegal equipment fails validation and cannot be written; data stays within normal in-game limits, but modifying the save may still violate the game's terms and carries a ban risk."), "warn")
     if slotLabel and slotLabel ~= "" then add(T("目标配装槽：", "Target loadout slot: ") .. tostring(slotLabel), "header") end
     add(T("方案：", "Loadout: ") .. tostring(data.name or T("未命名", "Unnamed")), "header")
     if not ScanBox() then
@@ -3632,6 +3634,9 @@ mod.Menu(function()
         planRevision = planRevision + 1
     end
     imgui.separator()
+    imgui.text_colored(T("免责声明：写入前请自行备份存档。", "Disclaimer: Back up your save before writing."), 0xFF50B4FF)
+    imgui.text_colored(T("数据均在游戏正常合法范围内，不提供非法装备；非法装备无法通过本工具校验、会被拒绝写入。但修改存档仍可能违反游戏条款并存在封号风险，使用风险由使用者自行承担。",
+        "Data stays within normal in-game limits and no illegal gear is provided; illegal equipment fails validation and cannot be written. Modifying the save may still violate the game's terms and carries a ban risk; use at your own risk."), 0xFF50B4FF)
     imgui.text(T("方案目录：", "Loadout folder: ") .. DATA_DIR_OS)
     if imgui.button(T("重新扫描方案文件", "Rescan loadout files")) then
         pcall(ScanFiles)
