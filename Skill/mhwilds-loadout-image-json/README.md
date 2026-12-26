@@ -1,4 +1,4 @@
-# mhwilds-loadout-image-json · v0.5.4-test.15
+# mhwilds-loadout-image-json · v5.0.0
 
 作者：@Meliodas哒
 
@@ -14,8 +14,9 @@
 
 ## 简介
 
+- **先确认、后导出（v5.0.0）**：无论“生成太刀配装”“来个双刀配装”还是“给我 3–5 套”，都先展示候选技能、装备/护石方向和来源；用户可调整，明确确认或指定第 N 套后才导出 JSON。多套请求可一次预生成候选以便秒选，单套请求也使用同一确认闸门。
 - **终盘默认机械毕业**：说“太刀终盘毕业 / 龙属性双刀终盘 / 带弱特3超心3的毕业装”，默认优先生成**巨戟机械武器理想模板**（14 类真实基底名 + `weaponTypeId` + 3×3 孔位 + mod v4.7 `artian` 字段），常规固定武器作为对照。
-- **装好即可直接出 JSON**：本地只读搜索 → 导出 `wilds-mod-loadout-1` → 校验通过即可交付；**不要求、不触发 REFramework dump**。默认 `searchMode="fast"`，终盘机械搜索为秒级（单分支默认 4 个变体约 4–5 秒；双分支最多 8 个变体）；`searchMode="thorough"` 可恢复完整候选宽度。
+- **确认后导出 JSON**：本地只读搜索 → 候选 review/技能摘要 → 用户确认 → 导出 `wilds-mod-loadout-1` → 校验通过后交付；**不要求、不触发 REFramework dump**。默认 `searchMode="fast"`，终盘机械搜索为秒级（单分支默认 4 个变体约 4–5 秒；双分支最多 8 个变体）；`searchMode="thorough"` 可恢复完整候选宽度。
 - **可指定技能**：`requiredSkills` 硬需求、`preferredSkills` 偏好、`forbiddenSkills` 排除；也可显式指定机械词条、护石路线与套装权重。未指定时自动套用 14 类武器启发式策略。
 - **权重不是官方唯一答案，可自行改进**：`data/skill_policies.json` 与 `data/playstyle_jewel_priority.json` 中的技能顺序、权重、套装偏好和冲突/绑定规则都是可编辑启发式。使用者或 Agent 可按自己的打法、怪物和舒适度直接改权重表，再跑 `tests/` 回归；单次请求优先用请求字段覆盖，长期规则再改数据表。
 - **技能相性与太刀基础（test.15）**：`skillRules` 声明「巧击 ↔ 怨恨」互斥（默认保留怨恨并排除巧击），「怨恨 → 逆袭」作为绑定偏好；太刀物理/属性策略把**纳刀术 3**设为必出；双刀、操虫棍、弓把**体术/跑者**放在低优先级舒适偏好，输出技能满足后优先用于舒适余孔；这些武器不再用纳刀术作舒适填充。
@@ -57,16 +58,18 @@
 在 skill 目录下运行：
 
 ```bash
-# 1. 搜索 + 导出 review
+# 1. 搜索并生成候选 review（不直接交付最终 JSON）
 python scripts/build_loadout_search.py examples/request_endgame_ls_mechanical.json \
   --output out/search.json --export-review-dir out/review
 
-# 2. 从 rank 1 review 导出 mod 最终 JSON（文件名按实际 review_01_<id>.json）
+# 2. 向用户展示技能/装备方向；用户明确确认后，从 rank 1 review 导出
 python scripts/build_loadout_json.py out/review/review_01_91.json out/01_太刀终盘毕业.json
 
 # 3. 校验（ok=true 且 errors=[] 才交付）
 python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 ```
+
+多套候选请优先使用 `build_loadout_options.py --propose-only`；未确认时不要执行最终导出。
 
 请求示例：
 
@@ -89,6 +92,56 @@ python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 ```
 
 默认快速档无需配置；想更全的备选可写 `{"searchMode": "thorough"}`（恢复 `maxCharms=24 / beamWidth=1200 / maxArmorStates=3000 / maxCandidates=12`），或进一步调小单项：`{"beamWidth": 150, "topPiecesPerPart": 8, "maxArmorStates": 200, "maxCharms": 3, "maxDecorationPlans": 1}`。
+
+### 最新配装 3–5 套多选与确认闸门（v5.0.0）
+
+1. Agent 先用搜索工具找近期配装分享，整理成 3–5 套核心装备/技能思路不同的 bundle（每套可带 `source.platform/title/url/published` 与标准 `request`）。单套请求写 1 个 option，并在构建时加 `--min-options 1`：
+
+```json
+{
+  "query": "双刀最新配装",
+  "researchedAt": "2026-12-26",
+  "searchWindowDays": 30,
+  "options": [
+    {"name": "龙属性双刀 · 属性会心流", "source": {"platform": "B站", "title": "…", "url": "https://…", "published": "2026-12-24"}, "request": {"weaponType": "双刀", "element": "龙", "playstyle": "elemental", "stage": "endgame", "requiredSkills": [{"name": "弱点特效", "level": 5}]}},
+    {"name": "物理双刀 · 校服流", "source": {"platform": "NGA", "title": "…", "url": "https://…", "published": "2026-12-20"}, "request": {"weaponType": "双刀", "playstyle": "physical", "stage": "endgame"}},
+    {"name": "雷属性双刀 · 舒适生存向", "source": {"platform": "本地生成"}, "request": {"weaponType": "双刀", "element": "雷", "playstyle": "elemental", "stage": "endgame", "preferredSkills": ["体术", "跑者", "快吃"]}}
+  ]
+}
+```
+
+2. 一次并行生成候选，但不导出最终 JSON：
+
+```bash
+python scripts/build_loadout_options.py latest_bundle.json \
+  --output-dir out/latest_pack \
+  --jobs 3 \
+  --propose-only
+```
+
+单套请求改为：
+
+```bash
+python scripts/build_loadout_options.py single_bundle.json \
+  --output-dir out/single_pack \
+  --jobs 1 \
+  --min-options 1 \
+  --propose-only
+```
+
+产物：`out/latest_pack/options.json`（机读汇总，含 `confirmationRequired`、`status=proposed`、`awaitingConfirmation`）、`options_summary.md`（每套编号 + 完整生效技能列表）、`review/...json`。候选阶段不会生成最终导入 JSON。`ok: true` 且达到要求套数才可展示；重复核心装备会报 `DUPLICATE_OPTION_REMOVED`，不足套数需调整 request 重跑。
+
+3. 用户明确确认“第 2 套 / 就这套 / 生成 JSON”后，才从 review 导出并复验：
+
+```bash
+python scripts/build_loadout_options.py --pack-dir out/latest_pack \
+  --select 2 \
+  --confirmed \
+  --confirmation-note "用户已确认第2套技能与装备方向" \
+  --output out/02_龙属性双刀.json
+```
+
+未带 `--confirmed` 时，脚本会拒绝导出。确认后会回写 `options.json` 的 `confirmed/status/json/sha256`，并从 review 生成最终 JSON；不会重新运行搜索。技能列表已按 `maxLevel` 封顶为实际生效等级；护石、机械附加技能与复原词条仍是模板候选，导入前请自行备份存档并在空槽预览。
 
 ### 常用开关
 
@@ -190,14 +243,14 @@ python scripts/validate_loadout.py out/01_太刀终盘毕业.json
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-当前 127 项测试（含 14 类武器默认机械基底名称/ID、review→mod 导出→校验、`artian` 字段与对齐 `decos` 校验、复原词条 EX/分类数量上限与游戏内等级白名单、R8 技能池/槽位校验、余孔打法补珠、`set_bonus_weight` 与生产护石兜底、test.9–12 动态附加技能/玩法分支/剪枝/溢出罚分/双分支独立搜索端到端，test.14 限界突破孔位派生、默认副武器与主副同名冲突替换、不同属性同类型副武器及属性武器珠、防具珠剔除、`subWeapon` 导出与校验，以及 test.15 巧击/怨恨互斥、怨恨绑定逆袭、太刀纳刀术3基线必出（含用户另指定技能时仍生效）、双刀/操虫棍/弓体术与跑者舒适偏好、权重与技能自定义说明）。
+当前 132 项测试（含 14 类武器默认机械基底名称/ID、review→mod 导出→校验、`artian` 字段与对齐 `decos` 校验、复原词条 EX/分类数量上限与游戏内等级白名单、R8 技能池/槽位校验、余孔打法补珠、`set_bonus_weight` 与生产护石兜底、动态附加技能/玩法分支/剪枝/溢出罚分/双分支独立搜索端到端、限界突破孔位派生、默认副武器与主副同名冲突替换、不同属性同类型副武器及属性武器珠、防具珠剔除、`subWeapon` 导出与校验、巧击/怨恨互斥、怨恨绑定逆袭、太刀纳刀术 3 基线必出、双刀/操虫棍/弓体术与跑者舒适偏好、权重与技能自定义说明、最新配装 3–5 套多选 bundle 校验、完整技能列表封顶、重复核心装备去重、`--select N` 预生成 JSON 秒级导出与非法套数拦截，以及 v5.0.0 单套/多套确认闸门、`--propose-only` 不交付 JSON、未确认拒绝导出、确认后回写状态与 SHA256）。
 
 ## 打包内容
 
-- `SKILL.md`：Agent 执行规范（默认机械、无 dump 流程、字段结构、14 类基底表）。
-- `scripts/`：`build_loadout_search.py`、`build_loadout_json.py`、`validate_loadout.py`、`enumerate_decorations.py`、`normalize_names.py`、`import_reframework_dump.py`、数据抓取/派生脚本等。
+- `SKILL.md`：Agent 执行规范（默认机械、无 dump 流程、先确认后导出、最新配装多选、字段结构、14 类基底表）。
+- `scripts/`：`build_loadout_search.py`、`build_loadout_options.py`、`build_loadout_json.py`、`validate_loadout.py`、`enumerate_decorations.py`、`normalize_names.py`、`import_reframework_dump.py`、数据抓取/派生脚本等。
 - `data/`：mhdatalab（B站 UP主「微笑の星灵」/ 猎人工坊）2026-12-24 派生本地快照 + `artian_mechanical_bases.json`（test.10 复原候选池/评分权重）/ `artian_attached_skills.json`（test.10 武器×物理属性附加技能候选池 + branchSelection）/ `artian_build_templates.json` / `skill_policies.json` / `playstyle_jewel_priority.json` / `random_charm_rules.json` 等。
-- `examples/`：请求与导出示例（旧示例仅供参考，以 0.5.4-test.15 脚本输出为准）。
+- `examples/`：请求与导出示例（旧示例仅供参考，以 5.0.0 脚本输出与确认闸门为准）。
 - `tests/`：回归测试。
 - `templates/`、`references/`：截图识别模板与联网研究/数据政策。
 

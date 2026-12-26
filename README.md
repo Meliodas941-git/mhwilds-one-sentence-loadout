@@ -15,9 +15,9 @@
 ## 目录
 **Contents**
 
-- `Skill/mhwilds-loadout-image-json/` — Skill 完整源码（v0.5.4-test.15），包含本地数据快照、离线校验、搜索与导出脚本，把配装截图 / 终盘目标 / 技能需求转换为 WildsLoadoutsManager v4.9 可导入 JSON。<br>
-  *Full Skill source (v0.5.4-test.15), including local data snapshots, offline validation, search and export scripts. Converts screenshots, endgame goals, or skill requirements into JSON importable by WildsLoadoutsManager v4.9.*
-- `Skill/mhwilds-loadout-image-json-skill-v0.5.4-test.15.zip` — Skill 发布包（解压得到同名顶层文件夹）。<br>
+- `Skill/mhwilds-loadout-image-json/` — Skill 完整源码（v5.0.0），包含本地数据快照、离线校验、搜索与导出脚本，把配装截图 / 终盘目标 / 技能需求转换为 WildsLoadoutsManager v4.9 可导入 JSON。<br>
+  *Full Skill source (v5.0.0), including local data snapshots, offline validation, search and export scripts. Converts screenshots, endgame goals, or skill requirements into JSON importable by WildsLoadoutsManager v4.9.*
+- `Skill/mhwilds-loadout-image-json-skill-v5.0.0.zip` — Skill 发布包（解压得到同名顶层文件夹）。<br>
   *Skill release package (extracts to a top-level folder of the same name).*
 - `Mod/WildsLoadoutsManager-v4.9.2/` — REFramework 模组脚本与说明（中文 / English 双语界面）。<br>
   *REFramework mod scripts and documentation (bilingual Chinese / English UI).*
@@ -35,6 +35,10 @@
   *You can also edit `data/skill_policies.json` and `data/playstyle_jewel_priority.json` directly, then rerun `tests/` and offline validation.*
 - 技能相性规则：巧击与怨恨互斥（默认保留怨恨）、怨恨绑定逆袭；太刀基线必出纳刀术 3；双刀 / 操虫棍 / 弓在输出技能满足后优先用余孔补体术 / 跑者。<br>
   *Skill compatibility rules: Adrenaline Rush and Resentment are mutually exclusive (Resentment is kept by default), Resentment prefers Counterstrike, Long Sword always includes Quick Sheath 3, and Dual Blades / Insect Glaive / Bow prioritize Constitution and Marathon Runner in remaining slots after core damage skills are satisfied.*
+- **先确认、后导出**：单套、多套、最新配装检索和截图还原都先展示技能、装备/护石方向、来源与警告；用户明确确认或指定套号后才导出 JSON。多套可预生成候选，但选号前不交付最终文件。<br>
+  *Confirm before export: single builds, multi-build selection, recent-build research, and screenshot restoration all show skills, gear/charm direction, sources, and warnings first. JSON is exported only after explicit confirmation or a selected option number. Multiple candidates may be pre-generated, but final files are not delivered before selection.*
+- **最新配装多选**：可联网整理近期分享，一次给出 3–5 套不同流派；每套记录来源、日期、链接和核心说法，确认后从已生成 review 导出，不重复搜索。<br>
+  *Recent-build selection: the Skill can research recent shares and present 3–5 distinct playstyles with source, date, link, and core idea. After confirmation, it exports from the prepared review without repeating the search.*
 
 ## 快速使用
 **Quick Start**

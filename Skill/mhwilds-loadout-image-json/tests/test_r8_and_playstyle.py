@@ -248,7 +248,7 @@ class R6EndToEndTests(unittest.TestCase):
         return result, review_paths, payload
 
     def test_search_defaults_to_r8_charm_and_full_slot_fill(self):
-        self.assertEqual(self.result["version"], "0.5.4-test.15")
+        self.assertEqual(self.result["version"], "0.5.4-test.16")
         self.assertEqual(self.result["filters"]["charmPolicy"], "r8_random")
         self.assertAlmostEqual(self.result["filters"]["setBonusWeight"], 1.2)
         candidate = self.result["candidates"][0]

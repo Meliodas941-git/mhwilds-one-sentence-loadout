@@ -528,7 +528,7 @@ class EndToEndSearchTests(unittest.TestCase):
         )
         self.assertTrue(any("DECORATIONS_INFERRED" in w for w in candidate["warnings"]))
         self.assertTrue(result["ready_to_import"])
-        self.assertEqual(result["version"], "0.5.4-test.15")
+        self.assertEqual(result["version"], "0.5.4-test.16")
         self.assertTrue(any("GOG_ARTIAN_TEMPLATE_DEFAULT" in w for w in result["warnings"]))
         self.assertEqual(result["artianAttachedSkillEvaluation"].get("selectionMode"), "auto")
         self.assertTrue(result["artianAttachedSkillEvaluation"].get("inferred"))

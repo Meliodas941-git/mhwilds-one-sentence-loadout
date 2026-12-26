@@ -260,7 +260,7 @@ class Test9EndToEndTests(unittest.TestCase):
         self.assertTrue(any("ARTIAN_ATTACHED_SKILL_INFERRED" in w for w in result["warnings"]))
         self.assertTrue(any("ARTIAN_RESTORATION_DYNAMIC_SELECTED" in w for w in result["warnings"]))
         self.assertIn("skillTotalsBeforeDecorations", candidate)
-        self.assertEqual(result["version"], "0.5.4-test.15")
+        self.assertEqual(result["version"], "0.5.4-test.16")
 
 
 if __name__ == "__main__":

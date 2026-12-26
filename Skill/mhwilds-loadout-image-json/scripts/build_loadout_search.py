@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only MH Wilds target loadout search.
 
-v0.5.4-test.15（test.14 限界突破孔位/默认副武器 + test.15 技能相性与太刀纳刀3/耗耐力武器舒适偏好）:
+v0.5.4-test.16（test.15 技能相性与太刀纳刀3/耗耐力武器舒适偏好；test.16 最新配装 3–5 套多选与秒级选择导出）:
 - 修正机械武器附加技能语义：groupSkill=组合技能（armor.json groupBonus，如霸主之魂），
   seriesSkill=系列技能（armor.json setBonus，如巨戟龙的默示录/黑蚀龙之力）。
 - 机械附加技能不再固定一个 pair：按武器类型×物理/属性候选池生成多个合法变体，
@@ -52,7 +52,7 @@ from loadout_defaults import (  # noqa: E402
 
 DATA_DIR = SCRIPT_DIR.parent / "data"
 PARTS = ["head", "body", "arms", "waist", "legs"]
-SKILL_VERSION = "0.5.4-test.15"
+SKILL_VERSION = "0.5.4-test.16"
 OVERCAP_PENALTY_PER_LEVEL = 15.0
 ARTIAN_FOCUS_LABELS = {"attack": "攻击", "affinity": "会心", "attribute": "属性"}
 ARTIAN_FOCUS_ALIASES = {

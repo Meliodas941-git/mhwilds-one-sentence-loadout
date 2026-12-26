@@ -1,9 +1,9 @@
 ---
 name: mhwilds-loadout-image-json
-description: 将《怪物猎人：荒野》的终盘目标、配装截图或技能需求转换为 WildsLoadoutsManager v4.9 可直接导入的配装 JSON。v0.5.4-test.15 默认终盘毕业优先生成巨戟机械武器（14 类武器基底 + weaponTypeId + artian 字段）与 R8 鉴定护石候选；机械玩法分支按 playstyle/ammoType/artian.focus/查询/技能推断（element 仅作属性标签；无法判定时各分支独立跑护石→防具/孔位→装饰珠→复原词条→机械 pair 全流程并按完整配装综合分选优），输出实际发动的套装/组合技能摘要 activatedBonuses 与技能溢出 overCap/罚分明细，装饰珠枚举做等价去重与支配剪枝，支持指定必带/偏好技能、太刀怨恨/逆袭权重、打法优先级余孔补珠、套装权重、护石兜底与严格校验；test.14 起终盘防具按 R5/R6 限界突破后孔位配装，未指定副武器时物理默认护锁刃笛·加拉哈德、属性默认断崖金属风琴并补满合法武器珠（主武器撞车自动换备选笛，可显式覆盖或关闭）；test.15 增加 skillRules 技能互斥/绑定（巧击不与怨恨共存、怨恨绑定逆袭）、太刀基线必出纳刀术3、双刀/操虫棍/弓体术与跑者低优先级舒适偏好，并支持用 requiredSkills/preferredSkills/forbiddenSkills 显式指定技能；权重表是可直接修改的启发式；安装后可直接生成 JSON，不要求、不触发 REFramework dump。
+description: 将《怪物猎人：荒野》的终盘目标、配装截图或技能需求转换为 WildsLoadoutsManager v4.9 可直接导入的配装 JSON。v5.0.0 起所有“生成/来一套/来几套配装”请求都先出技能与装备候选供用户确认或调整，明确确认后才导出 JSON；单套请求也走 propose-only 确认闸门，多套可预生成候选以便秒选。默认终盘毕业优先生成巨戟机械武器（14 类武器基底 + weaponTypeId + artian 字段）与 R8 鉴定护石候选；机械玩法分支按 playstyle/ammoType/artian.focus/查询/技能推断（element 仅作属性标签；无法判定时各分支独立跑护石→防具/孔位→装饰珠→复原词条→机械 pair 全流程并按完整配装综合分选优），输出实际发动的套装/组合技能摘要 activatedBonuses 与技能溢出 overCap/罚分明细，装饰珠枚举做等价去重与支配剪枝，支持指定必带/偏好技能、太刀怨恨/逆袭权重、打法优先级余孔补珠、套装权重、护石兜底与严格校验；终盘防具按 R5/R6 限界突破后孔位配装，未指定副武器时物理默认护锁刃笛·加拉哈德、属性默认断崖金属风琴并补满合法武器珠（主武器撞车自动换备选笛，可显式覆盖或关闭）；增加 skillRules 技能互斥/绑定（巧击不与怨恨共存、怨恨绑定逆袭）、太刀基线必出纳刀术3、双刀/操虫棍/弓体术与跑者低优先级舒适偏好，并支持用 requiredSkills/preferredSkills/forbiddenSkills 显式指定技能；权重表是可直接修改的启发式；安装后可生成候选与 JSON，不要求、不触发 REFramework dump。新增「最新配装 3–5 套多选」模式；v5.0.0 将确认闸门统一到单套、多套、最新检索和截图还原流程。
 ---
 
-# MHWilds Loadout Image to JSON (v0.5.4-test.15)
+# MHWilds Loadout Image to JSON (v5.0.0)
 
 作者：@Meliodas哒
 
@@ -25,20 +25,36 @@ description: 将《怪物猎人：荒野》的终盘目标、配装截图或技�
 - 在回复中介绍导入步骤时，必须提醒使用者：**写入前自行备份存档**，优先使用空槽位并在游戏内预览确认；因使用本工具造成的存档损坏、账号处罚或其他损失由使用者自行承担，若不接受该风险请不要导入 JSON。
 - 不要声称本 Skill 或配套 Mod 已获得 CAPCOM 授权、不会封号或使用绝对安全；完整声明见 `NOTICE.md`。
 
-## 最重要：默认行为（0.5.4-test.15）
+## 最高优先级：先确认，再导出 JSON（v5.0.0）
+
+无论用户说的是“生成太刀配装”“来个双刀配装”“给我 3 套”“按这张图做一套”，还是只给武器名/技能需求，**都不能在第一次回复时直接交付最终 JSON 文件或导入路径**。
+
+固定流程：
+
+1. **先出候选**：运行搜索/候选构建，展示方案名、武器与机械词条方向、防具/护石方向、完整生效技能、关键警告和来源。
+2. **允许调整**：用户可以增删技能、改属性/流派、换武器/护石/套装/珠子优先级；调整后重新生成候选并再次展示。
+3. **明确确认后才导出**：只有用户明确说“确认/就这套/导出第 N 套/生成 JSON/可以了”等，才运行最终导出与校验。
+4. **多套预生成但不交付文件**：用户要 3–5 套时，可一次并行生成候选，方便选号；选号前只给汇总，不主动发 JSON。
+5. **单套也走同一闸门**：单套请求使用 `--min-options 1 --propose-only`；即使只生成 1 套，也先展示技能，确认后再用 `--confirmed` 导出。
+6. **确认后导出**：`--select N --confirmed` 会从 review JSON 导出最终文件、复验并更新 `options.json` 的 `confirmed/status/json/sha256`。若候选已经是最终 JSON，也必须经过确认参数。
+
+禁止把“脚本内部已经能导出”当成“可以直接交付”；脚本能力不等于用户确认。
+
+## 最重要：默认行为（5.0.0）
 
 1. **终盘默认机械武器 + 玩法分支驱动**：`stage=endgame/final`、未指定具体武器、未关闭机械时，自动生成**巨戟机械武器理想模板**；先用 `playstyle` / `ammoType` / `artian.focus` / 查询关键词 / 技能推断玩法分支，再按该分支的附加技能候选池生成多个合法 `groupSkill/seriesSkill` 变体，复用同一批防具/护石/孔位分别计算实际套装发动、必带缺口、加权技能与余孔输出，综合分最高的变体作为 rank 1。`element` 只作属性标签（如 `麻痹属性 + 攻击激化 + 通常弹` 仍走物理分支）；无法唯一判定（如只给 `element=龙` 未写玩法/激化）时同时评估物理与属性两套附加技能/复原词条候选。常规固定武器保留为对照。无需用户先提 `artian`。
 2. **默认 R8 鉴定护石（B 方案）**：默认 `charmPolicy="r8_random"`，从 `data/random_charm_rules.json` 的 R8 盛世护石技能池/孔模板枚举候选：`charmRank=8`、`charmTypeId=192`、`slotLevels=[1,1,1]`（武器1 + 防具1 + 防具1）、`random=true/custom=true`。护石与武器/防具共同分摊技能、护石槽参与珠子装箱；导入前需游戏内核对实机护石。固定生产护石兜底：请求写 `charmPolicy="highest_production"`（或 `preferProductionCharm=true`），优先最高稀有度 R8 生产护石。
 3. **余孔必补珠（打法优先级）**：硬性必带缺口满足后，所有剩余合法孔按 `data/playstyle_jewel_priority.json` 的当前武器玩法分支（物理/属性）权重贪心补满：**武器打法核心输出 → 次级输出 → 舒适 → 生存**；不突破技能上限，武器孔/防具孔/护石孔类型不可混装。输出 `fullSlotCoverage`、`unfilledSlots` 与 `DECORATIONS_REMAINING_FILLED`。该分支优先由 `playstyle/ammoType/focus` 推断，element 单独存在时沿用属性策略作为首选但机械候选仍双分支评估。
 4. **套装权重可调 + 字段语义固定**：`set_bonus_weight`（0–3，默认 1.0）接入防具束搜索与候选评分；机械武器的 **`groupSkill` 是组合技能**（`armor.json groupBonus`，如霸主之魂），**`seriesSkill` 是系列技能**（`armor.json setBonus`，如巨戟龙的默示录/黑蚀龙之力），各按 1 件计入模板套装搜索（`countingPolicy=verified_template`），实际发动以游戏内显示为准。
 5. **复原词条按玩法分支动态评分**：不再写死单一模板，也不再只按 `element` 是否有值选池；`data/artian_mechanical_bases.json` 的 `restorationVariants` 按近战/弓/弩×物理/属性维护合法候选池，但分支由 `playstyle` / `ammoType` / `focus` / 查询/技能推断决定（如麻痹通常弹 + 攻击激化 → `gunner_physical`，不选属性强化）。逐条校验 EX≤2 与分类总数上限（攻击 5 / 属性 4 / 会心 3 / 锋利度·装填 2），再按 `restorationScoringWeights` 选近似面板收益最高者；支持 EX+Ⅲ 混合与属性 EX 堆叠。分支不明确时同时评估两池，以完整配装综合分选优；显式 `artian.reinforcement` 仍最高优先。
-6. **不触发、不要求 dump**：安装 skill 后直接跑本地脚本即可生成 → 导出 → 校验 → 得到可导入 JSON；不要要求用户先做 REFramework dump 或提供游戏截图。只有显式 `verifyDump=true` / `核对游戏 dump` 才提示需另行提供 dump 核对，默认路径完全无 dump。
+6. **不触发、不要求 dump**：安装 skill 后可跑本地脚本生成候选；用户确认后再导出并校验，得到可导入 JSON。不要要求用户先做 REFramework dump 或提供游戏截图。只有显式 `verifyDump=true` / `核对游戏 dump` 才提示需另行提供 dump 核对，默认路径完全无 dump。
 7. **仍诚实标注边界**：机械 `weapon.artian.inferred=true` 表示“内置理想词条模板/自动候选评分”，自动附加技能 pair 与动态复原词条都不是实机随机鉴定记录；R8 护石是“按官方技能池/孔模板枚举的理论合法组合”，不是实机鉴定记录；`meta.ready_to_import=true` 表示“通过本地快照与 mod v4.7 字段校验，可直接尝试导入”，不等于 14 类全部实机实测。
 8. **只读本地 + 离线校验 + 导入前提醒**：脚本默认不联网、不写游戏存档、不调用 WildsLoadouts；校验由 `scripts/validate_loadout.py` 读取随包 `data/` 内的本地快照完成，不依赖任何网页；导入前备份存档，先用空槽位导入并在游戏内预览，确认后再保存。
 9. **默认副武器与主副冲突保护（test.14）**：未指定副武器时，物理/攻击/会心激化默认 `slotIndex=7` **护锁刃笛·加拉哈德**（id 46，孔 [3,3,1]，`攻击珠Ⅲ【3】/超心珠Ⅲ【3】/攻击珠【1】`）；属性激化默认 **断崖金属风琴**（冻峰龙冰笛最终强化，id 40，冰 50，孔 [3,2,1]，`鼓笛·攻击珠【3】/攻击珠Ⅱ【2】/攻击珠【1】`）。**完全相同的武器（同名且同属性，或同 id/类型）绝不允许主副重复**：主武器与候选笛同名时按候选链换下一把不冲突的笛（物理→`锁刃笛·加拉哈德`，属性→`雷笛雷电角`）；显式 `subWeapon` 与主武器相同也会被替换。**同基底 Artian 机械武器但属性不同（如主武器 龙属性 永别破镜之钥 + 副武器 火属性 永别破镜之钥）属于合法不同武器**：支持 `subWeaponPreference:"different_element"`，默认按 火→水→雷→冰→龙→火 的顺序把主武器同基底复制为下一属性并设 `inferred=true`，也可用 `subWeaponElement` 指定副武器属性；副武器珠子会镜像主武器孔位/珠子，并把属性珠替换为对应属性武器珠（含 `破龙·昂扬珠→火炎·昂扬珠` 这类组合珠，其他武器珠保留）。显式同基底不同属性副武器也会保留，并被自动替换错误的属性珠。显式非笛副武器按自身属性补合法武器珠（火/水/雷/冰/龙/毒/麻痹/睡眠/爆破）。任何副武器珠子都强制 `allowedOn=weapon` 且等级不超过孔位，传入的防具珠/超等级珠会被剔除并替换；`validate_loadout.py` 的 `SUBWEAPON_DUPLICATES_MAIN` 只在“同名且同属性/同 id 类型”时报错。`subWeaponPolicy:"none"` 可关闭默认副武器；副武器技能不计入主配装技能合计。
 10. **终盘限界突破孔位（test.14）**：`stage=endgame/final` 时护甲按 TU4 限界突破后孔位搜索和装珠：R5 前 3 槽各 +1（封顶 3、缺槽补 Lv1），R6 前 2 槽同样处理，R7/R8 不变；`data/armor.json` 的 `slotsTranscended` 保存该派生孔位。要按基础未突破孔位出装可传 `transcendArmor: false`（或 `armorSlots: "base"`）。`validate_loadout.py` 对防具同时接受基础孔位与限界突破孔位。
 11. **权重可改、技能可指定（test.15）**：`data/skill_policies.json`（`mandatorySkills` / `requiredOrStronglyRecommended` / `preferred` / `setBonuses` / `skillRules`）与 `data/playstyle_jewel_priority.json`（`core` / `output_tier1` / `output_tier2` / `comfort` / `survival`）都是可编辑的启发式，不是官方唯一答案。用户/Agent 单次需求优先用 `requiredSkills`（硬需求）、`preferredSkills`（排序偏好）、`forbiddenSkills`（排除）和 `set_bonus_weight` 指定；需要长期改规则时再编辑上述表并跑 `tests/` 与离线校验。**不要因为默认权重不合口味就声称配装不合法**；先区分“用户指定技能”与“启发式权重”。
 12. **test.15 技能相性与基线**：`skillRules.mutuallyExclusive` 声明「巧击 ↔ 怨恨」互斥（默认保留怨恨，排除巧击）；`skillRules.boundPairs` 让「怨恨 → 逆袭」成为绑定偏好；`weaponTypes.ls.mandatorySkills` 让太刀即使用户指定了其他技能也必带**纳刀术3**（用户显式 `forbiddenSkills: ["纳刀术"]` 时按用户排除并告警）。双刀、操虫棍、弓将**体术/跑者**放在低优先级舒适偏好；余孔在核心/输出技能满足后优先补体术/跑者，不设硬门槛；这些武器不再用纳刀术作为舒适填充。
+13. **最新配装多选与确认闸门（v5.0.0）**：用户说“找最新配装 / 最近热门配装 / 给我 3 套或 5 套选”时，先用搜索工具找近期配装分享，整理成 3–5 套不同流派；批量构建默认使用 `--propose-only`，只生成 review 候选和技能汇总，不导出最终 JSON。逐套列出完整生效技能后等待用户确认；用户明确选第 N 套并确认后，才用 `--select N --confirmed` 导出（不重新搜索）。单套“生成/来个某武器配装”同样使用 `--min-options 1 --propose-only`，确认后导出。详见下文「最新配装 3–5 套多选模式」。
 
 > **test.11 修订**：保留 test.10 的玩法分支与系列/组合技能综合评分；修复 `scripts/enumerate_decorations.py` 在纯防具孔辅助珠场景下展开大量零贡献珠、耗尽搜索节点误报硬缺口无法覆盖的问题，并新增组合/系列技能实际发动回归断言。
 
@@ -48,11 +64,115 @@ description: 将《怪物猎人：荒野》的终盘目标、配装截图或技�
 
 > **test.15 修订**：① 新增 `skill_policies.json#skillRules`，支持技能互斥与绑定对：巧击与怨恨冲突（默认保留怨恨并排除巧击），怨恨自动绑定逆袭偏好；冲突技能不会再从防具、护石或珠子引入；② `weaponTypes.ls.mandatorySkills` 太刀物理/属性基线必出纳刀术3，即使用户同时指定其他技能也会加入；③ 双刀/操虫棍/弓把体术、跑者加入软偏好与舒适余孔前段（输出技能满足后优先补，低优先级、不设硬门槛，避免抢输出），并移除这些武器舒适层的纳刀术填充；④ 权重仍是启发式，README/SKILL.md 明示使用者与 Agent 可自行改权重，并可用 `requiredSkills` / `preferredSkills` / `forbiddenSkills` 显式指定技能；⑤ 新增 `SKILL_CONFLICT_RESOLVED` / `SKILL_CONFLICT_EXPLICIT` / `SKILL_SYNERGY_ADDED` / `SKILL_SYNERGY_BLOCKED` / `MANDATORY_SKILL_ADDED` / `MANDATORY_SKILL_EXCLUDED` 审计警告。测试共 127 项。
 
+> **test.16 修订**：新增 `scripts/build_loadout_options.py`（最新配装 3–5 套多选）。输入一个包含 3–5 个 `options` 的 bundle JSON；每套可带来源（平台/标题/链接/发布日期/备注）和标准搜索 `request`。脚本并行完成 `search → review`，输出 `options.json` 与 `options_summary.md`（每套完整生效技能列表，按技能上限封顶）。核心装备相同的方案会被去重并报 `DUPLICATE_OPTION_REMOVED`；不足要求套数时 `ok=false`。v5.0.0 起候选阶段不再直接写最终导入 JSON，必须确认后才导出。
+
+> **test.17 修订**：把“先展示技能、用户确认后才导出 JSON”统一为所有生成/来一套/多套请求的默认闸门。`build_loadout_options.py` 新增 `--propose-only`、`--min-options`、`--confirmed`、`--confirmation-note`；候选阶段只写 review JSON、技能摘要和 `status=proposed/awaitingConfirmation=true`，不写最终导入 JSON。`--select` 在 `confirmationRequired=true` 且未带 `--confirmed` 时拒绝导出；确认后从 review 导出、复验、回写 `confirmed/status/json/sha256`。单套请求可用 `--min-options 1`，多套仍默认 3–5。
+
 ### 何时不用默认机械
 
 - 用户明确说“不要机械/素材过渡/指定具体武器”→ 按常规武器或指定武器处理（`constraints.weaponName`、`preferMechanical=false`、`artian.mode="none"`）。
 - 用户提供截图/已确认实例并要求按图还原 → 走截图/实例流程，不覆盖其真实词条。
 - 游戏版本更新导致表过期 → 由用户触发更新 `data/`，不要在生成配装时自动 dump 或联网抓取。
+
+## 最新配装多套候选 + 确认导出模式（v5.0.0）
+
+**目标**：先找近期配装分享，再一次给出 3–5 套可选方案（默认 3 套，用户要 5 套或近期分享足够时给 5 套，最多 5 套），每套列出完整技能；用户确认并选“第 N 套”后才导出对应 JSON。**不要只搜出一个思路就只给一套**，也不要在确认前导出任何最终 JSON；先让用户看技能、提调整或确认。
+
+单套请求（如“来个太刀配装”“生成双刀配装”）使用同一套确认逻辑，只是 `--min-options 1`。
+
+### 1. 联网检索近期分享（由 Agent 的搜索工具完成，Skill 脚本不联网）
+
+- 默认检索**最近 30 天**的配装分享/攻略（可用当前日期计算起止日期，中英文/日文关键词都试，B站、NGA、贴吧、Reddit、YouTube 等均可）；近 30 天凑不够 3 套不同流派时放宽到 90 天，并在回复中标明实际日期范围与“已放宽”。
+- 选 **3–5 套核心装备或核心技能思路确实不同**的方案，不要把只换一颗珠子、只差一个护石的方案当成多套。可按“属性流 / 物理流 / 舒适生存流 / 套装特化 / 固定武器易成型”等区分。
+- 每套记录 `source`：`platform`、`title`、`url`、`published`（发布日期找不到就写 `"unknown"`，**禁止编造日期或链接**），以及一句分享的核心说法；整个 bundle 记录 `researchedAt`（检索日期）与 `searchWindowDays`。网页内容只作为“近期流派/技能方向”参考，最终装备、孔位、珠子和词条必须经本地 mhdatalab 快照搜索生成与校验，**不要声称逐件复刻了原帖**。
+- 分享通常是截图或视频，若缺珠子/护石/机械词条细节：用其武器、属性/弹种、核心技能作为 request 的 `weaponType/element/playstyle/requiredSkills/preferredSkills`，由本地搜索补全合法方案，并在该套 `note` 标“参考近期分享思路，本地快照生成/校验”。
+- 如果搜不到可靠的近期分享或当前没有联网搜索工具：明确告诉用户，然后改用本地快照生成 3–5 套不同思路的方案，`source` 写 `{"platform": "本地生成", "note": "未检索到可引用的近期分享"}`，**不得伪造来源**。
+- 如果某套核心技能在原帖中不完整，硬需求只放最核心的 2–4 条，其余放 `preferredSkills`；不要为凑流派编造技能名。
+
+### 2. 写 bundle JSON（`latest_bundle.json`）
+
+每个 option 的 `request` 使用与普通搜索请求相同的字段；用 `element`、`playstyle`、`artian.focus`、`requiredSkills`、`preferredSkills`、`forbiddenSkills`、`charmPolicy`、`set_bonus_weight`、`preferMechanical` 等把各套区别拉开。脚本会自动把 `source` 并入请求的 `research.sources`。最小结构：
+
+```json
+{
+  "query": "双刀最新配装",
+  "researchedAt": "2026-12-26",
+  "searchWindowDays": 30,
+  "options": [
+    {
+      "name": "龙属性双刀 · 属性会心流",
+      "source": {"platform": "B站", "title": "…", "url": "https://…", "published": "2026-12-24"},
+      "note": "参考近期分享思路，本地快照生成/校验",
+      "request": {
+        "weaponType": "双刀", "element": "龙", "playstyle": "elemental", "stage": "endgame",
+        "requiredSkills": [{"name": "弱点特效", "level": 5}, {"name": "会心击【属性】", "level": 3}],
+        "preferredSkills": ["连击", "攻击", "超会心"]
+      }
+    },
+    {"name": "物理双刀 · 校服流", "source": {"platform": "NGA", "title": "…", "url": "https://…", "published": "2026-12-20"}, "request": {"weaponType": "双刀", "playstyle": "physical", "stage": "endgame", "requiredSkills": [{"name": "弱点特效", "level": 5}, {"name": "超会心", "level": 3}]}},
+    {"name": "雷属性双刀 · 舒适生存向", "source": {"platform": "本地生成"}, "request": {"weaponType": "双刀", "element": "雷", "playstyle": "elemental", "stage": "endgame", "preferredSkills": ["体术", "跑者", "快吃", "回避性能"]}}
+  ]
+}
+```
+
+- 多套请求的 `options` 必须是 **3–5 个**（默认 `--min-options 3`）；单套请求写 1 个并在命令中加 `--min-options 1`。
+- 每套 `name` 不带 `01_` 等序号前缀（导出 JSON 的顶层 `name` 会直接用作游戏内存档名）。
+- 需要更快可给每个 request 写 `constraints`（如 `maxWeapons: 2, maxCharms: 6, maxDecorationPlans: 2`）；批量脚本默认并行执行。
+
+### 3. 一次批量生成候选（确认前不导出最终 JSON）
+
+```bash
+python scripts/build_loadout_options.py latest_bundle.json \
+  --output-dir out/latest_pack \
+  --jobs 3 \
+  --propose-only
+```
+
+单套请求加 `--min-options 1`：
+
+```bash
+python scripts/build_loadout_options.py single_bundle.json \
+  --output-dir out/single_pack \
+  --jobs 1 \
+  --min-options 1 \
+  --propose-only
+```
+
+`--propose-only` 会并行对每套跑 `build_loadout_search.py → review 生成/分析`，但不运行最终 `build_loadout_json.py` 导出。产物：
+
+- `out/latest_pack/options.json`：机读汇总（`ok`、`confirmationRequired`、`options[].index/name/source/weapon/armor/charm/skills/skillLevels/skillText/reviewJson/status/awaitingConfirmation`、`failed`、`warnings`）。
+- `out/latest_pack/options_summary.md`：可直接照着回复用户的可读汇总（编号 + 完整技能列表 + 待确认状态）。
+- `out/latest_pack/review/...json`：每套候选的 review 数据，确认后才用于导出。
+
+必须看到 `ok: true` 且 `optionCount` 达到本次要求（多套 3–5、单套 1）才可呈现给用户。若 `failed` 非空或出现 `DUPLICATE_OPTION_REMOVED`（某两套核心装备相同，已被去重）导致不足：调整对应 request（换武器/属性/核心技能/套装权重/护石路线）后重跑；**不要展示无效或重复方案**。
+
+### 4. 一次回复候选，逐套列出完整技能并等待确认
+
+按 `options.json` 的 `index`（1…N）排版，每套包含：
+
+1. **方案名**与来源（平台 + 标题 + 发布日期；本地生成就写“本地生成”）。
+2. **武器**（含机械 `performance` 如“龙属性类型 · 属性激化类型”可简写）、防具/护石方向与一句定位（输出/舒适/易成型等）。
+3. **完整技能列表**：直接使用该套的 `skillText` / `skills`（已经是按 `maxLevel` 封顶后的实际生效等级；不要把超上限 raw 等级当有效等级贴出）。
+4. 明确说明：“现在只生成候选，尚未导出 JSON；可以直接说要改的技能/武器/护石，或确认第 N 套。”
+
+此时只列方案，不交付 JSON 文件；用户要求调整时，修改 bundle/request 后重新跑 `--propose-only`。
+
+### 5. 用户明确确认后才导出
+
+用户说“确认第 N 套”“就这套，生成 JSON”“导出第 N 套”等明确确认后执行：
+
+```bash
+python scripts/build_loadout_options.py --pack-dir out/latest_pack \
+  --select N \
+  --confirmed \
+  --confirmation-note "用户已确认第N套技能与装备方向" \
+  --output out/0N_<方案名>.json
+```
+
+- `--confirmed` 是确认闸门：`confirmationRequired=true` 时，不带该参数会拒绝导出。
+- 脚本从该套 `reviewJson` 导出最终 JSON、复验、回写 `options.json` 的 `confirmed/status/json/sha256`，然后把 `exportedJson` 作为最终文件交付。
+- 若候选此前已经导出过且摘要一致，脚本会复用已校验文件；否则只在确认后导出。
+- 用户改选另一套时，对新的编号重复 `--select --confirmed`。每次交付仍须提醒：写入前自行备份存档、优先空槽导入并在游戏内预览；R8 护石、机械附加技能与复原词条为模板候选，需在游戏内核对。
 
 ## 自定义权重与指定技能（使用者 / Agent 都应知道）
 
@@ -61,9 +181,11 @@ description: 将《怪物猎人：荒野》的终盘目标、配装截图或技�
 1. **单次请求优先**：`requiredSkills` 必带（对象 `{name, level}` 或技能名）、`preferredSkills` 排序偏好、`forbiddenSkills` 排除、`set_bonus_weight`（0–3）调整套装权重。示例：`"requiredSkills":[{"name":"纳刀术","level":3}]`、`"forbiddenSkills":["巧击"]`。
 2. **显式指定机械/护石**：`artian.focus`（攻击/会心/属性激化）、`artian.maxAttachedSkillVariants`、`artian.groupSkill`、`artian.seriesSkill`、`artian.reinforcement`；`charmPolicy` 可切 `r8_random` / `highest_production`。
 3. **长期改权重**：编辑 `data/skill_policies.json` 的 `preferred` / `setBonuses` / `skillRules` / `mandatorySkills`，或 `data/playstyle_jewel_priority.json` 的分层顺序，或机械候选/复原评分表。**不要改 `data/weapons.json` 等 mhdatalab 原始快照来“改权重”**。
-4. **改完必须验证**：运行 `python -m unittest discover -s tests -p "test_*.py" -v`；再跑一次真实请求的 search → export → validate（必须 `ok: true`、`errors: []`）。向用户说明改了什么、仍有哪些 inferred 边界。
+4. **改完必须验证**：运行 `python -m unittest discover -s tests -p "test_*.py" -v`；再跑一次真实请求的 search → propose-only → confirmed export → validate（必须 `ok: true`、`errors: []`）。向用户说明改了什么、仍有哪些 inferred 边界。
 
-## 直接生成流程（推荐，默认终盘）
+## 单套直接生成流程（推荐，默认终盘；确认前不导出）
+
+单套请求也必须先展示候选。推荐优先使用 `build_loadout_options.py --min-options 1 --propose-only`，由脚本统一生成 review、技能摘要和确认状态；下面的 search/review/export 是底层步骤。只有用户明确确认后，才执行最终导出与校验。
 
 ### 1) 写请求 JSON
 
@@ -120,13 +242,17 @@ python scripts/build_loadout_search.py request.json \
   --export-review-dir review
 ```
 
-`search-result.json` 中主候选（rank 1）即为综合评分最高的机械变体（有可识别 weaponType 时）；`artianAttachedSkillEvaluation` 保留所有变体的 pre/final 评分与选中 pair，`candidates[].skillTotals` 是**装入珠子后的最终技能**，`skillTotalsBeforeDecorations` 才是防具/护石/武器/套装基础技能。`warnings` 会含 `GOG_ARTIAN_TEMPLATE_DEFAULT`、`ARTIAN_TEMPLATE_SEED_USED`、`ARTIAN_ATTACHED_SKILL_*` 与 `ARTIAN_RESTORATION_*`。`review/review_01_<id>.json` 已标 `ready_to_import=true`、`user_confirmed_inference=true`，可直接进入导出（无需额外确认步骤）。
+`search-result.json` 中主候选（rank 1）即为综合评分最高的机械变体（有可识别 weaponType 时）；`artianAttachedSkillEvaluation` 保留所有变体的 pre/final 评分与选中 pair，`candidates[].skillTotals` 是**装入珠子后的最终技能**，`skillTotalsBeforeDecorations` 才是防具/护石/武器/套装基础技能。`warnings` 会含 `GOG_ARTIAN_TEMPLATE_DEFAULT`、`ARTIAN_TEMPLATE_SEED_USED`、`ARTIAN_ATTACHED_SKILL_*` 与 `ARTIAN_RESTORATION_*`。`review/review_01_<id>.json` 已标 `ready_to_import=true`、`user_confirmed_inference=true`，表示数据结构可进入导出；但在对话流程中仍必须先把技能/装备展示给用户并获得明确确认，不能因脚本字段为 true 就直接交付 JSON。
 
-### 3) 导出 mod v4.9 最终 JSON（使用 wilds-mod-loadout-1 格式）
+### 3) 用户确认后导出 mod v4.9 最终 JSON（使用 wilds-mod-loadout-1 格式）
+
+用户确认前不要执行本步；确认后可使用：
 
 ```bash
 python scripts/build_loadout_json.py review/review_01_91.json out/01_太刀终盘毕业.json
 ```
+
+若走 `build_loadout_options.py` 单套流程，则使用 `--select 1 --confirmed`，脚本会自动完成等价导出、复验和确认回写。
 
 导出会生成 mod 真正读取的结构：
 

@@ -106,3 +106,10 @@ Agent 联网研究巨戟变异/Artian 机械武器时，不要只把“属性增
 - 具体武器名 + `配装` / `build`
 
 检索结果只用于发现候选和技能优先级；最终候选必须由本地搜索器计算，并由用户确认。
+
+## 6. 最新配装 3–5 套多选与确认闸门（test.17）
+
+- 用户说“找最新配装 / 最近热门配装 / 给我 3 套或 5 套选”时，Agent 先检索近期分享：默认最近 30 天；不足 3 套不同流派时放宽到 90 天并注明。必须记录真实 `source.url`、`published`（未知写 `"unknown"`，不得编造）与检索日期 `researchedAt`。
+- 整理成 3–5 套核心装备/技能思路不同的方案，写入 bundle 的 `options`，每套的 `request` 走正常本地搜索流程。分享只作为方向参考：珠子、护石、机械词条必须由本地快照搜索/校验补齐，不得声称逐件复刻或把 `inferred` 模板说成实机鉴定。
+- 用 `scripts/build_loadout_options.py --propose-only` 一次并行生成候选（`options.json` / `options_summary.md` / review JSON）；逐套向用户列出完整生效技能（按技能上限封顶），等待用户调整或明确确认。单套请求也使用 `--min-options 1 --propose-only`。
+- 用户明确选择第 N 套并确认后，才用 `--pack-dir <pack> --select N --confirmed --confirmation-note "<确认内容>" --output <path>` 从 review 导出并复验；未带 `--confirmed` 不得交付最终 JSON。若仍不足要求数量的有效/不重复方案，调整 request 重跑，不展示无效方案。

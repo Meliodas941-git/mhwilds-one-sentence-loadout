@@ -165,7 +165,7 @@ class Test10EndToEndTests(unittest.TestCase):
             )
             self.assertEqual(proc.returncode, 0, proc.stderr)
             result = json.loads(out_path.read_text(encoding="utf-8"))
-        self.assertEqual(result["version"], "0.5.4-test.15")
+        self.assertEqual(result["version"], "0.5.4-test.16")
         self.assertEqual(result["filters"]["artianBranchPlan"]["branches"], ["physical"])
         candidate = result["candidates"][0]
         weapon = candidate["weapon"]

@@ -144,7 +144,7 @@ class Test15EndToEndTests(unittest.TestCase):
             )
             self.assertEqual(proc.returncode, 0, proc.stderr)
             result = json.loads(out_path.read_text(encoding="utf-8"))
-        self.assertEqual(result["version"], "0.5.4-test.15")
+        self.assertEqual(result["version"], "0.5.4-test.16")
         self.assertIn("巧击", result["filters"].get("forbiddenSkills") or [])
         cand = result["candidates"][0]
         skills = cand["skillTotals"]
