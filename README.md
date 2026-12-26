@@ -12,6 +12,16 @@
 - **Skill（游戏外，可选）**：给支持 Agent Skill 的 AI Agent 使用，把一句话需求、配装截图或技能需求转成可导入 JSON。Skill 不是游戏内模组，不装进 REFramework，也不出现在 Mod 管理器里。<br>
   *Skill (outside the game, optional): used by Agent Skill-capable AI assistants to turn a one-sentence request, build screenshot, or skill requirement list into importable JSON. It is not an in-game mod and does not run inside REFramework or the Mod Manager.*
 
+## 近期更新
+**What's New**
+
+- **v5.1.0 全语言适配（Skill v5.1.0 + Mod v5.0.0）**：导入链路改用游戏原生 ID 主键，中文、英文及其他游戏界面语言客户端都能导入；英文提问时候选、review 与导出 JSON 的显示名全部英文，中文提问保持中文。<br>
+  *Native-ID language independence (Skill v5.1.0 + Mod v5.0.0): imports now use native game enum IDs and work on Chinese, English, and other game UI languages. English requests get fully English display names across candidates, reviews, and exported JSON; Chinese requests stay Chinese.*
+- **默认先网页速搜候选，选定即直接导出**：只给武器/套数时先输出近期网页速览候选（2–5 套，默认 3 套）；选第 N 套即视为确认，本地快照补全、校验并直接导出到 `reframework\data\WildsLoadouts`，不再二次确认。<br>
+  *Web-first candidates, direct export on selection: weapon/count-only requests first show 2–5 recent web candidates (3 by default). Selecting option N confirms it: the Skill completes it with local snapshots, validates it, and exports directly to `reframework\data\WildsLoadouts` without a second confirmation.*
+- 完整中英文更新说明见 [`RELEASE_NOTES.md`](RELEASE_NOTES.md) 与 [Releases](https://github.com/Meliodas941-git/mhwilds-one-sentence-loadout/releases)。<br>
+  *See [`RELEASE_NOTES.md`](RELEASE_NOTES.md) and [Releases](https://github.com/Meliodas941-git/mhwilds-one-sentence-loadout/releases) for full bilingual release notes.*
+
 ## 目录
 **Contents**
 
@@ -51,10 +61,17 @@
 
 > 生成打王锁刃龙的太刀配装，伤害优先。
 >
+> 来两套盾斧配装
+>
 > *Generate a damage-first Long Sword build for Arch-Tempered Arkveld.*
+>
+> *Show me three new Long Sword builds.*
 
-想改权重或指定技能时，可以修改 Skill 的 `README.md` / `SKILL.md` 中的说明与 `data/` 权重表；Skill 校验完全离线，不调用 REFramework dump，也不读写存档。<br>
-*To adjust weights or require specific skills, follow the Skill's `README.md` / `SKILL.md` and edit the tables under `data/`. Validation is fully offline: it does not run a REFramework dump and never reads or writes your save.*
+只给武器/套数时默认先速搜近期网页候选；选第 N 套即视为确认，会直接本地补全、校验并导出到 `reframework\data\WildsLoadouts`，也可以直接说“第 1 套加/去掉某技能”或“改成其他属性”。<br>
+*For weapon/count-only requests, the Skill first researches recent web candidates; selecting option N counts as confirmation and exports directly to `reframework\data\WildsLoadouts` after local completion and validation. You can also say “remove X from option 1” or “change the element”.*
+
+想改权重或指定技能时，可以修改 Skill 的 `README.md` / `SKILL.md` 中的说明与 `data/` 权重表；本地校验完全离线，不调用 REFramework dump，也不读写存档。<br>
+*To adjust weights or require specific skills, follow the Skill's `README.md` / `SKILL.md` and edit the tables under `data/`. Local validation is fully offline: it does not run a REFramework dump and never reads or writes your save.*
 
 ## 安装
 **Installation**
@@ -94,8 +111,8 @@
 - 配装器 / Set builder：https://mhdatalab.com/wilds/set-builder
 - 数据基址 / Database base：https://mhdatalab.com/db/wilds/
 
-Skill 的配装校验完全离线，由 `scripts/validate_loadout.py` 对照 `data/` 内本地快照执行；仅当用户主动运行 `scripts/fetch_mhdatalab_data.py` 刷新快照时才联网。<br>
-*The Skill validates loadouts completely offline: `scripts/validate_loadout.py` checks against local snapshots under `data/`. It accesses the network only when the user explicitly runs `scripts/fetch_mhdatalab_data.py` to refresh snapshots.*
+Skill 的本地搜索、导出与校验脚本完全离线，由 `scripts/validate_loadout.py` 对照 `data/` 内本地快照执行；默认网页候选由 Agent 的搜索工具读取公开摘要，仅当用户主动运行 `scripts/fetch_mhdatalab_data.py` 刷新快照时本地脚本才联网。<br>
+*The Skill's local search, export, and validation scripts are fully offline: `scripts/validate_loadout.py` checks against local snapshots under `data/`. Default web candidates come from the Agent's web-search tool reading public snippets; local scripts access the network only when the user explicitly runs `scripts/fetch_mhdatalab_data.py` to refresh snapshots.*
 
 《怪物猎人：荒野》名称、装备 / 技能 / 珠子名称与数值等著作权、商标权归 CAPCOM CO., LTD. 或其合法权利人所有。本工具非 CAPCOM 官方产品，也不代表 REFramework、CatLib 或任何第三方模组的官方立场。<br>
 *Monster Hunter Wilds names, equipment / skill / decoration names, and values are copyright and trademarks of CAPCOM CO., LTD. or their respective rights holders. This is an unofficial fan tool and is not affiliated with CAPCOM, REFramework, CatLib, or any third-party mod.*
