@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0-test.14",
+  "version": "0.3.0-test.18-native-id",
   "status": "verified_name_typeid_mod_format_restoration_limits_dynamic_candidates",
   "source": "weaponTypeId 来自本机 REFramework 库 _CatLib/const.lua 的 _M.WeaponType（Wilds 顺序）；基底名称/变体来自 data/weapons.json 的巨戟机械记录（2026-12-24 快照）；复原词条数量与 EX 上限来自公开资料/社区实测经验规则（2026-12-25 整理）。",
   "notes": [
@@ -129,6 +129,58 @@
         "锋利度/装填强化EX",
         "基础攻击力强化Ⅲ"
       ]
+    },
+    "groupSkillId": 206,
+    "seriesSkillId": 240,
+    "artianSkillType": 286,
+    "productionIds": [
+      1,
+      1,
+      1
+    ],
+    "reinforcementIds": {
+      "melee_elemental": [
+        14,
+        14,
+        11,
+        11,
+        10
+      ],
+      "melee_physical": [
+        10,
+        15,
+        15,
+        16,
+        12
+      ],
+      "bow_elemental": [
+        15,
+        15,
+        16,
+        16,
+        14
+      ],
+      "bow_physical": [
+        15,
+        15,
+        16,
+        16,
+        10
+      ],
+      "gunner_elemental": [
+        15,
+        15,
+        16,
+        10,
+        10
+      ],
+      "gunner_physical": [
+        15,
+        15,
+        16,
+        10,
+        12
+      ]
     }
   },
   "restorationScoringWeights": {
@@ -165,7 +217,14 @@
         "status": "community_observed",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "社区校服常见 EX+Ⅲ 混合；保留攻击 EX×2 与 1 条锋利 EX。"
+        "note": "社区校服常见 EX+Ⅲ 混合；保留攻击 EX×2 与 1 条锋利 EX。",
+        "slotIds": [
+          10,
+          15,
+          15,
+          16,
+          12
+        ]
       },
       {
         "id": "melee_phys_attack2_crit2_attack3",
@@ -179,7 +238,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "双会心 EX 面板候选；由评分与锋利候选对比。"
+        "note": "双会心 EX 面板候选；由评分与锋利候选对比。",
+        "slotIds": [
+          15,
+          15,
+          16,
+          16,
+          12
+        ]
       },
       {
         "id": "melee_phys_attack2_crit_sharp_crit3",
@@ -193,7 +259,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "会心 EX+Ⅲ 混合，替代攻击Ⅲ。"
+        "note": "会心 EX+Ⅲ 混合，替代攻击Ⅲ。",
+        "slotIds": [
+          15,
+          15,
+          16,
+          10,
+          13
+        ]
       },
       {
         "id": "melee_phys_attack_crit2_sharp_attack3",
@@ -207,7 +280,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "攻击 EX×1 + 会心 EX×2 + 攻击Ⅲ，适合高会心补正流派。"
+        "note": "攻击 EX×1 + 会心 EX×2 + 攻击Ⅲ，适合高会心补正流派。",
+        "slotIds": [
+          15,
+          16,
+          16,
+          10,
+          12
+        ]
       }
     ],
     "melee_elemental": [
@@ -223,7 +303,14 @@
         "status": "community_observed",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "旧默认属性模板，属性总条数 4 合法。"
+        "note": "旧默认属性模板，属性总条数 4 合法。",
+        "slotIds": [
+          14,
+          14,
+          11,
+          11,
+          10
+        ]
       },
       {
         "id": "melee_elem_attr2_attr3_attack_sharp",
@@ -237,7 +324,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "属性 3 条 + 攻击 EX，兼顾物理面。"
+        "note": "属性 3 条 + 攻击 EX，兼顾物理面。",
+        "slotIds": [
+          14,
+          14,
+          11,
+          15,
+          10
+        ]
       },
       {
         "id": "melee_elem_attr2_attack2_sharp",
@@ -251,7 +345,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "物理面板更高的混合属性方案。"
+        "note": "物理面板更高的混合属性方案。",
+        "slotIds": [
+          14,
+          14,
+          15,
+          15,
+          10
+        ]
       }
     ],
     "bow_elemental": [
@@ -267,7 +368,14 @@
         "status": "community_observed",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "旧默认弓属性模板。"
+        "note": "旧默认弓属性模板。",
+        "slotIds": [
+          15,
+          15,
+          16,
+          16,
+          14
+        ]
       },
       {
         "id": "bow_elem_attack2_attr2_crit",
@@ -281,7 +389,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "更偏属性强化的均衡候选。"
+        "note": "更偏属性强化的均衡候选。",
+        "slotIds": [
+          15,
+          15,
+          14,
+          14,
+          16
+        ]
       },
       {
         "id": "bow_elem_attr2_attr3x2_crit",
@@ -295,7 +410,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "属性 4 条上限 + 会心 EX，属性端最高候选之一。"
+        "note": "属性 4 条上限 + 会心 EX，属性端最高候选之一。",
+        "slotIds": [
+          14,
+          14,
+          11,
+          11,
+          16
+        ]
       },
       {
         "id": "bow_elem_attack_attr2_attr3_crit",
@@ -309,7 +431,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "攻击 EX 与 3 条属性混合。"
+        "note": "攻击 EX 与 3 条属性混合。",
+        "slotIds": [
+          15,
+          14,
+          14,
+          11,
+          16
+        ]
       }
     ],
     "bow_physical": [
@@ -325,7 +454,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "物理弓不依赖锋利/装填，改补攻击Ⅲ。"
+        "note": "物理弓不依赖锋利/装填，改补攻击Ⅲ。",
+        "slotIds": [
+          15,
+          15,
+          16,
+          16,
+          12
+        ]
       },
       {
         "id": "bow_phys_attack2_crit2_crit3",
@@ -339,7 +475,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "会心类别 3 条上限候选。"
+        "note": "会心类别 3 条上限候选。",
+        "slotIds": [
+          15,
+          15,
+          16,
+          16,
+          13
+        ]
       },
       {
         "id": "bow_phys_attack2_crit_sharp_attack3",
@@ -353,7 +496,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "沿用近战物理候选作对照。"
+        "note": "沿用近战物理候选作对照。",
+        "slotIds": [
+          15,
+          15,
+          16,
+          10,
+          12
+        ]
       }
     ],
     "gunner_elemental": [
@@ -369,7 +519,14 @@
         "status": "community_observed",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "旧默认弩属性模板，装填类别 2 条上限。"
+        "note": "旧默认弩属性模板，装填类别 2 条上限。",
+        "slotIds": [
+          15,
+          15,
+          16,
+          10,
+          10
+        ]
       },
       {
         "id": "gunner_elem_attr2_attr3x2_reload",
@@ -383,7 +540,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "属性 4 条上限 + 1 条装填。"
+        "note": "属性 4 条上限 + 1 条装填。",
+        "slotIds": [
+          14,
+          14,
+          11,
+          11,
+          10
+        ]
       },
       {
         "id": "gunner_elem_attr2_attack2_reload",
@@ -397,7 +561,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "属性 2 条 + 攻击 2 条 + 装填。"
+        "note": "属性 2 条 + 攻击 2 条 + 装填。",
+        "slotIds": [
+          14,
+          14,
+          15,
+          15,
+          10
+        ]
       },
       {
         "id": "gunner_elem_attr2_crit2_reload",
@@ -411,7 +582,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "属性 2 条 + 会心 2 条 + 装填。"
+        "note": "属性 2 条 + 会心 2 条 + 装填。",
+        "slotIds": [
+          14,
+          14,
+          16,
+          16,
+          10
+        ]
       }
     ],
     "gunner_physical": [
@@ -427,7 +605,14 @@
         "status": "community_observed",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "旧默认弩物理模板。"
+        "note": "旧默认弩物理模板。",
+        "slotIds": [
+          15,
+          15,
+          16,
+          10,
+          12
+        ]
       },
       {
         "id": "gunner_phys_attack2_crit_reload2",
@@ -441,7 +626,14 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "装填 2 条上限，适合装填收益高的弩流派。"
+        "note": "装填 2 条上限，适合装填收益高的弩流派。",
+        "slotIds": [
+          15,
+          15,
+          16,
+          10,
+          10
+        ]
       },
       {
         "id": "gunner_phys_attack2_crit2_attack3",
@@ -455,8 +647,2469 @@
         "status": "database_legal_candidate",
         "source": "community_pattern_2026-12 + local_restoration_rules",
         "gameVerified": false,
-        "note": "纯输出面板候选。"
+        "note": "纯输出面板候选。",
+        "slotIds": [
+          15,
+          15,
+          16,
+          16,
+          12
+        ]
       }
     ]
+  },
+  "baseNativeIds": {
+    "gs": {
+      "attack": 86,
+      "affinity": 87,
+      "attribute": 88
+    },
+    "ls": {
+      "attack": 90,
+      "affinity": 91,
+      "attribute": 98
+    },
+    "db": {
+      "attack": 89,
+      "affinity": 90,
+      "attribute": 91
+    },
+    "sns": {
+      "attack": 94,
+      "affinity": 95,
+      "attribute": 96
+    },
+    "hammer": {
+      "attack": 85,
+      "affinity": 86,
+      "attribute": 87
+    },
+    "hh": {
+      "attack": 85,
+      "affinity": 86,
+      "attribute": 87
+    },
+    "lance": {
+      "attack": 84,
+      "affinity": 85,
+      "attribute": 86
+    },
+    "gl": {
+      "attack": 83,
+      "affinity": 84,
+      "attribute": 85
+    },
+    "sa": {
+      "attack": 79,
+      "affinity": 80,
+      "attribute": 81
+    },
+    "cb": {
+      "attack": 84,
+      "affinity": 85,
+      "attribute": 86
+    },
+    "ig": {
+      "attack": 85,
+      "affinity": 86,
+      "attribute": 87
+    },
+    "bow": {
+      "attack": 90,
+      "affinity": 91,
+      "attribute": 98
+    },
+    "lbg": {
+      "attack": 85,
+      "affinity": 86,
+      "attribute": 87
+    },
+    "hbg": {
+      "attack": 79,
+      "affinity": 80,
+      "attribute": 81
+    }
+  },
+  "native": {
+    "bonuses": [
+      {
+        "id": 1,
+        "name": "基础攻击力增强"
+      },
+      {
+        "id": 2,
+        "name": "会心率增强"
+      },
+      {
+        "id": 3,
+        "name": "属性增强"
+      },
+      {
+        "id": 4,
+        "name": "基础攻击力强化Ⅰ"
+      },
+      {
+        "id": 5,
+        "name": "会心率强化Ⅰ"
+      },
+      {
+        "id": 6,
+        "name": "锋利度／装填强化Ⅰ"
+      },
+      {
+        "id": 7,
+        "name": "属性强化Ⅰ"
+      },
+      {
+        "id": 8,
+        "name": "基础攻击力强化Ⅱ"
+      },
+      {
+        "id": 9,
+        "name": "会心率强化Ⅱ"
+      },
+      {
+        "id": 10,
+        "name": "锋利度／装填强化ＥＸ"
+      },
+      {
+        "id": 11,
+        "name": "属性强化Ⅱ"
+      },
+      {
+        "id": 12,
+        "name": "基础攻击力强化Ⅲ"
+      },
+      {
+        "id": 13,
+        "name": "会心率强化Ⅲ"
+      },
+      {
+        "id": 14,
+        "name": "属性强化ＥＸ"
+      },
+      {
+        "id": 15,
+        "name": "基础攻击力强化ＥＸ"
+      },
+      {
+        "id": 16,
+        "name": "会心率强化ＥＸ"
+      }
+    ],
+    "performanceTypes": [
+      {
+        "bonusId": 0,
+        "id": 0,
+        "name": "无属性类型",
+        "performanceType": 0
+      },
+      {
+        "bonusId": 0,
+        "id": 1,
+        "name": "火属性类型",
+        "performanceType": 1
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 2,
+        "name": "火属性类型",
+        "performanceType": 2
+      },
+      {
+        "bonusId": 0,
+        "id": 3,
+        "name": "水属性类型",
+        "performanceType": 3
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 4,
+        "name": "水属性类型",
+        "performanceType": 4
+      },
+      {
+        "bonusId": 0,
+        "id": 5,
+        "name": "雷属性类型",
+        "performanceType": 5
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 6,
+        "name": "雷属性类型",
+        "performanceType": 6
+      },
+      {
+        "bonusId": 0,
+        "id": 7,
+        "name": "冰属性类型",
+        "performanceType": 7
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 8,
+        "name": "冰属性类型",
+        "performanceType": 8
+      },
+      {
+        "bonusId": 0,
+        "id": 9,
+        "name": "龙属性类型",
+        "performanceType": 9
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 10,
+        "name": "龙属性类型",
+        "performanceType": 10
+      },
+      {
+        "bonusId": 0,
+        "id": 11,
+        "name": "毒属性类型",
+        "performanceType": 11
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 12,
+        "name": "毒属性类型",
+        "performanceType": 12
+      },
+      {
+        "bonusId": 0,
+        "id": 13,
+        "name": "麻痹属性类型",
+        "performanceType": 13
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 14,
+        "name": "麻痹属性类型",
+        "performanceType": 14
+      },
+      {
+        "bonusId": 0,
+        "id": 15,
+        "name": "睡眠属性类型",
+        "performanceType": 15
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 16,
+        "name": "睡眠属性类型",
+        "performanceType": 16
+      },
+      {
+        "bonusId": 0,
+        "id": 17,
+        "name": "爆破属性类型",
+        "performanceType": 17
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 18,
+        "name": "爆破属性类型",
+        "performanceType": 18
+      },
+      {
+        "bonusId": 0,
+        "id": 19,
+        "name": "无属性类型",
+        "performanceType": 20
+      },
+      {
+        "bonusId": 0,
+        "id": 20,
+        "name": "火属性类型",
+        "performanceType": 21
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 21,
+        "name": "火属性类型",
+        "performanceType": 22
+      },
+      {
+        "bonusId": 0,
+        "id": 22,
+        "name": "水属性类型",
+        "performanceType": 23
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 23,
+        "name": "水属性类型",
+        "performanceType": 24
+      },
+      {
+        "bonusId": 0,
+        "id": 24,
+        "name": "雷属性类型",
+        "performanceType": 25
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 25,
+        "name": "雷属性类型",
+        "performanceType": 26
+      },
+      {
+        "bonusId": 0,
+        "id": 26,
+        "name": "冰属性类型",
+        "performanceType": 27
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 27,
+        "name": "冰属性类型",
+        "performanceType": 28
+      },
+      {
+        "bonusId": 0,
+        "id": 28,
+        "name": "龙属性类型",
+        "performanceType": 29
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 29,
+        "name": "龙属性类型",
+        "performanceType": 30
+      },
+      {
+        "bonusId": 0,
+        "id": 30,
+        "name": "毒属性类型",
+        "performanceType": 31
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 31,
+        "name": "毒属性类型",
+        "performanceType": 32
+      },
+      {
+        "bonusId": 0,
+        "id": 32,
+        "name": "麻痹属性类型",
+        "performanceType": 33
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 33,
+        "name": "麻痹属性类型",
+        "performanceType": 34
+      },
+      {
+        "bonusId": 0,
+        "id": 34,
+        "name": "睡眠属性类型",
+        "performanceType": 35
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 35,
+        "name": "睡眠属性类型",
+        "performanceType": 36
+      },
+      {
+        "bonusId": 0,
+        "id": 36,
+        "name": "爆破属性类型",
+        "performanceType": 37
+      },
+      {
+        "bonusId": 3,
+        "bonusName": "属性增强",
+        "id": 37,
+        "name": "爆破属性类型",
+        "performanceType": 38
+      }
+    ],
+    "skillGroups": [
+      {
+        "artianSkillType": 1,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 122,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 107,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 137,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 152,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 17,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 47,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 62,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 167,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 197,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 182,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 77,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 92,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 32,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 212,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 227,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 242,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 257,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 287,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 302,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 272,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 173,
+        "seriesSkillName": "甲虫之直觉"
+      },
+      {
+        "artianSkillType": 2,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 123,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 108,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 138,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 153,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 18,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 48,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 63,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 168,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 198,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 183,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 78,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 93,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 33,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 213,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 228,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 243,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 258,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 288,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 303,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 273,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 174,
+        "seriesSkillName": "甲虫之拟态"
+      },
+      {
+        "artianSkillType": 3,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 124,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 109,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 139,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 154,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 19,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 49,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 64,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 169,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 199,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 184,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 79,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 94,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 34,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 214,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 229,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 244,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 259,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 289,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 304,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 274,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 175,
+        "seriesSkillName": "皮革制品之柔韧"
+      },
+      {
+        "artianSkillType": 4,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 125,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 110,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 140,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 155,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 20,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 50,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 65,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 170,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 200,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 185,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 80,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 95,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 35,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 215,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 230,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 245,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 260,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 290,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 305,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 275,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 176,
+        "seriesSkillName": "皮革制品之顺滑"
+      },
+      {
+        "artianSkillType": 5,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 126,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 111,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 141,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 156,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 21,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 51,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 66,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 171,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 201,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 186,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 81,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 96,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 36,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 216,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 231,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 246,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 261,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 291,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 306,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 276,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 177,
+        "seriesSkillName": "铺鳞之技法"
+      },
+      {
+        "artianSkillType": 7,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 127,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 112,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 142,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 157,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 22,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 52,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 67,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 172,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 202,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 187,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 82,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 97,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 37,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 217,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 232,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 247,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 262,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 292,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 307,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 277,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 178,
+        "seriesSkillName": "叠鳞之工艺"
+      },
+      {
+        "artianSkillType": 8,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 128,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 113,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 143,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 158,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 23,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 53,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 68,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 173,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 203,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 188,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 83,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 98,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 38,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 218,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 233,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 248,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 263,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 293,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 308,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 278,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 179,
+        "seriesSkillName": "毛皮之昂扬"
+      },
+      {
+        "artianSkillType": 9,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 129,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 114,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 144,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 159,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 24,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 54,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 69,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 174,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 204,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 189,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 84,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 99,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 39,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 219,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 234,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 249,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 264,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 294,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 309,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 279,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 180,
+        "seriesSkillName": "毛皮之诱惑"
+      },
+      {
+        "artianSkillType": 10,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 130,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 115,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 145,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 160,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 25,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 55,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 70,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 175,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 205,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 190,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 85,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 100,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 40,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 220,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 235,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 250,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 265,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 295,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 310,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 280,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 181,
+        "seriesSkillName": "霸主之骄傲"
+      },
+      {
+        "artianSkillType": 11,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 131,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 116,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 146,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 161,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 26,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 56,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 71,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 176,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 206,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 191,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 86,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 101,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 41,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 221,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 236,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 251,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 266,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 296,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 311,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 281,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 182,
+        "seriesSkillName": "霸主之愤慨"
+      },
+      {
+        "artianSkillType": 12,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 132,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 117,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 147,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 162,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 27,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 57,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 72,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 177,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 207,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 192,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 87,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 102,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 42,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 222,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 237,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 252,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 267,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 297,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 312,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 282,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 183,
+        "seriesSkillName": "护龙之脉动"
+      },
+      {
+        "artianSkillType": 13,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 133,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 118,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 148,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 163,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 28,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 58,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 73,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 178,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 208,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 193,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 88,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 103,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 43,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 223,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 238,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 253,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 268,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 298,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 313,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 283,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 184,
+        "seriesSkillName": "护龙之守护"
+      },
+      {
+        "artianSkillType": 14,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 134,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 119,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 149,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 164,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 29,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 59,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 74,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 179,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 209,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 194,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 89,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 104,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 44,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 224,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 239,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 254,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 269,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 299,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 314,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 284,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 185,
+        "seriesSkillName": "前辈之指引"
+      },
+      {
+        "artianSkillType": 16,
+        "groupSkillId": 186,
+        "groupSkillName": "辟兽之力",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 136,
+        "groupSkillId": 187,
+        "groupSkillName": "煌雷龙之力",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 121,
+        "groupSkillId": 188,
+        "groupSkillName": "波衣龙之守护",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 151,
+        "groupSkillId": 189,
+        "groupSkillName": "狱焰蛸之反叛",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 166,
+        "groupSkillId": 190,
+        "groupSkillName": "冻峰龙之反叛",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 31,
+        "groupSkillId": 191,
+        "groupSkillName": "火龙之力",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 61,
+        "groupSkillId": 192,
+        "groupSkillName": "铠龙之守护",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 76,
+        "groupSkillId": 193,
+        "groupSkillName": "雪狮子王之斗志",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 181,
+        "groupSkillId": 194,
+        "groupSkillName": "黑蚀龙之力",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 211,
+        "groupSkillId": 195,
+        "groupSkillName": "护锁刃龙之命脉",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 196,
+        "groupSkillId": 196,
+        "groupSkillName": "锁刃龙之饥饿",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 91,
+        "groupSkillId": 197,
+        "groupSkillName": "凶爪龙之力",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 106,
+        "groupSkillId": 198,
+        "groupSkillName": "雷颚龙之斗志",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 46,
+        "groupSkillId": 199,
+        "groupSkillName": "暗器蛸之力",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 226,
+        "groupSkillId": 201,
+        "groupSkillName": "泡狐龙之力",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 241,
+        "groupSkillId": 204,
+        "groupSkillName": "白炽龙之脉动",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 256,
+        "groupSkillId": 213,
+        "groupSkillName": "海龙的涡雷",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 271,
+        "groupSkillId": 216,
+        "groupSkillName": "千刃龙的斗志",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 301,
+        "groupSkillId": 237,
+        "groupSkillName": "暗黑骑士之证",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 316,
+        "groupSkillId": 238,
+        "groupSkillName": "欧米茄共鸣",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      },
+      {
+        "artianSkillType": 286,
+        "groupSkillId": 240,
+        "groupSkillName": "巨戟龙的默示录",
+        "seriesSkillId": 206,
+        "seriesSkillName": "霸主之魂"
+      }
+    ]
+  },
+  "nativeSemantics": {
+    "groupSkill": "组合技能 groupBonus；对应 dump skillGroups.seriesSkillName/seriesSkillId",
+    "seriesSkill": "系列技能 setBonus；对应 dump skillGroups.groupSkillName/groupSkillId",
+    "artianSkillType": "Mod artianSkillPair 的编码值（app.ArtianDef.ARTIAN_SKILL_TYPE）",
+    "performanceType": "app.ArtianDef.PERFORMANCE_TYPE 原生枚举"
   }
 }

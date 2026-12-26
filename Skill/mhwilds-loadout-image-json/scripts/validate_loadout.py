@@ -22,6 +22,7 @@ import sys
 from pathlib import Path
 
 from loadout_defaults import weapons_conflict
+from native_ids import SCHEMA as NATIVE_ID_SCHEMA, load_indexes as load_native_indexes, norm as native_norm
 
 REQUIRED_TOP_LEVEL = {"format", "version", "meta"}
 VALID_SOURCES = {
@@ -1017,6 +1018,176 @@ def validate_search_analysis(payload: dict, errors: list[dict]) -> None:
         add_error(errors, "INVALID_OVER_CAP", "analysis.overCapPenalty 必须是非负数。")
 
 
+
+def validate_native_ids(payload: dict, errors: list[dict]) -> None:
+    """Validate optional native game IDs; old v5.0.0 JSON without them stays valid."""
+    schema = payload.get("nativeIdSchema")
+    if schema is not None and schema != NATIVE_ID_SCHEMA:
+        add_error(errors, "INVALID_NATIVE_ID_SCHEMA", f"nativeIdSchema 必须是 {NATIVE_ID_SCHEMA}。")
+    native_fields_used = schema is not None
+    idx = load_native_indexes()
+    art = idx["artian"]
+
+    def check_int(value: object) -> bool:
+        return isinstance(value, int) and not isinstance(value, bool)
+
+    def validate_weapon_native(weapon: dict, path: str) -> None:
+        nonlocal native_fields_used
+        if not isinstance(weapon, dict):
+            return
+        if "nativeId" in weapon:
+            native_fields_used = True
+            nid = weapon.get("nativeId")
+            tid = weapon.get("weaponTypeId")
+            if not check_int(nid) or not check_int(tid):
+                add_error(errors, "INVALID_NATIVE_WEAPON_ID", f"{path}.nativeId/weaponTypeId 必须为整数。")
+            else:
+                record = idx["weapon_by_native"].get((tid, nid))
+                if not record:
+                    add_error(errors, "UNKNOWN_NATIVE_WEAPON_ID", f"{path}.nativeId={nid} 不存在于武器类型 {tid} 的原生 ID 表。")
+                elif check_int(weapon.get("id")) and int(weapon["id"]) != int(record.get("id")):
+                    add_error(errors, "NATIVE_WEAPON_ID_MISMATCH",
+                              f"{path}.nativeId={nid} 对应数据库 id={record.get('id')}，与 id={weapon.get('id')} 不一致。")
+        validate_deco_ids(weapon, path)
+        artian = weapon.get("artian")
+        if not isinstance(artian, dict,):
+            return
+        has_native = any(k in artian for k in (
+            "performanceType", "productionIds", "reinforcementIds",
+            "groupSkillId", "seriesSkillId", "artianSkillType",
+        ))
+        if not has_native:
+            return
+        native_fields_used = True
+        pt = artian.get("performanceType")
+        if pt is not None:
+            perf_types = {int(r.get("performanceType")) for r in art["performance_rows"]}
+            if not check_int(pt) or int(pt) not in perf_types:
+                add_error(errors, "UNKNOWN_ARTIAN_PERFORMANCE_TYPE", f"{path}.artian.performanceType 必须是原生 PERFORMANCE_TYPE 枚举。")
+        pids = artian.get("productionIds")
+        if pids is not None:
+            if not isinstance(pids, list) or len(pids) != 3 or any(not check_int(x) or x not in (1, 2, 3) for x in pids):
+                add_error(errors, "INVALID_ARTIAN_PRODUCTION_IDS", f"{path}.artian.productionIds 必须是 3 个 1..3 的原生 BONUS_ID。")
+        rids = artian.get("reinforcementIds")
+        if rids is not None:
+            if not isinstance(rids, list) or len(rids) != 5 or any(not check_int(x) or not 4 <= x <= 16 for x in rids):
+                add_error(errors, "INVALID_ARTIAN_REINFORCEMENT_IDS", f"{path}.artian.reinforcementIds 必须是 5 个 4..16 的原生 BONUS_ID。")
+        gid, sid, atype = artian.get("groupSkillId"), artian.get("seriesSkillId"), artian.get("artianSkillType")
+        if any(v is not None for v in (gid, sid, atype)):
+            if not all(check_int(v) for v in (gid, sid, atype)):
+                add_error(errors, "INVALID_ARTIAN_SKILL_IDS", f"{path}.artian 的 groupSkillId/seriesSkillId/artianSkillType 必须同时为整数。")
+            else:
+                row = art["group_by_type"].get(atype)
+                if not row or int(row.get("seriesSkillId")) != gid or int(row.get("groupSkillId")) != sid:
+                    add_error(errors, "UNKNOWN_ARTIAN_SKILL_IDS",
+                              f"{path}.artian 的原生附加技能 ID 组合不在合法表中。")
+                elif artian.get("groupSkill") and artian.get("seriesSkill"):
+                    if str(row.get("seriesSkillName")) != str(artian.get("groupSkill")) or str(row.get("groupSkillName")) != str(artian.get("seriesSkill")):
+                        add_error(errors, "ARTIAN_SKILL_NAME_ID_MISMATCH", f"{path}.artian 的技能名称与原生 ID 不一致。")
+
+    def validate_deco_ids(container: dict, path: str) -> None:
+        nonlocal native_fields_used
+        if "decoIds" not in container:
+            return
+        native_fields_used = True
+        ids = container.get("decoIds")
+        decos = container.get("decos") if isinstance(container.get("decos"), list) else []
+        if not isinstance(ids, list) or len(ids) != 3:
+            add_error(errors, "INVALID_DECO_IDS", f"{path}.decoIds 必须是长度 3 的数组。")
+            return
+        for i, did in enumerate(ids):
+            name = decos[i] if i < len(decos) else None
+            if did is None:
+                if name not in (None, ""):
+                    add_error(errors, "DECO_ID_MISSING", f"{path}.decoIds[{i}] 为空，但 decos[{i}]={name!r} 非空。")
+                continue
+            if not check_int(did) or int(did) not in idx["deco_by_id"]:
+                add_error(errors, "UNKNOWN_NATIVE_DECO_ID", f"{path}.decoIds[{i}]={did!r} 不存在于原生装饰品表。")
+                continue
+            if name in (None, ""):
+                add_error(errors, "DECO_ID_WITHOUT_NAME", f"{path}.decoIds[{i}]={did} 缺少兼容显示用的 decos[{i}]。")
+            elif isinstance(name, str):
+                rec = idx["deco_by_id"][int(did)]
+                if native_norm(name) != native_norm(rec.get("name")):
+                    add_error(errors, "DECO_NAME_ID_MISMATCH",
+                              f"{path}.decoIds[{i}]={did}（{rec.get('name')}）与 decos[{i}]={name} 不一致。")
+
+    validate_weapon_native(payload.get("weapon"), "weapon")
+    if payload.get("subWeapon") is not None:
+        validate_weapon_native(payload.get("subWeapon"), "subWeapon")
+
+    armor = payload.get("armor")
+    if isinstance(armor, list):
+        for i, piece in enumerate(armor):
+            if not isinstance(piece, dict):
+                continue
+            path = f"armor[{i}]"
+            validate_deco_ids(piece, path)
+            if "nativeSeriesId" in piece or "nativePartId" in piece:
+                native_fields_used = True
+                series = piece.get("nativeSeriesId")
+                part = piece.get("nativePartId")
+                if not check_int(series) or not check_int(part) or not 0 <= part <= 4:
+                    add_error(errors, "INVALID_NATIVE_ARMOR_ID", f"{path}.nativeSeriesId/nativePartId 必须为整数（part 0..4）。")
+                elif (series, part) not in idx["armor_native_keys"]:
+                    add_error(errors, "UNKNOWN_NATIVE_ARMOR_ID", f"{path} 的原生系列/部位 ID 不在防具表中。")
+                if check_int(piece.get("part")) and int(piece["part"]) != part:
+                    add_error(errors, "ARMOR_PART_ID_MISMATCH", f"{path}.nativePartId={part} 与 part={piece['part']} 不一致。")
+    charm = payload.get("charm")
+    if isinstance(charm, dict):
+        validate_deco_ids(charm, "charm")
+        is_random = bool(charm.get("random") or charm.get("isRandom"))
+        if not is_random and ("nativeTypeId" in charm or "nativeLevel" in charm):
+            native_fields_used = True
+            tid, lv = charm.get("nativeTypeId"), charm.get("nativeLevel")
+            if not check_int(tid) or not check_int(lv):
+                add_error(errors, "INVALID_NATIVE_CHARM_ID", "charm.nativeTypeId/nativeLevel 必须为整数。")
+            else:
+                rec = idx["charm_by_native"].get((tid, lv))
+                if not rec:
+                    add_error(errors, "UNKNOWN_NATIVE_CHARM_ID", f"charm 原生护石 ID {tid}/{lv} 不存在。")
+                elif check_int(charm.get("id")) and int(charm["id"]) != int(rec.get("id")):
+                    add_error(errors, "NATIVE_CHARM_ID_MISMATCH", f"charm.nativeTypeId={tid} 对应数据库 id={rec.get('id')}。")
+        refs = charm.get("skillRefs")
+        if refs is not None:
+            native_fields_used = True
+            if not isinstance(refs, list):
+                add_error(errors, "INVALID_CHARM_SKILL_REFS", "charm.skillRefs 必须是数组。")
+            else:
+                names = charm.get("skillNames") if isinstance(charm.get("skillNames"), dict) else {}
+                for i, ref in enumerate(refs):
+                    if not isinstance(ref, dict) or not check_int(ref.get("id")) or not check_int(ref.get("level")) or ref["level"] <= 0:
+                        add_error(errors, "INVALID_CHARM_SKILL_REF", f"charm.skillRefs[{i}] 需要 id/level 正整数。")
+                        continue
+                    sid, lv = int(ref["id"]), int(ref["level"])
+                    canon = idx["skill_by_native"].get(sid)
+                    if not canon:
+                        add_error(errors, "UNKNOWN_NATIVE_SKILL_ID", f"charm.skillRefs[{i}].id={sid} 不存在于原生技能表。")
+                        continue
+                    if lv > int(canon["record"].get("maxLevel") or 0):
+                        add_error(errors, "CHARM_SKILL_LEVEL_OVER_CAP", f"charm.skillRefs[{i}] 等级 {lv} 超过技能上限。")
+                    ref_name = ref.get("name") or canon["name"]
+                    if names and ref_name in names and int(names[ref_name]) != lv:
+                        add_error(errors, "CHARM_SKILL_REF_MISMATCH", f"charm.skillRefs[{i}] 与 skillNames[{ref_name}] 等级不一致。")
+
+    assignments = payload.get("decoration_assignments")
+    if isinstance(assignments, list):
+        for i, plan in enumerate(assignments):
+            if not isinstance(plan, dict):
+                continue
+            for j, item in enumerate(plan.get("assignments") or []):
+                if not isinstance(item, dict):
+                    continue
+                deco = item.get("decoration")
+                if not isinstance(deco, dict) or deco.get("nativeId") is None:
+                    continue
+                native_fields_used = True
+                did = deco.get("nativeId")
+                if not check_int(did) or int(did) not in idx["deco_by_id"]:
+                    add_error(errors, "UNKNOWN_NATIVE_DECO_ID", f"decoration_assignments[{i}].assignments[{j}].decoration.nativeId 无效。")
+                elif check_int(deco.get("id")) and int(deco["id"]) != did:
+                    add_error(errors, "DECO_ASSIGNMENT_ID_MISMATCH", f"decoration_assignments[{i}].assignments[{j}] 的 id/nativeId 不一致。")
+
 def validate_payload(payload: dict, db: dict | None = None, load_db: bool = True) -> tuple[list[dict], list[dict]]:
     errors: list[dict] = []
     warnings: list[dict] = []
@@ -1043,6 +1214,7 @@ def validate_payload(payload: dict, db: dict | None = None, load_db: bool = True
     validate_assignments(payload, errors, warnings, totals, slot_sources, db)
     validate_skill_caps(totals, errors, db, warnings)
     validate_artian(payload, errors, db)
+    validate_native_ids(payload, errors)
     if payload.get("meta", {}).get("ready_to_import") is True:
         add_warning(
             warnings, "DATABASE_SNAPSHOT_CHECKED",

@@ -15,13 +15,13 @@
 ## 目录
 **Contents**
 
-- `Skill/mhwilds-loadout-image-json/` — Skill 完整源码（v5.0.0），包含本地数据快照、离线校验、搜索与导出脚本，把配装截图 / 终盘目标 / 技能需求转换为 WildsLoadoutsManager v4.9 可导入 JSON。<br>
-  *Full Skill source (v5.0.0), including local data snapshots, offline validation, search and export scripts. Converts screenshots, endgame goals, or skill requirements into JSON importable by WildsLoadoutsManager v4.9.*
-- `Skill/mhwilds-loadout-image-json-skill-v5.0.0.zip` — Skill 发布包（解压得到同名顶层文件夹）。<br>
+- `Skill/mhwilds-loadout-image-json/` — Skill 完整源码（v5.1.0），包含本地数据快照、离线校验、搜索与导出脚本，把配装截图 / 终盘目标 / 技能需求转换为 WildsLoadoutsManager v5.0 可导入 JSON。<br>
+  *Full Skill source (v5.1.0), including local data snapshots, offline validation, search and export scripts. Converts screenshots, endgame goals, or skill requirements into JSON importable by WildsLoadoutsManager v5.0.*
+- `Skill/mhwilds-loadout-image-json-skill-v5.1.0.zip` — Skill 发布包（解压得到同名顶层文件夹）。<br>
   *Skill release package (extracts to a top-level folder of the same name).*
-- `Mod/WildsLoadoutsManager-v4.9.2/` — REFramework 模组脚本与说明（中文 / English 双语界面）。<br>
-  *REFramework mod scripts and documentation (bilingual Chinese / English UI).*
-- `Mod/WildsLoadoutsManager-v4.9.2.zip` — Mod 发布包（保留 `reframework/autorun` 层级，不含示例 JSON）。<br>
+- `Mod/WildsLoadoutsManager-v5.0.0/` — REFramework 模组脚本与说明（中文 / English 双语界面）。<br>
+  *REFramework mod scripts, install notes, and notices (bilingual Chinese / English UI; native-ID-first import).*
+- `Mod/WildsLoadoutsManager-v5.0.0.zip` — Mod 发布包（保留 `reframework/autorun` 层级，不含示例 JSON）。<br>
   *Mod release package (preserves the `reframework/autorun` hierarchy; contains no sample JSON).*
 
 ## 功能要点
@@ -29,6 +29,9 @@
 
 - 终盘默认生成巨戟机械武器理想模板与 R8 鉴定护石候选，所有孔位自动补珠，并用本地快照离线校验。<br>
   *Endgame builds default to ideal Gogma Artian weapon templates and R8 appraisal charm candidates, fill all available slots, and validate offline against local snapshots.*
+
+- **原生 ID、全语言可用（v5.1.0）**：Skill 自动导出的 JSON 带 `nativeIdSchema: "mhwilds-native-id-1"`；Mod 按游戏原生枚举 ID 匹配武器、防具、固定/随机护石、装饰珠与机械词条，中文、英文及其他游戏界面语言都不再依赖本地化名称；旧 v5.0.0 名称型 JSON 保留兼容回退。<br>
+  *Native-ID-first for every game language (v5.1.0): exported JSON includes `nativeIdSchema: "mhwilds-native-id-1"`, and the Mod matches weapons, armor, fixed/random charms, decorations, and Artian rolls by native game enum IDs. Chinese, English, and other game UI languages no longer depend on localized names; legacy v5.0.0 name-based JSON remains supported as a fallback.*
 - 默认权重是可编辑的启发式，不是官方唯一答案；单次请求可用 `requiredSkills` / `preferredSkills` / `forbiddenSkills` / `set_bonus_weight` 指定技能与权重。<br>
   *Default weights are editable heuristics, not an official single answer. A single request can specify skills and weights with `requiredSkills` / `preferredSkills` / `forbiddenSkills` / `set_bonus_weight`.*
 - 也可以直接修改 `data/skill_policies.json` 与 `data/playstyle_jewel_priority.json`，再重跑 `tests/` 与离线校验。<br>
@@ -57,8 +60,8 @@
 **Installation**
 
 **Mod**
-- 手动安装：解压 `WildsLoadoutsManager-v4.9.2.zip` 到游戏根目录（保留 `reframework/autorun` 目录层级），覆盖后重启游戏。<br>
-  *Manual: extract `WildsLoadoutsManager-v4.9.2.zip` into the game root directory, preserving the `reframework/autorun` hierarchy, then restart the game.*
+- 手动安装：解压 `WildsLoadoutsManager-v5.0.0.zip` 到游戏根目录（保留 `reframework/autorun` 目录层级），覆盖后重启游戏。<br>
+  *Manual: extract `WildsLoadoutsManager-v5.0.0.zip` into the game root directory, preserving the `reframework/autorun` hierarchy, then restart the game.*
 - Fluffy Mod Manager：直接导入压缩包并启用，不要把散文件放进 Mods 目录。<br>
   *Fluffy Mod Manager: import the ZIP and enable it; do not copy loose files into the Mods folder.*
 - 环境要求：REFramework + CatLib（通常随 AllInOneEditor 安装；本 Mod 不内置 CatLib，缺少会加载失败）。<br>
@@ -97,5 +100,5 @@ Skill 的配装校验完全离线，由 `scripts/validate_loadout.py` 对照 `da
 《怪物猎人：荒野》名称、装备 / 技能 / 珠子名称与数值等著作权、商标权归 CAPCOM CO., LTD. 或其合法权利人所有。本工具非 CAPCOM 官方产品，也不代表 REFramework、CatLib 或任何第三方模组的官方立场。<br>
 *Monster Hunter Wilds names, equipment / skill / decoration names, and values are copyright and trademarks of CAPCOM CO., LTD. or their respective rights holders. This is an unofficial fan tool and is not affiliated with CAPCOM, REFramework, CatLib, or any third-party mod.*
 
-代码部分采用 MIT 许可，见 `LICENSE`；该许可不覆盖游戏素材、第三方模组代码或公开数据库内容。完整声明见 [Skill NOTICE](Skill/mhwilds-loadout-image-json/NOTICE.md) 与 [Mod NOTICE](Mod/WildsLoadoutsManager-v4.9.2/NOTICE.md)。<br>
-*Code is licensed under MIT; see `LICENSE`. This license does not cover game assets, third-party mod code, or public database content. See the [Skill NOTICE](Skill/mhwilds-loadout-image-json/NOTICE.md) and [Mod NOTICE](Mod/WildsLoadoutsManager-v4.9.2/NOTICE.md) for full notices.*
+代码部分采用 MIT 许可，见 `LICENSE`；该许可不覆盖游戏素材、第三方模组代码或公开数据库内容。完整声明见 [Skill NOTICE](Skill/mhwilds-loadout-image-json/NOTICE.md) 与 [Mod NOTICE](Mod/WildsLoadoutsManager-v5.0.0/NOTICE.md)。<br>
+*Code is licensed under MIT; see `LICENSE`. This license does not cover game assets, third-party mod code, or public database content. See the [Skill NOTICE](Skill/mhwilds-loadout-image-json/NOTICE.md) and [Mod NOTICE](Mod/WildsLoadoutsManager-v5.0.0/NOTICE.md) for full notices.*

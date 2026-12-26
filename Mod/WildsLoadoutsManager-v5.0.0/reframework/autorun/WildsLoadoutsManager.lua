@@ -56,7 +56,7 @@ local function SaveUiLang()
     end
 end
 LoadUiLang()
-log.info("[WildsLoadouts] version 4.9.2 loaded (read-only plan preview with equipment/charm/decoration generation summary; R5/R6 full limit-break armor; collision-safe default sub-weapon horn; per-element weapon decos; static deco type/slot validation; bilingual Chinese/English UI; strict weapon type checks)")
+log.info("[WildsLoadouts] version 5.0.0 loaded (native-ID-first import for any game UI language; legacy v5.0.0 name compatibility; read-only plan preview; R5/R6 full limit-break armor; collision-safe default sub-weapon; per-element weapon decos; static deco type/slot validation; bilingual Chinese/English UI)")
 
 local Get_WeaponData = Core.TypeMethod("app.WeaponUtil", "getWeaponData(app.savedata.cEquipWork)")
 local Get_AmuletData = Core.TypeMethod("app.AmuletUtil", "getAmuletData(app.savedata.cEquipWork)")
@@ -469,6 +469,886 @@ local DECO_RULES = {
     ["鼓笛珠【2】"] = { kind = "weapon", level = 2 },
 }
 
+
+-- Native-ID decoration rules (generated from data/decorations.json; language-independent).
+local DECO_RULES_BY_ID = {
+    [0] = { kind = "weapon", level = 1 }, -- 攻击珠【1】
+    [1] = { kind = "weapon", level = 2 }, -- 攻击珠Ⅱ【2】
+    [2] = { kind = "weapon", level = 3 }, -- 攻击珠Ⅲ【3】
+    [3] = { kind = "weapon", level = 1 }, -- 达人珠【1】
+    [4] = { kind = "weapon", level = 2 }, -- 达人珠Ⅱ【2】
+    [5] = { kind = "weapon", level = 3 }, -- 达人珠Ⅲ【3】
+    [6] = { kind = "weapon", level = 1 }, -- 超心珠【1】
+    [7] = { kind = "weapon", level = 2 }, -- 超心珠Ⅱ【2】
+    [8] = { kind = "weapon", level = 3 }, -- 超心珠Ⅲ【3】
+    [9] = { kind = "weapon", level = 1 }, -- 属会珠【1】
+    [10] = { kind = "weapon", level = 2 }, -- 属会珠Ⅱ【2】
+    [11] = { kind = "weapon", level = 3 }, -- 属会珠Ⅲ【3】
+    [12] = { kind = "weapon", level = 3 }, -- 达艺珠【3】
+    [15] = { kind = "weapon", level = 1 }, -- 火炎珠【1】
+    [16] = { kind = "weapon", level = 2 }, -- 火炎珠Ⅱ【2】
+    [17] = { kind = "weapon", level = 3 }, -- 火炎珠Ⅲ【3】
+    [18] = { kind = "weapon", level = 1 }, -- 流水珠【1】
+    [19] = { kind = "weapon", level = 2 }, -- 流水珠Ⅱ【2】
+    [20] = { kind = "weapon", level = 3 }, -- 流水珠Ⅲ【3】
+    [21] = { kind = "weapon", level = 1 }, -- 雷光珠【1】
+    [22] = { kind = "weapon", level = 2 }, -- 雷光珠Ⅱ【2】
+    [23] = { kind = "weapon", level = 3 }, -- 雷光珠Ⅲ【3】
+    [24] = { kind = "weapon", level = 1 }, -- 冰结珠【1】
+    [25] = { kind = "weapon", level = 2 }, -- 冰结珠Ⅱ【2】
+    [26] = { kind = "weapon", level = 3 }, -- 冰结珠Ⅲ【3】
+    [27] = { kind = "weapon", level = 1 }, -- 破龙珠【1】
+    [28] = { kind = "weapon", level = 2 }, -- 破龙珠Ⅱ【2】
+    [29] = { kind = "weapon", level = 3 }, -- 破龙珠Ⅲ【3】
+    [30] = { kind = "weapon", level = 1 }, -- 毒珠【1】
+    [31] = { kind = "weapon", level = 2 }, -- 毒珠Ⅱ【2】
+    [32] = { kind = "weapon", level = 3 }, -- 毒珠Ⅲ【3】
+    [33] = { kind = "weapon", level = 1 }, -- 麻痹珠【1】
+    [34] = { kind = "weapon", level = 2 }, -- 麻痹珠Ⅱ【2】
+    [35] = { kind = "weapon", level = 3 }, -- 麻痹珠Ⅲ【3】
+    [36] = { kind = "weapon", level = 1 }, -- 睡眠珠【1】
+    [37] = { kind = "weapon", level = 2 }, -- 睡眠珠Ⅱ【2】
+    [38] = { kind = "weapon", level = 3 }, -- 睡眠珠Ⅲ【3】
+    [39] = { kind = "weapon", level = 1 }, -- 爆破珠【1】
+    [40] = { kind = "weapon", level = 2 }, -- 爆破珠Ⅱ【2】
+    [41] = { kind = "weapon", level = 3 }, -- 爆破珠Ⅲ【3】
+    [42] = { kind = "weapon", level = 1 }, -- 匠珠【1】
+    [43] = { kind = "weapon", level = 2 }, -- 匠珠Ⅱ【2】
+    [44] = { kind = "weapon", level = 3 }, -- 匠珠Ⅲ【3】
+    [45] = { kind = "weapon", level = 1 }, -- 利刃珠【1】
+    [46] = { kind = "weapon", level = 2 }, -- 利刃珠Ⅱ【2】
+    [47] = { kind = "weapon", level = 3 }, -- 利刃珠Ⅲ【3】
+    [48] = { kind = "weapon", level = 1 }, -- 刚刃珠【1】
+    [49] = { kind = "weapon", level = 2 }, -- 刚刃珠Ⅱ【2】
+    [50] = { kind = "weapon", level = 3 }, -- 刚刃珠Ⅲ【3】
+    [51] = { kind = "weapon", level = 1 }, -- 心眼珠【1】
+    [52] = { kind = "weapon", level = 2 }, -- 心眼珠Ⅱ【2】
+    [53] = { kind = "weapon", level = 3 }, -- 心眼珠Ⅲ【3】
+    [54] = { kind = "weapon", level = 1 }, -- 射法珠【1】
+    [55] = { kind = "weapon", level = 2 }, -- 射法珠Ⅱ【2】
+    [56] = { kind = "weapon", level = 3 }, -- 射法珠Ⅲ【3】
+    [57] = { kind = "weapon", level = 1 }, -- 钝器珠【1】
+    [58] = { kind = "weapon", level = 2 }, -- 钝器珠Ⅱ【2】
+    [59] = { kind = "weapon", level = 3 }, -- 钝器珠Ⅲ【3】
+    [61] = { kind = "weapon", level = 1 }, -- 集中珠【1】
+    [62] = { kind = "weapon", level = 2 }, -- 集中珠Ⅱ【2】
+    [63] = { kind = "weapon", level = 3 }, -- 集中珠Ⅲ【3】
+    [64] = { kind = "weapon", level = 1 }, -- 昂扬珠【1】
+    [65] = { kind = "weapon", level = 2 }, -- 昂扬珠Ⅱ【2】
+    [66] = { kind = "weapon", level = 3 }, -- 昂扬珠Ⅲ【3】
+    [67] = { kind = "armor", level = 1 }, -- 强走珠【1】
+    [68] = { kind = "armor", level = 1 }, -- 体术珠【1】
+    [69] = { kind = "weapon", level = 1 }, -- 铁壁珠【1】
+    [70] = { kind = "weapon", level = 2 }, -- 铁壁珠Ⅱ【2】
+    [71] = { kind = "weapon", level = 3 }, -- 铁壁珠Ⅲ【3】
+    [72] = { kind = "weapon", level = 1 }, -- 强壁珠【1】
+    [73] = { kind = "weapon", level = 2 }, -- 强壁珠Ⅱ【2】
+    [74] = { kind = "weapon", level = 3 }, -- 强壁珠Ⅲ【3】
+    [75] = { kind = "weapon", level = 1 }, -- 守势珠【1】
+    [76] = { kind = "weapon", level = 2 }, -- 守势珠Ⅱ【2】
+    [77] = { kind = "weapon", level = 3 }, -- 守势珠Ⅲ【3】
+    [78] = { kind = "weapon", level = 1 }, -- 拔刀珠【1】
+    [79] = { kind = "weapon", level = 2 }, -- 拔刀珠Ⅱ【2】
+    [80] = { kind = "weapon", level = 3 }, -- 拔刀珠Ⅲ【3】
+    [81] = { kind = "weapon", level = 1 }, -- 拔打珠【1】
+    [82] = { kind = "weapon", level = 2 }, -- 拔打珠Ⅱ【2】
+    [83] = { kind = "weapon", level = 3 }, -- 拔打珠Ⅲ【3】
+    [84] = { kind = "armor", level = 1 }, -- 速纳珠【1】
+    [85] = { kind = "weapon", level = 1 }, -- 击晕珠【1】
+    [86] = { kind = "weapon", level = 2 }, -- 击晕珠Ⅱ【2】
+    [87] = { kind = "weapon", level = 3 }, -- 击晕珠Ⅲ【3】
+    [88] = { kind = "weapon", level = 1 }, -- 夺气珠【1】
+    [89] = { kind = "weapon", level = 2 }, -- 夺气珠Ⅱ【2】
+    [90] = { kind = "weapon", level = 3 }, -- 夺气珠Ⅲ【3】
+    [91] = { kind = "weapon", level = 2 }, -- 鼓笛珠【2】
+    [92] = { kind = "weapon", level = 1 }, -- 炮术珠【1】
+    [93] = { kind = "weapon", level = 2 }, -- 炮术珠Ⅱ【2】
+    [94] = { kind = "weapon", level = 3 }, -- 炮术珠Ⅲ【3】
+    [95] = { kind = "weapon", level = 1 }, -- 增弹珠【1】
+    [96] = { kind = "weapon", level = 2 }, -- 增弹珠Ⅱ【2】
+    [97] = { kind = "weapon", level = 1 }, -- 特射珠【1】
+    [98] = { kind = "weapon", level = 2 }, -- 特射珠Ⅱ【2】
+    [99] = { kind = "weapon", level = 3 }, -- 强弹珠【3】
+    [100] = { kind = "weapon", level = 3 }, -- 贯穿珠【3】
+    [101] = { kind = "weapon", level = 3 }, -- 散弹珠【3】
+    [102] = { kind = "weapon", level = 3 }, -- 速射珠【3】
+    [105] = { kind = "weapon", level = 1 }, -- 打磨珠【1】
+    [106] = { kind = "weapon", level = 2 }, -- 打磨珠Ⅱ【2】
+    [107] = { kind = "weapon", level = 1 }, -- 速变珠【1】
+    [108] = { kind = "weapon", level = 2 }, -- 速变珠Ⅱ【2】
+    [109] = { kind = "weapon", level = 3 }, -- 速变珠Ⅲ【3】
+    [110] = { kind = "weapon", level = 1 }, -- 蓄幅珠【1】
+    [111] = { kind = "weapon", level = 2 }, -- 蓄幅珠Ⅱ【2】
+    [112] = { kind = "weapon", level = 3 }, -- 蓄幅珠Ⅲ【3】
+    [113] = { kind = "armor", level = 1 }, -- 缓冲珠【1】
+    [114] = { kind = "weapon", level = 2 }, -- 毒瓶珠【2】
+    [115] = { kind = "weapon", level = 3 }, -- 痹瓶珠【3】
+    [116] = { kind = "weapon", level = 3 }, -- 眠瓶珠【3】
+    [117] = { kind = "weapon", level = 2 }, -- 爆瓶珠【2】
+    [118] = { kind = "weapon", level = 2 }, -- 飞燕珠【2】
+    [119] = { kind = "weapon", level = 1 }, -- 特会珠【1】
+    [120] = { kind = "weapon", level = 2 }, -- 特会珠Ⅱ【2】
+    [121] = { kind = "weapon", level = 3 }, -- 特会珠Ⅲ【3】
+    [122] = { kind = "weapon", level = 2 }, -- 蓄击珠【2】
+    [123] = { kind = "armor", level = 3 }, -- 挑战珠【3】
+    [124] = { kind = "armor", level = 2 }, -- 无伤珠【2】
+    [125] = { kind = "armor", level = 2 }, -- 逆上珠【2】
+    [126] = { kind = "armor", level = 3 }, -- 痛击珠【3】
+    [127] = { kind = "armor", level = 3 }, -- 全开珠【3】
+    [128] = { kind = "armor", level = 2 }, -- 浑身珠【2】
+    [129] = { kind = "armor", level = 2 }, -- 早气珠【2】
+    [131] = { kind = "armor", level = 1 }, -- 防御珠【1】
+    [132] = { kind = "armor", level = 1 }, -- 加护珠【1】
+    [133] = { kind = "armor", level = 1 }, -- 治愈珠【1】
+    [134] = { kind = "armor", level = 1 }, -- 早复珠【1】
+    [135] = { kind = "armor", level = 1 }, -- 快吃珠【1】
+    [136] = { kind = "armor", level = 2 }, -- 防音珠【2】
+    [137] = { kind = "armor", level = 1 }, -- 防风珠【1】
+    [138] = { kind = "armor", level = 1 }, -- 耐震珠【1】
+    [139] = { kind = "armor", level = 2 }, -- 回避珠【2】
+    [140] = { kind = "armor", level = 2 }, -- 跳跃珠【2】
+    [141] = { kind = "armor", level = 1 }, -- 耐火珠【1】
+    [142] = { kind = "armor", level = 1 }, -- 耐水珠【1】
+    [143] = { kind = "armor", level = 1 }, -- 耐雷珠【1】
+    [144] = { kind = "armor", level = 1 }, -- 耐冰珠【1】
+    [145] = { kind = "armor", level = 1 }, -- 耐龙珠【1】
+    [146] = { kind = "armor", level = 1 }, -- 耐毒珠【1】
+    [147] = { kind = "armor", level = 1 }, -- 耐麻珠【1】
+    [148] = { kind = "armor", level = 1 }, -- 耐眠珠【1】
+    [149] = { kind = "armor", level = 1 }, -- 耐绝珠【1】
+    [151] = { kind = "armor", level = 1 }, -- 耐爆珠【1】
+    [152] = { kind = "armor", level = 1 }, -- 沼渡珠【1】
+    [153] = { kind = "armor", level = 1 }, -- 植学珠【1】
+    [154] = { kind = "armor", level = 1 }, -- 地学珠【1】
+    [155] = { kind = "armor", level = 2 }, -- 重击珠【2】
+    [156] = { kind = "armor", level = 1 }, -- 爆师珠【1】
+    [157] = { kind = "armor", level = 2 }, -- 嗜菇珠【2】
+    [158] = { kind = "armor", level = 1 }, -- 持续珠【1】
+    [159] = { kind = "armor", level = 1 }, -- 友爱珠【1】
+    [160] = { kind = "armor", level = 1 }, -- 节食珠【1】
+    [161] = { kind = "armor", level = 2 }, -- 底力珠【2】
+    [162] = { kind = "armor", level = 1 }, -- 耐冲珠【1】
+    [163] = { kind = "armor", level = 1 }, -- 强跳珠【1】
+    [164] = { kind = "armor", level = 1 }, -- 无食珠【1】
+    [165] = { kind = "armor", level = 1 }, -- 飞跃珠【1】
+    [166] = { kind = "armor", level = 1 }, -- 登壁珠【1】
+    [167] = { kind = "armor", level = 2 }, -- 逆袭珠【2】
+    [168] = { kind = "armor", level = 3 }, -- 攻势珠【3】
+    [169] = { kind = "armor", level = 2 }, -- 转福珠【2】
+    [170] = { kind = "armor", level = 3 }, -- 连击珠【3】
+    [171] = { kind = "armor", level = 3 }, -- 反攻珠【3】
+    [172] = { kind = "armor", level = 2 }, -- 急袭珠【2】
+    [173] = { kind = "armor", level = 1 }, -- 耐裂珠【1】
+    [174] = { kind = "armor", level = 1 }, -- 耐防珠【1】
+    [176] = { kind = "armor", level = 1 }, -- 耐臭珠【1】
+    [178] = { kind = "armor", level = 1 }, -- 猎手珠【1】
+    [179] = { kind = "armor", level = 1 }, -- 环境珠【1】
+    [180] = { kind = "armor", level = 1 }, -- 闪光珠【1】
+    [181] = { kind = "armor", level = 1 }, -- 标本珠【1】
+    [182] = { kind = "armor", level = 2 }, -- 整备珠【2】
+    [183] = { kind = "armor", level = 1 }, -- 威吓珠【1】
+    [184] = { kind = "armor", level = 1 }, -- 适应珠【1】
+    [185] = { kind = "armor", level = 1 }, -- 钻研珠【1】
+    [186] = { kind = "armor", level = 1 }, -- 耐缚珠【1】
+    [187] = { kind = "armor", level = 3 }, -- 刺击珠【3】
+    [190] = { kind = "armor", level = 1 }, -- 抗狂珠【1】
+    [191] = { kind = "weapon", level = 1 }, -- 积弹珠【1】
+    [192] = { kind = "weapon", level = 2 }, -- 积弹珠Ⅱ【2】
+    [193] = { kind = "weapon", level = 3 }, -- 积弹珠Ⅲ【3】
+    [194] = { kind = "weapon", level = 1 }, -- 初弹珠【1】
+    [195] = { kind = "weapon", level = 2 }, -- 初弹珠Ⅱ【2】
+    [196] = { kind = "weapon", level = 3 }, -- 初弹珠Ⅲ【3】
+    [206] = { kind = "weapon", level = 3 }, -- 利刃·匠珠【3】
+    [207] = { kind = "weapon", level = 3 }, -- 利刃·铁壁珠【3】
+    [208] = { kind = "weapon", level = 3 }, -- 利刃·击晕珠【3】
+    [215] = { kind = "weapon", level = 3 }, -- 集中·匠珠【3】
+    [216] = { kind = "weapon", level = 3 }, -- 集中·击晕珠【3】
+    [217] = { kind = "weapon", level = 3 }, -- 集中·射法珠【3】
+    [221] = { kind = "weapon", level = 3 }, -- 昂扬·匠珠【3】
+    [225] = { kind = "weapon", level = 3 }, -- 强壁·匠珠【3】
+    [226] = { kind = "weapon", level = 3 }, -- 强壁·铁壁珠【3】
+    [230] = { kind = "weapon", level = 3 }, -- 守势·匠珠【3】
+    [231] = { kind = "weapon", level = 3 }, -- 守势·铁壁珠【3】
+    [233] = { kind = "weapon", level = 3 }, -- 鼓笛·攻击珠【3】
+    [234] = { kind = "weapon", level = 3 }, -- 鼓笛·达人珠【3】
+    [235] = { kind = "weapon", level = 3 }, -- 鼓笛·匠珠【3】
+    [236] = { kind = "weapon", level = 3 }, -- 鼓笛·击晕珠【3】
+    [237] = { kind = "weapon", level = 3 }, -- 鼓笛·拔刀珠【3】
+    [238] = { kind = "weapon", level = 3 }, -- 增弹·攻击珠【3】
+    [239] = { kind = "weapon", level = 3 }, -- 增弹·达人珠【3】
+    [240] = { kind = "weapon", level = 3 }, -- 增弹·匠珠【3】
+    [241] = { kind = "weapon", level = 3 }, -- 增弹·铁壁珠【3】
+    [242] = { kind = "weapon", level = 3 }, -- 增弹·拔刀珠【3】
+    [243] = { kind = "weapon", level = 3 }, -- 打磨·攻击珠【3】
+    [244] = { kind = "weapon", level = 3 }, -- 打磨·达人珠【3】
+    [245] = { kind = "weapon", level = 3 }, -- 打磨·匠珠【3】
+    [246] = { kind = "weapon", level = 3 }, -- 打磨·铁壁珠【3】
+    [247] = { kind = "weapon", level = 3 }, -- 打磨·击晕珠【3】
+    [248] = { kind = "weapon", level = 3 }, -- 打磨·拔刀珠【3】
+    [251] = { kind = "weapon", level = 3 }, -- 速变·匠珠【3】
+    [252] = { kind = "weapon", level = 3 }, -- 速变·铁壁珠【3】
+    [253] = { kind = "weapon", level = 3 }, -- 速变·击晕珠【3】
+    [257] = { kind = "weapon", level = 3 }, -- 蓄幅·匠珠【3】
+    [258] = { kind = "weapon", level = 3 }, -- 蓄幅·击晕珠【3】
+    [262] = { kind = "weapon", level = 3 }, -- 积弹·铁壁珠【3】
+    [263] = { kind = "weapon", level = 3 }, -- 积弹·射法珠【3】
+    [266] = { kind = "weapon", level = 3 }, -- 初弹·铁壁珠【3】
+    [267] = { kind = "weapon", level = 3 }, -- 初弹·射法珠【3】
+    [268] = { kind = "weapon", level = 3 }, -- 飞燕·攻击珠【3】
+    [269] = { kind = "weapon", level = 3 }, -- 飞燕·达人珠【3】
+    [270] = { kind = "weapon", level = 3 }, -- 飞燕·匠珠【3】
+    [271] = { kind = "weapon", level = 3 }, -- 飞燕·拔刀珠【3】
+    [272] = { kind = "weapon", level = 3 }, -- 蓄击·攻击珠【3】
+    [273] = { kind = "weapon", level = 3 }, -- 蓄击·达人珠【3】
+    [274] = { kind = "weapon", level = 3 }, -- 蓄击·匠珠【3】
+    [275] = { kind = "weapon", level = 3 }, -- 蓄击·击晕珠【3】
+    [276] = { kind = "weapon", level = 3 }, -- 蓄击·拔刀珠【3】
+    [279] = { kind = "weapon", level = 3 }, -- 属会·匠珠【3】
+    [280] = { kind = "weapon", level = 3 }, -- 属会·铁壁珠【3】
+    [281] = { kind = "weapon", level = 3 }, -- 属会·击晕珠【3】
+    [282] = { kind = "weapon", level = 3 }, -- 属会·射法珠【3】
+    [286] = { kind = "weapon", level = 3 }, -- 特会·匠珠【3】
+    [287] = { kind = "weapon", level = 3 }, -- 特会·铁壁珠【3】
+    [288] = { kind = "weapon", level = 3 }, -- 特会·击晕珠【3】
+    [289] = { kind = "weapon", level = 3 }, -- 特会·射法珠【3】
+    [296] = { kind = "weapon", level = 3 }, -- 拔打·匠珠【3】
+    [297] = { kind = "weapon", level = 3 }, -- 拔打·铁壁珠【3】
+    [298] = { kind = "weapon", level = 3 }, -- 拔打·击晕珠【3】
+    [302] = { kind = "weapon", level = 3 }, -- 火炎·匠珠【3】
+    [303] = { kind = "weapon", level = 3 }, -- 火炎·铁壁珠【3】
+    [304] = { kind = "weapon", level = 3 }, -- 火炎·击晕珠【3】
+    [305] = { kind = "weapon", level = 3 }, -- 火炎·射法珠【3】
+    [309] = { kind = "weapon", level = 3 }, -- 流水·匠珠【3】
+    [310] = { kind = "weapon", level = 3 }, -- 流水·铁壁珠【3】
+    [311] = { kind = "weapon", level = 3 }, -- 流水·击晕珠【3】
+    [312] = { kind = "weapon", level = 3 }, -- 流水·射法珠【3】
+    [316] = { kind = "weapon", level = 3 }, -- 雷光·匠珠【3】
+    [317] = { kind = "weapon", level = 3 }, -- 雷光·铁壁珠【3】
+    [318] = { kind = "weapon", level = 3 }, -- 雷光·击晕珠【3】
+    [319] = { kind = "weapon", level = 3 }, -- 雷光·射法珠【3】
+    [323] = { kind = "weapon", level = 3 }, -- 冰结·匠珠【3】
+    [324] = { kind = "weapon", level = 3 }, -- 冰结·铁壁珠【3】
+    [325] = { kind = "weapon", level = 3 }, -- 冰结·击晕珠【3】
+    [326] = { kind = "weapon", level = 3 }, -- 冰结·射法珠【3】
+    [330] = { kind = "weapon", level = 3 }, -- 破龙·匠珠【3】
+    [331] = { kind = "weapon", level = 3 }, -- 破龙·铁壁珠【3】
+    [332] = { kind = "weapon", level = 3 }, -- 破龙·击晕珠【3】
+    [333] = { kind = "weapon", level = 3 }, -- 破龙·射法珠【3】
+    [335] = { kind = "weapon", level = 2 }, -- 强毒珠【2】
+    [336] = { kind = "weapon", level = 3 }, -- 强毒·攻击珠【3】
+    [337] = { kind = "weapon", level = 3 }, -- 强毒·达人珠【3】
+    [338] = { kind = "weapon", level = 3 }, -- 强毒·匠珠【3】
+    [339] = { kind = "weapon", level = 3 }, -- 强毒·铁壁珠【3】
+    [340] = { kind = "weapon", level = 3 }, -- 强毒·击晕珠【3】
+    [341] = { kind = "weapon", level = 3 }, -- 强毒·射法珠【3】
+    [342] = { kind = "weapon", level = 3 }, -- 强毒·拔刀珠【3】
+    [343] = { kind = "weapon", level = 2 }, -- 疲瓶珠【2】
+    [344] = { kind = "weapon", level = 3 }, -- 火炎·利刃珠【3】
+    [345] = { kind = "weapon", level = 3 }, -- 火炎·集中珠【3】
+    [346] = { kind = "weapon", level = 3 }, -- 火炎·昂扬珠【3】
+    [347] = { kind = "weapon", level = 3 }, -- 火炎·强壁珠【3】
+    [348] = { kind = "weapon", level = 3 }, -- 火炎·守势珠【3】
+    [349] = { kind = "weapon", level = 3 }, -- 火炎·速变珠【3】
+    [350] = { kind = "weapon", level = 3 }, -- 火炎·积弹珠【3】
+    [351] = { kind = "weapon", level = 3 }, -- 火炎·初弹珠【3】
+    [352] = { kind = "weapon", level = 3 }, -- 火炎·属会珠【3】
+    [354] = { kind = "weapon", level = 3 }, -- 流水·利刃珠【3】
+    [355] = { kind = "weapon", level = 3 }, -- 流水·集中珠【3】
+    [356] = { kind = "weapon", level = 3 }, -- 流水·昂扬珠【3】
+    [357] = { kind = "weapon", level = 3 }, -- 流水·强壁珠【3】
+    [358] = { kind = "weapon", level = 3 }, -- 流水·守势珠【3】
+    [359] = { kind = "weapon", level = 3 }, -- 流水·速变珠【3】
+    [360] = { kind = "weapon", level = 3 }, -- 流水·积弹珠【3】
+    [361] = { kind = "weapon", level = 3 }, -- 流水·初弹珠【3】
+    [362] = { kind = "weapon", level = 3 }, -- 流水·属会珠【3】
+    [364] = { kind = "weapon", level = 3 }, -- 雷光·利刃珠【3】
+    [365] = { kind = "weapon", level = 3 }, -- 雷光·集中珠【3】
+    [366] = { kind = "weapon", level = 3 }, -- 雷光·昂扬珠【3】
+    [367] = { kind = "weapon", level = 3 }, -- 雷光·强壁珠【3】
+    [368] = { kind = "weapon", level = 3 }, -- 雷光·守势珠【3】
+    [369] = { kind = "weapon", level = 3 }, -- 雷光·速变珠【3】
+    [370] = { kind = "weapon", level = 3 }, -- 雷光·积弹珠【3】
+    [371] = { kind = "weapon", level = 3 }, -- 雷光·初弹珠【3】
+    [372] = { kind = "weapon", level = 3 }, -- 雷光·属会珠【3】
+    [374] = { kind = "weapon", level = 3 }, -- 冰结·利刃珠【3】
+    [375] = { kind = "weapon", level = 3 }, -- 冰结·集中珠【3】
+    [376] = { kind = "weapon", level = 3 }, -- 冰结·昂扬珠【3】
+    [377] = { kind = "weapon", level = 3 }, -- 冰结·强壁珠【3】
+    [378] = { kind = "weapon", level = 3 }, -- 冰结·守势珠【3】
+    [379] = { kind = "weapon", level = 3 }, -- 冰结·速变珠【3】
+    [380] = { kind = "weapon", level = 3 }, -- 冰结·积弹珠【3】
+    [381] = { kind = "weapon", level = 3 }, -- 冰结·初弹珠【3】
+    [382] = { kind = "weapon", level = 3 }, -- 冰结·属会珠【3】
+    [384] = { kind = "weapon", level = 3 }, -- 破龙·利刃珠【3】
+    [385] = { kind = "weapon", level = 3 }, -- 破龙·集中珠【3】
+    [386] = { kind = "weapon", level = 3 }, -- 破龙·昂扬珠【3】
+    [387] = { kind = "weapon", level = 3 }, -- 破龙·强壁珠【3】
+    [388] = { kind = "weapon", level = 3 }, -- 破龙·守势珠【3】
+    [389] = { kind = "weapon", level = 3 }, -- 破龙·速变珠【3】
+    [390] = { kind = "weapon", level = 3 }, -- 破龙·积弹珠【3】
+    [391] = { kind = "weapon", level = 3 }, -- 破龙·初弹珠【3】
+    [392] = { kind = "weapon", level = 3 }, -- 破龙·属会珠【3】
+    [394] = { kind = "weapon", level = 3 }, -- 利刃·火炎珠【3】
+    [395] = { kind = "weapon", level = 3 }, -- 利刃·流水珠【3】
+    [396] = { kind = "weapon", level = 3 }, -- 利刃·雷光珠【3】
+    [397] = { kind = "weapon", level = 3 }, -- 利刃·冰结珠【3】
+    [398] = { kind = "weapon", level = 3 }, -- 利刃·破龙珠【3】
+    [399] = { kind = "weapon", level = 3 }, -- 集中·火炎珠【3】
+    [400] = { kind = "weapon", level = 3 }, -- 集中·流水珠【3】
+    [401] = { kind = "weapon", level = 3 }, -- 集中·雷光珠【3】
+    [402] = { kind = "weapon", level = 3 }, -- 集中·冰结珠【3】
+    [403] = { kind = "weapon", level = 3 }, -- 集中·破龙珠【3】
+    [404] = { kind = "weapon", level = 3 }, -- 昂扬·火炎珠【3】
+    [405] = { kind = "weapon", level = 3 }, -- 昂扬·流水珠【3】
+    [406] = { kind = "weapon", level = 3 }, -- 昂扬·雷光珠【3】
+    [407] = { kind = "weapon", level = 3 }, -- 昂扬·冰结珠【3】
+    [408] = { kind = "weapon", level = 3 }, -- 昂扬·破龙珠【3】
+    [409] = { kind = "weapon", level = 3 }, -- 强壁·火炎珠【3】
+    [410] = { kind = "weapon", level = 3 }, -- 强壁·流水珠【3】
+    [411] = { kind = "weapon", level = 3 }, -- 强壁·雷光珠【3】
+    [412] = { kind = "weapon", level = 3 }, -- 强壁·冰结珠【3】
+    [413] = { kind = "weapon", level = 3 }, -- 强壁·破龙珠【3】
+    [414] = { kind = "weapon", level = 3 }, -- 守势·火炎珠【3】
+    [415] = { kind = "weapon", level = 3 }, -- 守势·流水珠【3】
+    [416] = { kind = "weapon", level = 3 }, -- 守势·雷光珠【3】
+    [417] = { kind = "weapon", level = 3 }, -- 守势·冰结珠【3】
+    [418] = { kind = "weapon", level = 3 }, -- 守势·破龙珠【3】
+    [419] = { kind = "weapon", level = 3 }, -- 速变·火炎珠【3】
+    [420] = { kind = "weapon", level = 3 }, -- 速变·流水珠【3】
+    [421] = { kind = "weapon", level = 3 }, -- 速变·雷光珠【3】
+    [422] = { kind = "weapon", level = 3 }, -- 速变·冰结珠【3】
+    [423] = { kind = "weapon", level = 3 }, -- 速变·破龙珠【3】
+    [424] = { kind = "weapon", level = 3 }, -- 积弹·火炎珠【3】
+    [425] = { kind = "weapon", level = 3 }, -- 积弹·流水珠【3】
+    [426] = { kind = "weapon", level = 3 }, -- 积弹·雷光珠【3】
+    [427] = { kind = "weapon", level = 3 }, -- 积弹·冰结珠【3】
+    [428] = { kind = "weapon", level = 3 }, -- 积弹·破龙珠【3】
+    [429] = { kind = "weapon", level = 3 }, -- 初弹·火炎珠【3】
+    [430] = { kind = "weapon", level = 3 }, -- 初弹·流水珠【3】
+    [431] = { kind = "weapon", level = 3 }, -- 初弹·雷光珠【3】
+    [432] = { kind = "weapon", level = 3 }, -- 初弹·冰结珠【3】
+    [433] = { kind = "weapon", level = 3 }, -- 初弹·破龙珠【3】
+    [434] = { kind = "weapon", level = 3 }, -- 属会·火炎珠【3】
+    [435] = { kind = "weapon", level = 3 }, -- 属会·流水珠【3】
+    [436] = { kind = "weapon", level = 3 }, -- 属会·雷光珠【3】
+    [437] = { kind = "weapon", level = 3 }, -- 属会·冰结珠【3】
+    [438] = { kind = "weapon", level = 3 }, -- 属会·破龙珠【3】
+}
+
+-- For the "same Artian base, different element" sub-weapon rule: swap one damage element deco for another.
+local ELEMENT_DECO_SWAP_BY_ID = {
+    fire = {
+        [18] = 15,
+        [19] = 16,
+        [20] = 17,
+        [21] = 15,
+        [22] = 16,
+        [23] = 17,
+        [24] = 15,
+        [25] = 16,
+        [26] = 17,
+        [27] = 15,
+        [28] = 16,
+        [29] = 17,
+        [309] = 302,
+        [310] = 303,
+        [311] = 304,
+        [312] = 305,
+        [316] = 302,
+        [317] = 303,
+        [318] = 304,
+        [319] = 305,
+        [323] = 302,
+        [324] = 303,
+        [325] = 304,
+        [326] = 305,
+        [330] = 302,
+        [331] = 303,
+        [332] = 304,
+        [333] = 305,
+        [354] = 344,
+        [355] = 345,
+        [356] = 346,
+        [357] = 347,
+        [358] = 348,
+        [359] = 349,
+        [360] = 350,
+        [361] = 351,
+        [362] = 352,
+        [364] = 344,
+        [365] = 345,
+        [366] = 346,
+        [367] = 347,
+        [368] = 348,
+        [369] = 349,
+        [370] = 350,
+        [371] = 351,
+        [372] = 352,
+        [374] = 344,
+        [375] = 345,
+        [376] = 346,
+        [377] = 347,
+        [378] = 348,
+        [379] = 349,
+        [380] = 350,
+        [381] = 351,
+        [382] = 352,
+        [384] = 344,
+        [385] = 345,
+        [386] = 346,
+        [387] = 347,
+        [388] = 348,
+        [389] = 349,
+        [390] = 350,
+        [391] = 351,
+        [392] = 352,
+        [395] = 394,
+        [396] = 394,
+        [397] = 394,
+        [398] = 394,
+        [400] = 399,
+        [401] = 399,
+        [402] = 399,
+        [403] = 399,
+        [405] = 404,
+        [406] = 404,
+        [407] = 404,
+        [408] = 404,
+        [410] = 409,
+        [411] = 409,
+        [412] = 409,
+        [413] = 409,
+        [415] = 414,
+        [416] = 414,
+        [417] = 414,
+        [418] = 414,
+        [420] = 419,
+        [421] = 419,
+        [422] = 419,
+        [423] = 419,
+        [425] = 424,
+        [426] = 424,
+        [427] = 424,
+        [428] = 424,
+        [430] = 429,
+        [431] = 429,
+        [432] = 429,
+        [433] = 429,
+        [435] = 434,
+        [436] = 434,
+        [437] = 434,
+        [438] = 434,
+    },
+    water = {
+        [15] = 18,
+        [16] = 19,
+        [17] = 20,
+        [21] = 18,
+        [22] = 19,
+        [23] = 20,
+        [24] = 18,
+        [25] = 19,
+        [26] = 20,
+        [27] = 18,
+        [28] = 19,
+        [29] = 20,
+        [302] = 309,
+        [303] = 310,
+        [304] = 311,
+        [305] = 312,
+        [316] = 309,
+        [317] = 310,
+        [318] = 311,
+        [319] = 312,
+        [323] = 309,
+        [324] = 310,
+        [325] = 311,
+        [326] = 312,
+        [330] = 309,
+        [331] = 310,
+        [332] = 311,
+        [333] = 312,
+        [344] = 354,
+        [345] = 355,
+        [346] = 356,
+        [347] = 357,
+        [348] = 358,
+        [349] = 359,
+        [350] = 360,
+        [351] = 361,
+        [352] = 362,
+        [364] = 354,
+        [365] = 355,
+        [366] = 356,
+        [367] = 357,
+        [368] = 358,
+        [369] = 359,
+        [370] = 360,
+        [371] = 361,
+        [372] = 362,
+        [374] = 354,
+        [375] = 355,
+        [376] = 356,
+        [377] = 357,
+        [378] = 358,
+        [379] = 359,
+        [380] = 360,
+        [381] = 361,
+        [382] = 362,
+        [384] = 354,
+        [385] = 355,
+        [386] = 356,
+        [387] = 357,
+        [388] = 358,
+        [389] = 359,
+        [390] = 360,
+        [391] = 361,
+        [392] = 362,
+        [394] = 395,
+        [396] = 395,
+        [397] = 395,
+        [398] = 395,
+        [399] = 400,
+        [401] = 400,
+        [402] = 400,
+        [403] = 400,
+        [404] = 405,
+        [406] = 405,
+        [407] = 405,
+        [408] = 405,
+        [409] = 410,
+        [411] = 410,
+        [412] = 410,
+        [413] = 410,
+        [414] = 415,
+        [416] = 415,
+        [417] = 415,
+        [418] = 415,
+        [419] = 420,
+        [421] = 420,
+        [422] = 420,
+        [423] = 420,
+        [424] = 425,
+        [426] = 425,
+        [427] = 425,
+        [428] = 425,
+        [429] = 430,
+        [431] = 430,
+        [432] = 430,
+        [433] = 430,
+        [434] = 435,
+        [436] = 435,
+        [437] = 435,
+        [438] = 435,
+    },
+    thunder = {
+        [15] = 21,
+        [16] = 22,
+        [17] = 23,
+        [18] = 21,
+        [19] = 22,
+        [20] = 23,
+        [24] = 21,
+        [25] = 22,
+        [26] = 23,
+        [27] = 21,
+        [28] = 22,
+        [29] = 23,
+        [302] = 316,
+        [303] = 317,
+        [304] = 318,
+        [305] = 319,
+        [309] = 316,
+        [310] = 317,
+        [311] = 318,
+        [312] = 319,
+        [323] = 316,
+        [324] = 317,
+        [325] = 318,
+        [326] = 319,
+        [330] = 316,
+        [331] = 317,
+        [332] = 318,
+        [333] = 319,
+        [344] = 364,
+        [345] = 365,
+        [346] = 366,
+        [347] = 367,
+        [348] = 368,
+        [349] = 369,
+        [350] = 370,
+        [351] = 371,
+        [352] = 372,
+        [354] = 364,
+        [355] = 365,
+        [356] = 366,
+        [357] = 367,
+        [358] = 368,
+        [359] = 369,
+        [360] = 370,
+        [361] = 371,
+        [362] = 372,
+        [374] = 364,
+        [375] = 365,
+        [376] = 366,
+        [377] = 367,
+        [378] = 368,
+        [379] = 369,
+        [380] = 370,
+        [381] = 371,
+        [382] = 372,
+        [384] = 364,
+        [385] = 365,
+        [386] = 366,
+        [387] = 367,
+        [388] = 368,
+        [389] = 369,
+        [390] = 370,
+        [391] = 371,
+        [392] = 372,
+        [394] = 396,
+        [395] = 396,
+        [397] = 396,
+        [398] = 396,
+        [399] = 401,
+        [400] = 401,
+        [402] = 401,
+        [403] = 401,
+        [404] = 406,
+        [405] = 406,
+        [407] = 406,
+        [408] = 406,
+        [409] = 411,
+        [410] = 411,
+        [412] = 411,
+        [413] = 411,
+        [414] = 416,
+        [415] = 416,
+        [417] = 416,
+        [418] = 416,
+        [419] = 421,
+        [420] = 421,
+        [422] = 421,
+        [423] = 421,
+        [424] = 426,
+        [425] = 426,
+        [427] = 426,
+        [428] = 426,
+        [429] = 431,
+        [430] = 431,
+        [432] = 431,
+        [433] = 431,
+        [434] = 436,
+        [435] = 436,
+        [437] = 436,
+        [438] = 436,
+    },
+    ice = {
+        [15] = 24,
+        [16] = 25,
+        [17] = 26,
+        [18] = 24,
+        [19] = 25,
+        [20] = 26,
+        [21] = 24,
+        [22] = 25,
+        [23] = 26,
+        [27] = 24,
+        [28] = 25,
+        [29] = 26,
+        [302] = 323,
+        [303] = 324,
+        [304] = 325,
+        [305] = 326,
+        [309] = 323,
+        [310] = 324,
+        [311] = 325,
+        [312] = 326,
+        [316] = 323,
+        [317] = 324,
+        [318] = 325,
+        [319] = 326,
+        [330] = 323,
+        [331] = 324,
+        [332] = 325,
+        [333] = 326,
+        [344] = 374,
+        [345] = 375,
+        [346] = 376,
+        [347] = 377,
+        [348] = 378,
+        [349] = 379,
+        [350] = 380,
+        [351] = 381,
+        [352] = 382,
+        [354] = 374,
+        [355] = 375,
+        [356] = 376,
+        [357] = 377,
+        [358] = 378,
+        [359] = 379,
+        [360] = 380,
+        [361] = 381,
+        [362] = 382,
+        [364] = 374,
+        [365] = 375,
+        [366] = 376,
+        [367] = 377,
+        [368] = 378,
+        [369] = 379,
+        [370] = 380,
+        [371] = 381,
+        [372] = 382,
+        [384] = 374,
+        [385] = 375,
+        [386] = 376,
+        [387] = 377,
+        [388] = 378,
+        [389] = 379,
+        [390] = 380,
+        [391] = 381,
+        [392] = 382,
+        [394] = 397,
+        [395] = 397,
+        [396] = 397,
+        [398] = 397,
+        [399] = 402,
+        [400] = 402,
+        [401] = 402,
+        [403] = 402,
+        [404] = 407,
+        [405] = 407,
+        [406] = 407,
+        [408] = 407,
+        [409] = 412,
+        [410] = 412,
+        [411] = 412,
+        [413] = 412,
+        [414] = 417,
+        [415] = 417,
+        [416] = 417,
+        [418] = 417,
+        [419] = 422,
+        [420] = 422,
+        [421] = 422,
+        [423] = 422,
+        [424] = 427,
+        [425] = 427,
+        [426] = 427,
+        [428] = 427,
+        [429] = 432,
+        [430] = 432,
+        [431] = 432,
+        [433] = 432,
+        [434] = 437,
+        [435] = 437,
+        [436] = 437,
+        [438] = 437,
+    },
+    dragon = {
+        [15] = 27,
+        [16] = 28,
+        [17] = 29,
+        [18] = 27,
+        [19] = 28,
+        [20] = 29,
+        [21] = 27,
+        [22] = 28,
+        [23] = 29,
+        [24] = 27,
+        [25] = 28,
+        [26] = 29,
+        [302] = 330,
+        [303] = 331,
+        [304] = 332,
+        [305] = 333,
+        [309] = 330,
+        [310] = 331,
+        [311] = 332,
+        [312] = 333,
+        [316] = 330,
+        [317] = 331,
+        [318] = 332,
+        [319] = 333,
+        [323] = 330,
+        [324] = 331,
+        [325] = 332,
+        [326] = 333,
+        [344] = 384,
+        [345] = 385,
+        [346] = 386,
+        [347] = 387,
+        [348] = 388,
+        [349] = 389,
+        [350] = 390,
+        [351] = 391,
+        [352] = 392,
+        [354] = 384,
+        [355] = 385,
+        [356] = 386,
+        [357] = 387,
+        [358] = 388,
+        [359] = 389,
+        [360] = 390,
+        [361] = 391,
+        [362] = 392,
+        [364] = 384,
+        [365] = 385,
+        [366] = 386,
+        [367] = 387,
+        [368] = 388,
+        [369] = 389,
+        [370] = 390,
+        [371] = 391,
+        [372] = 392,
+        [374] = 384,
+        [375] = 385,
+        [376] = 386,
+        [377] = 387,
+        [378] = 388,
+        [379] = 389,
+        [380] = 390,
+        [381] = 391,
+        [382] = 392,
+        [394] = 398,
+        [395] = 398,
+        [396] = 398,
+        [397] = 398,
+        [399] = 403,
+        [400] = 403,
+        [401] = 403,
+        [402] = 403,
+        [404] = 408,
+        [405] = 408,
+        [406] = 408,
+        [407] = 408,
+        [409] = 413,
+        [410] = 413,
+        [411] = 413,
+        [412] = 413,
+        [414] = 418,
+        [415] = 418,
+        [416] = 418,
+        [417] = 418,
+        [419] = 423,
+        [420] = 423,
+        [421] = 423,
+        [422] = 423,
+        [424] = 428,
+        [425] = 428,
+        [426] = 428,
+        [427] = 428,
+        [429] = 433,
+        [430] = 433,
+        [431] = 433,
+        [432] = 433,
+        [434] = 438,
+        [435] = 438,
+        [436] = 438,
+        [437] = 438,
+    },
+}
+
 local function GetEquipParam(save)
     local ok, equip = pcall(function() return save:get_Equip() end)
     if ok and equip then return equip end
@@ -526,6 +1406,13 @@ end
 
 -- Full weapon catalog from VariousDataManager (so missing weapons can be created)
 local weaponCatalog = nil
+local weaponCatalogById = nil
+local function NativeIdKey(a, b)
+    if a == nil or b == nil then return nil end
+    local na, nb = tonumber(a), tonumber(b)
+    if na == nil or nb == nil then return nil end
+    return tostring(math.floor(na)) .. ":" .. tostring(math.floor(nb))
+end
 local weapon_init_error = nil
 local WEAPON_KEYS = {
     "Bow", "ChargeAxe", "GunLance", "Hammer", "HeavyBowgun", "Lance", "LightBowgun",
@@ -550,6 +1437,7 @@ local KEY_TO_WEAPON_TYPE = {
 local function InitWeaponCatalog()
     if weaponCatalog then return true end
     weaponCatalog = {}
+    weaponCatalogById = {}
     local ok = pcall(function()
         local mgr = Core.GetVariousDataManager()
         local ed = mgr and mgr._Setting and mgr._Setting._EquipDatas
@@ -575,6 +1463,8 @@ local function InitWeaponCatalog()
                             if e.typeId == typeId and e.weaponId == id then dup = true; break end
                         end
                         if not dup then table.insert(weaponCatalog[n], entry) end
+                        local idKey = NativeIdKey(typeId, id)
+                        if idKey and weaponCatalogById[idKey] == nil then weaponCatalogById[idKey] = entry end
                     end
                 end)
             end
@@ -621,7 +1511,7 @@ end
 
 local GetHunterGender
 local function ScanBox()
-    BoxIndex = { weapons = {}, armors = {}, charms = {}, charmList = {}, free = {}, templates = { weaponByType = {}, armorByGender = {}, charm = nil, randomCharm = nil } }
+    BoxIndex = { weapons = {}, weaponsById = {}, armors = {}, armorsById = {}, charms = {}, charmsById = {}, charmList = {}, free = {}, templates = { weaponByType = {}, armorByGender = {}, charm = nil, randomCharm = nil } }
     local mgr = Core.GetSaveDataManager()
     if not mgr then box_scan_info = T("等待存档载入", "Waiting for save data"); return false end
     local save = mgr:getCurrentUserSaveData()
@@ -643,6 +1533,16 @@ local function ScanBox()
                 BoxIndex.free[#BoxIndex.free + 1] = j
             elseif cat == 1 then
                 if BoxIndex.templates.weaponByType[work.FreeVal0] == nil then BoxIndex.templates.weaponByType[work.FreeVal0] = j end
+                local wkey = NativeIdKey(work.FreeVal0, work.FreeVal1)
+                if wkey then
+                    if not BoxIndex.weaponsById[wkey] then BoxIndex.weaponsById[wkey] = {} end
+                    table.insert(BoxIndex.weaponsById[wkey], {
+                        idx = j,
+                        typeId = work.FreeVal0,
+                        weaponId = tonumber(work.FreeVal1),
+                        typeName = GetWeaponTypeName(work.FreeVal0),
+                    })
+                end
                 local nm = GetWeaponName(work)
                 if nm and nm ~= "" then
                     local key = Norm(nm)
@@ -650,7 +1550,9 @@ local function ScanBox()
                     table.insert(BoxIndex.weapons[key], {
                         idx = j,
                         typeId = work.FreeVal0,
+                        weaponId = tonumber(work.FreeVal1),
                         typeName = GetWeaponTypeName(work.FreeVal0),
+                        name = nm,
                     })
                     nw = nw + 1
                 else
@@ -659,16 +1561,26 @@ local function ScanBox()
             elseif cat == 0 then
                 local g = raw == 1 and 1 or 0
                 if BoxIndex.templates.armorByGender[g] == nil then BoxIndex.templates.armorByGender[g] = j end
+                local akey = NativeIdKey(work.FreeVal0, work.FreeVal1)
+                if akey then
+                    if not BoxIndex.armorsById[akey] then BoxIndex.armorsById[akey] = {} end
+                    table.insert(BoxIndex.armorsById[akey], { idx = j, catGender = g })
+                end
                 local nm = GetArmorName(work)
                 if nm and nm ~= "" then
                     local key = Norm(nm)
-                    if BoxIndex.armors[key] == nil then BoxIndex.armors[key] = { idx = j, catGender = raw == 1 and 1 or 0 } end
+                    local existing = BoxIndex.armors[key]
+                    if existing == nil or (existing.catGender ~= g and g == (BoxIndex.hunterGender or 0)) then
+                        BoxIndex.armors[key] = { idx = j, catGender = g, name = nm }
+                    end
                     na = na + 1
                 else
                     fail = fail + 1
                 end
             elseif cat == 2 then
                 if BoxIndex.templates.charm == nil then BoxIndex.templates.charm = j end
+                local ckey = NativeIdKey(work.FreeVal0, work.FreeVal1)
+                if ckey and BoxIndex.charmsById[ckey] == nil then BoxIndex.charmsById[ckey] = j end
                 local nm = GetCharmName(work)
                 if nm and nm ~= "" then
                     local key = Norm(nm)
@@ -1021,9 +1933,23 @@ end
 local function BuildCharmCodes(piece, typeId)
     local codes = {}
     local allowUnlisted = (piece.custom == true)
-    -- v4.1：优先用 skillNames（直接按游戏技能名查 app.HunterDef.Skill 枚举值）。
-    -- 之前用 planner 的 0 基编号+1，属性变换/无我之境等新技能会和游戏枚举错位。
-    if type(piece.skillNames) == "table" then
+    -- Native skillRefs are authoritative: [{id=<native app.HunterDef.Skill enum>, level=N}, ...].
+    -- This path has no localized-name dependency and works on any game language.
+    if type(piece.skillRefs) == "table" and #piece.skillRefs > 0 then
+        local n = 0
+        for _, ref in ipairs(piece.skillRefs) do
+            n = n + 1
+            if n > 3 then return nil, "护石技能超过 3 个" end
+            local sid = type(ref) == "table" and tonumber(ref.id or ref.nativeId) or nil
+            local lv = type(ref) == "table" and tonumber(ref.level) or nil
+            if not sid or not lv or lv <= 0 then
+                return nil, "护石 skillRefs 编码无效"
+            end
+            codes[n] = math.floor(lv) * 1000 + math.floor(sid)
+        end
+        for i = n + 1, 3 do codes[i] = 0 end
+    -- 旧版兼容：按本地化名称查 app.HunterDef.Skill 枚举（英文游戏内仅对英文名有效）。
+    elseif type(piece.skillNames) == "table" then
         local n = 0
         for nm, lv in pairs(piece.skillNames) do
             n = n + 1
@@ -1112,16 +2038,25 @@ local function FindRandomCharm(box, name, typeId, codes)
     local eqIdx = GetEquippedBoxIndex(6)
     if eqIdx then
         local w = box:get_Item(eqIdx)
-        if w and CharmWorkMatches(w, typeId, codes) and Norm(GetCharmName(w) or "") == name then
+        if w and CharmWorkMatches(w, typeId, codes) then
             return eqIdx
         end
     end
-    local list = BoxIndex.charmList and BoxIndex.charmList[name] or nil
-    if list then
-        for _, idx in ipairs(list) do
-            local w = box:get_Item(idx)
-            if w and CharmWorkMatches(w, typeId, codes) then return idx end
+    if type(name) == "string" and BoxIndex.charmList then
+        local list = BoxIndex.charmList[Norm(name)]
+        if list then
+            for _, idx in ipairs(list) do
+                local w = box:get_Item(idx)
+                if w and CharmWorkMatches(w, typeId, codes) then return idx end
+            end
         end
+    end
+    -- Native-ID path: random charms are uniquely identified by typeId + codes;
+    -- scan the box regardless of the current UI language.
+    local count = box:get_Count()
+    for j = 0, count - 1 do
+        local w = box:get_Item(j)
+        if w and CharmWorkMatches(w, typeId, codes) then return j end
     end
     return nil
 end
@@ -1137,16 +2072,15 @@ local function RepairLegacyRandomCharm(box, name, typeId, codes, dryRun)
         if v <= 0 then return nil end
         legacy[i] = v - 1
     end
-    local list = BoxIndex.charmList and BoxIndex.charmList[name] or nil
-    if not list then return nil end
-    for _, idx in ipairs(list) do
-        local w = box:get_Item(idx)
+    local count = box:get_Count()
+    for j = 0, count - 1 do
+        local w = box:get_Item(j)
         if w and CharmWorkMatches(w, typeId, legacy) then
-            if dryRun then return idx end
+            if dryRun then return j end
             local ok = pcall(function()
                 SetIntArray(w.BowgunCustomizeId, codes, 4)
             end)
-            if ok then return idx end
+            if ok then return j end
         end
     end
     return nil
@@ -1163,8 +2097,7 @@ local function FindWrongOrderRandomCharm(box, name, typeId, codes)
             and (tonumber(cw.FreeVal1) or -1) == 1
             and CharmMultisetMatches(cw, typeId, codes)
             and not CharmWorkMatches(cw, typeId, codes) then
-            local cname = GetCharmName(cw) or ""
-            if Norm(cname) == target then return j end
+            return j
         end
     end
     return nil
@@ -1300,12 +2233,10 @@ local function CreateOrReuseRandomCharm(data)
         if k == key then
             local w = box:get_Item(idx)
             if w and RawCategoryGender(w) == 21 and CharmWorkMatches(w, typeId, codes) then
-                local nm = GetCharmName(w) or ""
-                if Norm(nm) == Norm(data.name or nm) then
-                    log.info(string.format("[WildsLoadouts] 复用已托管的随机护石载体：箱格 %d", idx + 1))
-                    return idx, nil, T("已复用装备箱第 " .. tostring(idx + 1) .. " 格的" .. tostring(data.name or nm),
-                        "Reused " .. tostring(data.name or nm) .. " in equipment box slot " .. tostring(idx + 1)), nil
-                end
+                local nm = GetCharmName(w) or data.name or ""
+                log.info(string.format("[WildsLoadouts] 复用已托管的随机护石载体：箱格 %d", idx + 1))
+                return idx, nil, T("已复用装备箱第 " .. tostring(idx + 1) .. " 格的" .. tostring(nm),
+                    "Reused " .. tostring(nm) .. " in equipment box slot " .. tostring(idx + 1)), nil
             end
             managed[idx] = nil
         end
@@ -1320,18 +2251,16 @@ local function CreateOrReuseRandomCharm(data)
         local cw = box:get_Item(j)
         if cw and RawCategoryGender(cw) == 21 and tonumber(cw.FreeVal0) == tonumber(typeId)
             and (tonumber(cw.FreeVal1) or -1) == 1 and CharmMultisetMatches(cw, typeId, codes) then
-            local cname = GetCharmName(cw) or ""
-            if Norm(cname) == Norm(data.name or cname) then
-                if CharmWorkMatches(cw, typeId, codes) then
-                    managed[j] = key
-                    SaveManagedCharms()
-                    log.info(string.format("[WildsLoadouts] 复用已有的正确随机护石：箱格 %d", j + 1))
-                    return j, nil, T("已复用装备箱第 " .. tostring(j + 1) .. " 格的" .. tostring(data.name or cname),
-                        "Reused " .. tostring(data.name or cname) .. " in equipment box slot " .. tostring(j + 1)), nil
-                end
-                fixIdx = j
-                break
+            local cname = GetCharmName(cw) or data.name or ""
+            if CharmWorkMatches(cw, typeId, codes) then
+                managed[j] = key
+                SaveManagedCharms()
+                log.info(string.format("[WildsLoadouts] 复用已有的正确随机护石：箱格 %d", j + 1))
+                return j, nil, T("已复用装备箱第 " .. tostring(j + 1) .. " 格的" .. tostring(cname),
+                    "Reused " .. tostring(cname) .. " in equipment box slot " .. tostring(j + 1)), nil
             end
+            fixIdx = j
+            break
         end
     end
     if fixIdx ~= nil then
@@ -1372,11 +2301,10 @@ local function CreateOrReuseRandomCharm(data)
     end)
     if not ok then return nil, T("改写已有随机护石失败", "Failed to rewrite the existing random charm") end
 
-    local nm = GetCharmName(w) or ""
-    if Norm(nm) ~= Norm(data.name or nm) then
+    if not CharmWorkMatches(w, typeId, codes) then
         SetIntArray(w.BowgunCustomizeId, backup.bow, 4)
         SetIntArray(w.EquipmentAccessoryIdArray, backup.acc, 3)
-        return nil, T("改写后护石名称校验失败", "Charm name check failed after rewriting")
+        return nil, T("改写后护石编码校验失败", "Charm code check failed after rewriting")
     end
     managed[donor] = key
     log.info(string.format("[WildsLoadouts] 复用并改写随机护石载体：箱格 %d 类型 %s 等级 %s 编码 %s/%s/%s/%s（原条目引用数 %d）",
@@ -1456,7 +2384,7 @@ local function ProbeArmorName(tmp, catGender, series, part)
     return nm
 end
 
-local function LookupArmorForGenerate(name, series, part, hunterGender)
+local function LookupArmorForGenerate(name, series, part, hunterGender, allowNameMismatch)
     local target = Norm(name)
     if series and part ~= nil then
         local tmp = GetFreeTempWork()
@@ -1466,9 +2394,9 @@ local function LookupArmorForGenerate(name, series, part, hunterGender)
             local fallback = nil
             for _, cg in ipairs(order) do
                 local nm = ProbeArmorName(tmp, cg, series, part)
-                if nm and Norm(nm) == target then
+                if nm and nm ~= "" and (allowNameMismatch or Norm(nm) == target) then
                     return { series = series, part = part, catGender = cg, name = nm }
-                elseif nm and fallback == nil then
+                elseif nm and nm ~= "" and fallback == nil then
                     fallback = { series = series, part = part, catGender = cg, name = nm }
                 end
             end
@@ -1508,6 +2436,16 @@ local function LookupArmorForGenerate(name, series, part, hunterGender)
         return list[1]
     end
     return nil
+end
+
+local function LookupCharmForGenerateById(typeId, level)
+    local tmp = GetFreeTempWork()
+    if not tmp then return nil end
+    local ok = pcall(SetTempCharmWork, tmp, typeId, level)
+    local nm = ok and GetCharmName(tmp) or nil
+    ResetTempWork(tmp)
+    if not ok or not nm or nm == "" then return nil end
+    return { typeId = typeId, level = level, name = nm }
 end
 
 local function LookupCharmForGenerate(name)
@@ -1629,9 +2567,15 @@ local GOGMA_VARIANT_IDS = {
     ["战栗统治抓取者"] = { attack = 79, affinity = 80, attribute = 81 },
 }
 
-local function LookupWeaponForGenerate(name, typeName, typeId, artian, quiet)
+local function LookupWeaponForGenerate(name, typeName, typeId, artian, quiet, nativeId)
     if not InitWeaponCatalog() then return nil end
-    local list = weaponCatalog[Norm(name)]
+    -- Native ID is authoritative and language-independent.  Name/focus
+    -- heuristics below are only the legacy fallback for old v5.0.0 JSON.
+    if type(typeId) == "number" and type(nativeId) == "number" and weaponCatalogById then
+        local byId = weaponCatalogById[NativeIdKey(typeId, nativeId)]
+        if byId then return byId end
+    end
+    local list = weaponCatalog[Norm(name or "")]
     if not list or #list == 0 then return nil end
     local candidates = {}
     local hasFilter = false
@@ -1722,6 +2666,7 @@ local artianPerfGogma = {}
 local artianBonusByName = {}
 local artianBonusByLoose = {}
 local artianSkillPair = {}
+local artianSkillPairById = {}
 
 local function EnsureArtianTables()
     if artianTablesReady ~= nil then return artianTablesReady end
@@ -1784,12 +2729,15 @@ local function EnsureArtianTables()
             local okg, g = pcall(function() return d:get_GroupSkillId() end)
             local oka, a = pcall(function() return d:get_ArtianSkillType() end)
             if oks and okg and oka and s ~= nil and g ~= nil and a ~= nil then
+                local aNum = tonumber(a) or 0
+                local pairKey = NativeIdKey(s, g) -- series skill id | group skill id
+                if pairKey then artianSkillPairById[pairKey] = aNum end
                 local sn = Core.GetSkillName and Core.GetSkillName(s) or nil
                 local gn = Core.GetSkillName and Core.GetSkillName(g) or nil
                 if sn and gn then
-                    artianSkillPair[NormArtianText(sn) .. "|" .. NormArtianText(gn)] = tonumber(a) or 0
+                    artianSkillPair[NormArtianText(sn) .. "|" .. NormArtianText(gn)] = aNum
                     -- 也记录反向，防止不同版本字段命名差异
-                    artianSkillPair[NormArtianText(gn) .. "|" .. NormArtianText(sn)] = tonumber(a) or 0
+                    artianSkillPair[NormArtianText(gn) .. "|" .. NormArtianText(sn)] = aNum
                 end
             end
         end)
@@ -1818,12 +2766,15 @@ end
 local function BuildArtianFields(spec)
     if type(spec) ~= "table" then return nil, T("缺少机械词条", "Missing Artian rolls") end
     if not EnsureArtianTables() then return nil, T("机械词条表未就绪：", "Artian roll tables are not ready: ") .. tostring(artianInitError) end
-    local perf = NormArtianText(spec.performance)
-    local pt = artianPerfGogma[perf]
+    local pt = type(spec.performanceType) == "number" and math.floor(spec.performanceType) or nil
     if pt == nil then
-        -- 允许只写元素名，按开头部分匹配
-        for k, v in pairs(artianPerfGogma) do
-            if perf ~= "" and (k:find(perf, 1, true) or perf:find(k, 1, true)) then pt = v; break end
+        local perf = NormArtianText(spec.performance)
+        pt = artianPerfGogma[perf]
+        if pt == nil then
+            -- 允许只写元素名，按开头部分匹配
+            for k, v in pairs(artianPerfGogma) do
+                if perf ~= "" and (k:find(perf, 1, true) or perf:find(k, 1, true)) then pt = v; break end
+            end
         end
     end
     if pt == nil then
@@ -1833,7 +2784,14 @@ local function BuildArtianFields(spec)
     if not okp or fixedPerf == nil then return nil, "性能类型枚举转换失败" end
 
     local aSkill = 0
-    if spec.groupSkill and spec.seriesSkill then
+    if type(spec.artianSkillType) == "number" and spec.artianSkillType > 0 then
+        aSkill = math.floor(spec.artianSkillType)
+    elseif type(spec.groupSkillId) == "number" and type(spec.seriesSkillId) == "number" then
+        -- JSON groupSkillId = groupBonus (game SeriesSkillId), seriesSkillId = setBonus (game GroupSkillId).
+        local key = NativeIdKey(spec.groupSkillId, spec.seriesSkillId)
+        aSkill = key and artianSkillPairById[key] or 0
+    end
+    if aSkill == 0 and spec.groupSkill and spec.seriesSkill then
         local k1 = NormArtianText(spec.seriesSkill) .. "|" .. NormArtianText(spec.groupSkill)
         local k2 = NormArtianText(spec.groupSkill) .. "|" .. NormArtianText(spec.seriesSkill)
         aSkill = artianSkillPair[k1] or artianSkillPair[k2] or 0
@@ -1869,7 +2827,9 @@ local function BuildArtianFields(spec)
         return id
     end
     local prod = type(spec.production) == "table" and spec.production or {}
+    local prodIds = type(spec.productionIds) == "table" and spec.productionIds or nil
     local function prodAt(i)
+        if prodIds and type(prodIds[i]) == "number" then return math.floor(prodIds[i]) end
         local nm = prod[i]
         if nm == nil then return 0 end
         local id = bonusId(nm)
@@ -1885,15 +2845,20 @@ local function BuildArtianFields(spec)
     r = r * 1000 + FixedBonusId(c1) + a1 * 10
 
     local rein = type(spec.reinforcement) == "table" and spec.reinforcement or {}
+    local reinIds = type(spec.reinforcementIds) == "table" and spec.reinforcementIds or nil
     local ids = {}
     for k = 1, 5 do
-        local nm = rein[k]
-        if nm == nil or nm == "" then
-            ids[k] = 0
+        if reinIds and type(reinIds[k]) == "number" then
+            ids[k] = math.floor(reinIds[k])
         else
-            local id = bonusId(nm)
-            if id == nil then return nil, T(string.format("找不到复原加成「%s」", tostring(nm)), string.format("Restoration bonus \"%s\" was not found", tostring(nm))) end
-            ids[k] = id
+            local nm = rein[k]
+            if nm == nil or nm == "" then
+                ids[k] = 0
+            else
+                local id = bonusId(nm)
+                if id == nil then return nil, T(string.format("找不到复原加成「%s」", tostring(nm)), string.format("Restoration bonus \"%s\" was not found", tostring(nm))) end
+                ids[k] = id
+            end
         end
     end
     local g, num = 0, 0
@@ -1911,11 +2876,11 @@ local function BuildArtianFields(spec)
     }
 end
 
-local function ApplyArtianSpec(work, spec, name, typeId)
+local function ApplyArtianSpec(work, spec, name, typeId, nativeId)
     if type(spec) ~= "table" or not work then return true end
     local fields, ferr = BuildArtianFields(spec)
     if not fields then return false, ferr end
-    local info = LookupWeaponForGenerate(name, nil, typeId, spec)
+    local info = LookupWeaponForGenerate(name, nil, typeId, spec, false, nativeId)
     if not info then
         return false, T(string.format("找不到「%s」对应类型 %s 的机械武器数据库记录", tostring(name), tostring(typeId)),
             string.format("No Artian weapon database entry for \"%s\" with type %s", tostring(name), tostring(typeId)))
@@ -1935,11 +2900,11 @@ end
 
 -- 仅当箱中武器已经完全符合方案词条/变体/巨戟状态时，才复用该箱格；
 -- 否则生成独立的复制品，避免把旧配装共用的同名武器原地改掉。
-local function ArtianSpecMatches(work, spec, name, typeId)
+local function ArtianSpecMatches(work, spec, name, typeId, nativeId)
     if not work or type(spec) ~= "table" then return false end
     local fields = BuildArtianFields(spec)
     if not fields then return false end
-    local info = LookupWeaponForGenerate(name, nil, typeId, spec, true)
+    local info = LookupWeaponForGenerate(name, nil, typeId, spec, true, nativeId)
     if not info then return false end
     return tonumber(work.FreeVal0) == tonumber(typeId)
         and tonumber(work.FreeVal1) == tonumber(info.weaponId)
@@ -2113,7 +3078,7 @@ local function CreateBoxEntry(kind, data)
                 dst.GrindingNum = 0; dst.BonusByCreating = 0; dst.BonusByGrinding = 0
                 SetIntArray(dst.EquipmentAccessoryIdArray, { -1, -1, -1 }, 3)
                 SetIntArray(dst.BowgunCustomizeId, { -1, -1, -1, -1 }, 4)
-                local aok, aerr = ApplyArtianSpec(dst, data.artian, data.name, data.typeId)
+                local aok, aerr = ApplyArtianSpec(dst, data.artian, data.name, data.typeId, data.weaponId)
                 if not aok then error("机械武器词条写入失败：" .. tostring(aerr)) end
                 log.info(string.format("[WildsLoadouts] 生成机械基底武器：箱格 %d（%s模板）类型 %s 武器ID %s 性能f2=%s 巨戟f5=%s 生产bc=%s 复原bg=%s 复原数gn=%s 名称 %s",
                     idx + 1, src and "复制同类" or "空槽直接生成", tostring(dst.FreeVal0), tostring(dst.FreeVal1),
@@ -2167,9 +3132,12 @@ local function CreateBoxEntry(kind, data)
     if kind == "weapon" then nm = GetWeaponName(dst)
     elseif kind == "armor" then nm = GetArmorName(dst)
     elseif kind == "charm" or kind == "randomCharm" then nm = GetCharmName(dst) end
-    if not nm or Norm(nm) ~= Norm(data.name or nm or "") then
+    -- Localized display names can legitimately differ from the bundled zh-CN
+    -- name (e.g. an English client).  Verify the generated entry resolves to a
+    -- non-empty localized name; native IDs/codes above are the identity check.
+    if not nm or nm == "" then
         rollback()
-        return nil, T(string.format("生成后名称校验失败（%s）", tostring(nm)), string.format("Name check failed after generation (%s)", tostring(nm)))
+        return nil, T("生成后游戏无法解析装备名称（原生 ID 或编码无效）", "Game could not resolve the generated equipment name (invalid native ID or code)")
     end
     if kind == "randomCharm" then
         local bc = dst.BowgunCustomizeId
@@ -2249,6 +3217,22 @@ local function EnsureDecoAccessories(pieces)
     return true, nil, changes, rollbackChanges
 end
 
+local function ResolveDecoId(id, errors, where)
+    local rid = tonumber(id)
+    if rid == nil then
+        errors[#errors + 1] = T(string.format("%s：装饰品 nativeId 无效「%s」", where, tostring(id)),
+            string.format("%s: invalid decoration nativeId \"%s\"", SlotL(tostring(where)), tostring(id)))
+        return -1
+    end
+    rid = math.floor(rid)
+    if decoNameById[rid] == nil then
+        errors[#errors + 1] = T(string.format("%s：装饰品原生 ID %d 不在 ACCESSORY_ID 表中", where, rid),
+            string.format("%s: decoration native ID %d was not found in ACCESSORY_ID", SlotL(tostring(where)), rid))
+        return -1
+    end
+    return rid
+end
+
 local function ResolveDeco(gemName, errors, where)
     if gemName == nil or gemName == false or gemName == "" then return -1 end
     local key = Norm(gemName)
@@ -2267,7 +3251,7 @@ local function ResolveDeco(gemName, errors, where)
     return id
 end
 
--- v4.9.2 预览用：只读检查装饰品箱，计算需要新增/补足哪些珠子以及占用多少空位。
+-- v5.0.0 预览用：只读检查装饰品箱，计算需要新增/补足哪些珠子以及占用多少空位。
 local function BuildDecoPlan(pieces)
     local plan = { ok = true, items = {}, missingTotal = 0, newSlots = 0, free = 0 }
     local equip = BoxIndex.equip
@@ -2330,20 +3314,20 @@ end
 -- 物理/攻击/会心激化：护锁刃笛·加拉哈德；属性激化：断崖金属风琴；主武器撞车自动换备选笛。
 local DEFAULT_SUBWEAPON_HORNS = {
     physical = {
-        name = "护锁刃笛·加拉哈德", weaponTypeId = 5, rarity = 8, slots = { 3, 3, 1 },
-        decos = { "攻击珠Ⅲ【3】", "超心珠Ⅲ【3】", "攻击珠【1】" },
+        name = "护锁刃笛·加拉哈德", nativeId = 45, weaponTypeId = 5, rarity = 8, slots = { 3, 3, 1 },
+        decos = { "攻击珠Ⅲ【3】", "超心珠Ⅲ【3】", "攻击珠【1】" }, decoIds = { 2, 8, 0 },
     },
     elemental = {
-        name = "断崖金属风琴", weaponTypeId = 5, rarity = 8, slots = { 3, 2, 1 },
-        decos = { "鼓笛·攻击珠【3】", "攻击珠Ⅱ【2】", "攻击珠【1】" },
+        name = "断崖金属风琴", nativeId = 39, weaponTypeId = 5, rarity = 8, slots = { 3, 2, 1 },
+        decos = { "鼓笛·攻击珠【3】", "攻击珠Ⅱ【2】", "攻击珠【1】" }, decoIds = { 233, 1, 0 },
     },
     physical_alt = {
-        name = "锁刃笛·加拉哈德", weaponTypeId = 5, rarity = 8, slots = { 3, 2, 1 },
-        decos = { "攻击珠Ⅲ【3】", "攻击珠Ⅱ【2】", "攻击珠【1】" },
+        name = "锁刃笛·加拉哈德", nativeId = 74, weaponTypeId = 5, rarity = 8, slots = { 3, 2, 1 },
+        decos = { "攻击珠Ⅲ【3】", "攻击珠Ⅱ【2】", "攻击珠【1】" }, decoIds = { 2, 1, 0 },
     },
     elemental_alt = {
-        name = "雷笛雷电角", weaponTypeId = 5, rarity = 8, slots = { 3, 2, 1 },
-        decos = { "鼓笛·击晕珠【3】", "攻击珠Ⅱ【2】", "攻击珠【1】" },
+        name = "雷笛雷电角", nativeId = 83, weaponTypeId = 5, rarity = 8, slots = { 3, 2, 1 },
+        decos = { "鼓笛·击晕珠【3】", "攻击珠Ⅱ【2】", "攻击珠【1】" }, decoIds = { 236, 1, 0 },
     },
 }
 
@@ -2406,22 +3390,31 @@ local function BuildDefaultSubWeaponPiece(plan, force)
     if type(plan) ~= "table" then return nil end
     if not force and DisablesDefaultSubWeapon(plan) then return nil end
     local branch = ResolveSubWeaponBranch(plan)
-    local mainName = Norm(type(plan.weapon) == "table" and plan.weapon.name or "")
+    local main = type(plan.weapon) == "table" and plan.weapon or {}
+    local mainName = Norm(main.name or "")
+    local mainNative = tonumber(main.nativeId)
     local keys = DEFAULT_SUBWEAPON_CANDIDATES[branch] or DEFAULT_SUBWEAPON_CANDIDATES.physical
     local tpl = nil
     for _, key in ipairs(keys) do
         local cand = DEFAULT_SUBWEAPON_HORNS[key]
-        if cand and Norm(cand.name) ~= mainName then tpl = cand; break end
+        local sameNative = cand and mainNative ~= nil and tonumber(cand.nativeId) == mainNative
+            and tonumber(main.weaponTypeId or -1) == tonumber(cand.weaponTypeId)
+        if cand and not sameNative and Norm(cand.name) ~= mainName then tpl = cand; break end
     end
     if not tpl then tpl = DEFAULT_SUBWEAPON_HORNS[branch] end
-    local decos = {}
-    for i = 1, 3 do decos[i] = tpl.decos[i] end
+    local decos, decoIds = {}, {}
+    for i = 1, 3 do
+        decos[i] = tpl.decos[i]
+        decoIds[i] = tpl.decoIds and tpl.decoIds[i] or nil
+    end
     return {
         name = tpl.name,
+        nativeId = tpl.nativeId,
         weaponTypeId = tpl.weaponTypeId,
         rarity = tpl.rarity,
         slots = tpl.slots,
         decos = decos,
+        decoIds = decoIds,
         source = "default_subweapon_template",
         branch = branch,
     }
@@ -2434,9 +3427,25 @@ local ELEMENT_ORDER = { "fire", "water", "thunder", "ice", "dragon" }
 
 local function WeaponElementKey(piece)
     if type(piece) ~= "table" then return nil end
+    local art = type(piece.artian) == "table" and piece.artian or nil
+    if art and type(art.elementKey) == "string" and art.elementKey ~= "" then
+        return string.lower(art.elementKey)
+    end
+    -- Native PERFORMANCE_TYPE fallback: 21..38 alternate element/status with
+    -- no-bonus and bonus rows (20 = no element, Gogma group).
+    if art and type(art.performanceType) == "number" then
+        local pt = math.floor(art.performanceType)
+        if pt == 20 then return nil end
+        local mapByOffset = { "fire", "water", "thunder", "ice", "dragon", "poison", "paralysis", "sleep", "blast" }
+        if pt >= 21 and pt <= 38 then
+            return mapByOffset[math.floor((pt - 21) / 2) + 1]
+        elseif pt >= 1 and pt <= 18 then
+            return mapByOffset[math.floor((pt - 1) / 2) + 1]
+        end
+    end
     local text = ""
-    if type(piece.artian) == "table" and piece.artian.performance ~= nil then
-        text = tostring(piece.artian.performance)
+    if art and art.performance ~= nil then
+        text = tostring(art.performance)
     elseif piece.performance ~= nil then
         text = tostring(piece.performance)
     end
@@ -2453,12 +3462,14 @@ local function SameWeaponIdentity(a, b)
     if type(a) ~= "table" or type(b) ~= "table" then return false end
     local an, bn = Norm(a.name or ""), Norm(b.name or "")
     local same = false
-    if an ~= "" and an == bn then same = true end
-    if not same and a.id ~= nil and b.id ~= nil and tonumber(a.id) == tonumber(b.id)
-        and a.weaponTypeId ~= nil and b.weaponTypeId ~= nil
-        and tonumber(a.weaponTypeId) == tonumber(b.weaponTypeId) then
-        same = true
+    if a.weaponTypeId ~= nil and b.weaponTypeId ~= nil and tonumber(a.weaponTypeId) == tonumber(b.weaponTypeId) then
+        if a.nativeId ~= nil and b.nativeId ~= nil and tonumber(a.nativeId) == tonumber(b.nativeId) then
+            same = true
+        elseif a.id ~= nil and b.id ~= nil and tonumber(a.id) == tonumber(b.id) then
+            same = true
+        end
     end
+    if not same and an ~= "" and an == bn then same = true end
     if not same then return false end
     if type(a.artian) == "table" and type(b.artian) == "table" then
         local ae, be = WeaponElementKey(a), WeaponElementKey(b)
@@ -2475,11 +3486,25 @@ local function FixSubWeaponElementDecos(piece)
     if not target or not ELEMENT_TOKENS[target] then return piece end
     local targetTok = ELEMENT_TOKENS[target]
     local srcDecos = type(piece.decos) == "table" and piece.decos or {}
+    local srcIds = type(piece.decoIds) == "table" and piece.decoIds or nil
     local slots = type(piece.slots) == "table" and piece.slots or {}
-    local newDecos, changed = {}, false
-    for i, bead in ipairs(srcDecos) do
-        local newBead = bead
-        if type(bead) == "string" then
+    local newDecos, newIds = {}, {}
+    local changed = false
+    for i = 1, 3 do
+        local bead = srcDecos[i]
+        local bid = srcIds and tonumber(srcIds[i]) or nil
+        newDecos[i] = bead
+        newIds[i] = bid
+        local swappedId = nil
+        if bid ~= nil and ELEMENT_DECO_SWAP_BY_ID[target] then
+            swappedId = ELEMENT_DECO_SWAP_BY_ID[target][math.floor(bid)]
+        end
+        if swappedId ~= nil and swappedId ~= bid then
+            newIds[i] = swappedId
+            newDecos[i] = decoNameById[swappedId] or bead
+            changed = true
+        elseif type(bead) == "string" then
+            -- Legacy v5.0.0 JSON fallback (names only).
             local info = DECO_RULES[Norm(bead)]
             local slotLevel = nil
             if slots[i] ~= nil then
@@ -2494,7 +3519,7 @@ local function FixSubWeaponElementDecos(piece)
                             local cand = string.gsub(bead, tok, targetTok, 1)
                             local ci = DECO_RULES[Norm(cand)]
                             if ci and ci.kind == "weapon" and tonumber(ci.level) == tonumber(info.level) then
-                                newBead = cand
+                                newDecos[i] = cand
                                 changed = true
                             end
                             break
@@ -2503,15 +3528,14 @@ local function FixSubWeaponElementDecos(piece)
                 end
             end
         end
-        newDecos[i] = newBead
     end
     if not changed then return piece end
     local copy = {}
     for k, v in pairs(piece) do copy[k] = v end
     copy.decos = newDecos
+    if srcIds then copy.decoIds = newIds end
     return copy
 end
-
 local function ResolvePlan(plan, previewMode)
     local errors, warnings = {}, {}
     local resolved = { pieces = {} }
@@ -2557,7 +3581,9 @@ local function ResolvePlan(plan, previewMode)
         end
     end
     if autoSub and not allowGenerate and not previewMode then
-        local hasHorn = BoxIndex.weapons and BoxIndex.weapons[Norm(effectiveSub.name)]
+        local byNative = effectiveSub.nativeId ~= nil and BoxIndex.weaponsById
+            and BoxIndex.weaponsById[NativeIdKey(effectiveSub.weaponTypeId, effectiveSub.nativeId)] or nil
+        local hasHorn = byNative or (BoxIndex.weapons and BoxIndex.weapons[Norm(effectiveSub.name)])
         if not hasHorn or #hasHorn == 0 then
             warnings[#warnings + 1] = T(
                 string.format("默认副武器「%s」不在装备箱且自动生成已关闭，跳过默认副武器", tostring(effectiveSub.name)),
@@ -2579,39 +3605,72 @@ local function ResolvePlan(plan, previewMode)
         end
     end
     local function resolvePiece(piece, slotName, partHint)
-        if type(piece) ~= "table" or type(piece.name) ~= "string" then
+        local hasNativeIdentity = type(piece) == "table" and (
+            tonumber(piece.nativeId) ~= nil or tonumber(piece.nativeSeriesId) ~= nil
+            or tonumber(piece.nativeTypeId) ~= nil or tonumber(piece.charmTypeId) ~= nil
+        )
+        if type(piece) ~= "table" or (type(piece.name) ~= "string" and not hasNativeIdentity) then
             errors[#errors + 1] = T(slotName .. "：方案缺少装备", SlotL(slotName) .. ": missing equipment in loadout")
             return nil
         end
-        local name = Norm(piece.name)
-        local entry = { name = piece.name, decos = {}, decoNames = {}, raw = piece }
+        local displayName = type(piece.name) == "string" and piece.name
+            or ("#" .. tostring(piece.nativeId or piece.nativeSeriesId or piece.nativeTypeId or "?"))
+        local name = type(piece.name) == "string" and Norm(piece.name) or ""
+        local entry = { name = displayName, decos = {}, decoNames = {}, raw = piece }
+        local nativeWeaponId = tonumber(piece.nativeId)
         local hunterGender = BoxIndex.hunterGender or 0
         if piece.slotIndex == 0 or piece.slotIndex == 7 or slotName == "武器" or slotName == "副武器" then
             local isSub = (piece.slotIndex == 7 or slotName == "副武器")
-            local list = BoxIndex.weapons[name]
-            local wantType = type(piece.weaponTypeId) == "number" and piece.weaponTypeId or nil
+            local wantType = type(piece.weaponTypeId) == "number" and math.floor(piece.weaponTypeId) or nil
+            local list = name ~= "" and BoxIndex.weapons[name] or nil
+            local idList = (wantType ~= nil and nativeWeaponId ~= nil)
+                and BoxIndex.weaponsById[NativeIdKey(wantType, nativeWeaponId)] or nil
             local wantArtian = type(piece.artian) == "table"
             local pick = nil
-            -- 先匹配当前正在装备的武器。机械武器必须“词条也一致”才复用，否则会新建独立副本，
-            -- 不能把玩家已有的同名成品原地改掉（多个配装共用一把武器会互相串数据）。
+            local function weaponMatchesCandidate(bw, cand, ctype)
+                if not bw or not cand then return false end
+                if wantArtian then
+                    return ArtianSpecMatches(bw, piece.artian, piece.name or "", ctype, nativeWeaponId)
+                end
+                return true
+            end
+            -- 先匹配当前正在装备的武器。机械武器必须“词条也一致”才复用，否则会新建独立副本。
             local eqIdx = GetEquippedBoxIndex(isSub and 7 or 0)
             if eqIdx then
                 local w = BoxIndex.box and BoxIndex.box:get_Item(eqIdx) or nil
-                if w and WorkCategory(w) == 1 and Norm(GetWeaponName(w) or "") == name then
+                if w and WorkCategory(w) == 1 then
                     local wType = tonumber(w.FreeVal0)
                     local typeOk = (wantType == nil) or (wType == wantType)
-                    local specOk = (not wantArtian) or ArtianSpecMatches(w, piece.artian, piece.name, wType)
-                    if typeOk and specOk then
-                        pick = { idx = eqIdx, typeId = wType, typeName = GetWeaponTypeName(wType) }
+                    local idOk = true
+                    if nativeWeaponId ~= nil then
+                        idOk = typeOk and tonumber(w.FreeVal1) == nativeWeaponId
+                    end
+                    local nameOk = true
+                    if nativeWeaponId == nil then
+                        nameOk = name ~= "" and Norm(GetWeaponName(w) or "") == name
+                    end
+                    local specOk = (not wantArtian) or ArtianSpecMatches(w, piece.artian, piece.name or "", wType, nativeWeaponId)
+                    if typeOk and idOk and nameOk and specOk then
+                        pick = { idx = eqIdx, typeId = wType, weaponId = tonumber(w.FreeVal1), typeName = GetWeaponTypeName(wType) }
                     end
                 end
             end
-            if pick == nil and list and #list > 0 then
+            -- Native-ID path: only reuse a box item with the exact type + native ID;
+            -- never substitute another same-named variant.
+            if pick == nil and nativeWeaponId ~= nil and wantType ~= nil then
+                if idList and #idList > 0 then
+                    for _, cand in ipairs(idList) do
+                        local w = BoxIndex.box and BoxIndex.box:get_Item(cand.idx) or nil
+                        if weaponMatchesCandidate(w, cand, cand.typeId) then pick = cand; break end
+                    end
+                end
+            -- Legacy v5.0.0 fallback: match by localized name from the JSON.
+            elseif pick == nil and list and #list > 0 then
                 if wantArtian then
                     for _, cand in ipairs(list) do
                         if wantType == nil or tonumber(cand.typeId) == wantType then
                             local w = BoxIndex.box and BoxIndex.box:get_Item(cand.idx) or nil
-                            if w and ArtianSpecMatches(w, piece.artian, piece.name, cand.typeId) then
+                            if w and ArtianSpecMatches(w, piece.artian, piece.name or "", cand.typeId) then
                                 pick = cand; break
                             end
                         end
@@ -2625,9 +3684,9 @@ local function ResolvePlan(plan, previewMode)
                         for _, cand in ipairs(list) do found[#found + 1] = string.format("%s(%s)", tostring(cand.typeId), tostring(cand.typeName or "?")) end
                         errors[#errors + 1] = T(
                             string.format("%s：武器「%s」要求类型 ID %s，但装备箱同名条目类型为 %s",
-                                slotName, piece.name, tostring(wantType), table.concat(found, ",")),
+                                slotName, displayName, tostring(wantType), table.concat(found, ",")),
                             string.format("%s: weapon \"%s\" requires type ID %s, but the same-named item in the equipment box has type %s",
-                                SlotL(slotName), piece.name, tostring(wantType), table.concat(found, ",")))
+                                SlotL(slotName), displayName, tostring(wantType), table.concat(found, ",")))
                         return nil
                     end
                 elseif piece.weaponType and piece.weaponType ~= "" then
@@ -2639,9 +3698,9 @@ local function ResolvePlan(plan, previewMode)
                         for _, cand in ipairs(list) do found[#found + 1] = string.format("%s(%s)", tostring(cand.typeId), tostring(cand.typeName or "?")) end
                         errors[#errors + 1] = T(
                             string.format("%s：武器「%s」要求类型「%s」，但装备箱同名条目类型为 %s",
-                                slotName, piece.name, tostring(piece.weaponType), table.concat(found, ",")),
+                                slotName, displayName, tostring(piece.weaponType), table.concat(found, ",")),
                             string.format("%s: weapon \"%s\" requires type \"%s\", but the same-named item in the equipment box has type %s",
-                                SlotL(slotName), piece.name, tostring(piece.weaponType), table.concat(found, ",")))
+                                SlotL(slotName), displayName, tostring(piece.weaponType), table.concat(found, ",")))
                         return nil
                     end
                 else
@@ -2649,29 +3708,32 @@ local function ResolvePlan(plan, previewMode)
                 end
             end
             if pick ~= nil then
+                local bw = BoxIndex.box and BoxIndex.box:get_Item(pick.idx) or nil
+                if bw and GetWeaponName(bw) and GetWeaponName(bw) ~= "" then entry.name = GetWeaponName(bw) end
                 if piece.weaponType and pick.typeName and Norm(pick.typeName) ~= Norm(piece.weaponType)
                     and piece.weaponTypeId == nil then
-                    warnings[#warnings + 1] = T(string.format("武器「%s」类型为 %s，方案写的是 %s", piece.name, pick.typeName, piece.weaponType),
-                        string.format("Weapon \"%s\" has type %s, while the loadout specifies %s", piece.name, pick.typeName, piece.weaponType))
+                    warnings[#warnings + 1] = T(string.format("武器「%s」类型为 %s，方案写的是 %s", displayName, pick.typeName, piece.weaponType),
+                        string.format("Weapon \"%s\" has type %s, while the loadout specifies %s", displayName, pick.typeName, piece.weaponType))
                 end
                 entry.boxIdx = pick.idx
                 entry.weaponTypeId = pick.typeId
+                entry.nativeId = tonumber(bw and bw.FreeVal1) or tonumber(pick.weaponId) or nativeWeaponId
                 entry.artian = piece.artian
             elseif allowGenerate or previewMode then
-                local info = LookupWeaponForGenerate(name, piece.weaponType, piece.weaponTypeId, piece.artian)
+                local info = LookupWeaponForGenerate(piece.name or "", piece.weaponType, piece.weaponTypeId, piece.artian, false, nativeWeaponId)
                 if not info then
                     errors[#errors + 1] = T(
-                        string.format("%s：游戏武器数据库里找不到「%s」%s", slotName, piece.name,
+                        string.format("%s：游戏武器数据库里找不到「%s」%s", slotName, displayName,
                             weapon_init_error and ("（" .. weapon_init_error .. "）") or ""),
-                        string.format("%s: weapon \"%s\" was not found in the game weapon database %s", SlotL(slotName), piece.name,
+                        string.format("%s: weapon \"%s\" was not found in the game weapon database %s", SlotL(slotName), displayName,
                             weapon_init_error and ("(" .. weapon_init_error .. ")") or ""))
                     return nil
                 end
                 if previewMode and wantArtian then
                     local af, aerr = BuildArtianFields(piece.artian)
                     if not af then
-                        errors[#errors + 1] = T(string.format("%s「%s」机械词条无效：%s", slotName, piece.name, tostring(aerr)),
-                            string.format("%s \"%s\": invalid Artian rolls: %s", SlotL(slotName), piece.name, tostring(aerr)))
+                        errors[#errors + 1] = T(string.format("%s「%s」机械词条无效：%s", slotName, displayName, tostring(aerr)),
+                            string.format("%s \"%s\": invalid Artian rolls: %s", SlotL(slotName), displayName, tostring(aerr)))
                     end
                 end
                 local wdata = {}
@@ -2679,14 +3741,17 @@ local function ResolvePlan(plan, previewMode)
                 wdata.artian = piece.artian
                 entry.pending = { kind = "weapon", data = wdata }
                 entry.weaponTypeId = wdata.typeId
+                entry.weaponId = wdata.weaponId
+                entry.nativeId = tonumber(wdata.weaponId) or nativeWeaponId
+                entry.name = wdata.name or entry.name
                 entry.artian = piece.artian
             else
-                if wantArtian and list and #list > 0 then
-                    errors[#errors + 1] = T(string.format("武器「%s」在装备箱中没有词条完全一致的机械实例，且自动生成已关闭", piece.name),
-                        string.format("Weapon \"%s\" has no fully matching Artian instance in the equipment box, and auto-generation is off", piece.name))
+                if wantArtian and (list and #list > 0 or idList and #idList > 0) then
+                    errors[#errors + 1] = T(string.format("武器「%s」在装备箱中没有词条完全一致的机械实例，且自动生成已关闭", displayName),
+                        string.format("Weapon \"%s\" has no fully matching Artian instance in the equipment box, and auto-generation is off", displayName))
                 else
-                    errors[#errors + 1] = T(string.format("武器「%s」不在装备箱中（自动生成已关闭）", piece.name),
-                        string.format("Weapon \"%s\" is not in the equipment box (auto-generation is off)", piece.name))
+                    errors[#errors + 1] = T(string.format("武器「%s」不在装备箱中（自动生成已关闭）", displayName),
+                        string.format("Weapon \"%s\" is not in the equipment box (auto-generation is off)", displayName))
                 end
                 return nil
             end
@@ -2696,8 +3761,8 @@ local function ResolvePlan(plan, previewMode)
                 local typeId = tonumber(piece.charmTypeId) or CharmRankToTypeId(tonumber(piece.charmRank))
                 local codes, charmErr = BuildCharmCodes(piece, typeId)
                 if not typeId or not codes then
-                    errors[#errors + 1] = T(string.format("随机护石「%s」编码无效：%s", piece.name, tostring(charmErr or "缺少 charmRank/skills/slotCode")),
-                        string.format("Random charm \"%s\": invalid encoding: %s", piece.name, tostring(charmErr or "missing charmRank/skills/slotCode")))
+                    errors[#errors + 1] = T(string.format("随机护石「%s」编码无效：%s", displayName, tostring(charmErr or "缺少 charmRank/skills/slotCode")),
+                        string.format("Random charm \"%s\": invalid encoding: %s", displayName, tostring(charmErr or "missing charmRank/skills/slotCode")))
                     return nil
                 end
                 local matched = FindRandomCharm(BoxIndex.box, name, typeId, codes)
@@ -2714,6 +3779,12 @@ local function ResolvePlan(plan, previewMode)
                         end
                     end
                 end
+                if matched ~= nil then
+                    local cw = BoxIndex.box and BoxIndex.box:get_Item(matched) or nil
+                    local cname = cw and GetCharmName(cw) or nil
+                    if cname and cname ~= "" then entry.name = cname end
+                    entry.nativeTypeId = typeId
+                end
                 if previewMode then
                     -- 预览只读：判断现有随机护石是复用、原地修顺序还是需要改写闲置载体，不触碰存档。
                     if matched ~= nil then
@@ -2723,62 +3794,99 @@ local function ResolvePlan(plan, previewMode)
                         local orderIdx = FindWrongOrderRandomCharm(BoxIndex.box, name, typeId, codes)
                         if orderIdx ~= nil then
                             entry.previewCharm = { mode = "reorder", idx = orderIdx, requiresGenerate = true }
-                            entry.pending = { kind = "randomCharm", data = { name = piece.name, typeId = typeId, level = 1, codes = codes, matched = nil } }
+                            entry.pending = { kind = "randomCharm", data = { name = piece.name or "", typeId = typeId, level = 1, codes = codes, matched = nil } }
                         else
                             local donor = PickCharmDonor(BoxIndex.box, BoxIndex.equip, typeId, codes)
                             if donor ~= nil then
                                 entry.previewCharm = { mode = "rewrite", idx = donor, requiresGenerate = true }
-                                entry.pending = { kind = "randomCharm", data = { name = piece.name, typeId = typeId, level = 1, codes = codes, matched = nil } }
+                                entry.pending = { kind = "randomCharm", data = { name = piece.name or "", typeId = typeId, level = 1, codes = codes, matched = nil } }
                             else
                                 entry.previewCharm = { mode = "none", requiresGenerate = true }
-                                errors[#errors + 1] = T(string.format("随机护石「%s」：箱内没有可复用的同款护石，也没有可改写的闲置同稀有度随机护石", piece.name),
-                                    string.format("Random charm \"%s\": no matching charm to reuse and no idle same-rarity random charm to rewrite", piece.name))
+                                errors[#errors + 1] = T(string.format("随机护石「%s」：箱内没有可复用的同款护石，也没有可改写的闲置同稀有度随机护石", displayName),
+                                    string.format("Random charm \"%s\": no matching charm to reuse and no idle same-rarity random charm to rewrite", displayName))
                             end
                         end
                     end
                 elseif allowGenerate then
                     -- v3.6：随机护石不再直接用"同编码的既有/新生成条目"（可能是之前塞进空位、游戏拒绝装备的异常护石）；
                     -- 统一交给 CreateOrReuseRandomCharm：托管载体 -> 当前装备 -> 改写闲置同稀有度护石，并清理异常副本。
-                    entry.pending = { kind = "randomCharm", data = { name = piece.name, typeId = typeId, level = 1, codes = codes, matched = matched } }
+                    entry.pending = { kind = "randomCharm", data = { name = piece.name or "", typeId = typeId, level = 1, codes = codes, matched = matched } }
                 elseif matched ~= nil then
                     entry.boxIdx = matched
                 else
-                    errors[#errors + 1] = T(string.format("随机护石「%s」不在装备箱中（自动生成已关闭）", piece.name),
-                        string.format("Random charm \"%s\" is not in the equipment box (auto-generation is off)", piece.name))
+                    errors[#errors + 1] = T(string.format("随机护石「%s」不在装备箱中（自动生成已关闭）", displayName),
+                        string.format("Random charm \"%s\" is not in the equipment box (auto-generation is off)", displayName))
                     return nil
                 end
             else
+                local nativeTypeId = tonumber(piece.nativeTypeId)
+                local nativeLevel = tonumber(piece.nativeLevel)
                 local idx = nil
-                local eqIdx = GetEquippedBoxIndex(6)
-                if eqIdx and BoxIndex.box then
-                    local w = BoxIndex.box:get_Item(eqIdx)
-                    if w and Norm(GetCharmName(w) or "") == name then idx = eqIdx end
+                if nativeTypeId ~= nil and nativeLevel ~= nil then
+                    idx = BoxIndex.charmsById[NativeIdKey(nativeTypeId, nativeLevel)]
+                    if idx ~= nil then
+                        local bw = BoxIndex.box and BoxIndex.box:get_Item(idx) or nil
+                        local cname = bw and GetCharmName(bw) or nil
+                        if cname and cname ~= "" then entry.name = cname end
+                    end
+                else
+                    local eqIdx = GetEquippedBoxIndex(6)
+                    if eqIdx and BoxIndex.box then
+                        local w = BoxIndex.box:get_Item(eqIdx)
+                        if w and name ~= "" and Norm(GetCharmName(w) or "") == name then idx = eqIdx end
+                    end
+                    if idx == nil and name ~= "" then idx = BoxIndex.charms[name] end
                 end
-                if idx == nil then idx = BoxIndex.charms[name] end
                 if idx ~= nil then
                     entry.boxIdx = idx
                 elseif allowGenerate or previewMode then
-                    local info = LookupCharmForGenerate(name)
+                    local info = nil
+                    if nativeTypeId ~= nil and nativeLevel ~= nil then
+                        info = LookupCharmForGenerateById(nativeTypeId, nativeLevel)
+                    else
+                        info = LookupCharmForGenerate(name)
+                    end
                     if not info then
-                        errors[#errors + 1] = T(string.format("护石「%s」在固定护石数据库里找不到", piece.name),
-                            string.format("Fixed charm \"%s\" was not found in the charm database", piece.name))
+                        errors[#errors + 1] = T(string.format("护石「%s」在固定护石数据库里找不到", displayName),
+                            string.format("Fixed charm \"%s\" was not found in the charm database", displayName))
                         return nil
                     end
                     entry.pending = { kind = "charm", data = info }
+                    entry.name = info.name or entry.name
                 else
-                    errors[#errors + 1] = T(string.format("护石「%s」不在装备箱中（自动生成已关闭）", piece.name),
-                        string.format("Charm \"%s\" is not in the equipment box (auto-generation is off)", piece.name))
+                    errors[#errors + 1] = T(string.format("护石「%s」不在装备箱中（自动生成已关闭）", displayName),
+                        string.format("Charm \"%s\" is not in the equipment box (auto-generation is off)", displayName))
                     return nil
                 end
             end
             entry.category = 2
         else
-            local existing = BoxIndex.armors[name]
+            local nativeSeriesId = tonumber(piece.nativeSeriesId)
+            local nativePartId = tonumber(piece.nativePartId)
+            local series = nativeSeriesId or tonumber(piece.series)
+            local part = nativePartId or tonumber(piece.part)
+            if part == nil and partHint ~= nil then part = partHint end
+            local existing = nil
+            if nativeSeriesId ~= nil and nativePartId ~= nil then
+                local list = BoxIndex.armorsById[NativeIdKey(nativeSeriesId, nativePartId)]
+                if list then
+                    for _, cand in ipairs(list) do
+                        if tonumber(cand.catGender) == tonumber(hunterGender) then existing = cand; break end
+                    end
+                    if existing == nil then existing = list[1] end
+                end
+            end
+            if existing == nil and name ~= "" then existing = BoxIndex.armors[name] end
             local wantMax = (piece.upgrade == "max" or piece.upgrade == 2 or piece.upgrade == "2")
             local rarity = tonumber(piece.rarity)
             if existing then
                 entry.boxIdx = existing.idx
                 local bw = BoxIndex.box and BoxIndex.box:get_Item(existing.idx) or nil
+                if bw and GetArmorName(bw) and GetArmorName(bw) ~= "" then entry.name = GetArmorName(bw) end
+                if bw then
+                    entry.nativeSeriesId = tonumber(bw.FreeVal0)
+                    entry.nativePartId = tonumber(bw.FreeVal1)
+                end
                 if bw and wantMax and GetArmorMaxUpgrade(rarity) then
                     local up = GetArmorMaxUpgrade(rarity)
                     if tonumber(bw.FreeVal2) ~= up.f2 or tonumber(bw.FreeVal5) ~= up.f5 then
@@ -2786,11 +3894,11 @@ local function ResolvePlan(plan, previewMode)
                             entry.previewAction = T("将更新现有防具强化至满级/限界突破", "Will upgrade this armor to max / limit break")
                         elseif ApplyArmorMaxUpgrade(bw, rarity) then
                             log.info(string.format("[WildsLoadouts] 防具升满：箱格 %d 系列 %s 部位 %s 强化值 %s 突破 %s 名称 %s",
-                                existing.idx + 1, tostring(bw.FreeVal0), tostring(bw.FreeVal1), tostring(bw.FreeVal2), tostring(bw.FreeVal5), tostring(piece.name)))
+                                existing.idx + 1, tostring(bw.FreeVal0), tostring(bw.FreeVal1), tostring(bw.FreeVal2), tostring(bw.FreeVal5), tostring(entry.name)))
                         end
                     end
                 elseif bw and (tonumber(bw.FreeVal2) or 0) == 0 and (tonumber(bw.FreeVal5) or 0) == 0 then
-                    -- 旧版 v3.2/v3.3 生成的防具 FreeVal2/FreeVal5 为 0（未强化）；重新导入时若箱中已有同名防具，
+                    -- 旧版 v3.2/v3.3 生成的防具 FreeVal2/FreeVal5 为 0（未强化）；重新导入时若箱中已有该防具，
                     -- 原地补上同系列已有防具的强化档位，避免复用旧的未强化条目导致防御力与截图不符。
                     local up = FindArmorUpgradeTemplate(BoxIndex.box, tonumber(bw.FreeVal0))
                     if up then
@@ -2802,76 +3910,91 @@ local function ResolvePlan(plan, previewMode)
                             end)
                             if ok then
                                 log.info(string.format("[WildsLoadouts] 修正现有防具强化：箱格 %d 系列 %s 部位 %s 强化值 %s 突破 %s 名称 %s",
-                                    existing.idx + 1, tostring(bw.FreeVal0), tostring(bw.FreeVal1), tostring(bw.FreeVal2), tostring(bw.FreeVal5), tostring(piece.name)))
+                                    existing.idx + 1, tostring(bw.FreeVal0), tostring(bw.FreeVal1), tostring(bw.FreeVal2), tostring(bw.FreeVal5), tostring(entry.name)))
                             end
                         end
                     end
                 end
             elseif allowGenerate or previewMode then
-                local series = tonumber(piece.series)
-                local part = tonumber(piece.part)
-                if part == nil and partHint ~= nil then part = partHint end
-                local info = LookupArmorForGenerate(piece.name, series, part, hunterGender)
+                local useIds = (nativeSeriesId ~= nil and nativePartId ~= nil)
+                local info = LookupArmorForGenerate(piece.name or "", series, part, hunterGender, useIds)
                 if not info then
-                    errors[#errors + 1] = T(string.format("%s「%s」在游戏防具数据库里找不到", slotName, piece.name),
-                        string.format("%s \"%s\" was not found in the game armor database", SlotL(slotName), piece.name))
+                    errors[#errors + 1] = T(string.format("%s「%s」在游戏防具数据库里找不到", slotName, displayName),
+                        string.format("%s \"%s\" was not found in the game armor database", SlotL(slotName), displayName))
                     return nil
                 end
                 local adata = {}
                 for k, v in pairs(info) do adata[k] = v end
                 adata.maxUpgrade = wantMax
                 adata.rarity = rarity
+                adata.name = info.name or piece.name or displayName
                 entry.pending = { kind = "armor", data = adata }
+                entry.name = adata.name
             else
-                errors[#errors + 1] = T(string.format("%s「%s」不在装备箱中（自动生成已关闭）", slotName, piece.name),
-                    string.format("%s \"%s\" is not in the equipment box (auto-generation is off)", SlotL(slotName), piece.name))
+                errors[#errors + 1] = T(string.format("%s「%s」不在装备箱中（自动生成已关闭）", slotName, displayName),
+                    string.format("%s \"%s\" is not in the equipment box (auto-generation is off)", SlotL(slotName), displayName))
                 return nil
             end
             entry.category = 0
         end
-        -- decorations (v4.9.1: enforce allowedOn + slot level from static DECO_RULES snapshot)
+        -- decorations: prefer native ACCESSORY_ID; localized names are display/legacy only.
         local decos = piece.decos or {}
+        local decoIds = type(piece.decoIds) == "table" and piece.decoIds or nil
         local expectedDecoKind = nil
         if entry.category == 0 then expectedDecoKind = "armor"
         elseif entry.category == 1 then expectedDecoKind = "weapon" end
         local slotCaps = piece.slots
         if entry.category == 2 and piece.slotLevels ~= nil then slotCaps = piece.slotLevels end
         entry.slotCaps = slotCaps
+        entry.decoIds = {}
         for k = 1, 3 do
             local g = decos[k]
-            entry.decoNames[k] = g
-            if g == nil or g == false or g == "" then
-                entry.decos[k] = -1
+            local rawId = decoIds and decoIds[k] or nil
+            if type(g) == "table" then
+                if rawId == nil then rawId = g.nativeId or g.id end
+                g = g.name or g.decoName
+            end
+            local rid = nil
+            if type(rawId) == "number" then
+                rid = ResolveDecoId(rawId, errors, slotName)
+                entry.decoIds[k] = rid
+                entry.decoNames[k] = (rid >= 0 and decoNameById[rid]) or g
+            elseif g == nil or g == false or g == "" then
+                entry.decoIds[k] = nil
+                entry.decoNames[k] = g
             else
-                local rid = ResolveDeco(g, errors, slotName)
-                entry.decos[k] = rid
-                if rid ~= nil and rid >= 0 then
-                    local rule = DECO_RULES[Norm(g)]
-                    if rule then
-                        if expectedDecoKind ~= nil and rule.kind ~= expectedDecoKind then
-                            errors[#errors + 1] = T(string.format(
-                                "%s：装饰品「%s」只能装在%s孔，不能插入%s槽位（第 %d 槽）",
-                                slotName, tostring(g),
-                                rule.kind == "weapon" and "武器" or "防具",
-                                expectedDecoKind == "weapon" and "武器" or "防具", k),
-                                string.format("%s: decoration \"%s\" only fits %s slots and cannot be inserted into a %s slot (slot %d)",
-                                SlotL(slotName), tostring(g),
-                                rule.kind == "weapon" and "weapon" or "armor",
-                                expectedDecoKind == "weapon" and "weapon" or "armor", k))
-                        end
-                        local capRaw = nil
-                        if type(slotCaps) == "table" then
-                            capRaw = slotCaps[k]
-                            if type(capRaw) == "table" then capRaw = capRaw[1] end
-                        end
-                        local cap = tonumber(capRaw)
-                        if cap ~= nil and rule.level > cap then
-                            errors[#errors + 1] = T(string.format(
-                                "%s：装饰品「%s」需要 Lv%d 孔，但第 %d 槽只有 Lv%d",
-                                slotName, tostring(g), rule.level, k, cap),
-                                string.format("%s: decoration \"%s\" requires a Lv%d slot, but slot %d is only Lv%d",
-                                SlotL(slotName), tostring(g), rule.level, k, cap))
-                        end
+                rid = ResolveDeco(g, errors, slotName)
+                entry.decoIds[k] = rid >= 0 and rid or nil
+                entry.decoNames[k] = (rid >= 0 and decoNameById[rid]) or g
+            end
+            entry.decos[k] = (rid ~= nil and rid >= 0) and rid or -1
+            if rid ~= nil and rid >= 0 then
+                local rule = DECO_RULES_BY_ID[rid] or (type(g) == "string" and DECO_RULES[Norm(g)] or nil)
+                local shown = entry.decoNames[k] or tostring(g)
+                if rule then
+                    if expectedDecoKind ~= nil and rule.kind ~= expectedDecoKind then
+                        errors[#errors + 1] = T(string.format(
+                            "%s：装饰品「%s」只能装在%s孔，不能插入%s槽位（第 %d 槽）",
+                            slotName, shown,
+                            rule.kind == "weapon" and "武器" or "防具",
+                            expectedDecoKind == "weapon" and "武器" or "防具", k),
+                            string.format("%s: decoration \"%s\" only fits %s slots and cannot be inserted into a %s slot (slot %d)",
+                            SlotL(slotName), shown,
+                            rule.kind == "weapon" and "weapon" or "armor",
+                            expectedDecoKind == "weapon" and "weapon" or "armor", k))
+                    end
+                    local capRaw = nil
+                    if type(slotCaps) == "table" then
+                        capRaw = slotCaps[k]
+                        if type(capRaw) == "table" then capRaw = capRaw[1] end
+                    end
+                    local cap = tonumber(capRaw)
+                    if cap ~= nil and rule.level > cap then
+                        errors[#errors + 1] = T(string.format(
+                            "%s：装饰品「%s」需要 Lv%d 孔，但第 %d 槽只有 Lv%d",
+                            slotName, shown, rule.level, k, cap),
+                            string.format("%s: decoration \"%s\" requires a Lv%d slot, but slot %d is only Lv%d",
+                            SlotL(slotName), shown, rule.level, k, cap))
                     end
                 end
             end
@@ -2912,7 +4035,7 @@ local function ResolvePlan(plan, previewMode)
     return resolved, nil, warnings
 end
 
--- ===== v4.9.2：选中方案后的只读写入预览 =====
+-- ===== v5.0.0：选中方案后的只读写入预览 =====
 -- 不写装备箱、不写配装槽、不写存档；只根据当前装备箱/装饰品箱/护石状态，
 -- 显示写入后的目标配装，以及哪些装备、护石、珠子需要生成或补入。
 local function PreviewJoinList(list, sep)
@@ -3274,14 +4397,22 @@ local function ApplyPlanInner(plan, targetIdx)
                             tostring(expectedType), tostring(boxType), piece.boxIdx + 1)))
                 end
                 local boxName = GetWeaponName(bw)
-                if Norm(boxName or "") ~= Norm(piece.name or "") then
+                local expectedNative = tonumber(piece.nativeId)
+                if expectedNative ~= nil then
+                    if tonumber(bw.FreeVal1) ~= expectedNative then
+                        error(T(string.format("武器原生 ID 校验失败：方案 %s，箱中物品 %s（箱格 %d）",
+                                tostring(expectedNative), tostring(bw.FreeVal1), piece.boxIdx + 1),
+                                string.format("Weapon native ID check failed: loadout %s, box item %s (box slot %d)",
+                                tostring(expectedNative), tostring(bw.FreeVal1), piece.boxIdx + 1)))
+                    end
+                elseif Norm(boxName or "") ~= Norm(piece.name or "") then
                     error(T(string.format("武器名称校验失败：方案「%s」，箱中物品「%s」（箱格 %d）",
                             tostring(piece.name), tostring(boxName), piece.boxIdx + 1),
                             string.format("Weapon name check failed: loadout \"%s\", box item \"%s\" (box slot %d)",
                             tostring(piece.name), tostring(boxName), piece.boxIdx + 1)))
                 end
                 if piece.artian then
-                    local aok, aerr = ApplyArtianSpec(bw, piece.artian, piece.name, expectedType)
+                    local aok, aerr = ApplyArtianSpec(bw, piece.artian, piece.name, expectedType, piece.nativeId)
                     if not aok then error(T("机械武器词条写入失败：" .. tostring(aerr), "Failed to write Artian weapon rolls: " .. tostring(aerr))) end
                 end
             end
@@ -3620,7 +4751,7 @@ local planRevision = 0
 local showPreview = true
 
 mod.Menu(function()
-    imgui.text(T("荒野配装导入 · Wilds Loadouts v4.9.2", "Wilds Loadouts Manager · v4.9.2"))
+    imgui.text(T("荒野配装导入 · Wilds Loadouts v5.0.0", "Wilds Loadouts Manager · v5.0.0"))
     imgui.same_line()
     if imgui.button(uiLang == "zh" and "English" or "中文") then
         uiLang = (uiLang == "zh") and "en" or "zh"

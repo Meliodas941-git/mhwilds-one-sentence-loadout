@@ -1,13 +1,13 @@
 ---
 name: mhwilds-loadout-image-json
-description: 将《怪物猎人：荒野》的终盘目标、配装截图或技能需求转换为 WildsLoadoutsManager v4.9 可直接导入的配装 JSON。v5.0.0 起所有“生成/来一套/来几套配装”请求都先出技能与装备候选供用户确认或调整，明确确认后才导出 JSON；单套请求也走 propose-only 确认闸门，多套可预生成候选以便秒选。默认终盘毕业优先生成巨戟机械武器（14 类武器基底 + weaponTypeId + artian 字段）与 R8 鉴定护石候选；机械玩法分支按 playstyle/ammoType/artian.focus/查询/技能推断（element 仅作属性标签；无法判定时各分支独立跑护石→防具/孔位→装饰珠→复原词条→机械 pair 全流程并按完整配装综合分选优），输出实际发动的套装/组合技能摘要 activatedBonuses 与技能溢出 overCap/罚分明细，装饰珠枚举做等价去重与支配剪枝，支持指定必带/偏好技能、太刀怨恨/逆袭权重、打法优先级余孔补珠、套装权重、护石兜底与严格校验；终盘防具按 R5/R6 限界突破后孔位配装，未指定副武器时物理默认护锁刃笛·加拉哈德、属性默认断崖金属风琴并补满合法武器珠（主武器撞车自动换备选笛，可显式覆盖或关闭）；增加 skillRules 技能互斥/绑定（巧击不与怨恨共存、怨恨绑定逆袭）、太刀基线必出纳刀术3、双刀/操虫棍/弓体术与跑者低优先级舒适偏好，并支持用 requiredSkills/preferredSkills/forbiddenSkills 显式指定技能；权重表是可直接修改的启发式；安装后可生成候选与 JSON，不要求、不触发 REFramework dump。新增「最新配装 3–5 套多选」模式；v5.0.0 将确认闸门统一到单套、多套、最新检索和截图还原流程。
+description: 将《怪物猎人：荒野》的终盘目标、配装截图或技能需求转换为 WildsLoadoutsManager v5.0 可直接导入的配装 JSON。v5.0.0 起所有“生成/来一套/来几套配装”请求都先出技能与装备候选供用户确认或调整，明确确认后才导出 JSON；单套请求也走 propose-only 确认闸门，多套可预生成候选以便秒选。默认终盘毕业优先生成巨戟机械武器（14 类武器基底 + weaponTypeId + artian 字段）与 R8 鉴定护石候选；机械玩法分支按 playstyle/ammoType/artian.focus/查询/技能推断（element 仅作属性标签；无法判定时各分支独立跑护石→防具/孔位→装饰珠→复原词条→机械 pair 全流程并按完整配装综合分选优），输出实际发动的套装/组合技能摘要 activatedBonuses 与技能溢出 overCap/罚分明细，装饰珠枚举做等价去重与支配剪枝，支持指定必带/偏好技能、太刀怨恨/逆袭权重、打法优先级余孔补珠、套装权重、护石兜底与严格校验；终盘防具按 R5/R6 限界突破后孔位配装，未指定副武器时物理默认护锁刃笛·加拉哈德、属性默认断崖金属风琴并补满合法武器珠（主武器撞车自动换备选笛，可显式覆盖或关闭）；增加 skillRules 技能互斥/绑定（巧击不与怨恨共存、怨恨绑定逆袭）、太刀基线必出纳刀术3、双刀/操虫棍/弓体术与跑者低优先级舒适偏好，并支持用 requiredSkills/preferredSkills/forbiddenSkills 显式指定技能；权重表是可直接修改的启发式；安装后可生成候选与 JSON，不要求、不触发 REFramework dump。新增「最新配装 3–5 套多选」模式；v5.0.0 将确认闸门统一到单套、多套、最新检索和截图还原流程；v5.1.0 导出自动附带原生 ID 主键（nativeIdSchema），Mod 按游戏原生枚举 ID 绑定武器、防具、珠子、护石与机械词条，不依赖界面语言名称，中文、英文及其他游戏语言客户端均可导入，旧 v5.0.0 名称型 JSON 继续兼容。
 ---
 
-# MHWilds Loadout Image to JSON (v5.0.0)
+# MHWilds Loadout Image to JSON (v5.1.0)
 
 作者：@Meliodas哒
 
-把“终盘毕业 / 指定武器类型 / 指定技能”或配装截图，直接转成 WildsLoadoutsManager **v4.9**（沿用 `wilds-mod-loadout-1` 字段）可直接导入的 JSON。
+把“终盘毕业 / 指定武器类型 / 指定技能”或配装截图，直接转成 WildsLoadoutsManager **v5.0**（沿用 `wilds-mod-loadout-1` 字段；自动附带原生 ID，语言无关）可直接导入的 JSON。
 
 ## 数据来源与离线校验声明（必须遵守）
 
@@ -55,6 +55,7 @@ description: 将《怪物猎人：荒野》的终盘目标、配装截图或技�
 11. **权重可改、技能可指定（test.15）**：`data/skill_policies.json`（`mandatorySkills` / `requiredOrStronglyRecommended` / `preferred` / `setBonuses` / `skillRules`）与 `data/playstyle_jewel_priority.json`（`core` / `output_tier1` / `output_tier2` / `comfort` / `survival`）都是可编辑的启发式，不是官方唯一答案。用户/Agent 单次需求优先用 `requiredSkills`（硬需求）、`preferredSkills`（排序偏好）、`forbiddenSkills`（排除）和 `set_bonus_weight` 指定；需要长期改规则时再编辑上述表并跑 `tests/` 与离线校验。**不要因为默认权重不合口味就声称配装不合法**；先区分“用户指定技能”与“启发式权重”。
 12. **test.15 技能相性与基线**：`skillRules.mutuallyExclusive` 声明「巧击 ↔ 怨恨」互斥（默认保留怨恨，排除巧击）；`skillRules.boundPairs` 让「怨恨 → 逆袭」成为绑定偏好；`weaponTypes.ls.mandatorySkills` 让太刀即使用户指定了其他技能也必带**纳刀术3**（用户显式 `forbiddenSkills: ["纳刀术"]` 时按用户排除并告警）。双刀、操虫棍、弓将**体术/跑者**放在低优先级舒适偏好；余孔在核心/输出技能满足后优先补体术/跑者，不设硬门槛；这些武器不再用纳刀术作为舒适填充。
 13. **最新配装多选与确认闸门（v5.0.0）**：用户说“找最新配装 / 最近热门配装 / 给我 3 套或 5 套选”时，先用搜索工具找近期配装分享，整理成 3–5 套不同流派；批量构建默认使用 `--propose-only`，只生成 review 候选和技能汇总，不导出最终 JSON。逐套列出完整生效技能后等待用户确认；用户明确选第 N 套并确认后，才用 `--select N --confirmed` 导出（不重新搜索）。单套“生成/来个某武器配装”同样使用 `--min-options 1 --propose-only`，确认后导出。详见下文「最新配装 3–5 套多选模式」。
+14. **原生 ID 与多语言无关（v5.1.0）**：导出 JSON 自动附带 `nativeIdSchema: "mhwilds-native-id-1"`，Mod 导入/生成优先只用游戏原生枚举 ID：武器按 `weaponTypeId + nativeId`、防具按 `nativeSeriesId + nativePartId`、固定护石按 `nativeTypeId + nativeLevel`、随机护石按 `skillRefs[{id,level}]`、珠子按 `decoIds`（装饰品 `ACCESSORY_ID`）、机械词条按 `performanceType/artianSkillType/groupSkillId/seriesSkillId/productionIds/reinforcementIds/elementKey`。中文、英文及任何游戏界面语言都不依赖本地化名称匹配；本地化名称仅用于显示，旧 v5.0.0 名称型 JSON 走兼容回退。搜索请求也支持用 `weaponTypeId` 与 `requiredSkills` 里的 `{nativeId, level}` 或裸技能 ID 表示，避免必须写中文技能名。
 
 > **test.11 修订**：保留 test.10 的玩法分支与系列/组合技能综合评分；修复 `scripts/enumerate_decorations.py` 在纯防具孔辅助珠场景下展开大量零贡献珠、耗尽搜索节点误报硬缺口无法覆盖的问题，并新增组合/系列技能实际发动回归断言。
 
@@ -62,11 +63,14 @@ description: 将《怪物猎人：荒野》的终盘目标、配装截图或技�
 
 > **test.14 修订**：① 终盘防具改用 R5/R6 限界突破后孔位（`slotsTranscended`），解决旧配装按突破孔位写珠但 Mod 只升到基础孔位导致高等级珠被游戏拒绝、显示为空的问题；② 未指定副武器时自动补默认笛子与合法武器珠（物理→护锁刃笛·加拉哈德；属性→断崖金属风琴），支持 `subWeapon` 显式覆盖与 `subWeaponPolicy="none"` 关闭；③ 主副武器同名冲突保护：显式/默认副武器与主武器同名时一律改选不冲突的笛子，新增 `subWeaponPreference:"different_element"` 可选同类型不同属性 R8 武器并按该武器属性补属性武器珠；任何副武器传入的防具珠/超孔珠均剔除并替换为合法武器珠；④ 导出 `subWeapon`（slotIndex 7）及 `source="subWeapon"` 的珠子分配，`validate_loadout.py` 新增 `SUBWEAPON_DUPLICATES_MAIN` 并校验 id/名称/类型/孔位/珠子但不把副武器技能计入主配装技能合计，兼容 R5/R6 基础与突破两种防具孔位；⑤ 复原词条按游戏实机原名表加等级白名单（属性强化仅 Ⅰ/Ⅱ/EX、锋利度/装填强化仅 Ⅰ/EX），移除非法的「属性强化Ⅲ」候选与变体，validator 拒绝游戏内不存在的等级。配套 Mod v4.9.1 删除“复制主武器到 slot7”兜底并内置 `allowedOn`/孔级静态校验。test.14 时测试共 120 项。
 
-> **test.15 修订**：① 新增 `skill_policies.json#skillRules`，支持技能互斥与绑定对：巧击与怨恨冲突（默认保留怨恨并排除巧击），怨恨自动绑定逆袭偏好；冲突技能不会再从防具、护石或珠子引入；② `weaponTypes.ls.mandatorySkills` 太刀物理/属性基线必出纳刀术3，即使用户同时指定其他技能也会加入；③ 双刀/操虫棍/弓把体术、跑者加入软偏好与舒适余孔前段（输出技能满足后优先补，低优先级、不设硬门槛，避免抢输出），并移除这些武器舒适层的纳刀术填充；④ 权重仍是启发式，README/SKILL.md 明示使用者与 Agent 可自行改权重，并可用 `requiredSkills` / `preferredSkills` / `forbiddenSkills` 显式指定技能；⑤ 新增 `SKILL_CONFLICT_RESOLVED` / `SKILL_CONFLICT_EXPLICIT` / `SKILL_SYNERGY_ADDED` / `SKILL_SYNERGY_BLOCKED` / `MANDATORY_SKILL_ADDED` / `MANDATORY_SKILL_EXCLUDED` 审计警告。测试共 127 项。
+> **test.15 修订**：① 新增 `skill_policies.json#skillRules`，支持技能互斥与绑定对：巧击与怨恨冲突（默认保留怨恨并排除巧击），怨恨自动绑定逆袭偏好；冲突技能不会再从防具、护石或珠子引入；② `weaponTypes.ls.mandatorySkills` 太刀物理/属性基线必出纳刀术3，即使用户同时指定其他技能也会加入；③ 双刀/操虫棍/弓把体术、跑者加入软偏好与舒适余孔前段（输出技能满足后优先补，低优先级、不设硬门槛，避免抢输出），并移除这些武器舒适层的纳刀术填充；④ 权重仍是启发式，README/SKILL.md 明示使用者与 Agent 可自行改权重，并可用 `requiredSkills` / `preferredSkills` / `forbiddenSkills` 显式指定技能；⑤ 新增 `SKILL_CONFLICT_RESOLVED` / `SKILL_CONFLICT_EXPLICIT` / `SKILL_SYNERGY_ADDED` / `SKILL_SYNERGY_BLOCKED` / `MANDATORY_SKILL_ADDED` / `MANDATORY_SKILL_EXCLUDED` 审计警告。测试共 127 项（历史记录）。
 
 > **test.16 修订**：新增 `scripts/build_loadout_options.py`（最新配装 3–5 套多选）。输入一个包含 3–5 个 `options` 的 bundle JSON；每套可带来源（平台/标题/链接/发布日期/备注）和标准搜索 `request`。脚本并行完成 `search → review`，输出 `options.json` 与 `options_summary.md`（每套完整生效技能列表，按技能上限封顶）。核心装备相同的方案会被去重并报 `DUPLICATE_OPTION_REMOVED`；不足要求套数时 `ok=false`。v5.0.0 起候选阶段不再直接写最终导入 JSON，必须确认后才导出。
 
 > **test.17 修订**：把“先展示技能、用户确认后才导出 JSON”统一为所有生成/来一套/多套请求的默认闸门。`build_loadout_options.py` 新增 `--propose-only`、`--min-options`、`--confirmed`、`--confirmation-note`；候选阶段只写 review JSON、技能摘要和 `status=proposed/awaitingConfirmation=true`，不写最终导入 JSON。`--select` 在 `confirmationRequired=true` 且未带 `--confirmed` 时拒绝导出；确认后从 review 导出、复验、回写 `confirmed/status/json/sha256`。单套请求可用 `--min-options 1`，多套仍默认 3–5。
+
+> **v5.1.0 原生 ID 修订**：① 新增 `scripts/import_native_id_dump.py` 与 `data/native_ids.json`（schema `mhwilds-native-id-map-1`），并给 `skills/weapons/armor/decorations/charms/artian_mechanical_bases` 数据表补齐原生字段；② `scripts/native_ids.py` 与 `build_loadout_json.py` 在导出前自动填充 `nativeIdSchema`、武器装备 `nativeId/nativeRawId/nativeTypeId/decoIds`、防具 `nativeSeriesId/nativePartId/nativeGenders/decoIds`、护石 `nativeTypeId/nativeLevel` 或 `skillRefs`、机械 `performanceType/elementKey/groupSkillId/seriesSkillId/artianSkillType/productionIds/reinforcementIds`；③ `validate_loadout.py` 校验原生字段与旧字段一致性，旧 JSON 不因缺少原生字段报错；④ `build_loadout_search.py` 支持 `weaponTypeId` 与 `requiredSkills` 的 `{nativeId, level}`/裸整数 ID；⑤ Mod v5.0.0 导入、生成、预览、装饰品/属性珠替换、机械词条写入和护石编码优先走原生 ID，名称仅显示与旧 JSON 回退；⑥ 新增原生 ID 与英文界面 Lua mock 回归测试。
+
 
 ### 何时不用默认机械
 
@@ -244,7 +248,7 @@ python scripts/build_loadout_search.py request.json \
 
 `search-result.json` 中主候选（rank 1）即为综合评分最高的机械变体（有可识别 weaponType 时）；`artianAttachedSkillEvaluation` 保留所有变体的 pre/final 评分与选中 pair，`candidates[].skillTotals` 是**装入珠子后的最终技能**，`skillTotalsBeforeDecorations` 才是防具/护石/武器/套装基础技能。`warnings` 会含 `GOG_ARTIAN_TEMPLATE_DEFAULT`、`ARTIAN_TEMPLATE_SEED_USED`、`ARTIAN_ATTACHED_SKILL_*` 与 `ARTIAN_RESTORATION_*`。`review/review_01_<id>.json` 已标 `ready_to_import=true`、`user_confirmed_inference=true`，表示数据结构可进入导出；但在对话流程中仍必须先把技能/装备展示给用户并获得明确确认，不能因脚本字段为 true 就直接交付 JSON。
 
-### 3) 用户确认后导出 mod v4.9 最终 JSON（使用 wilds-mod-loadout-1 格式）
+### 3) 用户确认后导出 mod v5.0 最终 JSON（使用 wilds-mod-loadout-1 格式）
 
 用户确认前不要执行本步；确认后可使用：
 
@@ -256,12 +260,12 @@ python scripts/build_loadout_json.py review/review_01_91.json out/01_太刀终�
 
 导出会生成 mod 真正读取的结构：
 
-- 顶层：`format: "wilds-mod-loadout-1"`、`version: 4`、`name`（无 `01_` 等排序前缀）。
-- `weapon`：`slotIndex: 0`、`name`、`weaponTypeId`（0–13）、`slots`、`decos`（固定 3 格字符串/null，按槽位序号对齐）；机械武器带 `artian` 对象。
-- `artian`：`gogma`、`performance`、`production`（3 项）、**`groupSkill`（组合技能，如霸主之魂）**、**`seriesSkill`（系列技能，如巨戟龙的默示录/黑蚀龙之力）**、`reinforcement`（5 项）、`inferred`（最终 mod JSON 保持 v4.7 既有字段）；搜索结果 `weapon.artianSpec` 与审查载荷 `weapon.artian` 另含玩法分支审计信息 `branch`、`focus`、`playstyle`、`variantId`、`attachedSkillSelection`、`restorationSelection`。
+- 顶层：`format: "wilds-mod-loadout-1"`、`version: 4`、`name`（无 `01_` 等排序前缀）、`nativeIdSchema: "mhwilds-native-id-1"`（多语言主键标记）。
+- `weapon`：`slotIndex: 0`、`name`、`weaponTypeId`（0–13）、`slots`、`decos`（固定 3 格字符串/null，按槽位序号对齐）、`nativeId/nativeRawId`、`decoIds`；机械武器带 `artian` 对象。
+- `artian`：`gogma`、`performance`、`production`（3 项）、**`groupSkill`（组合技能，如霸主之魂）**、**`seriesSkill`（系列技能，如巨戟龙的默示录/黑蚀龙之力）**、`reinforcement`（5 项）、`inferred`（最终 mod JSON 保持 v4.7 既有字段）；以及原生字段 `performanceType`、`performanceRowId`、`elementKey`、`artianSkillType`、`groupSkillId`、`seriesSkillId`、`productionIds`、`reinforcementIds`。搜索结果 `weapon.artianSpec` 与审查载荷 `weapon.artian` 另含玩法分支审计信息 `branch`、`focus`、`playstyle`、`variantId`、`attachedSkillSelection`、`restorationSelection`。
 - `subWeapon`（test.14，`slotIndex: 7`）：默认副武器笛子，含 `name/weaponTypeId/slots/decos/id/rarity/source/branch/note`；`subWeaponPolicy="none"` 时省略。珠子分配 `slotRef.source="subWeapon"`，不参与主配装技能合计。
-- `armor`：按头/胸/腕/腰/腿顺序，`slotIndex: 1..5`、`part: 0..4`、`upgrade: "max"`、`decos` 固定 3 格字符串/null；终盘搜索使用限界突破后 `slots`（R5/R6）。
-- `charm`：`slotIndex: 6`、`name`、`skillNames` 映射 `{技能名: 等级}`、`decos` 3 格。R8 鉴定护石额外输出 mod v4.7 字段：`random: true`、`custom: true`、`charmRank: 8`、`charmTypeId: 192`、`slotLevels: [1,1,1]`、`slotCode: "1111"`；固定生产护石为 `random: false`、`charmRank/rarity`，无孔位数据时 `decos` 填 null。
+- `armor`：按头/胸/腕/腰/腿顺序，`slotIndex: 1..5`、`part: 0..4`、`upgrade: "max"`、`decos` 固定 3 格字符串/null、`nativeSeriesId/nativePartId/nativeGenders`、`decoIds`；终盘搜索使用限界突破后 `slots`（R5/R6）。
+- `charm`：`slotIndex: 6`、`name`、`skillNames` 映射 `{技能名: 等级}`、`decos` 3 格、`decoIds`；固定护石带 `nativeTypeId/nativeLevel`，随机/自定义护石带 `skillRefs:[{id, name, level}]`（原生 `app.HunterDef.Skill` ID，导入时优先于名称）。R8 鉴定护石额外输出 mod v4.7 字段：`random: true`、`custom: true`、`charmRank: 8`、`charmTypeId: 192`、`slotLevels: [1,1,1]`、`slotCode: "1111"`；固定生产护石为 `random: false`、`charmRank/rarity`，无孔位数据时 `decos` 填 null。
 - 珠子 `decos` 固定 3 格字符串/null，按 `slotIndex` 对齐；余孔会按打法优先级补满，`analysis.fullSlotCoverage` 与 `analysis.unfilledSlots` 可审计。
 - 额外保留 `decoration_assignments` / `analysis` 供审计，mod 忽略。
 
@@ -417,7 +421,7 @@ python scripts/fetch_mhdatalab_data.py --discover --build
 ## 边界
 
 - 本 Skill：目标搜索、截图/文本结构化、名称归一化、技能缺口、珠子装箱、机械模板、校验、JSON 导出。
-- WildsLoadoutsManager v4.9 Lua mod（v4.9 起写入 R5/R6 限界突破并自动补默认副武器笛）：扫描 `reframework/data/WildsLoadouts/*.json`，解析并导入/生成装备、珠子、护石；它读取本 Skill 导出的字段结构。
+- WildsLoadoutsManager v5.0 Lua mod（v5.0 原生 ID 优先；v4.9 起写入 R5/R6 限界突破并自动补默认副武器笛）：扫描 `reframework/data/WildsLoadouts/*.json`，解析并导入/生成装备、珠子、护石；它读取本 Skill 导出的字段结构。
 - 本 Skill 不写存档、不保证每个词条组合是实机随机鉴定所得；版本更新/实机差异由用户导入前备份并在游戏内核对。
 - 所有默认技能顺序、套装权重、余孔优先级与机械评分权重均为可编辑启发式；用户或 Agent 可用请求字段显式指定技能，也可按实战环境修改权重表并重新测试。
 

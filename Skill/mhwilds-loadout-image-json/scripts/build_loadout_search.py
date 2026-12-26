@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only MH Wilds target loadout search.
 
-v0.5.4-test.16（test.15 技能相性与太刀纳刀3/耗耐力武器舒适偏好；test.16 最新配装 3–5 套多选与秒级选择导出）:
+v5.1.0（原生 ID 主键与多语言无关输出；保留 v5.0.0 确认闸门、最新配装 3–5 套多选、技能相性与太刀纳刀3/耗耐力武器舒适偏好）:
 - 修正机械武器附加技能语义：groupSkill=组合技能（armor.json groupBonus，如霸主之魂），
   seriesSkill=系列技能（armor.json setBonus，如巨戟龙的默示录/黑蚀龙之力）。
 - 机械附加技能不再固定一个 pair：按武器类型×物理/属性候选池生成多个合法变体，
@@ -52,7 +52,7 @@ from loadout_defaults import (  # noqa: E402
 
 DATA_DIR = SCRIPT_DIR.parent / "data"
 PARTS = ["head", "body", "arms", "waist", "legs"]
-SKILL_VERSION = "0.5.4-test.16"
+SKILL_VERSION = "5.1.0"
 OVERCAP_PENALTY_PER_LEVEL = 15.0
 ARTIAN_FOCUS_LABELS = {"attack": "攻击", "affinity": "会心", "attribute": "属性"}
 ARTIAN_FOCUS_ALIASES = {
@@ -458,10 +458,16 @@ def norm_name(value: Any) -> str:
 
 def build_skill_alias(skills: dict[str, dict[str, Any]]) -> dict[str, str]:
     alias: dict[str, str] = {}
-    for canonical, entry in skills.items():
+    # Parent/series names are canonical for a native ID; level-specific names
+    # share the same native ID and must not overwrite the canonical entry.
+    ordered = sorted(skills.items(), key=lambda kv: (1 if kv[1].get("parentSeries") else 0, kv[0]))
+    for canonical, entry in ordered:
         alias[norm_name(canonical)] = canonical
         for alt in entry.get("aliases") or []:
             alias[norm_name(alt)] = canonical
+        native_id = entry.get("nativeId")
+        if isinstance(native_id, int):
+            alias[f"#nativeid:{native_id}"] = canonical
     return alias
 
 
@@ -475,8 +481,19 @@ def parse_skill_ref(ref: Any, skill_alias: dict[str, str]) -> tuple[str | None, 
     if isinstance(ref, dict):
         name = ref.get("name") or ref.get("skill")
         level = ref.get("level")
-        canonical = resolve_skill(name, skill_alias)
+        native_id = ref.get("nativeId")
+        if native_id is None and name is None and isinstance(ref.get("id"), int):
+            native_id = ref.get("id")
+        canonical = None
+        if isinstance(native_id, int):
+            canonical = skill_alias.get(f"#nativeid:{native_id}")
+            if canonical is None and ref.get("name"):
+                canonical = resolve_skill(ref.get("name"), skill_alias)
+        else:
+            canonical = resolve_skill(name, skill_alias)
         return canonical, int(level) if isinstance(level, int) else None
+    if isinstance(ref, int) and not isinstance(ref, bool):
+        return skill_alias.get(f"#nativeid:{ref}"), None
     text = str(ref)
     match = re.search(r"[Ll]v?\s*([0-9]+)$", text)
     level = int(match.group(1)) if match else None
@@ -4486,6 +4503,11 @@ def main() -> int:
 
     weapon_type = request.get("weaponTypeKey") or request.get("weaponType")
     weapon_type = resolve_weapon_type(weapon_type, weapon_types)
+    if not weapon_type and isinstance(request.get("weaponTypeId"), int):
+        for wkey, wid in (mechanical_doc.get("weaponTypeIds") or {}).items():
+            if int(wid) == int(request["weaponTypeId"]):
+                weapon_type = wkey
+                break
     if request.get("weaponType") and not weapon_type:
         warnings.append(f"WEAPON_TYPE_UNRESOLVED: {request.get('weaponType')}")
 

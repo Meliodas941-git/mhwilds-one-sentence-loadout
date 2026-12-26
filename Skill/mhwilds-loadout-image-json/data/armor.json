@@ -94,6 +94,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 71,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -146,6 +152,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 71,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -197,6 +209,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 71,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -252,6 +270,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 71,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -304,6 +328,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 71,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -346,7 +376,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 18,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "炎尾龙铠甲",
@@ -388,7 +424,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 18,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "炎尾龙腕甲",
@@ -430,7 +472,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 18,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "炎尾龙腰甲",
@@ -472,7 +520,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 18,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "炎尾龙护腿",
@@ -514,7 +568,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 18,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "黑蚀龙头盔α",
@@ -573,6 +633,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 107,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -632,6 +698,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 107,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -692,6 +764,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 107,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -754,6 +832,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 107,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -815,6 +899,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 107,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -872,6 +962,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 92,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -925,6 +1021,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 92,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -981,6 +1083,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 92,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1036,6 +1144,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 92,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1091,6 +1205,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 92,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1141,6 +1261,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 135,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1191,6 +1317,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 135,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1241,6 +1373,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 135,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1291,6 +1429,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 135,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1341,6 +1485,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 135,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1392,6 +1542,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 49,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -1447,6 +1603,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 49,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1498,6 +1660,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 49,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -1552,6 +1720,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 49,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -1608,6 +1782,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 49,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1656,7 +1836,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 25,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "风铗龙铠甲",
@@ -1704,7 +1890,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 25,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "风铗龙腕甲",
@@ -1752,7 +1944,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 25,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "风铗龙腰甲",
@@ -1800,7 +1998,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 25,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "风铗龙护腿",
@@ -1848,7 +2052,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 25,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "合金头盔α",
@@ -1888,6 +2098,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 63,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -1929,6 +2145,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 63,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -1969,6 +2191,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 63,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -2016,6 +2244,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 63,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2061,6 +2295,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 63,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -2123,6 +2363,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 104,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2178,6 +2424,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 104,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2235,6 +2487,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 104,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2288,6 +2546,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 104,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -2346,6 +2610,12 @@
         3,
         3,
         1
+      ],
+      "nativeSeriesId": 104,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2400,6 +2670,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 57,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2451,6 +2727,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 57,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -2506,6 +2788,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 57,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2560,6 +2848,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 57,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2612,6 +2906,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 57,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2657,6 +2957,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 61,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -2704,6 +3010,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 61,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2750,6 +3062,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 61,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2791,6 +3109,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 61,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -2831,6 +3155,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 61,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -2874,7 +3204,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 16,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "巨蜂铠甲",
@@ -2916,7 +3252,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 16,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "巨蜂腕甲",
@@ -2958,7 +3300,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 16,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "巨蜂腰甲",
@@ -3000,7 +3348,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 16,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "巨蜂护腿",
@@ -3042,7 +3396,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 16,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "辟兽头盔",
@@ -3091,7 +3451,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 22,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "辟兽铠甲",
@@ -3140,7 +3506,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 22,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "辟兽腕甲",
@@ -3189,7 +3561,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 22,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "辟兽腰甲",
@@ -3238,7 +3616,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 22,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "辟兽护腿",
@@ -3287,7 +3671,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 22,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "千刃龙头盔β",
@@ -3350,6 +3740,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 102,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -3411,6 +3807,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 102,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -3465,6 +3867,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 102,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -3529,6 +3937,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 102,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -3588,6 +4002,12 @@
       "verified": true,
       "slotsTranscended": [
         1
+      ],
+      "nativeSeriesId": 102,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -3643,6 +4063,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 96,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -3703,6 +4129,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 96,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -3760,6 +4192,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 96,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -3816,6 +4254,12 @@
       "slotsTranscended": [
         3,
         3,
+        1
+      ],
+      "nativeSeriesId": 96,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -3877,6 +4321,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 96,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -3929,6 +4379,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 123,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -3983,6 +4439,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 123,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -4035,6 +4497,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 123,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -4089,6 +4557,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 123,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -4137,6 +4611,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 76,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -4188,6 +4668,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 76,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -4242,6 +4728,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 76,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -4289,6 +4781,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 76,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -4344,6 +4842,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 76,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -4393,6 +4897,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 54,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -4438,6 +4948,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 15,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -4486,6 +5002,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 78,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -4537,6 +5059,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 78,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -4584,6 +5112,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 78,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -4634,6 +5168,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 78,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -4682,6 +5222,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 78,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -4733,6 +5279,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 126,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -4779,6 +5331,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 126,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -4827,6 +5385,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 72,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -4878,6 +5442,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 72,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -4925,6 +5495,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 72,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -4974,6 +5550,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 72,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5022,6 +5604,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 72,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5066,6 +5654,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 109,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5112,6 +5706,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 109,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5156,6 +5756,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 109,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5201,6 +5807,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 109,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -5248,6 +5860,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 109,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5301,6 +5919,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 59,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -5356,6 +5980,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 59,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5407,6 +6037,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 59,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -5462,6 +6098,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 59,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5513,6 +6155,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 59,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -5568,6 +6216,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 75,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5613,6 +6267,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 75,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -5666,6 +6326,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 75,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5717,6 +6383,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 75,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -5770,6 +6442,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 75,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -5822,6 +6500,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 35,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -5878,7 +6562,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 35,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "护锁刃龙腕甲",
@@ -5930,6 +6620,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 35,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -5986,6 +6682,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 35,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6038,6 +6740,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 35,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -6097,6 +6805,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 113,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -6159,6 +6873,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 113,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6214,7 +6934,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 113,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "冻峰龙腰甲α",
@@ -6275,6 +7001,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 113,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6333,6 +7065,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 113,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -6395,6 +7133,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 117,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6454,6 +7198,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 117,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6514,6 +7264,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 117,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -6576,6 +7332,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 117,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6635,6 +7397,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 117,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6690,7 +7458,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 115,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "煌雷龙铠甲α",
@@ -6751,6 +7525,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 115,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6810,6 +7590,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 115,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6869,6 +7655,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 115,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6928,6 +7720,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 115,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -6989,6 +7787,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 95,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -7048,6 +7852,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 95,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -7115,6 +7925,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 95,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -7176,6 +7992,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 95,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -7236,6 +8058,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 95,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -7287,6 +8115,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 51,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -7347,6 +8181,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 128,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -7405,6 +8245,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 128,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -7465,6 +8311,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 128,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -7523,6 +8375,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 128,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -7583,6 +8441,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 128,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -7625,7 +8489,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 13,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "护辟兽头盔",
@@ -7677,6 +8547,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 32,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -7733,7 +8609,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 32,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "护辟兽腕甲",
@@ -7785,6 +8667,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 32,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -7841,7 +8729,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 32,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "护辟兽护腿",
@@ -7896,7 +8790,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 32,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "钳速龙腕甲α",
@@ -7947,6 +8847,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 45,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -7999,6 +8905,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 81,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -8054,6 +8966,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 81,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -8106,6 +9024,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 81,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -8151,6 +9075,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 81,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -8205,6 +9135,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 81,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -8267,6 +9203,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 118,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -8321,6 +9263,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 118,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -8385,6 +9333,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 118,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -8439,6 +9393,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 118,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -8497,6 +9457,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 118,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -8541,6 +9507,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 85,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -8588,6 +9560,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 85,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -8632,6 +9610,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 85,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -8681,6 +9665,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 85,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -8725,6 +9715,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 85,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -8775,7 +9771,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 28,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "煌雷龙铠甲",
@@ -8824,7 +9826,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 28,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "煌雷龙腕甲",
@@ -8876,6 +9884,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 28,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -8929,6 +9943,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 28,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -8985,7 +10005,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 28,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "沙海龙头盔α",
@@ -9038,6 +10064,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 73,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -9093,6 +10125,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 73,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -9145,6 +10183,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 73,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -9196,6 +10240,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 73,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -9252,6 +10302,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 73,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -9294,7 +10350,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 139,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "花瓣绽放α",
@@ -9347,6 +10409,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 132,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -9393,6 +10461,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 132,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -9447,6 +10521,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 132,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -9500,6 +10580,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 132,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -9546,6 +10632,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 132,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -9596,6 +10688,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 60,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -9643,6 +10741,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 60,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -9692,6 +10796,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 60,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -9740,6 +10850,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 60,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -9794,6 +10910,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 60,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -9855,6 +10977,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 105,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -9913,6 +11041,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 105,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -9968,6 +11102,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 105,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10027,6 +11167,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 105,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -10089,6 +11235,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 105,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10139,6 +11291,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 125,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10187,6 +11345,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 66,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10234,6 +11398,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 66,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -10284,6 +11454,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 66,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10331,6 +11507,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 66,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -10382,6 +11564,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 66,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10435,6 +11623,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 55,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -10490,6 +11684,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 55,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10544,6 +11744,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 55,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10595,6 +11801,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 55,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -10650,6 +11862,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 55,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10697,6 +11915,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 68,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -10752,6 +11976,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 68,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10801,6 +12031,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 68,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10849,6 +12085,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 68,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -10900,6 +12142,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 68,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -10955,7 +12203,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 121,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "锁刃龙铠甲α",
@@ -11014,6 +12268,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 121,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -11075,6 +12335,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 121,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -11133,6 +12399,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 121,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -11195,6 +12467,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 121,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -11240,6 +12518,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 27,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -11287,6 +12571,12 @@
       "verified": true,
       "slotsTranscended": [
         1
+      ],
+      "nativeSeriesId": 27,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -11332,6 +12622,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 27,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -11381,7 +12677,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 27,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "暗器蛸护腿",
@@ -11426,6 +12728,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 27,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -11482,6 +12790,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 98,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -11543,6 +12857,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 98,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -11596,6 +12916,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 98,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -11658,6 +12984,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 98,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -11719,6 +13051,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 98,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -11772,6 +13110,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 138,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -11827,6 +13171,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 88,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -11882,7 +13232,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 33,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "护火龙铠甲",
@@ -11934,6 +13290,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 33,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -11988,6 +13350,12 @@
       "verified": true,
       "slotsTranscended": [
         1
+      ],
+      "nativeSeriesId": 33,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -12041,6 +13409,12 @@
       "verified": true,
       "slotsTranscended": [
         1
+      ],
+      "nativeSeriesId": 33,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -12093,6 +13467,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 33,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -12155,6 +13535,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 97,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -12216,6 +13602,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 97,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -12276,6 +13668,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 97,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -12335,6 +13733,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 97,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -12397,6 +13801,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 97,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -12452,7 +13862,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 29,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "波衣龙铠甲",
@@ -12504,6 +13920,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 29,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -12557,6 +13979,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 29,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -12613,7 +14041,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 29,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "波衣龙护腿",
@@ -12662,7 +14096,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 29,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "咬鱼靴α",
@@ -12717,6 +14157,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 134,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -12773,6 +14219,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 114,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -12834,6 +14286,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 114,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -12893,6 +14351,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 114,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -12956,6 +14420,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 114,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -13009,6 +14479,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 114,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -13051,7 +14527,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 19,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "刺花蜘蛛铠甲",
@@ -13093,7 +14575,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 19,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "刺花蜘蛛腕甲",
@@ -13135,7 +14623,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 19,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "刺花蜘蛛腰甲",
@@ -13177,7 +14671,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 19,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "刺花蜘蛛护腿",
@@ -13219,7 +14719,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 19,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "希望面具",
@@ -13253,7 +14759,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 2,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "希望铠甲",
@@ -13287,7 +14799,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 2,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "希望腕甲",
@@ -13321,7 +14839,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 2,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "希望腰甲",
@@ -13355,7 +14879,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 2,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "希望护腿",
@@ -13389,7 +14919,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 2,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "皮制头饰",
@@ -13423,7 +14959,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 3,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "皮制服饰",
@@ -13457,7 +14999,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 3,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "皮制手套",
@@ -13491,7 +15039,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 3,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "皮制腰带",
@@ -13525,7 +15079,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 3,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "皮制长裤",
@@ -13559,7 +15119,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 3,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "锁甲头饰",
@@ -13593,7 +15159,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 4,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "锁甲服饰",
@@ -13627,7 +15199,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 4,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "锁甲手套",
@@ -13661,7 +15239,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 4,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "锁甲腰带",
@@ -13695,7 +15279,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 4,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "锁甲长裤",
@@ -13729,7 +15319,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 4,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "骨制头盔",
@@ -13763,7 +15359,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 5,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "骨制铠甲",
@@ -13797,7 +15399,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 5,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "骨制腕甲",
@@ -13831,7 +15439,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 5,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "骨制腰甲",
@@ -13865,7 +15479,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 5,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "骨制护腿",
@@ -13899,7 +15519,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 5,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "合金头盔",
@@ -13933,7 +15559,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 7,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "合金铠甲",
@@ -13967,7 +15599,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 7,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "合金腕甲",
@@ -14001,7 +15639,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 7,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "合金腰甲",
@@ -14035,7 +15679,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 7,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "合金护腿",
@@ -14069,7 +15719,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 7,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "铸铁头盔",
@@ -14103,7 +15759,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 8,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "铸铁铠甲",
@@ -14137,7 +15799,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 8,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "铸铁腕甲",
@@ -14171,7 +15839,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 8,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "铸铁腰甲",
@@ -14205,7 +15879,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 8,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "铸铁护腿",
@@ -14239,7 +15919,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 8,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "钳速龙腕甲",
@@ -14281,7 +15967,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 10,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "血盗虫眼镜",
@@ -14323,7 +16015,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 11,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "收获头饰α",
@@ -14378,6 +16076,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 183,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -14429,6 +16133,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 183,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -14487,6 +16197,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 183,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -14549,6 +16265,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 183,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -14602,6 +16324,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 183,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -14657,6 +16385,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 170,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -14705,6 +16439,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 170,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -14759,6 +16499,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 170,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -14813,6 +16559,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 170,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -14861,6 +16613,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 170,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -14899,6 +16657,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 188,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -14944,6 +16708,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 211,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -14990,6 +16760,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 206,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -15040,6 +16816,12 @@
       "slotsTranscended": [
         3,
         3,
+        1
+      ],
+      "nativeSeriesId": 187,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -15097,6 +16879,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 187,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -15152,6 +16940,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 187,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -15209,6 +17003,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 187,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -15264,6 +17064,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 187,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -15325,6 +17131,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 168,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -15393,6 +17205,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 168,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -15453,6 +17271,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 168,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -15517,6 +17341,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 168,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -15579,6 +17409,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 168,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -15649,6 +17485,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 226,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -15714,6 +17556,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 226,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -15779,6 +17627,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 226,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -15845,6 +17699,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 226,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -15913,6 +17773,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 226,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -15963,6 +17829,12 @@
         3,
         3,
         1
+      ],
+      "nativeSeriesId": 207,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16011,6 +17883,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 207,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16061,6 +17939,12 @@
         3,
         3,
         1
+      ],
+      "nativeSeriesId": 207,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16109,6 +17993,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 207,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16158,6 +18048,12 @@
       "slotsTranscended": [
         3,
         3,
+        1
+      ],
+      "nativeSeriesId": 207,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -16219,6 +18115,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 169,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -16287,6 +18189,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 169,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16347,6 +18255,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 169,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -16411,6 +18325,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 169,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16474,6 +18394,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 169,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16522,7 +18448,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 216,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "精力充沛森狸人α",
@@ -16576,7 +18508,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 225,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "公会十字头饰α",
@@ -16636,6 +18574,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 203,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16690,6 +18634,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 203,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -16751,6 +18701,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 203,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16804,6 +18760,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 203,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -16860,6 +18822,12 @@
         3,
         3,
         1
+      ],
+      "nativeSeriesId": 203,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16900,6 +18868,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 193,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -16946,6 +18920,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 186,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17006,6 +18986,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 177,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -17068,6 +19054,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 177,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17122,6 +19114,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 177,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -17187,6 +19185,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 177,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -17256,6 +19260,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 177,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17301,6 +19311,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 215,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17344,6 +19360,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 220,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -17407,6 +19429,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 219,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17467,6 +19495,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 219,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17506,6 +19540,12 @@
       "verified": true,
       "slotsTranscended": [
         1,
+        1
+      ],
+      "nativeSeriesId": 184,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -17547,7 +19587,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 214,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "大胃王耳饰α",
@@ -17600,6 +19646,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 205,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -17656,6 +19708,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 165,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17717,6 +19775,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 165,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17777,6 +19841,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 165,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17834,6 +19904,12 @@
         3,
         3,
         1
+      ],
+      "nativeSeriesId": 165,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17888,6 +19964,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 165,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17932,6 +20014,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 224,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -17988,6 +20076,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 227,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -18050,7 +20144,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 227,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "女王腕甲α",
@@ -18115,6 +20215,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 227,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -18170,7 +20276,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 227,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "女王长靴α",
@@ -18231,6 +20343,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 227,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -18289,6 +20407,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 173,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -18350,6 +20474,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 173,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -18413,6 +20543,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 173,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -18475,6 +20611,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 173,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -18536,6 +20678,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 173,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -18591,6 +20739,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 197,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -18646,6 +20800,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 197,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -18705,6 +20865,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 197,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -18763,6 +20929,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 197,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -18823,6 +20995,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 197,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -18864,6 +21042,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 200,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -18916,6 +21100,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 210,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -18981,6 +21171,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 202,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19041,6 +21237,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 204,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19095,6 +21297,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 204,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19155,6 +21363,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 204,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19207,6 +21421,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 204,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -19262,6 +21482,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 204,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19319,6 +21545,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 196,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19374,6 +21606,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 196,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19430,6 +21668,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 196,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -19490,6 +21734,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 196,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19555,6 +21805,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 196,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19603,6 +21859,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 175,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -19654,6 +21916,12 @@
         3,
         2,
         2
+      ],
+      "nativeSeriesId": 175,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19704,6 +21972,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 175,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19759,6 +22033,12 @@
         3,
         3,
         1
+      ],
+      "nativeSeriesId": 175,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19813,6 +22093,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 175,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -19870,6 +22156,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 167,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -19934,6 +22226,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 167,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -19993,6 +22291,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 167,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20056,6 +22360,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 167,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20114,6 +22424,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 167,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -20178,6 +22494,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 163,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20231,6 +22553,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 163,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20285,6 +22613,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 163,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -20345,6 +22679,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 163,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20412,6 +22752,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 163,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20466,6 +22812,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 171,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20518,6 +22870,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 171,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20576,6 +22934,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 171,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20632,6 +22996,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 171,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20684,6 +23054,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 171,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20738,6 +23114,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 198,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -20800,6 +23182,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 198,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20860,6 +23248,12 @@
       "verified": true,
       "slotsTranscended": [
         1,
+        1
+      ],
+      "nativeSeriesId": 198,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -20924,6 +23318,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 198,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -20985,6 +23385,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 198,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21028,6 +23434,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 212,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21068,6 +23480,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 201,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21122,6 +23540,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 191,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21178,6 +23602,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 191,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21232,6 +23662,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 191,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21285,6 +23721,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 191,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -21342,6 +23784,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 191,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21388,7 +23836,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 199,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "哥特幽魂头盔α",
@@ -21452,6 +23906,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 181,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -21520,6 +23980,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 181,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21582,6 +24048,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 181,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21640,6 +24112,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 181,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -21703,6 +24181,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 181,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21764,6 +24248,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 195,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21819,7 +24309,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 195,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "波衣龙腕甲γ",
@@ -21878,6 +24374,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 195,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21933,6 +24435,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 195,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -21996,6 +24504,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 195,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22044,6 +24558,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 192,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22088,6 +24608,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 213,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22147,6 +24673,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 164,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -22208,6 +24740,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 164,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22267,6 +24805,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 164,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -22329,6 +24873,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 164,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22389,6 +24939,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 164,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22428,6 +24984,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 190,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22466,6 +25028,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 208,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22527,6 +25095,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 162,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22585,6 +25159,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 162,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -22645,6 +25225,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 162,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22700,7 +25286,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 162,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "纯洁龙靴α",
@@ -22767,6 +25359,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 162,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22827,6 +25425,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 166,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -22895,6 +25499,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 166,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -22960,6 +25570,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 166,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -23029,6 +25645,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 166,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -23090,7 +25712,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 166,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "祭典头盔α",
@@ -23151,6 +25779,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 189,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -23219,6 +25853,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 189,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -23279,6 +25919,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 189,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -23348,6 +25994,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 189,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -23409,6 +26061,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 189,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -23456,6 +26114,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 179,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -23512,6 +26176,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 179,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -23565,6 +26235,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 179,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -23622,6 +26298,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 179,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -23677,6 +26359,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 179,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -23714,6 +26402,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 209,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -23780,6 +26474,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 194,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -23832,6 +26532,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 194,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -23888,6 +26594,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 194,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -23943,7 +26655,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 194,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "煌雷龙护腿γ",
@@ -24002,6 +26720,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 194,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24047,6 +26771,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 161,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -24100,6 +26830,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 67,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24151,6 +26887,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 67,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -24204,6 +26946,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 67,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24251,6 +26999,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 67,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -24304,6 +27058,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 67,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24351,6 +27111,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 74,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -24402,6 +27168,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 74,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24449,6 +27221,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 74,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -24498,6 +27276,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 74,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -24549,6 +27333,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 74,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24606,6 +27396,12 @@
         3,
         3,
         1
+      ],
+      "nativeSeriesId": 94,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24661,6 +27457,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 94,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24718,6 +27520,12 @@
         3,
         3,
         1
+      ],
+      "nativeSeriesId": 94,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24773,6 +27581,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 94,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24834,6 +27648,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 94,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -24887,6 +27707,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 100,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -24943,6 +27769,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 100,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25004,6 +27836,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 100,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25059,6 +27897,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 100,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25120,6 +27964,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 100,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25183,6 +28033,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 80,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25239,6 +28095,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 80,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -25301,6 +28163,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 80,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25356,6 +28224,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 80,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25419,6 +28293,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 80,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25466,6 +28346,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 48,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -25528,6 +28414,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 31,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25583,7 +28475,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 31,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "护锁刃龙腕甲α",
@@ -25642,6 +28540,12 @@
       "verified": true,
       "slotsTranscended": [
         1
+      ],
+      "nativeSeriesId": 31,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25697,7 +28601,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 31,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "护锁刃龙护腿α",
@@ -25752,7 +28662,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 31,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "护鹭鹰龙腰甲α",
@@ -25805,6 +28721,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 87,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25852,6 +28774,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 58,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -25903,6 +28831,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 58,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -25950,6 +28884,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 58,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -26000,6 +28940,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 58,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -26047,6 +28993,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 58,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -26099,6 +29051,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 47,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -26154,6 +29112,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 65,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -26205,6 +29169,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 65,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -26261,6 +29231,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 65,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -26312,6 +29288,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 65,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -26367,6 +29349,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 65,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -26411,6 +29399,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 136,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -26457,6 +29451,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 136,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -26501,6 +29501,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 136,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -26547,6 +29553,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 136,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -26591,6 +29603,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 136,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -26653,6 +29671,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 120,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -26709,6 +29733,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 120,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -26771,6 +29801,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 120,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -26824,6 +29860,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 120,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -26885,6 +29927,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 120,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -26927,7 +29975,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 14,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "雪狮子王头盔α",
@@ -26988,6 +30042,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 91,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27045,6 +30105,12 @@
       "verified": true,
       "slotsTranscended": [
         1,
+        1
+      ],
+      "nativeSeriesId": 91,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -27106,6 +30172,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 91,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27165,6 +30237,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 91,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -27227,6 +30305,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 91,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27276,6 +30360,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 56,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27323,6 +30413,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 56,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -27374,6 +30470,12 @@
         3,
         2,
         2
+      ],
+      "nativeSeriesId": 56,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27427,6 +30529,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 56,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -27482,6 +30590,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 56,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -27544,6 +30658,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 93,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27605,6 +30725,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 93,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27668,6 +30794,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 93,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27727,6 +30859,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 93,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -27788,6 +30926,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 93,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27847,6 +30991,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 116,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27910,6 +31060,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 116,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -27963,6 +31119,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 116,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -28024,6 +31186,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 116,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -28081,6 +31249,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 116,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -28133,6 +31307,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 34,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -28187,6 +31367,12 @@
       "verified": true,
       "slotsTranscended": [
         1
+      ],
+      "nativeSeriesId": 34,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -28239,6 +31425,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 34,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -28295,7 +31487,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 34,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "护凶爪龙护腿",
@@ -28347,6 +31545,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 34,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -28401,6 +31605,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 130,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -28453,6 +31663,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 130,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -28507,6 +31723,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 130,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -28559,6 +31781,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 130,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -28613,6 +31841,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 130,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -28652,6 +31886,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 37,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -28694,6 +31934,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 37,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -28734,6 +31980,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 37,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -28781,6 +32033,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 37,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -28820,6 +32078,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 37,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -28863,7 +32127,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 20,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "桃毛兽王铠甲",
@@ -28905,7 +32175,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 20,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "桃毛兽王腕甲",
@@ -28947,7 +32223,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 20,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "桃毛兽王腰甲",
@@ -28989,7 +32271,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 20,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "桃毛兽王护腿",
@@ -29031,7 +32319,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 20,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "影蜘蛛头盔",
@@ -29073,7 +32367,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 24,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "影蜘蛛铠甲",
@@ -29121,7 +32421,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 24,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "影蜘蛛腕甲",
@@ -29163,7 +32469,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 24,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "影蜘蛛腰甲",
@@ -29211,7 +32523,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 24,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "影蜘蛛护腿",
@@ -29253,7 +32571,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 24,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "巨蜂头盔β",
@@ -29300,6 +32624,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 50,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -29351,6 +32681,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 50,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -29398,6 +32734,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 50,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -29449,6 +32791,12 @@
         2,
         2,
         2
+      ],
+      "nativeSeriesId": 50,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -29498,6 +32846,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 50,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -29546,6 +32900,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 44,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -29600,6 +32960,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 127,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -29653,6 +33019,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 127,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -29705,6 +33077,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 127,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -29760,6 +33138,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 127,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -29814,6 +33198,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 127,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -29875,6 +33265,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 79,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -29934,6 +33330,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 79,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -29995,6 +33397,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 79,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -30048,6 +33456,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 79,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -30110,6 +33524,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 79,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -30156,6 +33576,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 131,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -30210,6 +33636,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 131,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -30256,6 +33688,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 131,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -30310,6 +33748,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 131,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -30362,6 +33806,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 131,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -30422,6 +33872,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 129,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -30480,6 +33936,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 129,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -30540,6 +34002,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 129,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -30598,6 +34066,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 129,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -30658,6 +34132,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 129,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -30706,6 +34186,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 82,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -30761,6 +34247,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 82,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -30810,6 +34302,12 @@
         2,
         2,
         1
+      ],
+      "nativeSeriesId": 82,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -30858,6 +34356,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 82,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -30905,6 +34409,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 82,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -30967,6 +34477,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 36,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31026,6 +34542,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 36,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31083,6 +34605,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 36,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31137,6 +34665,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 36,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -31199,6 +34733,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 36,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31251,6 +34791,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 30,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -31307,7 +34853,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 30,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "狱焰蛸腕甲",
@@ -31359,6 +34911,12 @@
       "source": "mhdatalab",
       "verified": true,
       "slotsTranscended": [
+        1
+      ],
+      "nativeSeriesId": 30,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -31413,6 +34971,12 @@
       "verified": true,
       "slotsTranscended": [
         1
+      ],
+      "nativeSeriesId": 30,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31466,6 +35030,12 @@
       "verified": true,
       "slotsTranscended": [
         1
+      ],
+      "nativeSeriesId": 30,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31515,6 +35085,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 70,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31562,6 +35138,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 70,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -31611,6 +35193,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 70,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31659,6 +35247,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 70,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31706,6 +35300,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 70,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -31759,6 +35359,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 77,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31810,6 +35416,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 77,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -31865,6 +35477,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 77,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -31916,6 +35534,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 77,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -31971,6 +35595,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 77,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -32019,6 +35649,12 @@
       "slotsTranscended": [
         3,
         2,
+        1
+      ],
+      "nativeSeriesId": 46,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -32085,6 +35721,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 101,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -32150,6 +35792,12 @@
       "verified": true,
       "slotsTranscended": [
         1
+      ],
+      "nativeSeriesId": 101,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -32209,6 +35857,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 101,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -32274,6 +35928,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 101,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -32335,7 +35995,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 101,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "狱焰蛸头盔α",
@@ -32395,6 +36061,12 @@
       "verified": true,
       "slotsTranscended": [
         1,
+        1
+      ],
+      "nativeSeriesId": 119,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -32457,6 +36129,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 119,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -32516,6 +36194,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 119,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -32575,6 +36259,12 @@
       "verified": true,
       "slotsTranscended": [
         2
+      ],
+      "nativeSeriesId": 119,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -32634,6 +36324,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 119,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -32676,7 +36372,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 17,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "缠蛙铠甲",
@@ -32718,7 +36420,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 17,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "缠蛙腕甲",
@@ -32760,7 +36468,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 17,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "缠蛙腰甲",
@@ -32802,7 +36516,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 17,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "缠蛙护腿",
@@ -32844,7 +36564,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 17,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "赫猿兽头盔",
@@ -32892,7 +36618,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 26,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "赫猿兽铠甲",
@@ -32934,7 +36666,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 26,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "赫猿兽腕甲",
@@ -32982,7 +36720,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 26,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "赫猿兽腰甲",
@@ -33030,7 +36774,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 26,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "赫猿兽护腿",
@@ -33078,7 +36828,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 26,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "盔速龙铠甲β",
@@ -33125,6 +36881,12 @@
       "slotsTranscended": [
         3,
         1,
+        1
+      ],
+      "nativeSeriesId": 52,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -33180,6 +36942,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 90,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -33226,6 +36994,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 90,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -33281,6 +37055,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 90,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -33334,6 +37114,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 90,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -33382,6 +37168,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 90,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -33439,6 +37231,12 @@
       "verified": true,
       "slotsTranscended": [
         1,
+        1
+      ],
+      "nativeSeriesId": 83,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -33500,6 +37298,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 83,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -33559,6 +37363,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 83,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -33621,6 +37431,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 83,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -33681,6 +37497,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 83,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -33738,6 +37560,12 @@
       "verified": true,
       "slotsTranscended": [
         1,
+        1
+      ],
+      "nativeSeriesId": 99,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -33799,6 +37627,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 99,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -33856,6 +37690,12 @@
       "verified": true,
       "slotsTranscended": [
         1,
+        1
+      ],
+      "nativeSeriesId": 99,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -33917,6 +37757,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 99,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -33977,6 +37823,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 99,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -34031,6 +37883,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 133,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -34087,6 +37945,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 133,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -34139,6 +38003,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 133,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -34193,6 +38063,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 133,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -34245,6 +38121,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 133,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -34303,6 +38185,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 122,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -34358,6 +38246,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 122,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -34414,6 +38308,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 122,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -34476,6 +38376,12 @@
       "slotsTranscended": [
         1,
         1
+      ],
+      "nativeSeriesId": 122,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -34537,6 +38443,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 122,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -34579,7 +38491,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 21,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "沙海龙铠甲",
@@ -34621,7 +38539,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 21,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "沙海龙腕甲",
@@ -34663,7 +38587,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 21,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "沙海龙腰甲",
@@ -34705,7 +38635,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 21,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "沙海龙护腿",
@@ -34747,7 +38683,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 21,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "血盗虫眼镜α",
@@ -34798,6 +38740,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 43,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -34852,6 +38800,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 84,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -34910,6 +38864,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 84,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -34965,6 +38925,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 84,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35020,6 +38986,12 @@
       "slotsTranscended": [
         3,
         3
+      ],
+      "nativeSeriesId": 84,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35081,6 +39053,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 84,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35123,7 +39101,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 12,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "火龙头盔α",
@@ -35184,6 +39168,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 103,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35243,6 +39233,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 103,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -35305,6 +39301,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 103,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35362,6 +39364,12 @@
       "verified": true,
       "slotsTranscended": [
         1,
+        1
+      ],
+      "nativeSeriesId": 103,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -35423,6 +39431,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 103,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35478,6 +39492,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 106,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35533,6 +39553,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 106,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35589,6 +39615,12 @@
       "slotsTranscended": [
         3,
         3,
+        1
+      ],
+      "nativeSeriesId": 106,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -35653,6 +39685,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 106,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35710,6 +39748,12 @@
         3,
         3,
         1
+      ],
+      "nativeSeriesId": 106,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35749,6 +39793,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 39,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -35796,6 +39846,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 39,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35842,6 +39898,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 39,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35882,6 +39944,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 39,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -35929,6 +39997,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 39,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -35975,6 +40049,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 124,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -36024,6 +40104,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 124,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36074,6 +40160,12 @@
         3,
         2,
         1
+      ],
+      "nativeSeriesId": 124,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36119,6 +40211,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 111,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -36166,6 +40264,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 111,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36211,6 +40315,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 111,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -36258,6 +40368,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 111,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36302,6 +40418,12 @@
       "verified": true,
       "slotsTranscended": [
         3
+      ],
+      "nativeSeriesId": 111,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36354,6 +40476,12 @@
       "verified": true,
       "slotsTranscended": [
         2,
+        1
+      ],
+      "nativeSeriesId": 89,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -36408,6 +40536,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 89,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36460,6 +40594,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 89,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -36514,6 +40654,12 @@
       "slotsTranscended": [
         2,
         1
+      ],
+      "nativeSeriesId": 89,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36564,6 +40710,12 @@
       "verified": true,
       "slotsTranscended": [
         1,
+        1
+      ],
+      "nativeSeriesId": 89,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -36626,6 +40778,12 @@
       "slotsTranscended": [
         3,
         1
+      ],
+      "nativeSeriesId": 108,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36680,6 +40838,12 @@
       "verified": true,
       "slotsTranscended": [
         3,
+        1
+      ],
+      "nativeSeriesId": 108,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -36742,6 +40906,12 @@
       "slotsTranscended": [
         2,
         2
+      ],
+      "nativeSeriesId": 108,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36797,6 +40967,12 @@
       "slotsTranscended": [
         3,
         2
+      ],
+      "nativeSeriesId": 108,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36860,6 +41036,12 @@
         3,
         1,
         1
+      ],
+      "nativeSeriesId": 108,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36900,6 +41082,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 41,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -36947,6 +41135,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 41,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -36992,6 +41186,12 @@
       "slotsTranscended": [
         2,
         1,
+        1
+      ],
+      "nativeSeriesId": 41,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -37039,6 +41239,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 41,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -37079,6 +41285,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 41,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -37122,7 +41334,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 23,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "沼喷龙铠甲",
@@ -37164,7 +41382,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 23,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "沼喷龙腕甲",
@@ -37212,7 +41436,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 23,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "沼喷龙腰甲",
@@ -37260,7 +41490,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 23,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "沼喷龙护腿",
@@ -37302,7 +41538,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 23,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "血眠虫头饰α",
@@ -37354,6 +41596,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 53,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -37388,7 +41636,13 @@
       "missingFields": [],
       "source": "mhdatalab",
       "verified": true,
-      "slotsTranscended": []
+      "slotsTranscended": [],
+      "nativeSeriesId": 140,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
+        1
+      ]
     },
     {
       "name": "沼喷龙头盔α",
@@ -37436,6 +41690,12 @@
       "slotsTranscended": [
         2,
         2,
+        1
+      ],
+      "nativeSeriesId": 69,
+      "nativePartId": 0,
+      "nativeGenders": [
+        0,
         1
       ]
     },
@@ -37491,6 +41751,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 69,
+      "nativePartId": 1,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -37545,6 +41811,12 @@
         2,
         1,
         1
+      ],
+      "nativeSeriesId": 69,
+      "nativePartId": 2,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -37597,6 +41869,12 @@
         1,
         1,
         1
+      ],
+      "nativeSeriesId": 69,
+      "nativePartId": 3,
+      "nativeGenders": [
+        0,
+        1
       ]
     },
     {
@@ -37648,6 +41926,12 @@
       "slotsTranscended": [
         1,
         1,
+        1
+      ],
+      "nativeSeriesId": 69,
+      "nativePartId": 4,
+      "nativeGenders": [
+        0,
         1
       ]
     }
@@ -64377,5 +68661,6 @@
       "source": "mhdatalab",
       "verified": true
     }
-  ]
+  ],
+  "nativeIdPolicy": "nativeSeriesId/nativePartId 为游戏 cEquipWork FreeVal0/FreeVal1 枚举；nativeGenders 为适用性别。旧 id 仍为 mhdatalab 数据 ID，名称仅用于显示与旧 JSON 兼容。"
 }

@@ -1,0 +1,46 @@
+WildsLoadoutsManager v5.0.0 安装说明
+===================================
+作者：@Meliodas哒
+
+免责声明（请先阅读）：
+- 本 Mod 只负责把配装 JSON 写入游戏，不提供或生成非法数值装备；生成的装备、技能、珠子与护石数据均在游戏正常合法范围内。
+- 非法装备无法通过 Wilds Loadouts Manager 的写入前校验，会被拒绝写入存档；但写入合法装备仍属于修改存档行为，可能违反游戏服务条款并存在封号风险；“装备数据合法”不等于“修改存档行为被官方允许”。
+- 写入前请自行备份存档，优先使用空槽位并在游戏内预览确认；因使用本 Mod 造成的存档损坏、账号处罚或其他损失由使用者自行承担。若不同意自行备份并承担相关风险，请不要使用本 Mod。
+
+本版（v5.0.0）主要更新：原生 ID 优先，中文 / 英文 / 其他游戏界面语言都能导入配套 Skill 导出的新版 JSON。
+
+1. 原生 ID 绑定（语言无关）：
+   - 武器按「武器类型 ID + 原生武器 ID」匹配/生成，不再用装备名当主键，也不会因为同名不同 ID 而替换错武器。
+   - 防具按「系列 ID + 部位 ID」、固定护石按「类型 ID + 等级」、随机护石按原生技能 ID 编码（skillRefs）匹配。
+   - 装饰品优先按原生 ACCESSORY_ID（decoIds）解析、校验孔型/孔级与补珠；机械武器优先读取 performanceType / artianSkillType / groupSkillId / seriesSkillId / productionIds / reinforcementIds / elementKey 写入词条与属性。
+   - 预览、结果提示与装备名称仍按游戏当前语言显示；中文、English 或其他语言客户端不再依赖中文名称匹配。
+2. 旧 JSON 兼容：
+   - 没有原生字段的 v5.0.0 及更早 JSON 仍可用名称回退导入；回退需要 JSON 里的名称与当前游戏界面语言一致（例如旧中文 JSON 在英文客户端可能找不到装备，建议用配套 Skill 重新导出新版 JSON）。
+3. 修正与保护：
+   - 修正原生属性武器珠互换表，主/副武器同基底不同属性时会按原生 ID 替换成正确的属性珠（含组合珠）并更新本地化显示名。
+   - 移除生成/改写后按本地化名称严格相等的旧校验：只要原生 ID/护石编码能被游戏解析且名称非空即可，避免英文客户端因本地化名不同而回滚。
+   - 保留 v4.9.2 全部能力：选中方案后的只读「写入预览」、需生成装备/护石与装饰品箱需求汇总、缺失装备自动生成到空位、R5/R6 防具限界突破写满、默认副武器笛子防撞、武器珠/防具珠分槽与孔级校验、随机护石优先复用/改写闲置载体、面板中英双语切换。
+4. 安装包：
+   - 只包含 reframework\autorun\WildsLoadoutsManager.lua、本说明和 NOTICE.md；不附带示例 JSON，不会增删或覆盖 reframework\data\WildsLoadouts\ 下的方案文件。
+   - 与 v4.9.2 相比目录结构不变，直接覆盖原脚本即可。
+
+环境要求（重要）：
+- 必须安装 REFramework，并安装 CatLib（`require("_CatLib")`、`require("_CatLib.const")`）。
+- CatLib 通常随 AllInOneEditor 一起安装；本 Mod 压缩包不包含 CatLib，缺少它会在加载时报错并导致面板不出现。
+
+安装：
+- 手动：解压覆盖到 D:\SteamLibrary\steamapps\common\MonsterHunterWilds\（保留 reframework\autorun 目录层级）。
+- Fluffy：导入 WildsLoadoutsManager-v5.0.0.zip 并启用；不要把文件直接塞进 Fluffy 的 Mods 目录。
+- 重要：覆盖后必须完全退出并重启游戏（或重载 REFramework 脚本），日志出现 `version 5.0.0 loaded` 才生效。
+
+验证（本版已通过 Lua 语法检查与英文界面模拟回归，尚未完成多语言实机写入验证；请先备份存档）：
+1. 日志出现 `[WildsLoadouts] version 5.0.0 loaded`。
+2. 在面板选中一份新版 JSON（带 `nativeIdSchema`）：应出现 `【写入预览 · 只读，不修改存档】`，列出主/副武器、防具、护石、珠子和机械词条；顶部有「需生成装备/护石」「需补装饰品」汇总。
+3. 先在空槽位预览确认，再决定是否点「确认写入目标配装槽」；若发现异常请保留 re2_framework_log.txt 中本次“开始写入”到“已写入配装槽”的日志段及对应 JSON。
+
+数据来源与署名：
+- 配套 Skill 生成 / 校验配装 JSON 所使用的图鉴快照与配装器数据，来自 B站 UP主「微笑の星灵」维护的猎人工坊 mhdatalab。
+  - mhdatalab 配装器：https://mhdatalab.com/wilds/set-builder
+  - 数据基址：https://mhdatalab.com/db/wilds/
+- Skill 的配装校验并不依赖某个网页，也不联网：由 Skill 内自带的本地脚本 scripts/validate_loadout.py 对照打包在 data/ 里的快照数据做离线校验。
+- 本 Mod 自身不联网，也不包含 mhdatalab 的数据库快照；完整声明见包内 NOTICE.md。

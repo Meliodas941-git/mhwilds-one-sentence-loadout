@@ -1,4 +1,4 @@
-# WildsLoadoutsManager v4.9.2 · 声明与数据来源
+# WildsLoadoutsManager v5.0.0 · 声明与数据来源
 
 作者：**@Meliodas哒**
 
@@ -7,6 +7,8 @@
 WildsLoadoutsManager 是《怪物猎人：荒野》的第三方 REFramework 配装导入工具：读取 `reframework/data/WildsLoadouts/*.json`，先显示只读写入预览，经用户确认后把配装写入游戏内个人组合槽位。
 
 本工具为爱好者独立编写，**不是 CAPCOM 官方产品**，也不代表 CAPCOM、REFramework、CatLib 或任何第三方模组的官方立场。
+
+v5.0.0 起，Mod 导入与生成优先使用游戏原生枚举 ID（武器类型/武器 ID、防具系列/部位 ID、装饰品 `ACCESSORY_ID`、护石类型/等级与技能 ID、机械性能类型/加成与技能组合 ID）匹配装备与词条；中文、英文及其他游戏界面语言的本地化名称仅用于显示。旧 v5.0.0 及更早的名称型 JSON 仍保留兼容回退。原生 ID 映射由配套 Skill 依据游戏数据导出（`data/native_ids.json`）生成并随 JSON 附带。
 
 ## 2. 第三方依赖与商标
 

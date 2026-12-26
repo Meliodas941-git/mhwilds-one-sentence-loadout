@@ -60,7 +60,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 17,
+      "nativeLevel": 1
     },
     {
       "name": "暴怒护石Ⅱ",
@@ -86,7 +88,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 17,
+      "nativeLevel": 2
     },
     {
       "name": "暴怒护石Ⅲ",
@@ -110,7 +114,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 17,
+      "nativeLevel": 3
     },
     {
       "name": "反攻护石Ⅰ",
@@ -136,7 +142,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 146,
+      "nativeLevel": 1
     },
     {
       "name": "反攻护石Ⅱ",
@@ -162,7 +170,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 146,
+      "nativeLevel": 2
     },
     {
       "name": "反攻护石Ⅲ",
@@ -186,7 +196,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 146,
+      "nativeLevel": 3
     },
     {
       "name": "无伤护石Ⅰ",
@@ -212,7 +224,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 14,
+      "nativeLevel": 1
     },
     {
       "name": "无伤护石Ⅱ",
@@ -238,7 +252,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 14,
+      "nativeLevel": 2
     },
     {
       "name": "无伤护石Ⅲ",
@@ -262,7 +278,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 14,
+      "nativeLevel": 3
     },
     {
       "name": "逆袭护石Ⅰ",
@@ -288,7 +306,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 134,
+      "nativeLevel": 1
     },
     {
       "name": "逆袭护石Ⅱ",
@@ -314,7 +334,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 134,
+      "nativeLevel": 2
     },
     {
       "name": "逆袭护石Ⅲ",
@@ -338,7 +360,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 134,
+      "nativeLevel": 3
     },
     {
       "name": "痛击护石Ⅰ",
@@ -364,7 +388,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 20,
+      "nativeLevel": 1
     },
     {
       "name": "痛击护石Ⅱ",
@@ -390,7 +416,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 20,
+      "nativeLevel": 2
     },
     {
       "name": "痛击护石Ⅲ",
@@ -414,7 +442,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 20,
+      "nativeLevel": 3
     },
     {
       "name": "浑身护石Ⅰ",
@@ -440,7 +470,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 26,
+      "nativeLevel": 1
     },
     {
       "name": "浑身护石Ⅱ",
@@ -466,7 +498,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 26,
+      "nativeLevel": 2
     },
     {
       "name": "浑身护石Ⅲ",
@@ -490,7 +524,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 26,
+      "nativeLevel": 3
     },
     {
       "name": "属变护石Ⅰ",
@@ -516,7 +552,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 177,
+      "nativeLevel": 1
     },
     {
       "name": "属变护石Ⅱ",
@@ -540,7 +578,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 177,
+      "nativeLevel": 2
     },
     {
       "name": "防御护石Ⅰ",
@@ -566,7 +606,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 32,
+      "nativeLevel": 1
     },
     {
       "name": "防御护石Ⅱ",
@@ -592,7 +634,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 32,
+      "nativeLevel": 2
     },
     {
       "name": "防御护石Ⅲ",
@@ -618,7 +662,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 32,
+      "nativeLevel": 3
     },
     {
       "name": "防御护石Ⅳ",
@@ -644,7 +690,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 32,
+      "nativeLevel": 4
     },
     {
       "name": "防御护石Ⅴ",
@@ -668,7 +716,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 32,
+      "nativeLevel": 5
     },
     {
       "name": "加护护石Ⅰ",
@@ -694,7 +744,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 37,
+      "nativeLevel": 1
     },
     {
       "name": "加护护石Ⅱ",
@@ -720,7 +772,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 37,
+      "nativeLevel": 2
     },
     {
       "name": "加护护石Ⅲ",
@@ -744,7 +798,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 37,
+      "nativeLevel": 3
     },
     {
       "name": "耐火护石Ⅰ",
@@ -770,7 +826,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 64,
+      "nativeLevel": 1
     },
     {
       "name": "耐火护石Ⅱ",
@@ -796,7 +854,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 64,
+      "nativeLevel": 2
     },
     {
       "name": "耐火护石Ⅲ",
@@ -820,7 +880,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 64,
+      "nativeLevel": 3
     },
     {
       "name": "耐水护石Ⅰ",
@@ -846,7 +908,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 67,
+      "nativeLevel": 1
     },
     {
       "name": "耐水护石Ⅱ",
@@ -872,7 +936,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 67,
+      "nativeLevel": 2
     },
     {
       "name": "耐水护石Ⅲ",
@@ -896,7 +962,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 67,
+      "nativeLevel": 3
     },
     {
       "name": "耐雷护石Ⅰ",
@@ -922,7 +990,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 70,
+      "nativeLevel": 1
     },
     {
       "name": "耐雷护石Ⅱ",
@@ -948,7 +1018,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 70,
+      "nativeLevel": 2
     },
     {
       "name": "耐雷护石Ⅲ",
@@ -972,7 +1044,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 70,
+      "nativeLevel": 3
     },
     {
       "name": "耐冰护石Ⅰ",
@@ -998,7 +1072,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 73,
+      "nativeLevel": 1
     },
     {
       "name": "耐冰护石Ⅱ",
@@ -1024,7 +1100,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 73,
+      "nativeLevel": 2
     },
     {
       "name": "耐冰护石Ⅲ",
@@ -1048,7 +1126,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 73,
+      "nativeLevel": 3
     },
     {
       "name": "耐龙护石Ⅰ",
@@ -1074,7 +1154,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 76,
+      "nativeLevel": 1
     },
     {
       "name": "耐龙护石Ⅱ",
@@ -1100,7 +1182,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 76,
+      "nativeLevel": 2
     },
     {
       "name": "耐龙护石Ⅲ",
@@ -1124,7 +1208,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 76,
+      "nativeLevel": 3
     },
     {
       "name": "耐毒护石Ⅰ",
@@ -1150,7 +1236,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 82,
+      "nativeLevel": 1
     },
     {
       "name": "耐毒护石Ⅱ",
@@ -1176,7 +1264,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 82,
+      "nativeLevel": 2
     },
     {
       "name": "耐毒护石Ⅲ",
@@ -1200,7 +1290,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 82,
+      "nativeLevel": 3
     },
     {
       "name": "耐麻护石Ⅰ",
@@ -1226,7 +1318,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 85,
+      "nativeLevel": 1
     },
     {
       "name": "耐麻护石Ⅱ",
@@ -1252,7 +1346,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 85,
+      "nativeLevel": 2
     },
     {
       "name": "耐麻护石Ⅲ",
@@ -1276,7 +1372,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 85,
+      "nativeLevel": 3
     },
     {
       "name": "耐眠护石Ⅰ",
@@ -1302,7 +1400,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 88,
+      "nativeLevel": 1
     },
     {
       "name": "耐眠护石Ⅱ",
@@ -1328,7 +1428,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 88,
+      "nativeLevel": 2
     },
     {
       "name": "耐眠护石Ⅲ",
@@ -1352,7 +1454,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 88,
+      "nativeLevel": 3
     },
     {
       "name": "耐防护石Ⅰ",
@@ -1378,7 +1482,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 155,
+      "nativeLevel": 1
     },
     {
       "name": "耐防护石Ⅱ",
@@ -1404,7 +1510,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 155,
+      "nativeLevel": 2
     },
     {
       "name": "耐防护石Ⅲ",
@@ -1428,7 +1536,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 155,
+      "nativeLevel": 3
     },
     {
       "name": "耐属护石Ⅰ",
@@ -1454,7 +1564,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 79,
+      "nativeLevel": 1
     },
     {
       "name": "耐属护石Ⅱ",
@@ -1480,7 +1592,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 79,
+      "nativeLevel": 2
     },
     {
       "name": "耐属护石Ⅲ",
@@ -1504,7 +1618,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 79,
+      "nativeLevel": 3
     },
     {
       "name": "耐绝护石Ⅰ",
@@ -1530,7 +1646,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 91,
+      "nativeLevel": 1
     },
     {
       "name": "耐绝护石Ⅱ",
@@ -1556,7 +1674,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 91,
+      "nativeLevel": 2
     },
     {
       "name": "耐绝护石Ⅲ",
@@ -1580,7 +1700,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 91,
+      "nativeLevel": 3
     },
     {
       "name": "耐裂护石Ⅰ",
@@ -1606,7 +1728,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 152,
+      "nativeLevel": 1
     },
     {
       "name": "耐裂护石Ⅱ",
@@ -1632,7 +1756,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 152,
+      "nativeLevel": 2
     },
     {
       "name": "耐裂护石Ⅲ",
@@ -1656,7 +1782,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 152,
+      "nativeLevel": 3
     },
     {
       "name": "耐缚护石Ⅰ",
@@ -1682,7 +1810,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 168,
+      "nativeLevel": 1
     },
     {
       "name": "耐缚护石Ⅱ",
@@ -1708,7 +1838,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 168,
+      "nativeLevel": 2
     },
     {
       "name": "耐缚护石Ⅲ",
@@ -1732,7 +1864,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 168,
+      "nativeLevel": 3
     },
     {
       "name": "耐爆护石Ⅰ",
@@ -1758,7 +1892,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 94,
+      "nativeLevel": 1
     },
     {
       "name": "耐爆护石Ⅱ",
@@ -1784,7 +1920,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 94,
+      "nativeLevel": 2
     },
     {
       "name": "耐爆护石Ⅲ",
@@ -1808,7 +1946,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 94,
+      "nativeLevel": 3
     },
     {
       "name": "治愈护石Ⅰ",
@@ -1834,7 +1974,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 40,
+      "nativeLevel": 1
     },
     {
       "name": "治愈护石Ⅱ",
@@ -1860,7 +2002,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 40,
+      "nativeLevel": 2
     },
     {
       "name": "治愈护石Ⅲ",
@@ -1884,7 +2028,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 40,
+      "nativeLevel": 3
     },
     {
       "name": "早复护石Ⅰ",
@@ -1910,7 +2056,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 43,
+      "nativeLevel": 1
     },
     {
       "name": "早复护石Ⅱ",
@@ -1936,7 +2084,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 43,
+      "nativeLevel": 2
     },
     {
       "name": "早复护石Ⅲ",
@@ -1960,7 +2110,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 43,
+      "nativeLevel": 3
     },
     {
       "name": "环境护石Ⅰ",
@@ -1986,7 +2138,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 159,
+      "nativeLevel": 1
     },
     {
       "name": "环境护石Ⅱ",
@@ -2012,7 +2166,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 159,
+      "nativeLevel": 2
     },
     {
       "name": "环境护石Ⅲ",
@@ -2036,7 +2192,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 159,
+      "nativeLevel": 3
     },
     {
       "name": "体术护石Ⅰ",
@@ -2062,7 +2220,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 3,
+      "nativeLevel": 1
     },
     {
       "name": "体术护石Ⅱ",
@@ -2088,7 +2248,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 3,
+      "nativeLevel": 2
     },
     {
       "name": "体术护石Ⅲ",
@@ -2114,7 +2276,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 3,
+      "nativeLevel": 3
     },
     {
       "name": "体术护石Ⅳ",
@@ -2140,7 +2304,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 3,
+      "nativeLevel": 4
     },
     {
       "name": "体术护石Ⅴ",
@@ -2164,7 +2330,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 3,
+      "nativeLevel": 5
     },
     {
       "name": "早气护石Ⅰ",
@@ -2190,7 +2358,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 29,
+      "nativeLevel": 1
     },
     {
       "name": "早气护石Ⅱ",
@@ -2216,7 +2386,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 29,
+      "nativeLevel": 2
     },
     {
       "name": "早气护石Ⅲ",
@@ -2240,7 +2412,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 29,
+      "nativeLevel": 3
     },
     {
       "name": "强走护石Ⅰ",
@@ -2266,7 +2440,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 0,
+      "nativeLevel": 1
     },
     {
       "name": "强走护石Ⅱ",
@@ -2292,7 +2468,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 0,
+      "nativeLevel": 2
     },
     {
       "name": "强走护石Ⅲ",
@@ -2316,7 +2494,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 0,
+      "nativeLevel": 3
     },
     {
       "name": "断食护石Ⅰ",
@@ -2342,7 +2522,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 131,
+      "nativeLevel": 1
     },
     {
       "name": "断食护石Ⅱ",
@@ -2368,7 +2550,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 131,
+      "nativeLevel": 2
     },
     {
       "name": "断食护石Ⅲ",
@@ -2392,7 +2576,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 131,
+      "nativeLevel": 3
     },
     {
       "name": "挑战护石Ⅰ",
@@ -2418,7 +2604,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 11,
+      "nativeLevel": 1
     },
     {
       "name": "挑战护石Ⅱ",
@@ -2444,7 +2632,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 11,
+      "nativeLevel": 2
     },
     {
       "name": "挑战护石Ⅲ",
@@ -2468,7 +2658,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 11,
+      "nativeLevel": 3
     },
     {
       "name": "全开护石Ⅰ",
@@ -2494,7 +2686,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 23,
+      "nativeLevel": 1
     },
     {
       "name": "全开护石Ⅱ",
@@ -2520,7 +2714,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 23,
+      "nativeLevel": 2
     },
     {
       "name": "全开护石Ⅲ",
@@ -2544,7 +2740,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 23,
+      "nativeLevel": 3
     },
     {
       "name": "底力护石Ⅰ",
@@ -2570,7 +2768,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 124,
+      "nativeLevel": 1
     },
     {
       "name": "底力护石Ⅱ",
@@ -2596,7 +2796,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 124,
+      "nativeLevel": 2
     },
     {
       "name": "底力护石Ⅲ",
@@ -2622,7 +2824,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 124,
+      "nativeLevel": 3
     },
     {
       "name": "底力护石Ⅳ",
@@ -2646,7 +2850,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 124,
+      "nativeLevel": 4
     },
     {
       "name": "攻势护石Ⅰ",
@@ -2672,7 +2878,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 137,
+      "nativeLevel": 1
     },
     {
       "name": "攻势护石Ⅱ",
@@ -2698,7 +2906,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 137,
+      "nativeLevel": 2
     },
     {
       "name": "攻势护石Ⅲ",
@@ -2722,7 +2932,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 137,
+      "nativeLevel": 3
     },
     {
       "name": "连击护石Ⅰ",
@@ -2748,7 +2960,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 143,
+      "nativeLevel": 1
     },
     {
       "name": "连击护石Ⅱ",
@@ -2774,7 +2988,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 143,
+      "nativeLevel": 2
     },
     {
       "name": "连击护石Ⅲ",
@@ -2798,7 +3014,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 143,
+      "nativeLevel": 3
     },
     {
       "name": "锁刃护石Ⅰ",
@@ -2824,7 +3042,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 171,
+      "nativeLevel": 1
     },
     {
       "name": "锁刃护石Ⅱ",
@@ -2850,7 +3070,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 171,
+      "nativeLevel": 2
     },
     {
       "name": "锁刃护石Ⅲ",
@@ -2874,7 +3096,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 171,
+      "nativeLevel": 3
     },
     {
       "name": "重击护石Ⅰ",
@@ -2900,7 +3124,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 104,
+      "nativeLevel": 1
     },
     {
       "name": "重击护石Ⅱ",
@@ -2926,7 +3152,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 104,
+      "nativeLevel": 2
     },
     {
       "name": "重击护石Ⅲ",
@@ -2950,7 +3178,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 104,
+      "nativeLevel": 3
     },
     {
       "name": "转福护石Ⅰ",
@@ -2976,7 +3206,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 140,
+      "nativeLevel": 1
     },
     {
       "name": "转福护石Ⅱ",
@@ -3002,7 +3234,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 140,
+      "nativeLevel": 2
     },
     {
       "name": "转福护石Ⅲ",
@@ -3026,7 +3260,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 140,
+      "nativeLevel": 3
     },
     {
       "name": "急袭护石Ⅰ",
@@ -3052,7 +3288,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 149,
+      "nativeLevel": 1
     },
     {
       "name": "急袭护石Ⅱ",
@@ -3078,7 +3316,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 149,
+      "nativeLevel": 2
     },
     {
       "name": "急袭护石Ⅲ",
@@ -3102,7 +3342,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 149,
+      "nativeLevel": 3
     },
     {
       "name": "抗狂护石Ⅰ",
@@ -3128,7 +3370,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 179,
+      "nativeLevel": 1
     },
     {
       "name": "抗狂护石Ⅱ",
@@ -3154,7 +3398,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 179,
+      "nativeLevel": 2
     },
     {
       "name": "抗狂护石Ⅲ",
@@ -3178,7 +3424,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 179,
+      "nativeLevel": 3
     },
     {
       "name": "属吸护石Ⅰ",
@@ -3204,7 +3452,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 175,
+      "nativeLevel": 1
     },
     {
       "name": "属吸护石Ⅱ",
@@ -3228,7 +3478,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 175,
+      "nativeLevel": 2
     },
     {
       "name": "回避护石Ⅰ",
@@ -3254,7 +3506,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 57,
+      "nativeLevel": 1
     },
     {
       "name": "回避护石Ⅱ",
@@ -3280,7 +3534,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 57,
+      "nativeLevel": 2
     },
     {
       "name": "回避护石Ⅲ",
@@ -3306,7 +3562,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 57,
+      "nativeLevel": 3
     },
     {
       "name": "回避护石Ⅳ",
@@ -3330,7 +3588,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 57,
+      "nativeLevel": 4
     },
     {
       "name": "跳跃护石Ⅰ",
@@ -3356,7 +3616,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 61,
+      "nativeLevel": 1
     },
     {
       "name": "跳跃护石Ⅱ",
@@ -3382,7 +3644,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 61,
+      "nativeLevel": 2
     },
     {
       "name": "跳跃护石Ⅲ",
@@ -3406,7 +3670,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 61,
+      "nativeLevel": 3
     },
     {
       "name": "耳塞护石Ⅰ",
@@ -3432,7 +3698,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 49,
+      "nativeLevel": 1
     },
     {
       "name": "耳塞护石Ⅱ",
@@ -3456,7 +3724,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 49,
+      "nativeLevel": 2
     },
     {
       "name": "纳刀护石Ⅰ",
@@ -3482,7 +3752,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 8,
+      "nativeLevel": 1
     },
     {
       "name": "纳刀护石Ⅱ",
@@ -3508,7 +3780,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 8,
+      "nativeLevel": 2
     },
     {
       "name": "纳刀护石Ⅲ",
@@ -3532,7 +3806,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 8,
+      "nativeLevel": 3
     },
     {
       "name": "防风护石Ⅰ",
@@ -3558,7 +3834,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 51,
+      "nativeLevel": 1
     },
     {
       "name": "防风护石Ⅱ",
@@ -3584,7 +3862,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 51,
+      "nativeLevel": 2
     },
     {
       "name": "防风护石Ⅲ",
@@ -3608,7 +3888,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 51,
+      "nativeLevel": 3
     },
     {
       "name": "耐震护石Ⅰ",
@@ -3634,7 +3916,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 54,
+      "nativeLevel": 1
     },
     {
       "name": "耐震护石Ⅱ",
@@ -3660,7 +3944,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 54,
+      "nativeLevel": 2
     },
     {
       "name": "耐震护石Ⅲ",
@@ -3684,7 +3970,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 54,
+      "nativeLevel": 3
     },
     {
       "name": "耐冲护石Ⅰ",
@@ -3710,7 +3998,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 128,
+      "nativeLevel": 1
     },
     {
       "name": "耐冲护石Ⅱ",
@@ -3736,7 +4026,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 128,
+      "nativeLevel": 2
     },
     {
       "name": "耐冲护石Ⅲ",
@@ -3760,7 +4052,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 128,
+      "nativeLevel": 3
     },
     {
       "name": "威吓护石Ⅰ",
@@ -3786,7 +4080,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 165,
+      "nativeLevel": 1
     },
     {
       "name": "威吓护石Ⅱ",
@@ -3812,7 +4108,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 165,
+      "nativeLevel": 2
     },
     {
       "name": "威吓护石Ⅲ",
@@ -3836,7 +4134,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 165,
+      "nativeLevel": 3
     },
     {
       "name": "快吃护石Ⅰ",
@@ -3862,7 +4162,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 46,
+      "nativeLevel": 1
     },
     {
       "name": "快吃护石Ⅱ",
@@ -3888,7 +4190,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 46,
+      "nativeLevel": 2
     },
     {
       "name": "快吃护石Ⅲ",
@@ -3912,7 +4216,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 46,
+      "nativeLevel": 3
     },
     {
       "name": "友爱护石Ⅰ",
@@ -3938,7 +4244,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 116,
+      "nativeLevel": 1
     },
     {
       "name": "友爱护石Ⅱ",
@@ -3964,7 +4272,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 116,
+      "nativeLevel": 2
     },
     {
       "name": "友爱护石Ⅲ",
@@ -3990,7 +4300,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 116,
+      "nativeLevel": 3
     },
     {
       "name": "友爱护石Ⅳ",
@@ -4016,7 +4328,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 116,
+      "nativeLevel": 4
     },
     {
       "name": "友爱护石Ⅴ",
@@ -4040,7 +4354,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 116,
+      "nativeLevel": 5
     },
     {
       "name": "整备护石Ⅰ",
@@ -4066,7 +4382,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 162,
+      "nativeLevel": 1
     },
     {
       "name": "整备护石Ⅱ",
@@ -4092,7 +4410,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 162,
+      "nativeLevel": 2
     },
     {
       "name": "整备护石Ⅲ",
@@ -4118,7 +4438,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 162,
+      "nativeLevel": 3
     },
     {
       "name": "整备护石Ⅳ",
@@ -4142,7 +4464,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 162,
+      "nativeLevel": 4
     },
     {
       "name": "爆师护石Ⅰ",
@@ -4168,7 +4492,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 107,
+      "nativeLevel": 1
     },
     {
       "name": "爆师护石Ⅱ",
@@ -4194,7 +4520,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 107,
+      "nativeLevel": 2
     },
     {
       "name": "爆师护石Ⅲ",
@@ -4218,7 +4546,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 107,
+      "nativeLevel": 3
     },
     {
       "name": "嗜菇护石Ⅰ",
@@ -4244,7 +4574,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 110,
+      "nativeLevel": 1
     },
     {
       "name": "嗜菇护石Ⅱ",
@@ -4270,7 +4602,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 110,
+      "nativeLevel": 2
     },
     {
       "name": "嗜菇护石Ⅲ",
@@ -4294,7 +4628,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 110,
+      "nativeLevel": 3
     },
     {
       "name": "持续护石Ⅰ",
@@ -4320,7 +4656,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 113,
+      "nativeLevel": 1
     },
     {
       "name": "持续护石Ⅱ",
@@ -4346,7 +4684,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 113,
+      "nativeLevel": 2
     },
     {
       "name": "持续护石Ⅲ",
@@ -4370,7 +4710,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 113,
+      "nativeLevel": 3
     },
     {
       "name": "小胃口护石Ⅰ",
@@ -4396,7 +4738,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 121,
+      "nativeLevel": 1
     },
     {
       "name": "小胃口护石Ⅱ",
@@ -4422,7 +4766,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 121,
+      "nativeLevel": 2
     },
     {
       "name": "小胃口护石Ⅲ",
@@ -4446,7 +4792,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 121,
+      "nativeLevel": 3
     },
     {
       "name": "植学护石Ⅰ",
@@ -4472,7 +4820,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 97,
+      "nativeLevel": 1
     },
     {
       "name": "植学护石Ⅱ",
@@ -4498,7 +4848,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 97,
+      "nativeLevel": 2
     },
     {
       "name": "植学护石Ⅲ",
@@ -4524,7 +4876,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 97,
+      "nativeLevel": 3
     },
     {
       "name": "植学护石Ⅳ",
@@ -4548,7 +4902,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 97,
+      "nativeLevel": 4
     },
     {
       "name": "地学护石Ⅰ",
@@ -4574,7 +4930,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 101,
+      "nativeLevel": 1
     },
     {
       "name": "地学护石Ⅱ",
@@ -4600,7 +4958,9 @@
       ],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 101,
+      "nativeLevel": 2
     },
     {
       "name": "地学护石Ⅲ",
@@ -4624,7 +4984,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 101,
+      "nativeLevel": 3
     },
     {
       "name": "希望护石",
@@ -4654,7 +5016,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 182,
+      "nativeLevel": 1
     },
     {
       "name": "饭团护石",
@@ -4678,7 +5042,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 183,
+      "nativeLevel": 1
     },
     {
       "name": "不明护石",
@@ -4695,7 +5061,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 189,
+      "nativeLevel": 1
     },
     {
       "name": "史传护石",
@@ -4712,7 +5080,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 190,
+      "nativeLevel": 1
     },
     {
       "name": "秘史护石",
@@ -4729,7 +5099,9 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 191,
+      "nativeLevel": 1
     },
     {
       "name": "盛世护石",
@@ -4746,7 +5118,10 @@
       "upgradeTo": [],
       "missingFields": [],
       "source": "mhdatalab",
-      "verified": true
+      "verified": true,
+      "nativeTypeId": 192,
+      "nativeLevel": 1
     }
-  ]
+  ],
+  "nativeIdPolicy": "nativeTypeId/nativeLevel 为 cEquipWork FreeVal0/FreeVal1 枚举；旧 id 仍为 mhdatalab 数据 ID，名称仅用于显示与旧 JSON 兼容。"
 }

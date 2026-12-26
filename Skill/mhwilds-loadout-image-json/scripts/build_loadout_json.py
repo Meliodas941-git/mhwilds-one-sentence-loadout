@@ -23,6 +23,7 @@ import re
 import sys
 from pathlib import Path
 from typing import Any
+from native_ids import enrich_loadout
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 PARTS = ["head", "body", "arms", "waist", "legs"]
@@ -431,6 +432,7 @@ def main() -> int:
     if review.get("searchContext"):
         output["searchContext"] = review["searchContext"]
 
+    enrich_loadout(output)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"wrote {output_path}; ready_to_import={ready}")
